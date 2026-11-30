@@ -88,6 +88,9 @@ cada item antes de publicar no app para revisão.
 - **Sinais corretos, sem módulo**: o aluno precisa se apropriar das fórmulas com o sinal. Ex.:
   imagem real, portanto invertida: p' > 0 e A < 0; A = −p'/p, os sinais de menos se cancelam
   (2020 Q80). Calor cedido: Q negativo, e o texto explica o sinal.
+  Quando a questão pede o **módulo** de uma grandeza, calcular com módulos na fórmula final: a
+  aceleração sai com sinal (a = −0,5 m/s²), mas a força pedida em módulo é |F<sub>R</sub>| = m|a| (Unicamp
+  2026 Q14).
 - **Demonstrar visualmente as passagens**: cancelamentos animados e termos que "passam para o
   outro lado" (ex.: de A = −p'/p até p = 5 000 p'). Na passagem de logaritmos, a **regra do
   tombamento** animada (2021 Q81): muitos alunos têm dificuldade com ela. "Tombar" vale só para o
@@ -142,7 +145,8 @@ cada item antes de publicar no app para revisão.
   da colisão. A animação serve para o aluno entender o que aconteceu (2023 Q78).
 - **Aceleração uniforme de verdade**: o corpo ganha velocidade uniformemente enquanto anda
   (2023 Q87).
-- Simulação só quando agrega; contas simples ficam só na lousa.
+- Simulação só quando agrega; contas simples ficam só na lousa. Questão de afirmativas conceituais
+  sem figura também fica só na lousa (Unicamp 2026 Q08).
 
 ### 5. Legibilidade
 
