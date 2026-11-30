@@ -15,7 +15,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 - Desenhos novos ou refeitos: 2027 Q09 (Terra e corpo, sem caixas de fórmulas), 2027 Q11 (disco no gelo,
   forças aplicadas no centro), 2027 Q12 (quebra no eixo do tempo, como na prova), 2026 Q12 (lupa com
   raios, d e f marcados), 2025 Q10 (escala do eixo r/d embaixo do gráfico). Só na lousa as de conta.
-- Todas aguardam a revisão do Lucas no app; o site público não muda até ele aprovar.
+- Revisão do Lucas: **2026 Q08** só na lousa, sem a tabela; **2026 Q14** com |F<sub>R</sub>| = m|a|, já que a
+  questão pede o módulo da força (a aceleração continua com sinal ao ser calculada).
+- 19 aprovadas e revisões importadas: **120 animações no site público**. As duas corrigidas (2026 Q08 e Q14)
+  e a Unesp 2016 Q83 aguardam a revisão do Lucas.
 
 ## v2.21.0 — 2026-11-22
 
