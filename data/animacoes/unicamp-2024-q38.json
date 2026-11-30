@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2024-q38",
+  "formato": "aula",
   "titulo": "Na velocidade terminal, as forças se equilibram",
   "conceitos": [
     "Leis de Newton",
@@ -81,31 +82,69 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Velocidade terminal",
-      "conceito": "Leis de Newton",
-      "texto": "Com velocidade constante, a aceleração é nula: a resultante é zero, e a resistência do ar \\(\\vec{F}_{\\text{ar}}\\) equilibra o peso \\(\\vec{P}\\).",
-      "cena": {
-        "mostrar": [
-          "objeto",
-          "forcas",
-          "terminal"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Resistência do ar",
-      "texto": "Resposta: <b>(b) 2,0 N</b>.",
-      "equacoes": [
-        "F_{\\text{ar}} = P = 0,200 \\cdot 10 = 2,0\\ \\text{N}"
-      ],
-      "cena": {
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Primeira lei de Newton",
+      "telas": [
+        {
+          "titulo": "Velocidade terminal",
+          "cena": {
+            "mostrar": [
+              "objeto",
+              "forcas",
+              "terminal"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sobre o objeto agem o peso \\(\\vec{P}\\), para baixo, e a resistência do ar \\(\\vec{F}_{\\text{ar}}\\), para cima."
+            },
+            {
+              "t": "texto",
+              "html": "Na velocidade terminal, a velocidade é constante: a aceleração é nula e a resultante também."
+            }
+          ]
+        },
+        {
+          "titulo": "O valor",
+          "cena": {
+            "mostrar": [
+              "objeto",
+              "forcas",
+              "terminal"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "F_{R} = F_{\\text{ar}} - P = 0 \\quad \\Rightarrow \\quad F_{\\text{ar}} = P"
+            },
+            {
+              "t": "texto",
+              "html": "Com m = 200 g = 0,200 kg:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{ar}} = m\\, g = 0,200 \\cdot 10"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{ar}} = 2,0\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

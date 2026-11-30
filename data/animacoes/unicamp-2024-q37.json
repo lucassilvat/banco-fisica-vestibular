@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2024-q37",
+  "formato": "aula",
   "titulo": "Do gráfico à onda que não passa",
   "conceitos": [
     "Leitura de gráficos",
@@ -458,31 +459,76 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A frequência limite",
-      "conceito": "Leitura de gráficos",
-      "texto": "Para T<sub>ar</sub> = 4 800 K, a curva corta a linha de 5 GHz: f<sub>0</sub> = 5 × 10<sup>9</sup> Hz.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva",
-          "leitura"
-        ]
-      }
-    },
-    {
-      "titulo": "O comprimento de onda",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Resposta: <b>(a) 0,06 m</b>.",
-      "equacoes": [
-        "\\lambda_{0} = \\dfrac{c}{f_{0}} = \\dfrac{3,0 \\times 10^{8}}{5 \\times 10^{9}} = 0,06\\ \\text{m}"
-      ],
-      "cena": {
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Gráfico e equação fundamental",
+      "telas": [
+        {
+          "titulo": "A frequência limite",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico (o eixo das frequências está em escala logarítmica), para T<sub>ar</sub> = 4 800 K a curva corta a linha de 5 GHz:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{0} = 5\\ \\text{GHz} = 5 \\cdot 10^{9}\\ \\text{Hz}"
+            }
+          ]
+        },
+        {
+          "titulo": "O comprimento de onda",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Equação fundamental da ondulatória, com a velocidade da luz:"
+            },
+            {
+              "t": "eq",
+              "tex": "c = \\lambda_{0}\\, \\marca{f}{f_{0}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{0} = \\dfrac{c}{\\marca{f}{f_{0}}}",
+              "mover": [
+                "f"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{0} = \\dfrac{3,0 \\cdot 10^{8}}{5 \\cdot 10^{9}} = 0,6 \\cdot 10^{-1}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{0} = 0,06\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

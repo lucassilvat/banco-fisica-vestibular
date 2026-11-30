@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2024-q39",
+  "formato": "aula",
   "titulo": "Resistência pela inclinação da reta",
   "conceitos": [
     "Primeira lei de Ohm",
@@ -686,33 +687,75 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Um resistor ôhmico",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "O gráfico é uma reta que passa pela origem: a razão U/i é a mesma em todos os pontos e vale R.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "reta"
-        ]
-      }
-    },
-    {
-      "titulo": "Um ponto da reta",
-      "conceito": "Leitura de gráficos",
-      "texto": "Atenção aos prefixos: m = 10<sup>−3</sup>, p = 10<sup>−12</sup>, G = 10<sup>9</sup>. Resposta: <b>(d) 14 GΩ</b>.",
-      "equacoes": [
-        "R = \\dfrac{140 \\times 10^{-3}}{10 \\times 10^{-12}} = 1,4 \\times 10^{10}\\ \\Omega = 14\\ \\text{G}\\Omega"
-      ],
-      "cena": {
-        "mostrar": [
-          "ponto"
-        ],
-        "destacar": [
-          "ponto"
-        ]
-      }
+      "nome": "Primeira lei de Ohm",
+      "telas": [
+        {
+          "titulo": "Um resistor ôhmico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "reta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O gráfico é uma reta que passa pela origem: o sistema é <b>ôhmico</b>, e a razão U/i é a mesma em qualquer ponto."
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{U}{\\marca{i}{i}}",
+              "mover": [
+                "i"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Um ponto da reta",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "reta",
+              "ponto"
+            ],
+            "destacar": [
+              "ponto"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Tomamos o ponto (140 mV; 10 pA). Atenção aos prefixos: m = 10<sup>−3</sup> e p = 10<sup>−12</sup>."
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{140 \\cdot 10^{-3}}{10 \\cdot 10^{-12}} = 14 \\cdot 10^{9}\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Como G = 10<sup>9</sup>:"
+            },
+            {
+              "t": "eq",
+              "tex": "R = 14\\ \\text{G}\\Omega"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

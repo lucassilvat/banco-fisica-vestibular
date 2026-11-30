@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2023-q31",
+  "formato": "aula",
   "titulo": "O trabalho do peso na descida",
   "conceitos": [
     "Trabalho de uma força"
@@ -138,30 +139,59 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Peso e deslocamento",
-      "conceito": "Trabalho de uma força",
-      "texto": "Na descida, o peso \\(\\vec{P}\\) tem o mesmo sentido do deslocamento: seu trabalho é positivo e vale mgh.",
-      "cena": {
-        "mostrar": [
-          "balao",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Trabalho de uma força",
-      "texto": "Resposta: <b>(d) 1,6 × 10<sup>6</sup> J</b>.",
-      "equacoes": [
-        "\\tau_{P} = mgh = 2\\,000 \\cdot 10 \\cdot 80 = 1,6 \\times 10^{6}\\ \\text{J}"
-      ],
-      "cena": {
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Trabalho do peso",
+      "telas": [
+        {
+          "titulo": "Peso e deslocamento",
+          "cena": {
+            "mostrar": [
+              "balao",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na descida, o peso \\(\\vec{P}\\) e o deslocamento têm o <b>mesmo sentido</b>, para baixo: o trabalho do peso é positivo."
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{P} = m\\, g\\, h"
+            }
+          ]
+        },
+        {
+          "titulo": "O valor",
+          "cena": {
+            "mostrar": [
+              "balao",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\tau_{P} = 2\\,000 \\cdot 10 \\cdot 80"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{P} = 1\\,600\\,000 = 1,6 \\cdot 10^{6}\\ \\text{J}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

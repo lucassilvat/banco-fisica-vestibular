@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2023-q33",
+  "formato": "aula",
   "titulo": "Iminência de escorregar: mola contra atrito",
   "conceitos": [
     "Força de atrito estático e cinético",
@@ -314,10 +315,11 @@
           },
           {
             "t": "texto",
-            "x": 255,
-            "y": 215,
+            "x": 228,
+            "y": 188,
             "txt": "m = 4 g",
-            "negrito": true
+            "negrito": true,
+            "tam": 12
           },
           {
             "t": "linha",
@@ -412,20 +414,28 @@
         ],
         "forcas": [
           {
+            "t": "circ",
+            "x": 255,
+            "y": 215,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "#111111"
+          },
+          {
             "t": "seta",
             "de": [
               255,
-              170
+              215
             ],
             "para": [
               255,
-              90
+              100
             ],
             "cor": "normal",
-            "larg": 3,
+            "larg": 3.5,
             "rot_em": [
               268,
-              100
+              108
             ],
             "ancora": "start",
             "rotulo": "N"
@@ -434,14 +444,14 @@
             "t": "seta",
             "de": [
               255,
-              260
+              215
             ],
             "para": [
               255,
               330
             ],
             "cor": "peso",
-            "larg": 3,
+            "larg": 3.5,
             "rot_em": [
               268,
               322
@@ -452,18 +462,18 @@
           {
             "t": "seta",
             "de": [
-              200,
-              254
+              255,
+              215
             ],
             "para": [
-              110,
-              254
+              185,
+              215
             ],
             "cor": "atrito",
-            "larg": 3,
+            "larg": 3.5,
             "rot_em": [
-              104,
-              236
+              180,
+              205
             ],
             "ancora": "end",
             "rotulo": "f",
@@ -493,7 +503,7 @@
           {
             "t": "rotulo",
             "x": 395,
-            "y": 150,
+            "y": 140,
             "txt": "kΔx = 10 · 0,003 = 0,03 N",
             "cor": "var(--anim-acel)"
           },
@@ -504,40 +514,125 @@
             "txt": "N = mg = 0,004 · 10 = 0,04 N",
             "cor": "var(--accent)"
           }
+        ],
+        "mola": [
+          {
+            "t": "seta",
+            "de": [
+              255,
+              215
+            ],
+            "para": [
+              325,
+              215
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "rot_em": [
+              300,
+              240
+            ],
+            "ancora": "middle",
+            "rotulo": "F",
+            "sub": "mola"
+          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças",
-      "conceito": "Força de atrito estático e cinético",
-      "texto": "Na iminência de movimento, a força da mola é igual ao atrito estático máximo, e a normal \\(\\vec{N}\\) equilibra o peso \\(\\vec{P}\\).",
-      "equacoes": [
-        "k\\,\\Delta x = \\mu_{e} N, \\quad N = mg"
-      ],
-      "cena": {
-        "mostrar": [
-          "cena",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "O coeficiente",
-      "conceito": "Força elástica",
-      "texto": "Em unidades do SI: Δx = 3 × 10<sup>−3</sup> m e m = 4 × 10<sup>−3</sup> kg. Resposta: <b>(c) 7,5 × 10<sup>−1</sup></b>.",
-      "equacoes": [
-        "\\mu_{e} = \\dfrac{0,03}{0,04} = 0,75"
-      ],
-      "cena": {
-        "mostrar": [
-          "valores"
-        ],
-        "destacar": [
-          "valores"
-        ]
-      }
+      "nome": "Mola contra atrito",
+      "telas": [
+        {
+          "titulo": "As forças",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "mola"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sobre o bloco agem o peso \\(\\vec{P}\\), a normal \\(\\vec{N}\\), o atrito \\(\\vec{f}_{at}\\) e a força da mola, de intensidade kΔx."
+            },
+            {
+              "t": "texto",
+              "html": "Na vertical, a normal equilibra o peso. Na iminência de movimento, a força da mola é igual ao atrito estático <b>máximo</b>:"
+            },
+            {
+              "t": "eq",
+              "tex": "N = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "k\\, \\Delta x = \\mu_{e}\\, N"
+            }
+          ]
+        },
+        {
+          "titulo": "Os valores",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "mola",
+              "valores"
+            ],
+            "destacar": [
+              "valores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No SI: k = 10 N/m, Δx = 3 mm = 3 · 10<sup>−3</sup> m, m = 4 g = 4 · 10<sup>−3</sup> kg."
+            },
+            {
+              "t": "eq",
+              "tex": "k\\, \\Delta x = 10 \\cdot 3 \\cdot 10^{-3} = 3 \\cdot 10^{-2}\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "N = 4 \\cdot 10^{-3} \\cdot 10 = 4 \\cdot 10^{-2}\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "O coeficiente",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "mola",
+              "valores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\mu_{e} = \\dfrac{k\\, \\Delta x}{N} = \\dfrac{3 \\cdot \\marca{a}{10^{-2}}}{4 \\cdot \\marca{b}{10^{-2}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\mu_{e} = \\dfrac{3}{4} = 0,75 = 7,5 \\cdot 10^{-1}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

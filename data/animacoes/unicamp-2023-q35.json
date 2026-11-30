@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2023-q35",
+  "formato": "aula",
   "titulo": "A tensão entre os pés",
   "conceitos": [
     "Potencial elétrico",
@@ -149,33 +150,79 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A ddp entre os pés",
-      "conceito": "Potencial elétrico",
-      "texto": "Os pés estão sobre as equipotenciais de 900 kV e de 800 kV: entre eles há uma diferença de potencial de 100 kV.",
-      "cena": {
-        "mostrar": [
-          "equipotenciais",
-          "pessoa"
-        ]
-      }
-    },
-    {
-      "titulo": "A corrente",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "A corrente sobe por uma perna e desce pela outra, atravessando o corpo. Resposta: <b>(b) 1,25 A</b>.",
-      "equacoes": [
-        "i = \\dfrac{100 \\times 10^{3}}{80 \\times 10^{3}} = 1,25\\ \\text{A}"
-      ],
-      "cena": {
-        "mostrar": [
-          "ddp"
-        ],
-        "destacar": [
-          "ddp"
-        ]
-      }
+      "nome": "Primeira lei de Ohm",
+      "telas": [
+        {
+          "titulo": "A ddp entre os pés",
+          "cena": {
+            "mostrar": [
+              "equipotenciais",
+              "pessoa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os pés da pessoa estão sobre as equipotenciais de 900 kV e de 800 kV. Entre eles há uma diferença de potencial:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = 900 - 800 = 100\\ \\text{kV}"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente",
+          "cena": {
+            "mostrar": [
+              "equipotenciais",
+              "pessoa",
+              "ddp"
+            ],
+            "destacar": [
+              "ddp"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A corrente sobe por uma perna e desce pela outra, atravessando o corpo. Pela 1ª lei de Ohm:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{i}{i} = \\dfrac{U}{R}",
+              "mover": [
+                "i"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{100 \\cdot \\marca{a}{10^{3}}}{80 \\cdot \\marca{b}{10^{3}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{100}{80} = 1,25\\ \\text{A}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

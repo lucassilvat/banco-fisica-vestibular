@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2022-q62",
+  "formato": "aula",
   "titulo": "Na autoclave, vapor só acima de 133 ºC",
   "conceitos": [
     "Mudanças de estado físico",
@@ -1126,30 +1127,64 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O diagrama",
-      "conceito": "Mudanças de estado físico",
-      "texto": "À esquerda da curva a água é líquida; à direita, vapor. A pressão da autoclave é 3,0 atm = 300 kPa.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva"
-        ]
-      }
-    },
-    {
-      "titulo": "A temperatura",
-      "conceito": "Leitura de gráficos",
-      "texto": "Na linha de 300 kPa, a curva está em cerca de 133 ºC; a fase de vapor fica à direita, em temperaturas maiores. Resposta: <b>(d)</b>.",
-      "cena": {
-        "mostrar": [
-          "leitura"
-        ],
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Leitura do diagrama",
+      "telas": [
+        {
+          "titulo": "O diagrama",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "À esquerda da curva, a água é líquida; à direita, vapor; sobre a curva, as duas fases coexistem."
+            },
+            {
+              "t": "texto",
+              "html": "A pressão da autoclave em kPa:"
+            },
+            {
+              "t": "eq",
+              "tex": "p = 3,0\\ \\text{atm} = 3,0 \\cdot 100 = 300\\ \\text{kPa}"
+            }
+          ]
+        },
+        {
+          "titulo": "A temperatura",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na linha de 300 kPa, a curva está em cerca de <b>133 °C</b>. A fase de vapor fica à direita, em temperaturas maiores:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta > 133\\ ^{\\circ}\\text{C}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2022-q64",
+  "formato": "aula",
   "titulo": "Cada cor se aproxima da normal de um jeito",
   "conceitos": [
     "Lei de Snell-Descartes",
@@ -156,33 +157,68 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Entrando num meio mais refringente",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "A água é mais refringente que o ar. Pela lei de Snell, ao entrar na água o raio se aproxima da normal. Isso descarta a e b.",
-      "equacoes": [
-        "n_{\\text{ar}}\\,\\sen i = n_{\\text{água}}\\,\\sen r"
-      ],
-      "cena": {
-        "mostrar": [
-          "meios",
-          "incidente"
-        ]
-      }
-    },
-    {
-      "titulo": "A separação das cores",
-      "conceito": "Dispersão da luz",
-      "texto": "O índice da água é um pouco maior para o violeta que para o vermelho: o violeta se aproxima mais da normal. O desenho exagera a separação. Resposta: <b>(c)</b>.",
-      "cena": {
-        "mostrar": [
-          "cores"
-        ],
-        "destacar": [
-          "cores"
-        ]
-      }
+      "nome": "Lei de Snell e dispersão",
+      "telas": [
+        {
+          "titulo": "Entrando na água",
+          "cena": {
+            "mostrar": [
+              "meios",
+              "incidente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A água é mais refringente que o ar: n<sub>água</sub> > n<sub>ar</sub>. Isso descarta (a) e (b)."
+            },
+            {
+              "t": "texto",
+              "html": "Lei de Snell na entrada da gotícula:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{\\text{ar}} \\sen i = n_{\\text{água}} \\sen r"
+            },
+            {
+              "t": "texto",
+              "html": "Com n<sub>água</sub> maior, sen r é menor que sen i: o raio se <b>aproxima</b> da normal."
+            }
+          ]
+        },
+        {
+          "titulo": "A separação das cores",
+          "cena": {
+            "mostrar": [
+              "meios",
+              "incidente",
+              "cores"
+            ],
+            "destacar": [
+              "cores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O índice da água é um pouco maior para o violeta que para o vermelho. Quanto maior o índice, menor o ângulo r: o violeta se aproxima <b>mais</b> da normal. O desenho exagera a separação."
+            },
+            {
+              "t": "texto",
+              "html": "Essa separação das cores é a dispersão que forma o arco-íris."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
