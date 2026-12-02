@@ -55,7 +55,7 @@
           {
             "t": "texto",
             "x": 80,
-            "y": 360,
+            "y": 372,
             "txt": "água (gotícula)",
             "negrito": true,
             "ancora": "start"
@@ -116,16 +116,16 @@
               200
             ],
             "para": [
-              420.4,
-              359.7
+              376.7,
+              357.3
             ],
             "cor": "#e53935",
-            "larg": 3
+            "larg": 3.5
           },
           {
             "t": "texto",
-            "x": 428.4,
-            "y": 359.7,
+            "x": 384.7,
+            "y": 361.3,
             "txt": "vermelho",
             "negrito": true,
             "cor": "#e53935",
@@ -138,20 +138,129 @@
               200
             ],
             "para": [
-              400.3,
-              373.0
+              348.2,
+              368.2
             ],
             "cor": "#5e35b1",
-            "larg": 3
+            "larg": 3.5
           },
           {
             "t": "texto",
-            "x": 392.3,
-            "y": 387.0,
+            "x": 340.2,
+            "y": 382.2,
             "txt": "violeta",
             "negrito": true,
             "cor": "#5e35b1",
             "ancora": "end"
+          }
+        ],
+        "original": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                200
+              ],
+              [
+                473.1,
+                351.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 479.1,
+            "y": 345.5,
+            "txt": "direção original",
+            "mudo": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "aproxima": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390.3,
+                279.0
+              ],
+              [
+                387.5,
+                282.1
+              ],
+              [
+                384.6,
+                285.1
+              ],
+              [
+                381.6,
+                288.0
+              ],
+              [
+                378.4,
+                290.8
+              ],
+              [
+                375.2,
+                293.5
+              ],
+              [
+                371.9,
+                296.1
+              ],
+              [
+                368.5,
+                298.5
+              ],
+              [
+                365.0,
+                300.9
+              ],
+              [
+                361.5,
+                303.1
+              ],
+              [
+                357.8,
+                305.1
+              ],
+              [
+                354.1,
+                307.1
+              ],
+              [
+                350.4,
+                308.9
+              ]
+            ],
+            "cor": "acel",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              354.1,
+              307.1
+            ],
+            "para": [
+              346.5,
+              310.6
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 250,
+            "txt": "aproxima-se da normal",
+            "cor": "var(--anim-acel)"
           }
         ]
       }
@@ -166,7 +275,8 @@
           "cena": {
             "mostrar": [
               "meios",
-              "incidente"
+              "incidente",
+              "original"
             ]
           },
           "blocos": [
@@ -184,7 +294,7 @@
             },
             {
               "t": "texto",
-              "html": "Com n<sub>água</sub> maior, sen r é menor que sen i: o raio se <b>aproxima</b> da normal."
+              "html": "Com n<sub>água</sub> maior, sen r é menor que sen i: em relação à direção original (tracejada), o raio se <b>aproxima</b> da normal."
             }
           ]
         },
@@ -194,10 +304,12 @@
             "mostrar": [
               "meios",
               "incidente",
-              "cores"
+              "original",
+              "cores",
+              "aproxima"
             ],
             "destacar": [
-              "cores"
+              "aproxima"
             ]
           },
           "blocos": [

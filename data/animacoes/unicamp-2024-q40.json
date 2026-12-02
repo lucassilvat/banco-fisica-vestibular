@@ -64,8 +64,20 @@
           "titulo": "A constante do neurônio 2",
           "blocos": [
             {
+              "t": "texto",
+              "html": "ΔL<sub>1</sub> e ΔL<sub>2</sub> aparecem como razão, um sobre o outro: <b>não é preciso passar nm para m</b>. Com a mesma unidade em cima e embaixo, ela se cancela."
+            },
+            {
               "t": "eq",
-              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6} \\cdot 20}{30}"
+              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6} \\cdot 20\\ \\marca{a}{\\text{nm}}}{30\\ \\marca{b}{\\text{nm}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6} \\cdot 20}{30}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
             },
             {
               "t": "eq",

@@ -95,7 +95,15 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "No MUV, a velocidade média é a média das velocidades inicial e final. Com v = 6 000 m/s em t = 200 s:"
+              "html": "Primeiro, a velocidade em t = 200 s:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} + a\\, t = 7\\,000 + (-5,0) \\cdot 200 = 6\\,000\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "No MUV, a velocidade média é a média das velocidades inicial e final:"
             },
             {
               "t": "eq",

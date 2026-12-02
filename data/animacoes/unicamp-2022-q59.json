@@ -35,15 +35,35 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "No MCU, uma volta (2πR) leva um período:"
+              "html": "No MCU, a velocidade é uma volta (2πR) dividida pelo período:"
             },
             {
               "t": "eq",
-              "tex": "T = \\dfrac{2\\pi\\, R}{v}"
+              "tex": "v = \\dfrac{2\\pi\\, R}{\\marca{t}{T}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{T} = \\dfrac{2\\pi\\, R}{v}",
+              "mover": [
+                "t"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Substituindo R",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Substituímos R pela fração v²/g<sub>orb</sub>, no numerador:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2\\pi \\cdot \\dfrac{v^{2}}{g_{\\text{orb}}}}{v}"
             },
             {
               "t": "texto",
-              "html": "Substituindo R = v²/g<sub>orb</sub>:"
+              "html": "Organizando a fração: dividir por v é multiplicar o denominador por v."
             },
             {
               "t": "eq",

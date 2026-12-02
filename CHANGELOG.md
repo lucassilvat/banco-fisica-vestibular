@@ -14,7 +14,12 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   proporção inversa).
 - Desenhos: 2023 Q33 com as forças aplicadas no centro do bloco e a força da mola com a mesma intensidade
   do atrito. Só na lousa as de conta.
-- Todas aguardam a revisão do Lucas no app; o site público não muda até ele aprovar.
+- Revisão do Lucas: **2022 Q58** parte da 2ª lei de Newton (F<sub>Sol</sub> = m g) e cancela as massas;
+  **2022 Q59** parte de v = 2πR/T, isola T e substitui R pela fração v²/g no numerador antes de
+  organizar; **2022 Q64** com a direção original do raio tracejada, desvio exagerado e seta curva até os
+  raios refratados; **2024 Q34** com a velocidade final calculada também no método 2; **2024 Q40** com
+  o aviso de que nm/nm dispensa a conversão. Diretrizes atualizadas.
+- Aguardam a revisão do Lucas no app; o site público não muda até ele aprovar.
 
 ## v2.22.0 — 2026-11-22
 
