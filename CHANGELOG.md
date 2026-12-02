@@ -19,7 +19,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   organizar; **2022 Q64** com a direção original do raio tracejada, desvio exagerado e seta curva até os
   raios refratados; **2024 Q34** com a velocidade final calculada também no método 2; **2024 Q40** com
   o aviso de que nm/nm dispensa a conversão. Diretrizes atualizadas.
-- Aguardam a revisão do Lucas no app; o site público não muda até ele aprovar.
+- As 23 aprovadas pelo Lucas, e também as corrigidas da Unicamp 2026 (Q08 e Q14): revisões importadas,
+  **145 animações no site público**. Só a Unesp 2016 Q83 segue sem revisão.
 
 ## v2.22.0 — 2026-11-22
 
