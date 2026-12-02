@@ -96,6 +96,13 @@ cada item antes de publicar no app para revisão.
   tombamento** animada (2021 Q81): muitos alunos têm dificuldade com ela. "Tombar" vale só para o
   logaritmo de uma potência; na definição de logaritmo, dizer apenas que o número é o expoente da
   base (log I/I<sub>0</sub> = 6 ⇒ I/I<sub>0</sub> = 10<sup>6</sup>: o 6 é o expoente de 10; 2018 Q81).
+- **Partir da lei que o aluno conhece**: para a gravidade, a 2ª lei de Newton (F<sub>Sol</sub> = m g, depois as
+  massas se cancelam: Unicamp 2022 Q58); no MCU, a fórmula da velocidade (v = 2πR/T) e depois isolar T
+  (Unicamp 2022 Q59).
+- **Substituição passo a passo**: ao trocar uma grandeza por uma fração, escrever a fração no lugar dela
+  (R = v²/g fica no numerador) e só depois organizar e cancelar (Unicamp 2022 Q59).
+- **Unidades que se cancelam**: quando a grandeza aparece como razão com a mesma unidade em cima e
+  embaixo, dizer que não é preciso converter (nm/nm na Unicamp 2024 Q40).
 - **Desenvolvimento vertical**: uma passagem por linha, uma embaixo da outra; nada de encadear
   várias passagens na mesma linha com "⇒" (2016 Q79).
 - **Sem produto vetorial**: alunos de ensino médio não o conhecem. Força magnética pela **regra da mão
@@ -131,6 +138,9 @@ cada item antes de publicar no app para revisão.
   figura (cota) e mostrar a relação que se lê dela, como os 3 m = λ + λ/2 = 1,5λ (2016 Q82, 2017 Q80).
 - **Forças com ponto de aplicação**: as forças sobre um corpo (ou sobre um conjunto tratado como um
   só corpo) saem de um ponto marcado nele, não soltas no desenho (2016 Q78).
+- **Refração mostrada em relação à direção original**: tracejar o prolongamento do raio incidente e
+  indicar com uma seta curva o desvio até o raio refratado (aproxima-se ou afasta-se da normal);
+  exagerar o desvio quando ele for pequeno, avisando no texto (Unicamp 2022 Q64).
 - **Ângulos bem marcados**: setor entre as duas retas certas, rótulo legível (2023 Q80).
 - **Correntes e campos com sentido certo em todo o ciclo**, inclusive quando a animação recomeça
   (2026 Q82).
@@ -157,6 +167,9 @@ cada item antes de publicar no app para revisão.
 - Desenho grande o suficiente para ver os detalhes no painel do app; rótulos sem sobreposição.
 
 ### 6. Processo
+
+- **Cada método se sustenta sozinho**: o aluno pode abrir o método 2 sem ver o 1; um valor calculado
+  em outro método é calculado de novo (Unicamp 2024 Q34).
 
 - Uma resolução já **Aprovada** não se altera direto: sugerir a mudança ao Lucas e esperar o aval;
   depois ela volta à revisão (vale também para mudanças no player que alterem o que ela mostra).

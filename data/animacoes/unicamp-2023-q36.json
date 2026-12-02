@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2023-q36",
+  "formato": "aula",
   "titulo": "O ângulo crítico mede o índice do líquido",
   "conceitos": [
     "Lei de Snell-Descartes",
@@ -136,36 +137,83 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A situação crítica",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "O raio que chega rasante (θ<sub>1</sub> = 90º) é o que sai com o maior ângulo de refração, o ângulo crítico.",
-      "equacoes": [
-        "n_{1}\\,\\sen 90º = n_{2}\\,\\sen\\theta_{C} \\quad \\Rightarrow \\quad n_{1} = 1,8 \\cdot 0,8 = 1,44"
-      ],
-      "cena": {
-        "mostrar": [
-          "meios",
-          "raios"
-        ]
-      }
-    },
-    {
-      "titulo": "Trocando o líquido",
-      "conceito": "Reflexão total e ângulo limite",
-      "texto": "Como sen θ<sub>C</sub> = n<sub>1</sub>/n<sub>2</sub>, um líquido de índice maior aumenta o ângulo crítico. Resposta: <b>(a)</b>.",
-      "equacoes": [
-        "\\sen\\theta_{C} = \\dfrac{n_{1}}{n_{2}}"
-      ],
-      "cena": {
-        "destacar": [
-          "raios"
-        ]
-      }
+      "nome": "Lei de Snell",
+      "telas": [
+        {
+          "titulo": "A situação crítica",
+          "cena": {
+            "mostrar": [
+              "meios",
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O raio que chega rasante, θ<sub>1</sub> = 90°, é o que sai com o maior ângulo de refração: o ângulo crítico θ<sub>C</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "Lei de Snell, com sen 90° = 1:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{1} \\sen 90^{\\circ} = n_{2} \\sen\\theta_{C}"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{1} = 1,8 \\cdot 0,8 = 1,44"
+            }
+          ]
+        },
+        {
+          "titulo": "Trocando o líquido",
+          "cena": {
+            "mostrar": [
+              "meios",
+              "raios"
+            ],
+            "destacar": [
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Da mesma equação:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{1} = n_{2} \\sen\\theta_{C}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen\\theta_{C} = \\dfrac{n_{1}}{n_{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "Com n<sub>2</sub> fixo, um líquido de índice <b>maior</b> aumenta sen θ<sub>C</sub>: o ângulo crítico fica <b>maior</b> que 56°."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T11:15:01.092Z"
+  }
 }

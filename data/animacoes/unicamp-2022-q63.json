@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2022-q63",
+  "formato": "aula",
   "titulo": "Diferença de potencial no campo uniforme",
   "conceitos": [
     "Campo elétrico uniforme",
@@ -100,33 +101,71 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Campo uniforme",
-      "conceito": "Campo elétrico uniforme",
-      "texto": "As linhas tracejadas são perpendiculares ao campo: são equipotenciais. Entre elas, U = E d, com d medido na direção do campo.",
-      "cena": {
-        "mostrar": [
-          "campo",
-          "equipotenciais"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Potencial elétrico",
-      "texto": "Resposta: <b>(b) 2,0 × 10<sup>−7</sup> V</b>.",
-      "equacoes": [
-        "U = 4,0 \\times 10^{-2} \\cdot 5,0 \\times 10^{-6} = 2,0 \\times 10^{-7}\\ \\text{V}"
-      ],
-      "cena": {
-        "destacar": [
-          "equipotenciais"
-        ]
-      }
+      "nome": "Campo uniforme",
+      "telas": [
+        {
+          "titulo": "Campo uniforme",
+          "cena": {
+            "mostrar": [
+              "campo",
+              "equipotenciais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As linhas tracejadas são perpendiculares ao campo: são <b>equipotenciais</b>. Em campo uniforme, a ddp entre elas é:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = E\\, d"
+            },
+            {
+              "t": "texto",
+              "html": "com d medido na direção do campo. Pela figura, d = 5,0 · 10<sup>−6</sup> m."
+            }
+          ]
+        },
+        {
+          "titulo": "O valor",
+          "cena": {
+            "mostrar": [
+              "campo",
+              "equipotenciais"
+            ],
+            "destacar": [
+              "equipotenciais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "U = 4,0 \\cdot 10^{-2} \\cdot 5,0 \\cdot 10^{-6}"
+            },
+            {
+              "t": "eq",
+              "tex": "U = 20 \\cdot 10^{-8} = 2,0 \\cdot 10^{-7}\\ \\text{V}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T14:23:33.899Z"
+  }
 }

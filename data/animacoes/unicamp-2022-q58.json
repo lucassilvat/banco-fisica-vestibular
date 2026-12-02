@@ -1,174 +1,84 @@
 {
   "id": "unicamp-2022-q58",
+  "formato": "aula",
   "titulo": "A gravidade do Sol na posição da sonda",
   "conceitos": [
     "Lei da gravitação universal"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "distância ao Sol",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 36.0,
-            "txt": "1,0 × 10^{10} m",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              59
-            ],
-            "para": [
-              260.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 69.0,
-            "txt": "6,7 × 10^{−11} · 2,0 × 10^{30}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "GM",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 102.0,
-            "txt": "13,4 × 10^{19} N·m²/kg",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              125
-            ],
-            "para": [
-              260.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 135.0,
-            "txt": "÷ r²",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "aceleração gravitacional",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 168.0,
-            "txt": "1,34 m/s²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Força por unidade de massa",
-      "conceito": "Lei da gravitação universal",
-      "texto": "A aceleração gravitacional é a força dividida pela massa da sonda: g = GM/r². A distância vai para metros.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Lei da gravitação universal",
-      "texto": "Resposta: <b>(b) 1,34 m/s²</b>.",
-      "equacoes": [
-        "g = \\dfrac{13,4 \\times 10^{19}}{(1,0 \\times 10^{10})^{2}} = 1,34\\ \\text{m/s}^{2}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Gravitação universal",
+      "telas": [
+        {
+          "titulo": "Força por unidade de massa",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a força do Sol age na sonda: ela é a resultante. Pela 2ª lei de Newton, com a aceleração gravitacional g:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = m\\, a"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{Sol}} = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{G\\, M\\, \\marca{a}{m}}{r^{2}} = \\marca{b}{m}\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{G\\, M}{r^{2}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "A distância no SI:"
+            },
+            {
+              "t": "eq",
+              "tex": "r = 1,0 \\cdot 10^{7}\\ \\text{km} = 1,0 \\cdot 10^{10}\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "O valor",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{6,7 \\cdot 10^{-11} \\cdot 2,0 \\cdot 10^{30}}{(1,0 \\cdot 10^{10})^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{13,4 \\cdot 10^{19}}{10^{20}} = 13,4 \\cdot 10^{-1}"
+            },
+            {
+              "t": "eq",
+              "tex": "g = 1,34\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T21:17:31.244Z"
+  }
 }

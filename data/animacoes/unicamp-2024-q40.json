@@ -1,174 +1,135 @@
 {
   "id": "unicamp-2024-q40",
+  "formato": "aula",
   "titulo": "Mesma força, deformações diferentes",
   "conceitos": [
     "Força elástica"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "neurônio 1",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 36.0,
-            "txt": "k₁ = 9,0 × 10^{−6} N/m, ΔL₁ = 20 nm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              59
-            ],
-            "para": [
-              260.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 69.0,
-            "txt": "Hooke",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "mesma força",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 102.0,
-            "txt": "k₁ΔL₁ = k₂ΔL₂",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              125
-            ],
-            "para": [
-              260.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 135.0,
-            "txt": "9,0 · 20 ÷ 30",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "neurônio 2 (ΔL₂ = 30 nm)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 168.0,
-            "txt": "k₂ = 6,0 × 10^{−6} N/m",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "abertura": [
     {
-      "titulo": "Lei de Hooke",
-      "conceito": "Força elástica",
-      "texto": "A força é a mesma nos dois neurônios: F = k ΔL. Quem deforma mais tem constante elástica menor.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
+      "titulo": "Resolução",
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "Há dois caminhos:"
+        },
+        {
+          "t": "texto",
+          "html": "1) Igualar as forças pela <b>lei de Hooke</b>."
+        },
+        {
+          "t": "texto",
+          "html": "2) Usar a <b>proporção inversa</b> entre k e ΔL."
+        },
+        {
+          "t": "texto",
+          "html": "Escolha um método nas abas acima, ou avance para ver os dois."
+        }
+      ]
+    }
+  ],
+  "metodos": [
+    {
+      "nome": "Lei de Hooke",
+      "telas": [
+        {
+          "titulo": "Forças iguais",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Como numa mola, a força e a deformação seguem a lei de Hooke:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = k\\, \\Delta L"
+            },
+            {
+              "t": "texto",
+              "html": "As forças nos dois neurônios são iguais:"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{1}\\, \\Delta L_{1} = k_{2}\\, \\marca{l}{\\Delta L_{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = \\dfrac{k_{1}\\, \\Delta L_{1}}{\\marca{l}{\\Delta L_{2}}}",
+              "mover": [
+                "l"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A constante do neurônio 2",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "ΔL<sub>1</sub> e ΔL<sub>2</sub> aparecem como razão, um sobre o outro: <b>não é preciso passar nm para m</b>. Com a mesma unidade em cima e embaixo, ela se cancela."
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6} \\cdot 20\\ \\marca{a}{\\text{nm}}}{30\\ \\marca{b}{\\text{nm}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6} \\cdot 20}{30}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = 9,0 \\cdot 10^{-6} \\cdot \\dfrac{2}{3} = 6,0 \\cdot 10^{-6}\\ \\text{N/m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     },
     {
-      "titulo": "A constante do neurônio 2",
-      "conceito": "Força elástica",
-      "texto": "Resposta: <b>(b)</b>.",
-      "equacoes": [
-        "k_{2} = \\dfrac{9,0 \\times 10^{-6} \\cdot 20}{30} = 6,0 \\times 10^{-6}\\ \\text{N/m}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Proporção",
+      "telas": [
+        {
+          "titulo": "Deforma mais, constante menor",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com a mesma força, k e ΔL são <b>inversamente proporcionais</b>: quem deforma mais tem constante menor."
+            },
+            {
+              "t": "texto",
+              "html": "O neurônio 2 deforma 30/20 = 1,5 vez mais. Então sua constante é 1,5 vez menor:"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{2} = \\dfrac{9,0 \\cdot 10^{-6}}{1,5} = 6,0 \\cdot 10^{-6}\\ \\text{N/m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T21:22:45.815Z"
+  }
 }

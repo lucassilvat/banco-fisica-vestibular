@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2022-q61",
+  "formato": "aula",
   "titulo": "A água acaba quando a temperatura volta a subir",
   "conceitos": [
     "Potência e energia elétrica",
@@ -696,34 +697,84 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Quando a água acaba",
-      "conceito": "Leitura de gráficos",
-      "texto": "A temperatura fica em 100 ºC enquanto há água fervendo. Em cerca de 30 min ela volta a subir: toda a água foi consumida.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva",
-          "fim"
-        ]
-      }
-    },
-    {
-      "titulo": "A energia dissipada",
-      "conceito": "Potência e energia elétrica",
-      "texto": "A potência é constante, 400 W, durante 30 min = 1 800 s. Resposta: <b>(c) 720 kJ</b>.",
-      "equacoes": [
-        "E = P\\,\\Delta t = 400 \\cdot 1\\,800 = 720\\,000\\ \\text{J}"
-      ],
-      "cena": {
-        "destacar": [
-          "fim"
-        ]
-      }
+      "nome": "Potência e tempo",
+      "telas": [
+        {
+          "titulo": "Quando a água acaba",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "fim"
+            ],
+            "destacar": [
+              "fim"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A temperatura fica em 100 °C enquanto há água fervendo. Em cerca de <b>30 min</b> ela volta a subir: toda a água foi consumida."
+            }
+          ]
+        },
+        {
+          "titulo": "A energia dissipada",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "fim"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A potência é constante. Energia é potência vezes tempo:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{E}{\\marca{t}{\\Delta t}}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P\\, \\marca{t}{\\Delta t}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Com Δt = 30 min = 30 · 60 = 1 800 s:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 400 \\cdot 1\\,800 = 720\\,000\\ \\text{J}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 720\\ \\text{kJ}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T14:20:43.863Z"
+  }
 }

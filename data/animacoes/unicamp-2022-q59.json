@@ -1,178 +1,121 @@
 {
   "id": "unicamp-2022-q59",
+  "formato": "aula",
   "titulo": "A gravidade da Lua como resultante centrípeta",
   "conceitos": [
     "Resultante centrípeta",
     "Movimento circular uniforme"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "raio da órbita (g = v²/R)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "≈ 1,83 × 10^{6} m",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "2 · 3 · R ÷ 1 600",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "período (2πR/v)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "≈ 6,9 × 10^{3} s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "÷ 3 600",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "em horas",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "≈ 1,9 h ≈ 2,0 h",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O raio da órbita",
-      "conceito": "Resultante centrípeta",
-      "texto": "A gravidade faz o papel de resultante centrípeta: a aceleração centrípeta é g<sub>orb</sub>.",
-      "equacoes": [
-        "g_{\\text{orb}} = \\dfrac{v^{2}}{R} \\quad \\Rightarrow \\quad R = \\dfrac{1\\,600^{2}}{1,4} \\approx 1,83 \\times 10^{6}\\ \\text{m}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "O período",
-      "conceito": "Movimento circular uniforme",
-      "texto": "Com π = 3. Resposta: <b>(b) 2,0 h</b>.",
-      "equacoes": [
-        "T = \\dfrac{2\\pi R}{v} \\approx 6,9 \\times 10^{3}\\ \\text{s}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "O raio da órbita",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A gravidade da Lua faz o papel de resultante centrípeta: a aceleração centrípeta é g<sub>orb</sub>."
+            },
+            {
+              "t": "eq",
+              "tex": "g_{\\text{orb}} = \\dfrac{v^{2}}{\\marca{r}{R}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{r}{R} = \\dfrac{v^{2}}{g_{\\text{orb}}}",
+              "mover": [
+                "r"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "O período",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No MCU, a velocidade é uma volta (2πR) dividida pelo período:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{2\\pi\\, R}{\\marca{t}{T}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{T} = \\dfrac{2\\pi\\, R}{v}",
+              "mover": [
+                "t"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Substituindo R",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Substituímos R pela fração v²/g<sub>orb</sub>, no numerador:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2\\pi \\cdot \\dfrac{v^{2}}{g_{\\text{orb}}}}{v}"
+            },
+            {
+              "t": "texto",
+              "html": "Organizando a fração: dividir por v é multiplicar o denominador por v."
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2\\pi\\, v^{2}}{g_{\\text{orb}}\\, v} = \\dfrac{2\\pi\\, \\marca{a}{v} \\cdot v}{g_{\\text{orb}}\\, \\marca{b}{v}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2\\pi\\, v}{g_{\\text{orb}}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Em horas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com π = 3:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2 \\cdot 3 \\cdot 1\\,600}{1,4} = \\dfrac{9\\,600}{1,4}"
+            },
+            {
+              "t": "eq",
+              "tex": "T \\approx 6\\,900\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "Em horas: 6 900 / 3 600 ≈ 1,9 h, cerca de <b>2,0 h</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T21:18:19.418Z"
+  }
 }

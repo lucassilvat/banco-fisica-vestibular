@@ -1,225 +1,64 @@
 {
   "id": "unicamp-2023-q34",
+  "formato": "aula",
   "titulo": "Terceira lei de Kepler para Ceres",
   "conceitos": [
     "Leis de Kepler"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "T²/R³ (todos os planetas)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "1,0 ano²/u.a.³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "R³ de Ceres",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "21,3 u.a.³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "× 1,0",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "T² de Ceres",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "21,3 anos²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              191
-            ],
-            "para": [
-              240.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 201.0,
-            "txt": "√21,3",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "T de Ceres",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 234.0,
-            "txt": "≈ 4,62 anos",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A razão constante",
-      "conceito": "Leis de Kepler",
-      "texto": "Pela tabela, T²/R³ = 1,0 ano²/u.a.³ para todos os planetas; vale também para Ceres, que orbita o mesmo Sol.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O período",
-      "conceito": "Leis de Kepler",
-      "texto": "Resposta: <b>(c) 4,62 anos</b>.",
-      "equacoes": [
-        "T = \\sqrt{21,3} \\approx 4,62\\ \\text{anos}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Terceira lei de Kepler",
+      "telas": [
+        {
+          "titulo": "A razão constante",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela tabela, a razão T²/R³ vale 1,0 ano²/u.a.³ para todos os planetas. Ceres orbita o mesmo Sol, então vale também para ele:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{T^{2}}{R^{3}} = 1,0 \\quad \\Rightarrow \\quad T^{2} = R^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "O período de Ceres",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para Ceres, a tabela dá R³ = 21,3 u.a.³:"
+            },
+            {
+              "t": "eq",
+              "tex": "T^{2} = 21,3"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\sqrt{21,3} \\approx 4,62\\ \\text{anos}"
+            },
+            {
+              "t": "texto",
+              "html": "Conferindo: 4,62² ≈ 21,3."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T11:11:22.442Z"
+  }
 }

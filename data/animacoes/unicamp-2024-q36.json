@@ -1,174 +1,71 @@
 {
   "id": "unicamp-2024-q36",
+  "formato": "aula",
   "titulo": "Um mol de ar rarefeito",
   "conceitos": [
     "Equação de Clapeyron"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "pressão",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 36.0,
-            "txt": "2,0 Pa",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              59
-            ],
-            "para": [
-              230.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "temperatura",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 102.0,
-            "txt": "180 K",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              125
-            ],
-            "para": [
-              230.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 135.0,
-            "txt": "V = nRT/p",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "volume de 1 mol",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 168.0,
-            "txt": "720 m³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Gás perfeito",
-      "conceito": "Equação de Clapeyron",
-      "texto": "O ar se comporta como gás perfeito: vale pV = nRT, com n = 1 mol.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O volume",
-      "conceito": "Equação de Clapeyron",
-      "texto": "Resposta: <b>(c) 7,20 × 10<sup>2</sup> m³</b>.",
-      "equacoes": [
-        "V = \\dfrac{1 \\cdot 8 \\cdot 180}{2,0} = 720\\ \\text{m}^{3}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Equação de Clapeyron",
+      "telas": [
+        {
+          "titulo": "A fórmula",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O ar se comporta como gás perfeito:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{p}{p}\\, V = n\\, R\\, T"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{n\\, R\\, T}{\\marca{p}{p}}",
+              "mover": [
+                "p"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "O volume",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com n = 1 mol, R ≈ 8 J/(mol · K), T = 180 K e p = 2,0 Pa:"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1 \\cdot 8 \\cdot 180}{2,0} = \\dfrac{1\\,440}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 720\\ \\text{m}^{3} = 7,20 \\cdot 10^{2}\\ \\text{m}^{3}"
+            },
+            {
+              "t": "texto",
+              "html": "Um volume enorme para um mol: o ar lá em cima é muito rarefeito."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-02T10:53:01.799Z"
+  }
 }

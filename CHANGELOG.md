@@ -4,6 +4,24 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.23.0 — 2026-11-30
+
+- **Unicamp 2024, 2023 e 2022 no formato aula** (23 questões: 2024 Q34 a Q40; 2023 Q29 a Q36; 2022 Q57 a
+  Q64), seguindo as diretrizes de `docs/ANIMACOES.md`: fórmula antes da conta, passagens animadas (isolar
+  V, λ<sub>0</sub>, R, k<sub>2</sub>, a, n, i, E), cancelamentos (a massa em g = GM/r², o 10<sup>3</sup> na lei de Ohm,
+  o 10<sup>−2</sup> no coeficiente de atrito, v em T = 2πv/g<sub>orb</sub>), sinais (trabalho negativo da resultante).
+- **Dois métodos em abas**: 2024 Q34 (função horária e velocidade média do MUV), 2024 Q40 (lei de Hooke e
+  proporção inversa).
+- Desenhos: 2023 Q33 com as forças aplicadas no centro do bloco e a força da mola com a mesma intensidade
+  do atrito. Só na lousa as de conta.
+- Revisão do Lucas: **2022 Q58** parte da 2ª lei de Newton (F<sub>Sol</sub> = m g) e cancela as massas;
+  **2022 Q59** parte de v = 2πR/T, isola T e substitui R pela fração v²/g no numerador antes de
+  organizar; **2022 Q64** com a direção original do raio tracejada, desvio exagerado e seta curva até os
+  raios refratados; **2024 Q34** com a velocidade final calculada também no método 2; **2024 Q40** com
+  o aviso de que nm/nm dispensa a conversão. Diretrizes atualizadas.
+- As 23 aprovadas pelo Lucas, e também as corrigidas da Unicamp 2026 (Q08 e Q14): revisões importadas,
+  **145 animações no site público**. Só a Unesp 2016 Q83 segue sem revisão.
+
 ## v2.22.0 — 2026-11-22
 
 - **Unicamp 2027, 2026 e 2025 no formato aula** (21 questões, Q08 a Q14 de cada prova), seguindo as
