@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2019-q41",
+  "formato": "aula",
   "titulo": "Profundidade lida no gráfico, pressão por Stevin",
   "conceitos": [
     "Leitura de gráficos",
@@ -667,31 +668,65 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A profundidade",
-      "conceito": "Leitura de gráficos",
-      "texto": "Pelo gráfico, a temperatura de 19,00 ºC ocorre em d = 7 m.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "pontos",
-          "leitura"
-        ]
-      }
-    },
-    {
-      "titulo": "A diferença de pressão",
-      "conceito": "Pressão hidrostática",
-      "texto": "Pela lei de Stevin. Resposta: <b>(d) 7,0 × 10<sup>4</sup> Pa</b>.",
-      "equacoes": [
-        "\\Delta p = \\rho g d = 1\\,000 \\cdot 10 \\cdot 7 = 7,0 \\times 10^{4}\\ \\text{Pa}"
-      ],
-      "cena": {
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Gráfico e Stevin",
+      "telas": [
+        {
+          "titulo": "A profundidade",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "pontos",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico, a temperatura T = 19,00 ºC ocorre na profundidade <b>d = 7 m</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A diferença de pressão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "pontos",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A diferença de pressão hidrostática entre a superfície e a profundidade d é dada pela lei de Stevin:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta p = \\rho\\, g\\, d"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta p = 1\\,000 \\cdot 10 \\cdot 7"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta p = 7,0 \\cdot 10^{4}\\ \\text{Pa}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

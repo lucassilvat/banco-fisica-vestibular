@@ -1,171 +1,67 @@
 {
   "id": "unicamp-2021-exatas-e-humanas-q38",
+  "formato": "aula",
   "titulo": "O aquecimento de um microchip",
   "conceitos": [
     "Calor sensível"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "massa",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 36.0,
-            "txt": "2,0 × 10^{−9} kg",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              59
-            ],
-            "para": [
-              230.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 69.0,
-            "txt": "0,96 mJ",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "calor",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 102.0,
-            "txt": "0,96 × 10^{−3} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              125
-            ],
-            "para": [
-              230.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 135.0,
-            "txt": "Q ÷ (mc)",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "aumento de temperatura",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 168.0,
-            "txt": "600 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Unidades do SI",
-      "conceito": "Calor sensível",
-      "texto": "Passamos a massa para quilograma e a energia para joule.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A variação de temperatura",
-      "conceito": "Calor sensível",
-      "texto": "Resposta: <b>(c) 6,0 × 10<sup>2</sup> ºC</b>.",
-      "equacoes": [
-        "\\Delta\\theta = \\dfrac{Q}{mc} = \\dfrac{0,96 \\times 10^{-3}}{2,0 \\times 10^{-9} \\cdot 800} = 600\\ \\text{ºC}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "Unidades do SI",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Passamos para o SI:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 2,0 \\cdot 10^{-6}\\ \\text{g} = 2,0 \\cdot 10^{-9}\\ \\text{kg}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 0,96\\ \\text{mJ} = 0,96 \\cdot 10^{-3}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A variação de temperatura",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sem escoamento de calor, toda a energia aquece o chip:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = \\marca{m}{m\\, c}\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = \\dfrac{Q}{\\marca{m}{m\\, c}}",
+              "mover": [
+                "m"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = \\dfrac{0,96 \\cdot 10^{-3}}{2,0 \\cdot 10^{-9} \\cdot 800} = \\dfrac{0,96 \\cdot 10^{-3}}{1,6 \\cdot 10^{-6}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = 0,6 \\cdot 10^{3} = 6,0 \\cdot 10^{2}\\ ^{\\circ}\\text{C}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

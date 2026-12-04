@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2021-biologicas-e-saude-q52",
+  "formato": "aula",
   "titulo": "Da escala Celsius para a Kelvin",
   "conceitos": [
     "Escalas termométricas"
@@ -258,33 +259,80 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os pontos fixos",
-      "conceito": "Escalas termométricas",
-      "texto": "0 ºC corresponde a 273 K e 100 ºC a 373 K: as duas escalas têm o mesmo tamanho de grau e diferem de 273.",
-      "cena": {
-        "mostrar": [
-          "escalas",
-          "pontos"
-        ]
-      }
-    },
-    {
-      "titulo": "O argônio",
-      "conceito": "Escalas termométricas",
-      "texto": "Resposta: <b>(b) 89 K</b>.",
-      "equacoes": [
-        "T = -184 + 273 = 89\\ \\text{K}"
-      ],
-      "cena": {
-        "mostrar": [
-          "argonio"
-        ],
-        "destacar": [
-          "argonio"
-        ]
-      }
+      "nome": "Proporção entre as escalas",
+      "telas": [
+        {
+          "titulo": "Os pontos fixos",
+          "cena": {
+            "mostrar": [
+              "escalas",
+              "pontos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nos pontos fixos da água: 0 °C corresponde a 273 K e 100 °C a 373 K. Cada escala tem 100 divisões entre eles."
+            },
+            {
+              "t": "texto",
+              "html": "Comparando a posição da temperatura nas duas escalas:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\theta - 0}{100 - 0} = \\dfrac{T - 273}{373 - 273}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\theta}{\\marca{a}{100}} = \\dfrac{T - 273}{\\marca{b}{100}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta = T - 273",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\theta + 273"
+            }
+          ]
+        },
+        {
+          "titulo": "O argônio",
+          "cena": {
+            "mostrar": [
+              "escalas",
+              "pontos",
+              "argonio"
+            ],
+            "destacar": [
+              "argonio"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para o argônio, θ = −184 °C:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = -184 + 273 = 89\\ \\text{K}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2020-q79",
+  "formato": "aula",
   "titulo": "A folha como um circuito de resistências",
   "conceitos": [
     "Associação mista de resistores"
@@ -475,43 +476,125 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O esquema",
-      "conceito": "Associação mista de resistores",
-      "texto": "r<sub>eia</sub> e r<sub>est</sub> estão em série; esse ramo está em paralelo com r<sub>cut</sub>; o conjunto está em série com r<sub>cl</sub>.",
-      "equacoes": [
-        "r_{\\text{total}} = \\dfrac{(r_{eia} + r_{est})\\,r_{cut}}{r_{eia} + r_{est} + r_{cut}} + r_{cl}"
-      ],
-      "cena": {
-        "mostrar": [
-          "circuito"
-        ]
-      }
-    },
-    {
-      "titulo": "As duas espécies",
-      "conceito": "Associação mista de resistores",
-      "texto": "Menor transpiração corresponde a maior resistência total: espécie 1.",
-      "cena": {
-        "mostrar": [
-          "especie-1",
-          "especie-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A condutância",
-      "conceito": "Associação mista de resistores",
-      "texto": "Condutância é o inverso da resistência. Resposta: <b>(b)</b>.",
-      "equacoes": [
-        "\\dfrac{1}{80} = 0,0125\\ \\text{m/s} = 125 \\times 10^{-4}\\ \\text{m/s}"
-      ],
-      "cena": {
-        "destacar": [
-          "especie-1"
-        ]
-      }
+      "nome": "Associação mista",
+      "telas": [
+        {
+          "titulo": "O esquema",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pelo esquema, r<sub>eia</sub> e r<sub>est</sub> estão em <b>série</b>; esse ramo está em <b>paralelo</b> com r<sub>cut</sub>; e o conjunto está em série com r<sub>cl</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "Para dois resistores em paralelo, a resistência equivalente é o produto dividido pela soma:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{R_{1}\\, R_{2}}{R_{1} + R_{2}}"
+            }
+          ]
+        },
+        {
+          "titulo": "Espécie 1",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "especie-1"
+            ],
+            "destacar": [
+              "especie-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Espécie 1</b> (em s/m):"
+            },
+            {
+              "t": "eq",
+              "tex": "r_{eia} + r_{est} = 10 + 30 = 40"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{40 \\cdot 120}{40 + 120} = \\dfrac{4\\,800}{160} = 30"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{1} = 30 + 50 = 80"
+            }
+          ]
+        },
+        {
+          "titulo": "Espécie 2",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "especie-1",
+              "especie-2"
+            ],
+            "destacar": [
+              "especie-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Espécie 2</b> (em s/m):"
+            },
+            {
+              "t": "eq",
+              "tex": "r_{eia} + r_{est} = 30 + 10 = 40"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{40 \\cdot 280}{40 + 280} = \\dfrac{11\\,200}{320} = 35"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{2} = 35 + 15 = 50"
+            },
+            {
+              "t": "texto",
+              "html": "Menor transpiração corresponde a <b>maior</b> resistência total: espécie 1, com 80 s/m."
+            }
+          ]
+        },
+        {
+          "titulo": "A condutância",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "especie-1",
+              "especie-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A condutância é o inverso da resistência:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{80} = 0,0125\\ \\text{m/s} = 125 \\cdot 10^{-4}\\ \\text{m/s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

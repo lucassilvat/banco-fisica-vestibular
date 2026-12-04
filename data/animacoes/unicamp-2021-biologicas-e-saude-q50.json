@@ -1,175 +1,82 @@
 {
   "id": "unicamp-2021-biologicas-e-saude-q50",
+  "formato": "aula",
   "titulo": "Um Sol mais pesado encurtaria o ano",
   "conceitos": [
     "Lei da gravitação universal",
     "Resultante centrípeta"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "gravidade = resultante centrípeta",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "v = √(GM/r)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "M maior, r igual",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "v aumenta",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "período (T = 2πr/v)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "o ano diminui",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A velocidade orbital",
-      "conceito": "Resultante centrípeta",
-      "texto": "Na órbita circular, a atração do Sol é a resultante centrípeta.",
-      "equacoes": [
-        "\\dfrac{GMm}{r^{2}} = \\dfrac{m v^{2}}{r} \\quad \\Rightarrow \\quad v = \\sqrt{\\dfrac{GM}{r}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O período",
-      "conceito": "Lei da gravitação universal",
-      "texto": "Mais rápida na mesma órbita, a Terra completa a volta em menos tempo. Resposta: <b>(a)</b>.",
-      "equacoes": [
-        "T = \\dfrac{2\\pi r}{v}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "A velocidade orbital",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na órbita circular, a atração do Sol é a resultante centrípeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{G\\, M\\, m}{r^{2}} = \\dfrac{m\\, v^{2}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{G\\, M\\, \\marca{a}{m}}{\\marca{c}{r} \\cdot r} = \\dfrac{\\marca{b}{m}\\, v^{2}}{\\marca{d}{r}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{G\\, M}{r} = v^{2}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\sqrt{\\dfrac{G\\, M}{r}}"
+            }
+          ]
+        },
+        {
+          "titulo": "O período",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com M maior e r igual, a velocidade v <b>aumenta</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Da velocidade no MCU, v = 2πr/T, isolamos o período:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{2\\pi\\, r}{\\marca{t}{T}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{T} = \\dfrac{2\\pi\\, r}{v}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Com v maior e r igual, o período, o ano, <b>diminui</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

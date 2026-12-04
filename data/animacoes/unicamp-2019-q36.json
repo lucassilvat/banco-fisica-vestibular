@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2019-q36",
+  "formato": "aula",
   "titulo": "Ondas longitudinais e transversais",
   "conceitos": [
     "Ondas: classificação e elementos"
@@ -855,27 +856,63 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As duas definições",
-      "conceito": "Ondas: classificação e elementos",
-      "texto": "Na onda longitudinal, a oscilação acontece na direção de propagação; na transversal, perpendicularmente a ela. Isso descarta c e d.",
-      "cena": {
-        "mostrar": [
-          "longitudinal",
-          "transversal"
-        ]
-      }
-    },
-    {
-      "titulo": "O tipo de contato",
-      "conceito": "Ondas: classificação e elementos",
-      "texto": "A figura mostra placas deslizando lateralmente uma em relação à outra (a cerca e o rio ficam deslocados): é o caso da falha de San Andreas, na Califórnia. Resposta: <b>(a)</b>.",
-      "cena": {
-        "destacar": [
-          "longitudinal"
-        ]
-      }
+      "nome": "Definições e figura",
+      "telas": [
+        {
+          "titulo": "As duas definições",
+          "cena": {
+            "mostrar": [
+              "longitudinal",
+              "transversal"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na onda <b>longitudinal</b>, a oscilação acontece na mesma direção da propagação."
+            },
+            {
+              "t": "texto",
+              "html": "Na onda <b>transversal</b>, a oscilação é perpendicular à direção de propagação."
+            },
+            {
+              "t": "texto",
+              "html": "Isso descarta c e d, que trocam as definições."
+            }
+          ]
+        },
+        {
+          "titulo": "O tipo de contato",
+          "cena": {
+            "mostrar": [
+              "longitudinal",
+              "transversal"
+            ],
+            "destacar": [
+              "longitudinal"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A figura mostra as placas deslizando lateralmente uma em relação à outra (a cerca e o rio ficam deslocados): é um limite transformante."
+            },
+            {
+              "t": "texto",
+              "html": "É o caso da falha de San Andreas, na <b>Califórnia</b>. Nos Andes o contato é convergente (subducção)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
