@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2020-q78",
+  "formato": "aula",
   "titulo": "O traçado de raios da lupa",
   "conceitos": [
     "Lentes esféricas"
@@ -220,31 +221,61 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Onde fica o objeto",
-      "conceito": "Lentes esféricas",
-      "texto": "Na lupa, o objeto fica entre o foco e a lente.",
-      "cena": {
-        "mostrar": [
-          "lente",
-          "objeto"
-        ]
-      }
-    },
-    {
-      "titulo": "Os raios principais",
-      "conceito": "Lentes esféricas",
-      "texto": "O raio paralelo ao eixo sai passando por f'; o que passa pelo centro óptico não desvia. Eles saem divergentes; a imagem fica no cruzamento dos prolongamentos (tracejados), do mesmo lado do objeto, maior e direita. Resposta: <b>(a)</b>.",
-      "cena": {
-        "mostrar": [
-          "raios",
-          "imagem"
-        ],
-        "destacar": [
-          "imagem"
-        ]
-      }
+      "nome": "A lupa",
+      "telas": [
+        {
+          "titulo": "Onde fica o objeto",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "objeto"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na lupa, a imagem é virtual, direita e maior: o objeto fica <b>entre o foco e a lente</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Os raios principais",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "objeto",
+              "raios",
+              "imagem"
+            ],
+            "destacar": [
+              "imagem"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O raio paralelo ao eixo refrata passando por f'; o raio que passa pelo centro óptico não desvia. Os dois saem <b>divergentes</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A imagem fica no cruzamento dos <b>prolongamentos</b> (tracejados), do mesmo lado do objeto, maior e direita."
+            },
+            {
+              "t": "texto",
+              "html": "É o traçado do gráfico a."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

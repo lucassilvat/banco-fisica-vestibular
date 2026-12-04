@@ -1,171 +1,67 @@
 {
   "id": "unicamp-2020-q75",
+  "formato": "aula",
   "titulo": "Os mols de gás no pescoço da garrafa",
   "conceitos": [
     "Equação de Clapeyron"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "temperatura",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 36.0,
-            "txt": "280 K",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              59
-            ],
-            "para": [
-              230.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 69.0,
-            "txt": "24 mL",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "volume",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 102.0,
-            "txt": "24 × 10^{−6} m³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              230.0,
-              125
-            ],
-            "para": [
-              230.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 242.0,
-            "y": 135.0,
-            "txt": "pV ÷ RT",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 400,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "número de mols",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 418,
-            "y": 168.0,
-            "txt": "3,0 × 10^{−3} mol",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Unidades",
-      "conceito": "Equação de Clapeyron",
-      "texto": "Na equação de Clapeyron a temperatura vai em kelvin e o volume em m³.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O número de mols",
-      "conceito": "Equação de Clapeyron",
-      "texto": "Resposta: <b>(d)</b>.",
-      "equacoes": [
-        "n = \\dfrac{pV}{RT} = \\dfrac{2,8 \\times 10^{5} \\cdot 24 \\times 10^{-6}}{8 \\cdot 280} = 3,0 \\times 10^{-3}\\ \\text{mol}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Equação de Clapeyron",
+      "telas": [
+        {
+          "titulo": "Unidades",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na equação de Clapeyron, a temperatura vai em kelvin e o volume em m³ (1 ml = 1 cm³ = 10<sup>−6</sup> m³):"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 7 + 273 = 280\\ \\text{K}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 24\\ \\text{ml} = 24 \\cdot 10^{-6}\\ \\text{m}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "O número de mols",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "p\\, V = n\\, \\marca{r}{R\\, T}"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{p\\, V}{\\marca{r}{R\\, T}}",
+              "mover": [
+                "r"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{2,8 \\cdot 10^{5} \\cdot 24 \\cdot 10^{-6}}{8 \\cdot 280}"
+            },
+            {
+              "t": "texto",
+              "html": "Agrupando: 2,8 · 10<sup>5</sup> / 280 = 1 000 e 24 / 8 = 3:"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 1\\,000 \\cdot 3 \\cdot 10^{-6} = 3,0 \\cdot 10^{-3}\\ \\text{mol}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

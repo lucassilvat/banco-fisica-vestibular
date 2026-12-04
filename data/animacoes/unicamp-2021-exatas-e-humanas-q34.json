@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2021-exatas-e-humanas-q34",
+  "formato": "aula",
   "titulo": "Equilíbrio de torques no braço do toca-discos",
   "conceitos": [
     "Momento de uma força (torque)",
@@ -183,34 +184,102 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As três forças",
-      "conceito": "Momento de uma força (torque)",
-      "texto": "A normal \\(\\vec{N}\\) atua em O: seu torque em relação a O é nulo. O peso do braço \\(\\vec{P}_{B}\\), à esquerda, tende a girar o braço num sentido; o do contrapeso \\(\\vec{P}_{C}\\), à direita, no outro.",
-      "cena": {
-        "mostrar": [
-          "braco",
-          "forcas",
-          "cotas"
-        ]
-      }
-    },
-    {
-      "titulo": "Soma dos torques nula",
-      "conceito": "Equilíbrio do corpo extenso",
-      "texto": "Os dois torques precisam ter o mesmo módulo. Resposta: <b>(b) 2,4 cm</b>.",
-      "equacoes": [
-        "0,3 \\cdot 12 = 1,5 \\cdot D \\quad \\Rightarrow \\quad D = 2,4\\ \\text{cm}"
-      ],
-      "cena": {
-        "mostrar": [
-          "torques"
-        ],
-        "destacar": [
-          "torques"
-        ]
-      }
+      "nome": "Soma dos torques",
+      "telas": [
+        {
+          "titulo": "O torque",
+          "cena": {
+            "mostrar": [
+              "braco",
+              "forcas",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O torque de cada força em relação a O é a força vezes a distância do ponto de aplicação até O:"
+            },
+            {
+              "t": "eq",
+              "tex": "M = F \\cdot d"
+            },
+            {
+              "t": "texto",
+              "html": "A normal \\(\\vec{N}\\) atua no próprio ponto O: distância zero, torque <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Os sinais",
+          "cena": {
+            "mostrar": [
+              "braco",
+              "forcas",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "\\(\\vec{P}_{B}\\), à esquerda de O, tende a girar o braço no sentido <b>anti-horário</b>: torque negativo."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{P}_{C}\\), à direita de O, tende a girá-lo no sentido <b>horário</b>: torque positivo."
+            },
+            {
+              "t": "texto",
+              "html": "No equilíbrio, a soma dos torques é nula:"
+            },
+            {
+              "t": "eq",
+              "tex": "-P_{B} \\cdot 12 + P_{C} \\cdot D + N \\cdot 0 = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "-0,3 \\cdot 12 + 1,5 \\cdot D = 0"
+            }
+          ]
+        },
+        {
+          "titulo": "A distância D",
+          "cena": {
+            "mostrar": [
+              "braco",
+              "forcas",
+              "cotas",
+              "torques"
+            ],
+            "destacar": [
+              "torques"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "1,5 \\cdot D = \\marca{p}{0,3 \\cdot 12}"
+            },
+            {
+              "t": "eq",
+              "tex": "D = \\dfrac{\\marca{p}{0,3 \\cdot 12}}{1,5} = \\dfrac{3,6}{1,5}"
+            },
+            {
+              "t": "eq",
+              "tex": "D = 2,4\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

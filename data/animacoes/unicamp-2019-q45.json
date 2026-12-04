@@ -1,120 +1,80 @@
 {
   "id": "unicamp-2019-q45",
+  "formato": "aula",
   "titulo": "O laser de maior frequência",
   "conceitos": [
     "Equação fundamental da ondulatória"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "maior frequência",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "menor λ: 760 nm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "3,0 × 10^{8} ÷ 7,6 × 10^{−7}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "frequência",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "≈ 3,9 × 10^{14} Hz",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Qual laser",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Com a mesma velocidade c, a maior frequência corresponde ao menor comprimento de onda: 760 nm.",
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "A frequência",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Resposta: <b>(a) 3,9 × 10<sup>14</sup> Hz</b>.",
-      "equacoes": [
-        "f = \\dfrac{3,0 \\times 10^{8}}{7,6 \\times 10^{-7}} \\approx 3,9 \\times 10^{14}\\ \\text{Hz}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2"
-        ],
-        "destacar": [
-          "etapa-2"
-        ]
-      }
+      "nome": "Equação fundamental",
+      "telas": [
+        {
+          "titulo": "Qual laser",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para a luz, a equação fundamental da ondulatória fica:"
+            },
+            {
+              "t": "eq",
+              "tex": "c = \\lambda\\, f"
+            },
+            {
+              "t": "texto",
+              "html": "Com c fixo, λ e f são inversamente proporcionais: a <b>maior</b> frequência é a do <b>menor</b> comprimento de onda, λ<sub>1</sub> ≈ 760 nm."
+            }
+          ]
+        },
+        {
+          "titulo": "Isolando f",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "c = \\marca{l}{\\lambda}\\, f"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{c}{\\marca{l}{\\lambda}}",
+              "mover": [
+                "l"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{1} = 760\\ \\text{nm} = 760 \\cdot 10^{-9}\\ \\text{m} = 7,6 \\cdot 10^{-7}\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{3,0 \\cdot 10^{8}}{7,6 \\cdot 10^{-7}}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{3,0}{7,6} \\cdot 10^{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "f \\approx 0,39 \\cdot 10^{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "f \\approx 3,9 \\cdot 10^{14}\\ \\text{Hz}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

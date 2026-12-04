@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2020-q70",
+  "formato": "aula",
   "titulo": "Montando o gráfico v × t do ciclista",
   "conceitos": [
     "Gráficos do movimento",
@@ -304,41 +305,86 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Velocidade constante",
-      "conceito": "Gráficos do movimento",
-      "texto": "Até t<sub>1</sub>, a velocidade é constante e positiva: um segmento horizontal acima de zero.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "trecho-1"
-        ]
-      }
-    },
-    {
-      "titulo": "Acelerando e freando",
-      "conceito": "Movimento uniformemente variado",
-      "texto": "Com aceleração constante, a velocidade varia em linha reta: sobe de t<sub>1</sub> a t<sub>2</sub> (a > 0) e desce de t<sub>2</sub> a t<sub>3</sub> (a < 0).",
-      "cena": {
-        "mostrar": [
-          "trecho-2",
-          "trecho-3"
-        ]
-      }
-    },
-    {
-      "titulo": "Movimento uniforme de novo",
-      "conceito": "Gráficos do movimento",
-      "texto": "Depois de t<sub>3</sub>, outro segmento horizontal. Resposta: <b>(a)</b>.",
-      "cena": {
-        "mostrar": [
-          "trecho-4"
-        ],
-        "destacar": [
-          "trecho-4"
-        ]
-      }
+      "nome": "Trecho a trecho",
+      "telas": [
+        {
+          "titulo": "Velocidade constante",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "trecho-1"
+            ],
+            "destacar": [
+              "trecho-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "De 0 a t<sub>1</sub>, a velocidade é constante e positiva: no gráfico v × t, um segmento <b>horizontal</b> acima de zero."
+            }
+          ]
+        },
+        {
+          "titulo": "Acelerando e freando",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "trecho-1",
+              "trecho-2",
+              "trecho-3"
+            ],
+            "destacar": [
+              "trecho-2",
+              "trecho-3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com aceleração constante, a velocidade varia em <b>linha reta</b>: a inclinação da reta é a aceleração."
+            },
+            {
+              "t": "texto",
+              "html": "De t<sub>1</sub> a t<sub>2</sub>, a > 0: a reta <b>sobe</b>. De t<sub>2</sub> a t<sub>3</sub>, a < 0: a reta <b>desce</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Movimento uniforme de novo",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "trecho-1",
+              "trecho-2",
+              "trecho-3",
+              "trecho-4"
+            ],
+            "destacar": [
+              "trecho-4"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A partir de t<sub>3</sub>, movimento retilíneo uniforme: outro segmento horizontal."
+            },
+            {
+              "t": "texto",
+              "html": "Só o gráfico a tem essa sequência: horizontal, subida, descida, horizontal."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
