@@ -230,6 +230,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 46. v2.23.0: Unicamp 2024, 2023 e 2022 (23 questões) no formato aula; 2024 Q34 e Q40 com dois
     métodos. Revisão: 2022 Q58, Q59, Q64 e 2024 Q34, Q40 ajustadas; as 23 aprovadas, com a 2026 Q08 e Q14:
     145 no site público.
+47. v2.23.1: Unicamp 2019 Q42 passa a reproduzir o gráfico da Q41, citado no enunciado como "gráfico da
+    questão anterior" (figura 1; o texto não muda). Regra: quando o enunciado depende da figura de outra
+    questão, ela é reproduzida usando o mesmo arquivo.
 
 ## Pendências
 

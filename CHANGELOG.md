@@ -4,6 +4,13 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.23.1 — 2026-12-06
+
+- **Unicamp 2019 Q42**: o enunciado manda levar em conta "o gráfico da questão anterior", que não
+  aparecia na questão. A pedido do Lucas, o gráfico da Q41 (mesmo arquivo, `unicamp-2019-q41-1.png`)
+  entra como figura 1, logo depois da frase que o cita; o cilindro passa a ser a figura 2. O texto do
+  enunciado não muda. Atualizada também no banco do app.
+
 ## v2.23.0 — 2026-11-30
 
 - **Unicamp 2024, 2023 e 2022 no formato aula** (23 questões: 2024 Q34 a Q40; 2023 Q29 a Q36; 2022 Q57 a
