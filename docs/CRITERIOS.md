@@ -23,6 +23,7 @@
 | Fração empilhada, raiz, fórmula montada | LaTeX entre `\(` e `\)`, só quando o caderno imprime assim: `\(g = \dfrac{GM}{R^2}\)` (ver "Fórmulas" abaixo) |
 | Barra em linha (`1/3`, `m/s`) | como no caderno, com barra |
 | Figura | `[[figura N]]` numa linha própria, no ponto em que aparece |
+| Figura de outra questão citada no enunciado ("gráfico da questão anterior") | reproduzida com o mesmo arquivo, como `[[figura N]]` logo depois da frase que a cita; o texto não muda (Unicamp 2019 Q42) |
 | Legenda/fonte da figura | texto, logo abaixo da figura |
 | Texto comum a várias questões | repetido no início de cada uma, com o título original |
 | Instrução geral ("use g = 10 m/s²") | repetida nas questões em que vale, conforme a prova |

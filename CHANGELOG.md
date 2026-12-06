@@ -15,6 +15,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   ponto da linha; 2019 Q42 usa o gráfico da Q41 com a reta da região linear e os dois pontos lidos;
   2020 Q74 com as componentes tracejadas; 2020 Q76 com as forças no centro de cada bola; 2021 Biológicas
   Q56 com a curva suavizada. Questões conceituais sem figura só na lousa (2019 Q15, Q46, Q81).
+- **Correção na Unicamp 2019 Q42**: o enunciado manda levar em conta "o gráfico da questão anterior",
+  que não aparecia na questão. A pedido do Lucas, o gráfico da Q41 (mesmo arquivo, `unicamp-2019-q41-1.png`)
+  entra como figura 1, logo depois da frase que o cita; o cilindro passa a ser a figura 2. O texto do
+  enunciado não muda. Atualizada também no banco do app; regra registrada em `docs/CRITERIOS.md`.
 - Publicadas no app de revisão; aguardam a revisão do Lucas (site público segue com 145).
 
 ## v2.23.0 — 2026-11-30
