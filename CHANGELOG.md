@@ -19,7 +19,12 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   que não aparecia na questão. A pedido do Lucas, o gráfico da Q41 (mesmo arquivo, `unicamp-2019-q41-1.png`)
   entra como figura 1, logo depois da frase que o cita; o cilindro passa a ser a figura 2. O texto do
   enunciado não muda. Atualizada também no banco do app; regra registrada em `docs/CRITERIOS.md`.
-- Publicadas no app de revisão; aguardam a revisão do Lucas (site público segue com 145).
+- **Fonte matemática da lousa**: as equações das resoluções animadas passam a usar a Latin Modern Math
+  (`app/fontes/latinmodern-math.woff2`, copiada pelo `pipeline site`), para que a raiz quadrada cubra a
+  fração inteira em qualquer navegador (comentário do Lucas na 2019 Q15 e na 2021 Biológicas Q50). Muda só
+  a tipografia das equações em todas as resoluções animadas, não o conteúdo.
+- Revisão: 36 aprovadas (181 no site público); 2019 Q15 e 2021 Biológicas Q50 comentadas (raiz sobre a
+  fração), corrigidas pela fonte e de volta para revisão.
 
 ## v2.23.0 — 2026-11-30
 

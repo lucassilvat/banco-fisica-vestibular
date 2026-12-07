@@ -165,6 +165,9 @@ cada item antes de publicar no app para revisão.
 - **Cor citada no texto = cor do desenho**: se o texto fala da seta vermelha, a seta é vermelha
   (2021 Q80).
 - Desenho grande o suficiente para ver os detalhes no painel do app; rótulos sem sobreposição.
+- **Equações com fonte matemática embutida** (Latin Modern Math, `app/fontes/`): sem ela, alguns
+  navegadores não esticam a raiz sobre a fração inteira (2019 Q15, 2021 Biológicas Q50). Conferir
+  raízes e frações grandes também fora do navegador de teste.
 
 ### 6. Processo
 

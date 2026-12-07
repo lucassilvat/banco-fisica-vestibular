@@ -190,6 +190,8 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .aula-lousa { position: relative; padding: 18px 26px 28px; overflow: auto; display: grid; align-content: start; gap: 12px; min-height: 340px; }
 .aula-tit { margin: 0 0 4px; font-size: 1.2rem; }
 .aula-txt { margin: 0; font-family: var(--f-body); font-size: 1.08rem; line-height: 1.6; }
+@font-face { font-family: "Banco Math"; src: local("Latin Modern Math"), local("LatinModernMath-Regular"), url("fontes/latinmodern-math.woff2") format("woff2"); font-display: swap; }
+.aula-lousa math, .aula-voo math, .ap-eqs math { font-family: "Banco Math", "STIX Two Math", "Cambria Math", math; }
 .aula-eq { font-size: 1.32rem; padding: 2px 0 2px 18px; border-left: 3px solid var(--soft); }
 .aula-gab { margin: 6px 0 0; font-size: 1.1rem; padding: 8px 12px; background: var(--ok-soft); border-left: 4px solid var(--ok); border-radius: 4px; }
 .aula-fim { margin: 4px 0 0; font-family: var(--f-mono); font-size: 0.85rem; color: var(--muted); }
