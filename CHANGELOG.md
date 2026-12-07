@@ -14,8 +14,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   Contas saem dos desenhos (2017 Q61 e Q63, 2016 Q06 e Q09) e ficam na lousa. Questões conceituais sem
   figura só na lousa (2017 Q32 e Q35, 2016 Q03 e Q05).
 - **Unesp 2016 Q83 aprovada pelo Lucas**: a Unesp 2016–2027 está completa no site público.
-- Revisão: 33 aprovadas (217 no site público). 2017 Q65 comentada (a imagem não estava no cruzamento dos
-  prolongamentos): raios recalculados sobre o espelho e imagem no ponto de encontro; de volta para revisão.
+- Revisão: as 34 aprovadas (218 no site público). A 2017 Q65 foi aprovada depois da correção (raios
+  recalculados sobre o espelho e imagem no cruzamento dos prolongamentos).
 
 ## v2.24.0 — 2026-12-04
 
