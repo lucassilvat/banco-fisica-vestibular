@@ -1,123 +1,76 @@
 {
   "id": "fuvest-2024-q71",
+  "formato": "aula",
   "titulo": "Resfriando a água em duas etapas",
   "conceitos": [
     "Calorimetria"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "passo 2: 250 g a 100 ºC + 1 000 g a 25 ºC",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "40 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "média ponderada",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "passo 4: 250 g a 40 ºC + 1 000 g a 25 ºC",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "28 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Primeiro equilíbrio",
-      "conceito": "Calorimetria",
-      "texto": "Tudo é água: o calor específico se cancela e a temperatura final é a média ponderada pelas massas.",
-      "equacoes": [
-        "\\theta_{1} = \\dfrac{250 \\cdot 100 + 1\\,000 \\cdot 25}{1\\,250} = 40\\ \\text{ºC}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "Segundo equilíbrio",
-      "conceito": "Calorimetria",
-      "texto": "Com água nova a 25 ºC. Resposta: <b>(B) 28 ºC</b>.",
-      "equacoes": [
-        "\\theta_{2} = \\dfrac{250 \\cdot 40 + 1\\,000 \\cdot 25}{1\\,250} = 28\\ \\text{ºC}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2"
-        ],
-        "destacar": [
-          "etapa-2"
-        ]
-      }
+      "nome": "Equilíbrio térmico",
+      "telas": [
+        {
+          "titulo": "Primeiro equilíbrio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só água: copo com 250 g, vasilha com 1000 g. A soma dos calores trocados é zero:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{copo} + Q_{vasilha} = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "250 \\cdot \\marca{c}{c} \\cdot (\\theta_{1} - 100) + 1\\,000 \\cdot \\marca{d}{c} \\cdot (\\theta_{1} - 25) = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "250\\, (\\theta_{1} - 100) + 1\\,000\\, (\\theta_{1} - 25) = 0",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "1\\,250\\, \\theta_{1} = 25\\,000 + 25\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta_{1} = \\dfrac{50\\,000}{1\\,250} = 40\\ \\text{ºC}"
+            }
+          ]
+        },
+        {
+          "titulo": "Segundo equilíbrio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com água nova a 25 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "250\\, (\\theta_{2} - 40) + 1\\,000\\, (\\theta_{2} - 25) = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\,250\\, \\theta_{2} = 10\\,000 + 25\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta_{2} = \\dfrac{35\\,000}{1\\,250} = 28\\ \\text{ºC}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

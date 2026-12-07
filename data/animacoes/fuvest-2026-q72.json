@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2026-q72",
+  "formato": "aula",
   "titulo": "A altura de despejo do café",
   "conceitos": [
     "Queda livre",
@@ -151,45 +152,88 @@
             ],
             "ancora": "start",
             "txt": "D − H"
-          },
-          {
-            "t": "rotulo",
-            "x": 320,
-            "y": 380,
-            "txt": "v² = 2g(D − H): 4 = 20(D − H)",
-            "cor": "var(--danger)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A queda do jato",
-      "conceito": "Queda livre",
-      "texto": "A água sai do bico praticamente parada e cai livremente a altura D − H até a superfície da água no filtro.",
-      "equacoes": [
-        "v^{2} = 2g(D - H)"
-      ],
-      "cena": {
-        "mostrar": [
-          "cena",
-          "queda"
-        ]
-      }
-    },
-    {
-      "titulo": "A altura mínima",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "Para v = 2 m/s: D − H = 0,20 m = 20 cm. Resposta: <b>(E) 28 cm</b>.",
-      "equacoes": [
-        "D = 20 + 8 = 28\\ \\text{cm}"
-      ],
-      "cena": {
-        "destacar": [
-          "queda"
-        ]
-      }
+      "nome": "Conservação da energia",
+      "telas": [
+        {
+          "titulo": "A queda",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "queda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A água sai do bico com velocidade desprezível e cai livremente a altura D − H até a lâmina de água."
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = E_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{m}{m}\\, g\\, (D - H) = \\dfrac{\\marca{n}{m}\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 2\\, g\\, (D - H)",
+              "cancelar": [
+                "m",
+                "n"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A altura mínima",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "queda"
+            ],
+            "destacar": [
+              "queda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "2^{2} = 2 \\cdot 10 \\cdot (D - H)"
+            },
+            {
+              "t": "eq",
+              "tex": "4 = 20\\, (D - H)"
+            },
+            {
+              "t": "eq",
+              "tex": "D - H = 0,20\\ \\text{m} = 20\\ \\text{cm}"
+            },
+            {
+              "t": "eq",
+              "tex": "D = 20 + 8 = 28\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "A densidade da água não é necessária."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

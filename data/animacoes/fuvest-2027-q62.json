@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2027-q62",
+  "formato": "aula",
   "titulo": "Lendo a espirometria no gráfico",
   "conceitos": [
     "Leitura de gráficos",
@@ -1207,48 +1208,160 @@
             "borda": "tinta"
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                115.7
+              ],
+              [
+                158.8,
+                115.7
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                158.6
+              ],
+              [
+                158.8,
+                158.6
+              ]
+            ],
+            "cor": "normal",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
             "t": "rotulo",
-            "x": 393.8,
-            "y": 141.4,
-            "txt": "A: 5,0/6,5 ≈ 77 %",
+            "x": 290,
+            "y": 118,
+            "txt": "VEF1 de A ≈ 5,0 L",
             "cor": "var(--danger)"
           },
           {
             "t": "rotulo",
-            "x": 393.8,
-            "y": 184.3,
-            "txt": "B: 4,0/6,5 ≈ 62 % < 70 %",
+            "x": 290,
+            "y": 172,
+            "txt": "VEF1 de B ≈ 4,0 L",
             "cor": "var(--accent)"
+          }
+        ],
+        "cvf": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                51.4
+              ],
+              [
+                570,
+                51.4
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 30,
+            "txt": "CVF ≈ 6,5 L (A e B)",
+            "cor": "var(--ink)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "CVF e VEF1",
-      "conceito": "Leitura de gráficos",
-      "texto": "A CVF é o valor final das curvas: cerca de 6,5 L para os dois. O VEF1 é o volume em t = 1 s: A ≈ 5,0 L e B ≈ 4,0 L.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva-a",
-          "curva-b"
-        ]
-      }
-    },
-    {
-      "titulo": "A razão",
-      "conceito": "Leitura de gráficos",
-      "texto": "Para B, a razão fica abaixo de 70 %: padrão obstrutivo. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "leitura"
-        ],
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Leitura do gráfico",
+      "telas": [
+        {
+          "titulo": "A capacidade vital forçada",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A CVF é o valor final das curvas: as duas chegam a cerca de 6,5 L (descarta A)."
+            }
+          ]
+        },
+        {
+          "titulo": "O primeiro segundo",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O VEF1 é o volume em t = 1 s: cerca de 5,0 L para A e 4,0 L para B (descarta B)."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{VEF1_{A}}{CVF} = \\dfrac{5,0}{6,5} \\approx 0,77 = 77\\%"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{VEF1_{B}}{CVF} = \\dfrac{4,0}{6,5} \\approx 0,62 = 62\\%"
+            }
+          ]
+        },
+        {
+          "titulo": "O diagnóstico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "B fica abaixo de 70%: padrão obstrutivo (descarta E)."
+            },
+            {
+              "t": "texto",
+              "html": "No primeiro segundo, A expira 5 L/s e B, 4 L/s: o fluxo de A é maior (descarta D)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

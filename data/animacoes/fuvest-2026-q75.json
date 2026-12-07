@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2026-q75",
+  "formato": "aula",
   "titulo": "A bolinha que quica: parábolas e bicos",
   "conceitos": [
     "Queda livre",
@@ -1578,30 +1579,61 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A descida",
-      "conceito": "Queda livre",
-      "texto": "Em queda livre, a altura é uma função do 2º grau do tempo com aceleração para baixo: parábola com concavidade para baixo, horizontal no início (parte do repouso).",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "descida"
-        ]
-      }
-    },
-    {
-      "titulo": "O choque e a subida",
-      "conceito": "Gráficos do movimento",
-      "texto": "No chão, a velocidade inverte de sentido bruscamente: um bico. A subida é outra parábola com concavidade para baixo, simétrica. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "subida"
-        ],
-        "destacar": [
-          "subida"
-        ]
-      }
+      "nome": "Queda livre no gráfico",
+      "telas": [
+        {
+          "titulo": "A descida",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "descida"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na descida, a bolinha está em queda livre: a altura é função do 2º grau do tempo, com aceleração para baixo: <b>parábola com concavidade para baixo</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Ela parte do repouso: no início, a curva é horizontal e vai ficando mais inclinada até o chão."
+            }
+          ]
+        },
+        {
+          "titulo": "A subida",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "descida",
+              "subida"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na subida, a aceleração continua sendo g para baixo: outra parábola com concavidade para baixo, que termina horizontal na altura máxima."
+            },
+            {
+              "t": "texto",
+              "html": "No choque com o chão, a velocidade muda de sentido bruscamente: um “bico” na altura zero."
+            },
+            {
+              "t": "texto",
+              "html": "Só o gráfico C tem esses traços (A tem trechos retos; B e D têm concavidade para cima perto do chão; E começa no chão)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

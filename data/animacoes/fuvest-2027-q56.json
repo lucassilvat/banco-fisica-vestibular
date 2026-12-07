@@ -1,209 +1,49 @@
 {
   "id": "fuvest-2027-q56",
+  "formato": "aula",
   "titulo": "Como enxergamos uma nebulosa",
   "conceitos": [
     "Óptica geométrica",
     "Astronomia"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "falsas": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 30,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 58.0,
-            "txt": "A",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 58.0,
-            "txt": "fusão nuclear na nebulosa? Não",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 58.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 162,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 190.0,
-            "txt": "C",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 190.0,
-            "txt": "atrito entre poeira gera luz? Não",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 190.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 228,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 256.0,
-            "txt": "D",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 256.0,
-            "txt": "apenas infravermelho? Não",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 256.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 294,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 322.0,
-            "txt": "E",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 322.0,
-            "txt": "absorve tudo e vira silhueta? Não é o principal",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 322.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          }
-        ],
-        "verdadeiras": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 96,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "normal",
-            "larg": 3,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 124.0,
-            "txt": "B",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 124.0,
-            "txt": "reflete e espalha a luz de estrelas próximas",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 124.0,
-            "txt": "V",
-            "negrito": true,
-            "cor": "normal"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O que está errado",
-      "conceito": "Óptica geométrica",
-      "texto": "A nebulosa é uma nuvem fria e rarefeita: não há fusão nuclear, que só ocorre no núcleo das estrelas. O atrito da poeira não produz luz relevante, e nebulosas são vistas em luz visível.",
-      "cena": {
-        "mostrar": [
-          "falsas"
-        ]
-      }
-    },
-    {
-      "titulo": "A correta",
-      "conceito": "Astronomia",
-      "texto": "Assim como os objetos que vemos iluminados por uma lâmpada, a nebulosa reflete e espalha a luz das estrelas próximas. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "verdadeiras"
-        ],
-        "destacar": [
-          "verdadeiras"
-        ]
-      }
+      "nome": "Como vemos uma nebulosa",
+      "telas": [
+        {
+          "titulo": "O que não é",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Uma nebulosa é uma nuvem difusa e fria de gás e poeira: não há fusão nuclear nela, o que só ocorre no núcleo das estrelas (descarta A)."
+            },
+            {
+              "t": "texto",
+              "html": "O atrito entre grãos de poeira não produz luz visível relevante (descarta C), e as nebulosas são observadas em luz visível, não “apenas” no infravermelho (descarta D)."
+            }
+          ]
+        },
+        {
+          "titulo": "O que é",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Ela é iluminada pelas estrelas próximas: a poeira <b>reflete</b> e <b>espalha</b> essa luz, e a vemos como um corpo iluminado."
+            },
+            {
+              "t": "texto",
+              "html": "Uma nebulosa que absorve toda a luz aparece só como silhueta; não é o modo principal de observação (descarta E)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

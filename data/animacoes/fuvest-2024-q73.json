@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2024-q73",
+  "formato": "aula",
   "titulo": "A areia se junta nos nós da onda",
   "conceitos": [
     "Ondas estacionárias"
@@ -1825,31 +1826,62 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os nós",
-      "conceito": "Ondas estacionárias",
-      "texto": "A areia se acumula onde o deslocamento é nulo: nos nós da onda estacionária. Na régua: cerca de 1,2; 4,6; 8,0; 11,4; 14,8 e 18,2 cm.",
-      "cena": {
-        "mostrar": [
-          "regua",
-          "onda",
-          "nos"
-        ]
-      }
-    },
-    {
-      "titulo": "O comprimento de onda",
-      "conceito": "Ondas estacionárias",
-      "texto": "Seis nós, cinco intervalos em cerca de 17 cm: 3,4 cm entre nós, que é meio comprimento de onda. Resposta: <b>(C) 6,8 cm</b>.",
-      "equacoes": [
-        "\\lambda = 2 \\cdot 3,4 = 6,8\\ \\text{cm}"
-      ],
-      "cena": {
-        "destacar": [
-          "nos"
-        ]
-      }
+      "nome": "Nós da onda estacionária",
+      "telas": [
+        {
+          "titulo": "Os nós",
+          "cena": {
+            "mostrar": [
+              "regua",
+              "onda",
+              "nos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A areia se acumula onde o deslocamento é nulo: nos <b>nós</b> da onda estacionária."
+            },
+            {
+              "t": "texto",
+              "html": "Na régua, os acúmulos estão em cerca de 1,2; 4,6; 8,0; 11,4; 14,8 e 18,2 cm: 6 nós e 5 intervalos."
+            }
+          ]
+        },
+        {
+          "titulo": "O comprimento de onda",
+          "cena": {
+            "mostrar": [
+              "regua",
+              "onda",
+              "nos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\lambda}{2} = \\dfrac{18,2 - 1,2}{5} = \\dfrac{17}{5} = 3,4\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "A distância entre nós consecutivos é meio comprimento de onda:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = 2 \\cdot 3,4 = 6,8\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2024-q72",
+  "formato": "aula",
   "titulo": "O ciclo de Otto no diagrama p × V",
   "conceitos": [
     "Transformações gasosas",
@@ -1170,42 +1171,62 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Compressão adiabática",
-      "conceito": "Transformações gasosas",
-      "texto": "Adiabáticas são curvas descendentes, mais inclinadas que isotermas. A compressão vai de V<sub>2</sub> para V<sub>1</sub> pela curva de baixo.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "compressao"
-        ]
-      }
-    },
-    {
-      "titulo": "As isovolumétricas",
-      "conceito": "Transformações gasosas",
-      "texto": "Volume constante é um segmento vertical. O aquecimento sobe em V<sub>1</sub>; depois de expandir, o resfriamento desce em V<sub>2</sub>.",
-      "cena": {
-        "mostrar": [
-          "aquecimento",
-          "expansao",
-          "resfriamento"
-        ]
-      }
-    },
-    {
-      "titulo": "O ciclo",
-      "conceito": "Máquinas térmicas",
-      "texto": "Duas adiabáticas e duas verticais, percorridas no sentido horário, como em toda máquina térmica. Resposta: <b>(A)</b>.",
-      "cena": {
-        "destacar": [
-          "compressao",
-          "aquecimento",
-          "expansao",
-          "resfriamento"
-        ]
-      }
+      "nome": "Ciclo no diagrama p × V",
+      "telas": [
+        {
+          "titulo": "A forma",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "compressao",
+              "aquecimento",
+              "expansao",
+              "resfriamento"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Isovolumétricas (volume constante) são segmentos <b>verticais</b> no diagrama p × V. Isso elimina C."
+            },
+            {
+              "t": "texto",
+              "html": "Adiabáticas são curvas descendentes, não segmentos horizontais. Isso elimina B e E."
+            }
+          ]
+        },
+        {
+          "titulo": "O sentido",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "compressao",
+              "aquecimento",
+              "expansao",
+              "resfriamento"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sentido: compressão adiabática (de V<sub>2</sub> para V<sub>1</sub>, pela curva de baixo), aquecimento em V<sub>1</sub>, expansão adiabática (pela curva de cima) e resfriamento em V<sub>2</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "O ciclo é percorrido no sentido <b>horário</b>, como em toda máquina térmica. D tem a mesma forma, mas sentido anti-horário."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

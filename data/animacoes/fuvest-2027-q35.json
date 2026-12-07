@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2027-q35",
+  "formato": "aula",
   "titulo": "Superposição num circuito linear",
   "conceitos": [
     "Circuitos elétricos",
@@ -9,275 +10,1056 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "circuito": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "(5, 10) V nas fontes",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "(x, y) = (5, 3) V",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
+            "t": "linha",
+            "pontos": [
+              [
+                73,
+                140
+              ],
+              [
+                135,
+                140
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2.2
           },
           {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "t": "linha",
+            "pontos": [
+              [
+                528,
+                140
+              ],
+              [
+                585,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
           },
           {
-            "t": "ret",
-            "x": 30,
+            "t": "linha",
+            "pontos": [
+              [
+                73,
+                275
+              ],
+              [
+                135,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267,
+                275
+              ],
+              [
+                395,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                395,
+                275
+              ],
+              [
+                528,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                528,
+                275
+              ],
+              [
+                585,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                395,
+                140
+              ],
+              [
+                395,
+                82
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                528,
+                140
+              ],
+              [
+                528,
+                82
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135,
+                275
+              ],
+              [
+                135,
+                332
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267,
+                275
+              ],
+              [
+                267,
+                332
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135,
+                140
+              ],
+              [
+                267,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M184.0,133.5 L218.0,133.5 L218.0,146.5 L184.0,146.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267,
+                140
+              ],
+              [
+                395,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M314.0,133.5 L348.0,133.5 L348.0,146.5 L314.0,146.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                395,
+                140
+              ],
+              [
+                528,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M444.5,133.5 L478.5,133.5 L478.5,146.5 L444.5,146.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135,
+                140
+              ],
+              [
+                135,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M141.5,190.5 L141.5,224.5 L128.5,224.5 L128.5,190.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267,
+                140
+              ],
+              [
+                267,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M273.5,190.5 L273.5,224.5 L260.5,224.5 L260.5,190.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                395,
+                140
+              ],
+              [
+                395,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M401.5,190.5 L401.5,224.5 L388.5,224.5 L388.5,190.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                528,
+                140
+              ],
+              [
+                528,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M534.5,190.5 L534.5,224.5 L521.5,224.5 L521.5,190.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135,
+                275
+              ],
+              [
+                267,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M184.5,215.1 L208.2,190.8 L217.5,199.9 L193.8,224.2 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267,
+                140
+              ],
+              [
+                395,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M324.0,190.7 L347.4,215.4 L338.0,224.3 L314.6,199.6 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                395,
+                275
+              ],
+              [
+                528,
+                140
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M444.9,215.0 L468.8,190.8 L478.1,200.0 L454.2,224.2 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135,
+                275
+              ],
+              [
+                267,
+                275
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M184.0,268.5 L218.0,268.5 L218.0,281.5 L184.0,281.5 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 135,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 267,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 395,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 528,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 135,
+            "y": 275,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 267,
+            "y": 275,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 395,
+            "y": 275,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 73,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 585,
+            "y": 140,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 73,
+            "y": 275,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 585,
+            "y": 275,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 395,
             "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "(3, 3) V nas fontes",
-            "mudo": true,
-            "ancora": "start"
+            "t": "circ",
+            "x": 528,
+            "y": 82,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
           },
           {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "(x, y) = (1, 2) V",
-            "negrito": true,
-            "ancora": "end"
+            "t": "circ",
+            "x": 135,
+            "y": 332,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 267,
+            "y": 332,
+            "r": 4.5,
+            "cor": "#ffffff",
+            "borda": "tinta",
+            "larg": 2
           }
         ],
-        "etapa-3": [
+        "medidas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                73.0,
+                275.0
+              ],
+              [
+                70.1,
+                268.2
+              ],
+              [
+                67.6,
+                261.5
+              ],
+              [
+                65.3,
+                254.7
+              ],
+              [
+                63.4,
+                248.0
+              ],
+              [
+                61.8,
+                241.2
+              ],
+              [
+                60.4,
+                234.5
+              ],
+              [
+                59.3,
+                227.8
+              ],
+              [
+                58.6,
+                221.0
+              ],
+              [
+                58.2,
+                214.3
+              ],
+              [
+                58.0,
+                207.5
+              ],
+              [
+                58.1,
+                200.8
+              ],
+              [
+                58.6,
+                194.0
+              ],
+              [
+                59.4,
+                187.2
+              ],
+              [
+                60.4,
+                180.5
+              ],
+              [
+                61.8,
+                173.8
+              ],
+              [
+                63.4,
+                167.0
+              ],
+              [
+                65.3,
+                160.2
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.2
+          },
           {
             "t": "seta",
             "de": [
-              270.0,
-              125
+              63.4,
+              167.0
             ],
             "para": [
-              270.0,
-              145
+              73.0,
+              140.0
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 2.6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "superposição",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "(2, 1) = −0,2·(5, 10) + 1·(3, 3)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "α = −0,2 e β = 1",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              191
-            ],
-            "para": [
-              270.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
+            "x": 33,
             "y": 214,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "(x, y) = −0,2·(5, 3) + 1·(1, 2)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 234.0,
-            "txt": "(0; 1,4) V",
+            "txt": "c₁",
             "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-5": [
+            "cor": "perigo",
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                585.0,
+                275.0
+              ],
+              [
+                587.8,
+                268.2
+              ],
+              [
+                590.4,
+                261.5
+              ],
+              [
+                592.6,
+                254.7
+              ],
+              [
+                594.6,
+                248.0
+              ],
+              [
+                596.2,
+                241.2
+              ],
+              [
+                597.6,
+                234.5
+              ],
+              [
+                598.6,
+                227.8
+              ],
+              [
+                599.4,
+                221.0
+              ],
+              [
+                599.9,
+                214.3
+              ],
+              [
+                600.0,
+                207.5
+              ],
+              [
+                599.9,
+                200.8
+              ],
+              [
+                599.4,
+                194.0
+              ],
+              [
+                598.6,
+                187.2
+              ],
+              [
+                597.6,
+                180.5
+              ],
+              [
+                596.2,
+                173.8
+              ],
+              [
+                594.6,
+                167.0
+              ],
+              [
+                592.6,
+                160.2
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.2
+          },
           {
             "t": "seta",
             "de": [
-              270.0,
-              257
+              594.6,
+              167.0
             ],
             "para": [
-              270.0,
-              277
+              585.0,
+              140.0
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 2.6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 282.0,
-            "y": 267.0,
-            "txt": "5 · 1,4",
+            "x": 625,
+            "y": 214,
+            "txt": "c₂",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "perigo",
+            "tam": 18
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 280,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                528.0,
+                82.0
+              ],
+              [
+                521.3,
+                79.3
+              ],
+              [
+                514.7,
+                77.0
+              ],
+              [
+                508.0,
+                74.9
+              ],
+              [
+                501.4,
+                73.0
+              ],
+              [
+                494.8,
+                71.5
+              ],
+              [
+                488.1,
+                70.2
+              ],
+              [
+                481.4,
+                69.3
+              ],
+              [
+                474.8,
+                68.6
+              ],
+              [
+                468.2,
+                68.1
+              ],
+              [
+                461.5,
+                68.0
+              ],
+              [
+                454.8,
+                68.1
+              ],
+              [
+                448.2,
+                68.6
+              ],
+              [
+                441.5,
+                69.3
+              ],
+              [
+                434.9,
+                70.2
+              ],
+              [
+                428.2,
+                71.5
+              ],
+              [
+                421.6,
+                73.0
+              ],
+              [
+                414.9,
+                74.9
+              ]
+            ],
+            "cor": "normal",
+            "larg": 2.2
+          },
+          {
+            "t": "seta",
+            "de": [
+              421.6,
+              73.0
+            ],
+            "para": [
+              395.0,
+              82.0
+            ],
+            "cor": "normal",
+            "larg": 2.6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 300.0,
-            "txt": "5(x + y)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 300.0,
-            "txt": "7 V",
+            "x": 461,
+            "y": 30,
+            "txt": "y",
             "negrito": true,
-            "ancora": "end"
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                267.0,
+                332.0
+              ],
+              [
+                260.4,
+                334.7
+              ],
+              [
+                253.8,
+                337.0
+              ],
+              [
+                247.2,
+                339.1
+              ],
+              [
+                240.6,
+                341.0
+              ],
+              [
+                234.0,
+                342.5
+              ],
+              [
+                227.4,
+                343.8
+              ],
+              [
+                220.8,
+                344.7
+              ],
+              [
+                214.2,
+                345.4
+              ],
+              [
+                207.6,
+                345.9
+              ],
+              [
+                201.0,
+                346.0
+              ],
+              [
+                194.4,
+                345.9
+              ],
+              [
+                187.8,
+                345.4
+              ],
+              [
+                181.2,
+                344.7
+              ],
+              [
+                174.6,
+                343.8
+              ],
+              [
+                168.0,
+                342.5
+              ],
+              [
+                161.4,
+                341.0
+              ],
+              [
+                154.8,
+                339.1
+              ]
+            ],
+            "cor": "normal",
+            "larg": 2.2
+          },
+          {
+            "t": "seta",
+            "de": [
+              161.4,
+              341.0
+            ],
+            "para": [
+              135.0,
+              332.0
+            ],
+            "cor": "normal",
+            "larg": 2.6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 201,
+            "y": 386,
+            "txt": "x",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Um circuito linear",
-      "conceito": "Princípio da superposição",
-      "texto": "Com resistores ôhmicos e fontes, as tensões x e y são combinações lineares das tensões das fontes. Se as fontes são uma combinação dos dois experimentos, as respostas são a mesma combinação.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Escrevendo (2, 1)",
-      "conceito": "Princípio da superposição",
-      "texto": "Procuramos α e β com (2, 1) = α(5, 10) + β(3, 3).",
-      "equacoes": [
-        "5\\alpha + 3\\beta = 2, \\quad 10\\alpha + 3\\beta = 1 \\quad \\Rightarrow \\quad \\alpha = -0,2,\\ \\beta = 1"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "As respostas",
-      "conceito": "Circuitos elétricos",
-      "texto": "Resposta: <b>(A) 7</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-4",
-          "etapa-5"
-        ],
-        "destacar": [
-          "etapa-5"
-        ]
-      }
+      "nome": "Superposição",
+      "telas": [
+        {
+          "titulo": "Circuito linear",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "medidas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O circuito só tem fontes e resistores ôhmicos: é <b>linear</b>. Cada tensão medida (x e y) é uma combinação linear das tensões das fontes (c<sub>1</sub>, c<sub>2</sub>)."
+            },
+            {
+              "t": "texto",
+              "html": "Se as fontes forem α vezes o 1º experimento mais β vezes o 2º, as medidas também serão α vezes as do 1º mais β vezes as do 2º."
+            }
+          ]
+        },
+        {
+          "titulo": "Combinando as fontes",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "medidas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Escrevemos (2, 1) como combinação de (5, 10) e (3, 3):"
+            },
+            {
+              "t": "eq",
+              "tex": "(2, 1) = \\alpha\\, (5, 10) + \\beta\\, (3, 3)"
+            },
+            {
+              "t": "eq",
+              "tex": "5\\alpha + 3\\beta = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "10\\alpha + 3\\beta = 1"
+            },
+            {
+              "t": "texto",
+              "html": "Subtraindo a primeira da segunda:"
+            },
+            {
+              "t": "eq",
+              "tex": "5\\alpha = -1"
+            },
+            {
+              "t": "eq",
+              "tex": "\\alpha = -0,2"
+            },
+            {
+              "t": "eq",
+              "tex": "3\\beta = 2 - 5 \\cdot (-0,2) = 3"
+            },
+            {
+              "t": "eq",
+              "tex": "\\beta = 1"
+            }
+          ]
+        },
+        {
+          "titulo": "As medidas",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "medidas"
+            ],
+            "destacar": [
+              "medidas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "(x, y) = -0,2\\, (5, 3) + 1 \\cdot (1, 2)"
+            },
+            {
+              "t": "eq",
+              "tex": "(x, y) = (-1 + 1;\\ -0,6 + 2)"
+            },
+            {
+              "t": "eq",
+              "tex": "(x, y) = (0;\\ 1,4)"
+            },
+            {
+              "t": "eq",
+              "tex": "5\\,(x + y) = 5 \\cdot 1,4 = 7\\ \\text{V}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

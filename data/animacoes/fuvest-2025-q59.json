@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2025-q59",
+  "formato": "aula",
   "titulo": "Retas de dilatação de três materiais",
   "conceitos": [
     "Dilatação térmica dos sólidos",
@@ -552,30 +553,76 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Lendo as retas",
-      "conceito": "Leitura de gráficos",
-      "texto": "As três barras medem 10,0 m a 0 ºC. Quanto mais inclinada a reta, maior o coeficiente: o alumínio tem o menor (C falsa). O cobre aumenta só 0,05 m entre 100 ºC e 200 ºC (B falsa), e ΔL é proporcional a L<sub>0</sub>.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "retas"
-        ]
-      }
-    },
-    {
-      "titulo": "O polietileno",
-      "conceito": "Dilatação térmica dos sólidos",
-      "texto": "Ele aumenta 0,4 m em 200 ºC: 0,002 m por ºC. Para 10 cm, bastam 50 ºC. Resposta: <b>(D)</b>.",
-      "cena": {
-        "mostrar": [
-          "leitura"
-        ],
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Leitura do gráfico",
+      "telas": [
+        {
+          "titulo": "As retas",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As três barras medem 10,0 m a 0 ºC. A 200 ºC: polietileno 10,4 m; cobre 10,1 m; alumínio ≈ 10,04 m."
+            },
+            {
+              "t": "texto",
+              "html": "A: o comprimento comum é a 0 ºC. C: a reta do alumínio é menos inclinada que a do cobre, logo seu α é menor."
+            },
+            {
+              "t": "texto",
+              "html": "B: o cobre vai de 10,05 m (100 ºC) a 10,10 m (200 ºC): aumenta 0,05 m."
+            }
+          ]
+        },
+        {
+          "titulo": "O polietileno",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Polietileno: pelo gráfico, o comprimento chega a 10,1 m (aumento de 10 cm) em 50 ºC. Conferindo com a fórmula:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta L = \\alpha\\, L_{0}\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "\\alpha\\, L_{0} = \\dfrac{0,4}{200} = 0,002\\ \\text{m/ºC}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta T = \\dfrac{0,10}{0,002} = 50\\ \\text{ºC}"
+            },
+            {
+              "t": "texto",
+              "html": "E: ΔL é proporcional a L<sub>0</sub>; a barra de 10 m dilata o dobro da de 5 m."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

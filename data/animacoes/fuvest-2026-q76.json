@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2026-q76",
+  "formato": "aula",
   "titulo": "Diferença de decibéis vira razão de intensidades",
   "conceitos": [
     "Nível sonoro",
@@ -518,40 +519,151 @@
             "larg": 3
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                130
+              ],
+              [
+                246.7,
+                130
+              ],
+              [
+                246.7,
+                50
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                250
+              ],
+              [
+                540,
+                250
+              ],
+              [
+                540,
+                50
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
             "t": "rotulo",
-            "x": 330,
-            "y": 380,
-            "txt": "50 dB − 20 dB = 30 dB  ⇒  × 10³",
+            "x": 196,
+            "y": 118,
+            "txt": "20 dB em 500 Hz",
+            "cor": "var(--danger)"
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 272,
+            "txt": "50 dB em 8000 Hz",
             "cor": "var(--danger)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Lendo o audiograma",
-      "conceito": "Leitura de gráficos",
-      "texto": "Em 8 000 Hz, α = 50 dB; em 500 Hz, α = 20 dB.",
-      "cena": {
-        "mostrar": [
-          "audiograma",
-          "leitura"
-        ]
-      }
-    },
-    {
-      "titulo": "A razão",
-      "conceito": "Nível sonoro",
-      "texto": "Cada 10 dB multiplica a intensidade por 10: 30 dB de diferença dão um fator 1 000. Resposta: <b>(B) 10<sup>3</sup></b>.",
-      "equacoes": [
-        "\\dfrac{I(8000)}{I(500)} = \\dfrac{10^{5} I_{0}}{10^{2} I_{0}} = 10^{3}"
-      ],
-      "cena": {
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Decibéis e intensidade",
+      "telas": [
+        {
+          "titulo": "Leitura do gráfico",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico: α = 50 dB em 8000 Hz e α = 20 dB em 500 Hz."
+            }
+          ]
+        },
+        {
+          "titulo": "As intensidades",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Da definição dada:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\alpha = 10 \\log_{10}\\left(\\dfrac{I}{I_{0}}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\alpha}{10} = \\log_{10}\\left(\\dfrac{I}{I_{0}}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I}{I_{0}} = 10^{\\alpha/10}"
+            },
+            {
+              "t": "eq",
+              "tex": "I_{8000} = 10^{5}\\, I_{0}"
+            },
+            {
+              "t": "eq",
+              "tex": "I_{500} = 10^{2}\\, I_{0}"
+            }
+          ]
+        },
+        {
+          "titulo": "A razão",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I_{8000}}{I_{500}} = \\dfrac{10^{5}\\, \\marca{a}{I_{0}}}{10^{2}\\, \\marca{b}{I_{0}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I_{8000}}{I_{500}} = 10^{3}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

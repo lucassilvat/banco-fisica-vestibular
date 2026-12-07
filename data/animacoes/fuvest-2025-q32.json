@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2025-q32",
+  "formato": "aula",
   "titulo": "A iridescência das asas da borboleta",
   "conceitos": [
     "Reflexão da luz",
@@ -128,43 +129,56 @@
             "larg": 3,
             "tracejado": true
           }
-        ],
-        "superposicao": [
-          {
-            "t": "rotulo",
-            "x": 400,
-            "y": 280,
-            "txt": "os raios refletidos se superpõem: interferência",
-            "cor": "var(--danger)"
-          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Dois raios refletidos",
-      "conceito": "Reflexão da luz",
-      "texto": "A luz é refletida pelas duas faces de uma película fina transparente.",
-      "cena": {
-        "mostrar": [
-          "pelicula",
-          "raios"
-        ]
-      }
-    },
-    {
-      "titulo": "A superposição",
-      "conceito": "Interferência",
-      "texto": "Os raios refletidos se superpõem: é interferência, como em bolhas de sabão. Conforme o ângulo, cores diferentes são reforçadas. Resposta: <b>(E) reflexão e interferência</b>.",
-      "cena": {
-        "mostrar": [
-          "superposicao"
-        ],
-        "destacar": [
-          "superposicao"
-        ]
-      }
+      "nome": "Película fina",
+      "telas": [
+        {
+          "titulo": "Reflexão",
+          "cena": {
+            "mostrar": [
+              "pelicula",
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A luz é <b>refletida</b> nas duas faces da fina camada transparente das asas."
+            }
+          ]
+        },
+        {
+          "titulo": "Interferência",
+          "cena": {
+            "mostrar": [
+              "pelicula",
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os raios refletidos se superpõem: é a <b>interferência</b>, como em bolhas de sabão e manchas de óleo. Conforme o ângulo, a diferença de caminho reforça cores diferentes."
+            },
+            {
+              "t": "texto",
+              "html": "Dilatação e convecção são fenômenos térmicos e não se aplicam."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

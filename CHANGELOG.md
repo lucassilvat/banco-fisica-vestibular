@@ -4,6 +4,19 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.26.0 — 2026-12-07
+
+- **Fuvest 2027, 2026, 2025 e 2024 no formato aula** (45 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`; gabarito em maiúscula, como na Fuvest.
+- Desenhos novos: 2027 Q35 com o circuito da prova (fontes c₁ e c₂, medidas x e y); 2024 Q57 com o esquema
+  do circuito da protoboard (R₂ ∥ R₃ em série com R₁); 2024 Q27 com o gráfico da densidade do óleo e a
+  leitura em 0,90 g/cm³.
+- Desenhos ajustados: 2027 Q42 com os pontos turísticos na escala dos raios (e Business Bay); 2027 Q62 e
+  2026 Q76/Q77 com as linhas de leitura; 2027 Q74 com o ângulo θ; 2024 Q27 com as forças nos pontos de
+  aplicação. Contas saem dos desenhos e ficam na lousa; questões sem figura útil só na lousa.
+- 2025 Q61: a resolução não reproduz os versos citados no enunciado.
+- Publicadas no app de revisão; aguardam a revisão do Lucas.
+
 ## v2.25.0 — 2026-12-06
 
 - **Unicamp 2018, 2017 e 2016 no formato aula** (34 questões: 2018 Q38 a Q48; 2017 Q32, Q35, Q38 e Q57 a
