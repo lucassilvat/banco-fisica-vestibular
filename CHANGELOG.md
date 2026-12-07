@@ -4,6 +4,28 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.24.0 — 2026-12-04
+
+- **Unicamp 2021, 2020 e 2019 no formato aula** (38 questões: 2021 Biológicas e Saúde Q49 a Q56; 2021
+  Exatas e Humanas Q33 a Q40; 2020 Q70 a Q79; 2019 Q15, Q36, Q38 a Q46 e Q81), seguindo as diretrizes de
+  `docs/ANIMACOES.md`: fórmula antes da conta, desenvolvimento vertical, passagens animadas e
+  cancelamentos; unidades que se cancelam sem conversão (2019 Q38 em km/s, 2019 Q40 em mAh).
+- **Dois métodos em abas**: 2021 Exatas Q39 (correntes e proporção).
+- Desenhos: 2019 Q39 com empuxo e peso saindo do centro da boia (empuxo triplo na figura 2) e tração no
+  ponto da linha; 2019 Q42 usa o gráfico da Q41 com a reta da região linear e os dois pontos lidos;
+  2020 Q74 com as componentes tracejadas; 2020 Q76 com as forças no centro de cada bola; 2021 Biológicas
+  Q56 com a curva suavizada. Questões conceituais sem figura só na lousa (2019 Q15, Q46, Q81).
+- **Correção na Unicamp 2019 Q42**: o enunciado manda levar em conta "o gráfico da questão anterior",
+  que não aparecia na questão. A pedido do Lucas, o gráfico da Q41 (mesmo arquivo, `unicamp-2019-q41-1.png`)
+  entra como figura 1, logo depois da frase que o cita; o cilindro passa a ser a figura 2. O texto do
+  enunciado não muda. Atualizada também no banco do app; regra registrada em `docs/CRITERIOS.md`.
+- **Fonte matemática da lousa**: as equações das resoluções animadas passam a usar a Latin Modern Math
+  (`app/fontes/latinmodern-math.woff2`, copiada pelo `pipeline site`), para que a raiz quadrada cubra a
+  fração inteira em qualquer navegador (comentário do Lucas na 2019 Q15 e na 2021 Biológicas Q50). Muda só
+  a tipografia das equações em todas as resoluções animadas, não o conteúdo.
+- Revisão: as 38 aprovadas (183 no site público); 2019 Q15 e 2021 Biológicas Q50 aprovadas depois da
+  correção da fonte.
+
 ## v2.23.0 — 2026-11-30
 
 - **Unicamp 2024, 2023 e 2022 no formato aula** (23 questões: 2024 Q34 a Q40; 2023 Q29 a Q36; 2022 Q57 a

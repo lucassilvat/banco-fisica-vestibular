@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2019-q39",
+  "formato": "aula",
   "titulo": "O empuxo triplica quando a boia afunda",
   "conceitos": [
     "Empuxo (princípio de Arquimedes)",
@@ -64,18 +65,18 @@
           {
             "t": "seta",
             "de": [
-              210,
-              177
+              186,
+              137
             ],
             "para": [
-              210,
-              137
+              186,
+              97
             ],
             "cor": "normal",
             "larg": 3,
             "rot_em": [
-              222,
-              140
+              194,
+              102
             ],
             "ancora": "start",
             "rotulo": "E",
@@ -84,21 +85,29 @@
           {
             "t": "seta",
             "de": [
-              150,
-              150
+              174,
+              137
             ],
             "para": [
-              150,
-              190
+              174,
+              177
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              138,
-              186
+              164,
+              176
             ],
             "ancora": "end",
             "rotulo": "P"
+          },
+          {
+            "t": "circ",
+            "x": 180,
+            "y": 137,
+            "r": 3,
+            "cor": "tinta",
+            "borda": null
           },
           {
             "t": "texto",
@@ -138,18 +147,18 @@
           {
             "t": "seta",
             "de": [
-              482,
-              200
+              456,
+              220
             ],
             "para": [
-              482,
-              120
+              456,
+              100
             ],
             "cor": "normal",
             "larg": 3,
             "rot_em": [
-              494,
-              128
+              466,
+              108
             ],
             "ancora": "start",
             "rotulo": "E",
@@ -158,37 +167,45 @@
           {
             "t": "seta",
             "de": [
-              418,
+              444,
               220
             ],
             "para": [
-              418,
+              444,
               260
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              406,
-              256
+              434,
+              258
             ],
             "ancora": "end",
             "rotulo": "P"
           },
           {
+            "t": "circ",
+            "x": 450,
+            "y": 220,
+            "r": 3,
+            "cor": "tinta",
+            "borda": null
+          },
+          {
             "t": "seta",
             "de": [
               450,
-              262
+              260
             ],
             "para": [
               450,
-              302
+              340
             ],
             "cor": "acel",
             "larg": 3,
             "rot_em": [
               462,
-              300
+              336
             ],
             "ancora": "start",
             "rotulo": "T"
@@ -200,65 +217,107 @@
             "txt": "peixe puxa",
             "mudo": true
           }
-        ],
-        "conta": [
-          {
-            "t": "rotulo",
-            "x": 320,
-            "y": 60,
-            "txt": "E₂ = 3E₁ = 3P = P + T  ⇒  T = 2P",
-            "cor": "var(--danger)"
-          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Boia flutuando",
-      "conceito": "Empuxo (princípio de Arquimedes)",
-      "texto": "Com 1/3 do volume submerso, o empuxo \\(\\vec{E}_{1}\\) equilibra o peso \\(\\vec{P}\\) da boia.",
-      "equacoes": [
-        "E_{1} = \\dfrac{\\rho g V}{3} = P \\quad \\Rightarrow \\quad \\rho g V = 3P"
-      ],
-      "cena": {
-        "mostrar": [
-          "agua",
-          "boia-1"
-        ]
-      }
-    },
-    {
-      "titulo": "Boia submersa",
-      "conceito": "Equilíbrio de forças",
-      "texto": "Totalmente submersa, o empuxo é três vezes maior. Parada, ela tem o empuxo \\(\\vec{E}_{2}\\) para cima e o peso \\(\\vec{P}\\) e a tração \\(\\vec{T}\\) para baixo.",
-      "equacoes": [
-        "E_{2} = \\rho g V = 3P = P + T"
-      ],
-      "cena": {
-        "mostrar": [
-          "boia-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A tração",
-      "conceito": "Equilíbrio de forças",
-      "texto": "Resposta: <b>(b) o dobro do peso da boia</b>.",
-      "equacoes": [
-        "T = 2P"
-      ],
-      "cena": {
-        "mostrar": [
-          "conta"
-        ],
-        "destacar": [
-          "conta"
-        ]
-      }
+      "nome": "Equilíbrio e empuxo",
+      "telas": [
+        {
+          "titulo": "Boia flutuando",
+          "cena": {
+            "mostrar": [
+              "agua",
+              "boia-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na figura 1, a boia está parada com 1/3 do volume V submerso: o empuxo equilibra o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "E_{1} = P"
+            },
+            {
+              "t": "texto",
+              "html": "Pelo princípio de Arquimedes, o empuxo é E = ρ g V<sub>sub</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\rho\\, g\\, V}{3} = P"
+            },
+            {
+              "t": "eq",
+              "tex": "\\rho\\, g\\, V = 3P"
+            }
+          ]
+        },
+        {
+          "titulo": "Boia submersa",
+          "cena": {
+            "mostrar": [
+              "agua",
+              "boia-1",
+              "boia-2"
+            ],
+            "destacar": [
+              "boia-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na figura 2, todo o volume V está submerso:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{2} = \\rho\\, g\\, V = 3P"
+            },
+            {
+              "t": "texto",
+              "html": "Parada, as forças para cima equilibram as forças para baixo:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{2} = P + T"
+            },
+            {
+              "t": "eq",
+              "tex": "3P = \\marca{p}{P} + T"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 3P - \\marca{p}{P}",
+              "mover": [
+                "p"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2P"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-04T20:32:44.459Z"
+  }
 }

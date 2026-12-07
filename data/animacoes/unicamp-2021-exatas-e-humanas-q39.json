@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2021-exatas-e-humanas-q39",
+  "formato": "aula",
   "titulo": "Dois ramos com a mesma tensão",
   "conceitos": [
     "Associação em paralelo",
@@ -414,49 +415,171 @@
       }
     }
   },
-  "passos": [
+  "abertura": [
     {
-      "titulo": "O ramo A",
-      "conceito": "Associação em paralelo",
-      "texto": "Os dois ramos estão ligados aos mesmos pontos: ambos têm tensão de 12 V.",
-      "equacoes": [
-        "i_{A} = \\dfrac{12}{24} = 0,5\\ \\text{A}"
-      ],
-      "cena": {
-        "mostrar": [
-          "circuito",
-          "ramo-a"
-        ]
-      }
+      "titulo": "Resolução",
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "Há dois caminhos:"
+        },
+        {
+          "t": "texto",
+          "html": "1) Calcular a <b>corrente</b> em cada ramo com U = R<sub>eq</sub> i."
+        },
+        {
+          "t": "texto",
+          "html": "2) Usar a <b>proporção inversa</b> entre corrente e resistência."
+        },
+        {
+          "t": "texto",
+          "html": "Escolha um método nas abas acima, ou avance para ver os dois."
+        }
+      ]
+    }
+  ],
+  "metodos": [
+    {
+      "nome": "Corrente em cada ramo",
+      "telas": [
+        {
+          "titulo": "O ramo A",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "ramo-a"
+            ],
+            "destacar": [
+              "ramo-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os ramos A e B estão ligados aos mesmos dois pontos: estão em <b>paralelo</b>, com a mesma tensão U = 12 V."
+            },
+            {
+              "t": "texto",
+              "html": "Pela relação do enunciado, U = R<sub>eq</sub> i. No ramo A:"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{A} = \\dfrac{U}{R_{A}} = \\dfrac{12}{24} = 0,5\\ \\text{A}"
+            }
+          ]
+        },
+        {
+          "titulo": "O ramo B",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "ramo-a",
+              "ramo-b"
+            ],
+            "destacar": [
+              "ramo-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A corrente em B é o triplo:"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{B} = 3 \\cdot 0,5 = 1,5\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{B} = \\dfrac{U}{i_{B}} = \\dfrac{12}{1,5} = 8,0\\ \\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "O resistor procurado",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "ramo-a",
+              "ramo-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No ramo B, os resistores estão em série: as resistências se somam."
+            },
+            {
+              "t": "eq",
+              "tex": "R_{B} = R_{B1} + R_{B2}"
+            },
+            {
+              "t": "eq",
+              "tex": "8,0 = \\marca{r}{6,0} + R_{B2}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{B2} = 8,0 - \\marca{r}{6,0} = 2,0\\ \\Omega",
+              "mover": [
+                "r"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     },
     {
-      "titulo": "O ramo B",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "A corrente em B é o triplo: 1,5 A. Com 12 V, a resistência total do ramo B é 8,0 Ω.",
-      "equacoes": [
-        "R_{B} = \\dfrac{12}{1,5} = 8,0\\ \\Omega"
-      ],
-      "cena": {
-        "mostrar": [
-          "ramo-b"
-        ]
-      }
-    },
-    {
-      "titulo": "O resistor procurado",
-      "conceito": "Associação em série",
-      "texto": "No ramo B os resistores estão em série: as resistências se somam. Resposta: <b>(a) 2,0 Ω</b>.",
-      "equacoes": [
-        "R_{B2} = 8,0 - 6,0 = 2,0\\ \\Omega"
-      ],
-      "cena": {
-        "destacar": [
-          "ramo-b"
-        ]
-      }
+      "nome": "Proporção",
+      "telas": [
+        {
+          "titulo": "Mesma tensão",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com a mesma tensão nos dois ramos, a corrente é inversamente proporcional à resistência: o triplo da corrente exige um terço da resistência."
+            },
+            {
+              "t": "eq",
+              "tex": "R_{B} = \\dfrac{R_{A}}{3} = \\dfrac{24}{3} = 8,0\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Em série no ramo B:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{B2} = 8,0 - 6,0 = 2,0\\ \\Omega"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T01:19:04.612Z"
+  }
 }

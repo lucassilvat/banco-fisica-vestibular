@@ -1,178 +1,78 @@
 {
   "id": "unicamp-2021-biologicas-e-saude-q51",
+  "formato": "aula",
   "titulo": "O trabalho para levar a cápsula à estação",
   "conceitos": [
     "Teorema da energia cinética",
     "Energia mecânica"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "energia cinética final",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "2,4 × 10^{11} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "aumento de energia potencial",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "0,3 × 10^{11} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "soma",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "trabalho do foguete",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "2,7 × 10^{11} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Para onde vai o trabalho",
-      "conceito": "Energia mecânica",
-      "texto": "O trabalho do foguete e dos propulsores dá à cápsula a velocidade da ISS e aumenta sua energia potencial.",
-      "equacoes": [
-        "\\tau = \\Delta E_{c} + \\Delta U"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O trabalho",
-      "conceito": "Teorema da energia cinética",
-      "texto": "Resposta: <b>(c) 2,7 × 10<sup>11</sup> J</b>.",
-      "equacoes": [
-        "\\tau = 2,4 \\times 10^{11} + 0,3 \\times 10^{11} = 2,7 \\times 10^{11}\\ \\text{J}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Trabalho e energia",
+      "telas": [
+        {
+          "titulo": "Para onde vai o trabalho",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Desprezando o atrito com o ar, o trabalho do foguete e dos propulsores vai todo para a energia mecânica da cápsula: a energia cinética que ela ganha (de quase zero até a velocidade da ISS) e o aumento da energia potencial."
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = \\Delta E_{c} + \\Delta U"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia cinética",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Energia cinética final, partindo do repouso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta E_{c} = \\dfrac{m\\, v^{2}}{2} = \\dfrac{7\\,500 \\cdot 8\\,000^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta E_{c} = 3\\,750 \\cdot 64 \\cdot 10^{6} = 2,4 \\cdot 10^{11}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "O trabalho",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\tau = 2,4 \\cdot 10^{11} + 3,0 \\cdot 10^{10}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = 2,4 \\cdot 10^{11} + 0,3 \\cdot 10^{11}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = 2,7 \\cdot 10^{11}\\ \\text{J}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T00:56:22.865Z"
+  }
 }

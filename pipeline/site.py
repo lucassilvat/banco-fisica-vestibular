@@ -55,6 +55,8 @@ def executar(destino: str = "site", revisao: bool = False):
         # antigas, que eram só o corpo e precisavam do esqueleto e da codificação UTF-8 declarada.
         app = (CABECALHO + app + "\n</body></html>\n")
     (out / "index.html").write_text(app, encoding="utf-8")
+    if (RAIZ / "app" / "fontes").exists():
+        shutil.copytree(RAIZ / "app" / "fontes", out / "fontes")  # fonte matemática das resoluções animadas
     (out / ".nojekyll").write_text("")
     n_fig = len(list((out / "figuras").iterdir()))
     print(f"Animações no site: {len(anims)} ({'todas, para revisão' if revisao else 'só as aprovadas'}).")

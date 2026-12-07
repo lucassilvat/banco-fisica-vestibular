@@ -1,133 +1,64 @@
 {
   "id": "unicamp-2019-q15",
+  "formato": "aula",
   "titulo": "O período do pêndulo não depende da massa",
   "conceitos": [
     "Pêndulo simples"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "pendulo": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                60
-              ],
-              [
-                320,
-                60
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 4
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                240,
-                60
-              ],
-              [
-                240,
-                250
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 262,
-            "r": 14,
-            "cor": "#c9c9c9",
-            "borda": "tinta"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                240,
-                60
-              ],
-              [
-                300,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1.5,
-            "tracejado": true
-          },
-          {
-            "t": "cota",
-            "de": [
-              140,
-              60
-            ],
-            "para": [
-              140,
-              250
-            ],
-            "cor": "normal",
-            "rot_em": [
-              128,
-              155
-            ],
-            "ancora": "end",
-            "txt": "L"
-          }
-        ],
-        "formula": [
-          {
-            "t": "rotulo",
-            "x": 470,
-            "y": 140,
-            "txt": "T = 2π√(L/g)",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 470,
-            "y": 200,
-            "txt": "sem a massa: Eco está certo",
-            "cor": "var(--danger)"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O período do pêndulo simples",
-      "conceito": "Pêndulo simples",
-      "texto": "Para pequenas oscilações, o período depende só do comprimento e da gravidade. A frase citada por Eco está correta; isso descarta a e c.",
-      "equacoes": [
-        "T = 2\\pi\\sqrt{\\dfrac{L}{g}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "pendulo",
-          "formula"
-        ]
-      }
-    },
-    {
-      "titulo": "A leitura do texto",
-      "conceito": "Pêndulo simples",
-      "texto": "Mecke associa a fórmula à violência e ao sujeito reduzido a “massa inerte” suspensa: a privação da liberdade, não uma revogação das leis da natureza. Resposta: <b>(d)</b>.",
-      "cena": {
-        "destacar": [
-          "formula"
-        ]
-      }
+      "nome": "Física e leitura",
+      "telas": [
+        {
+          "titulo": "A física da frase",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para pequenas oscilações, o período do pêndulo simples é:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2\\pi\\sqrt{\\dfrac{L}{g}}"
+            },
+            {
+              "t": "texto",
+              "html": "Só aparecem o comprimento L e a gravidade g: a massa do corpo suspenso <b>não aparece</b>."
+            },
+            {
+              "t": "texto",
+              "html": "O uso feito por Umberto Eco está <b>correto</b>. Isso descarta a e c."
+            }
+          ]
+        },
+        {
+          "titulo": "A leitura do texto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Mecke associa a fórmula à violência e ao sujeito reduzido a “massa inerte” suspensa: a <b>privação da liberdade</b> do ser humano."
+            },
+            {
+              "t": "texto",
+              "html": "Não se trata de uma revogação das leis da natureza (descarta b)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "A raiz quadrada deve pegar toda a fração (L/g).",
+    "atualizadoEm": "2026-12-07T01:58:14.224Z"
+  }
 }

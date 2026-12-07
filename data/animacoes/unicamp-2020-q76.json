@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2020-q76",
+  "formato": "aula",
   "titulo": "A força elétrica pesa mais na bola leve",
   "conceitos": [
     "Força elétrica",
@@ -21,7 +22,7 @@
           {
             "t": "texto",
             "x": 200,
-            "y": 120,
+            "y": 108,
             "txt": "m",
             "negrito": true
           },
@@ -36,7 +37,7 @@
           {
             "t": "texto",
             "x": 440,
-            "y": 120,
+            "y": 104,
             "txt": "2m",
             "negrito": true
           },
@@ -73,20 +74,28 @@
         ],
         "forcas": [
           {
+            "t": "circ",
+            "x": 200,
+            "y": 120,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "#111111"
+          },
+          {
             "t": "seta",
             "de": [
-              180,
-              142
+              192,
+              120
             ],
             "para": [
-              180,
-              202
+              192,
+              180
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              168,
-              196
+              180,
+              174
             ],
             "ancora": "end",
             "rotulo": "P"
@@ -94,38 +103,46 @@
           {
             "t": "seta",
             "de": [
-              220,
-              142
+              208,
+              120
             ],
             "para": [
-              220,
-              222
+              208,
+              200
             ],
             "cor": "atrito",
             "larg": 3,
             "rot_em": [
-              232,
-              216
+              220,
+              194
             ],
             "ancora": "start",
             "rotulo": "F",
             "sub": "e"
           },
           {
+            "t": "circ",
+            "x": 440,
+            "y": 120,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "#111111"
+          },
+          {
             "t": "seta",
             "de": [
-              420,
-              150
+              432,
+              120
             ],
             "para": [
-              420,
-              270
+              432,
+              240
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              408,
-              262
+              420,
+              234
             ],
             "ancora": "end",
             "rotulo": "P"
@@ -133,18 +150,18 @@
           {
             "t": "seta",
             "de": [
-              460,
-              150
+              448,
+              120
             ],
             "para": [
-              460,
-              230
+              448,
+              200
             ],
             "cor": "atrito",
             "larg": 3,
             "rot_em": [
-              472,
-              224
+              460,
+              194
             ],
             "ancora": "start",
             "rotulo": "F",
@@ -170,36 +187,108 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças",
-      "conceito": "Força elétrica",
-      "texto": "Em cada bola agem o peso \\(\\vec{P}\\) e a força elétrica \\(\\vec{F}_{e}\\) = q\\(\\vec{E}\\), ambos para baixo. A força elétrica é a mesma nas duas (mesma carga); o peso da segunda é o dobro.",
-      "cena": {
-        "mostrar": [
-          "bolas",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "As acelerações",
-      "conceito": "Leis de Newton",
-      "texto": "Dividindo pela massa, a parcela elétrica da aceleração é maior na bola de massa m. Caindo da mesma altura a partir do repouso (v² = 2ah), ela chega mais rápida. Resposta: <b>(c)</b>.",
-      "equacoes": [
-        "a = g + \\dfrac{qE}{m}"
-      ],
-      "cena": {
-        "mostrar": [
-          "aceleracoes"
-        ],
-        "destacar": [
-          "aceleracoes"
-        ]
-      }
+      "nome": "Segunda lei e Torricelli",
+      "telas": [
+        {
+          "titulo": "As forças",
+          "cena": {
+            "mostrar": [
+              "bolas",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada bola agem o peso \\(\\vec{P}\\) e a força elétrica \\(\\vec{F}_{e}\\), ambos para baixo (carga positiva, campo para baixo):"
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{e} = q\\, E"
+            },
+            {
+              "t": "texto",
+              "html": "A força elétrica é a mesma nas duas bolas (mesma carga); o peso da segunda é o dobro."
+            }
+          ]
+        },
+        {
+          "titulo": "As acelerações",
+          "cena": {
+            "mostrar": [
+              "bolas",
+              "forcas",
+              "aceleracoes"
+            ],
+            "destacar": [
+              "aceleracoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela 2ª lei de Newton:"
+            },
+            {
+              "t": "eq",
+              "tex": "m\\, g + q\\, E = m\\, a"
+            },
+            {
+              "t": "eq",
+              "tex": "a = \\dfrac{m\\, g + q\\, E}{m} = g + \\dfrac{q\\, E}{m}"
+            },
+            {
+              "t": "texto",
+              "html": "A parcela qE/m é <b>maior</b> na bola de massa m: ela tem aceleração maior."
+            }
+          ]
+        },
+        {
+          "titulo": "A velocidade no chão",
+          "cena": {
+            "mostrar": [
+              "bolas",
+              "forcas",
+              "aceleracoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As duas partem do repouso e caem da mesma altura h. Pela equação de Torricelli:"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = v_{0}^{2} + 2\\, a\\, h = 2\\, a\\, h"
+            },
+            {
+              "t": "texto",
+              "html": "Aceleração maior dá velocidade maior: a bola de massa m chega ao chão mais rápida."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T00:46:23.136Z"
+  }
 }

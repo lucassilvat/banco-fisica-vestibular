@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2021-biologicas-e-saude-q49",
+  "formato": "aula",
   "titulo": "Onde está a luz da supernova mais distante",
   "conceitos": [
     "Movimento uniforme",
@@ -158,42 +159,104 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Mesmo tempo de viagem",
-      "conceito": "Movimento uniforme",
-      "texto": "As explosões são simultâneas. Enquanto a luz da mais próxima percorre 4,0 bilhões de anos-luz até a Terra, a da outra percorre o mesmo: ainda faltam 10,5 − 4,0 = 6,5 bilhões de anos-luz.",
-      "cena": {
-        "mostrar": [
-          "distancias",
-          "frente",
-          "frente-2",
-          "falta"
-        ],
-        "estado": {
-          "animar": [
-            "luz",
-            "luz-2"
+      "nome": "Mesmo tempo de viagem",
+      "telas": [
+        {
+          "titulo": "Mesmo tempo de viagem",
+          "cena": {
+            "mostrar": [
+              "distancias",
+              "frente",
+              "frente-2",
+              "falta"
+            ],
+            "animar": [
+              "luz",
+              "luz-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As duas explosões são simultâneas, e a luz viaja com a mesma velocidade c. Enquanto a luz da SN2016aps percorre 4,0 bilhões de anos-luz até a Terra, a da DES16C2nm percorre os mesmos 4,0 bilhões."
+            },
+            {
+              "t": "texto",
+              "html": "Ainda falta para ela:"
+            },
+            {
+              "t": "eq",
+              "tex": "10,5 - 4,0 = 6,5\\ \\text{bilhões de anos-luz} = 6,5 \\cdot 10^{9}\\ \\text{anos-luz}"
+            }
+          ]
+        },
+        {
+          "titulo": "O ano-luz em quilômetros",
+          "cena": {
+            "mostrar": [
+              "distancias",
+              "falta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Um ano-luz é a distância que a luz percorre em um ano: d = c · Δt."
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{ano-luz} = 3,0 \\cdot 10^{8}\\ \\text{m/s} \\cdot 3,0 \\cdot 10^{7}\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{ano-luz} = 9,0 \\cdot 10^{15}\\ \\text{m} = 9,0 \\cdot 10^{12}\\ \\text{km}"
+            }
+          ]
+        },
+        {
+          "titulo": "A distância",
+          "cena": {
+            "mostrar": [
+              "distancias",
+              "falta"
+            ],
+            "destacar": [
+              "falta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "d = 6,5 \\cdot 10^{9} \\cdot 9,0 \\cdot 10^{12}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = 58,5 \\cdot 10^{21}\\ \\text{km}"
+            },
+            {
+              "t": "eq",
+              "tex": "d \\approx 5,9 \\cdot 10^{22}\\ \\text{km}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
           ]
         }
-      }
-    },
-    {
-      "titulo": "Em quilômetros",
-      "conceito": "Notação científica",
-      "texto": "Um ano-luz é a distância que a luz percorre em um ano. Resposta: <b>(d)</b>.",
-      "equacoes": [
-        "1\\ \\text{ano-luz} = 3,0 \\times 10^{8} \\cdot 3,0 \\times 10^{7} = 9,0 \\times 10^{12}\\ \\text{km}",
-        "6,5 \\times 10^{9} \\cdot 9,0 \\times 10^{12} \\approx 5,9 \\times 10^{22}\\ \\text{km}"
-      ],
-      "cena": {
-        "destacar": [
-          "falta"
-        ]
-      }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T00:52:49.206Z"
+  }
 }

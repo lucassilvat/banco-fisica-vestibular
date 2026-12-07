@@ -1,175 +1,80 @@
 {
   "id": "unicamp-2020-q77",
+  "formato": "aula",
   "titulo": "Comprimentos de onda de rádio e infravermelho",
   "conceitos": [
     "Equação fundamental da ondulatória",
     "Espectro eletromagnético"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "λ = c/f (no vácuo)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 36.0,
-            "txt": "λ_{rádio}/λ_{IV} = f_{IV}/f_{rádio}",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              59
-            ],
-            "para": [
-              260.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "frequências",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 102.0,
-            "txt": "30 THz e 1,5 GHz",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              125
-            ],
-            "para": [
-              260.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 135.0,
-            "txt": "30 × 10^{12} ÷ 1,5 × 10^{9}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "razão",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 168.0,
-            "txt": "2,0 × 10^{4}",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A razão",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "No vácuo, todas as ondas eletromagnéticas têm velocidade c: o comprimento de onda é inversamente proporcional à frequência.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Espectro eletromagnético",
-      "texto": "Resposta: <b>(c) 2,0 × 10<sup>4</sup></b>.",
-      "equacoes": [
-        "\\dfrac{\\lambda_{\\text{rádio}}}{\\lambda_{\\text{IV}}} = \\dfrac{30 \\times 10^{12}}{1,5 \\times 10^{9}} = 2,0 \\times 10^{4}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Equação fundamental",
+      "telas": [
+        {
+          "titulo": "O comprimento de onda",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No vácuo, todas as ondas eletromagnéticas têm velocidade c:"
+            },
+            {
+              "t": "eq",
+              "tex": "c = \\lambda\\, \\marca{f}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = \\dfrac{c}{\\marca{f}{f}}",
+              "mover": [
+                "f"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A razão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Substituindo cada λ pela sua fração:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\lambda_{\\text{rádio}}}{\\lambda_{\\text{IV}}} = \\dfrac{\\dfrac{\\marca{a}{c}}{f_{\\text{rádio}}}}{\\dfrac{\\marca{b}{c}}{f_{\\text{IV}}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\lambda_{\\text{rádio}}}{\\lambda_{\\text{IV}}} = \\dfrac{f_{\\text{IV}}}{f_{\\text{rádio}}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Com 30 THz = 30 · 10<sup>12</sup> Hz e 1,5 GHz = 1,5 · 10<sup>9</sup> Hz:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\lambda_{\\text{rádio}}}{\\lambda_{\\text{IV}}} = \\dfrac{30 \\cdot 10^{12}}{1,5 \\cdot 10^{9}} = 20 \\cdot 10^{3} = 2,0 \\cdot 10^{4}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T00:47:06.660Z"
+  }
 }

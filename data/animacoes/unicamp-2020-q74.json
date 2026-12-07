@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2020-q74",
+  "formato": "aula",
   "titulo": "As forças que seguram a escada flutuante",
   "conceitos": [
     "Equilíbrio do corpo extenso",
@@ -159,7 +160,7 @@
             "t": "texto",
             "x": 150,
             "y": 92,
-            "txt": "θ_{P}",
+            "txt": "θ",
             "negrito": true,
             "cor": "normal",
             "ancora": "start"
@@ -177,12 +178,40 @@
           },
           {
             "t": "texto",
-            "x": 490,
-            "y": 290,
-            "txt": "θ_{C}",
+            "x": 484,
+            "y": 292,
+            "txt": "θ",
             "negrito": true,
             "cor": "atrito",
             "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 98,
+            "txt": "P",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 10,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 492,
+            "y": 298,
+            "txt": "C",
+            "negrito": true,
+            "cor": "atrito",
+            "tam": 10,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 330,
+            "y": 200,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "#111111"
           }
         ],
         "componentes": [
@@ -197,8 +226,39 @@
               104
             ],
             "cor": "normal",
-            "larg": 2,
+            "larg": 2.5,
             "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              100,
+              104
+            ],
+            "para": [
+              100,
+              38.5
+            ],
+            "cor": "normal",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 124,
+            "y": 120,
+            "txt": "cos",
+            "cor": "normal",
+            "tam": 11
+          },
+          {
+            "t": "texto",
+            "x": 88,
+            "y": 70,
+            "txt": "sen",
+            "cor": "normal",
+            "tam": 11,
+            "ancora": "end"
           },
           {
             "t": "seta",
@@ -211,8 +271,39 @@
               300
             ],
             "cor": "atrito",
-            "larg": 2,
+            "larg": 2.5,
             "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              540,
+              300
+            ],
+            "para": [
+              540,
+              234.5
+            ],
+            "cor": "atrito",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 516,
+            "y": 318,
+            "txt": "cos",
+            "cor": "atrito",
+            "tam": 11
+          },
+          {
+            "t": "texto",
+            "x": 552,
+            "y": 266,
+            "txt": "sen",
+            "cor": "atrito",
+            "tam": 11,
+            "ancora": "start"
           },
           {
             "t": "rotulo",
@@ -232,37 +323,96 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças",
-      "conceito": "Equilíbrio do corpo extenso",
-      "texto": "A escada está em equilíbrio sob \\(\\vec{F}_{P}\\), \\(\\vec{F}_{C}\\) e o peso m\\(\\vec{g}\\). Os ângulos θ<sub>P</sub> e θ<sub>C</sub> são medidos em relação à horizontal.",
-      "cena": {
-        "mostrar": [
-          "escada",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "Resultante nula",
-      "conceito": "Decomposição vetorial",
-      "texto": "Na horizontal, as componentes de \\(\\vec{F}_{P}\\) e \\(\\vec{F}_{C}\\) apontam em sentidos opostos e se anulam; na vertical, somadas, equilibram o peso. Resposta: <b>(a)</b>.",
-      "equacoes": [
-        "F_{P}\\cos\\theta_{P} = F_{C}\\cos\\theta_{C}",
-        "F_{P}\\,\\sen\\theta_{P} + F_{C}\\,\\sen\\theta_{C} = mg"
-      ],
-      "cena": {
-        "mostrar": [
-          "componentes"
-        ],
-        "destacar": [
-          "componentes"
-        ]
-      }
+      "nome": "Resultante nula",
+      "telas": [
+        {
+          "titulo": "As forças",
+          "cena": {
+            "mostrar": [
+              "escada",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A escada está em equilíbrio sob três forças: \\(\\vec{F}_{P}\\), da parede, \\(\\vec{F}_{C}\\), do chão, e o peso m\\(\\vec{g}\\). Os ângulos θ<sub>P</sub> e θ<sub>C</sub> são medidos em relação à horizontal."
+            }
+          ]
+        },
+        {
+          "titulo": "As componentes",
+          "cena": {
+            "mostrar": [
+              "escada",
+              "forcas",
+              "componentes"
+            ],
+            "destacar": [
+              "componentes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Decompomos \\(\\vec{F}_{P}\\) e \\(\\vec{F}_{C}\\). Com o ângulo medido a partir da horizontal, a componente horizontal é o cateto adjacente (cosseno) e a vertical, o oposto (seno):"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{x} = F \\cos\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{y} = F \\sen\\theta"
+            }
+          ]
+        },
+        {
+          "titulo": "As duas equações",
+          "cena": {
+            "mostrar": [
+              "escada",
+              "forcas",
+              "componentes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Horizontal:</b> as componentes de \\(\\vec{F}_{P}\\) e \\(\\vec{F}_{C}\\) têm sentidos opostos e se anulam."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{P} \\cos\\theta_{P} = F_{C} \\cos\\theta_{C}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Vertical:</b> as duas componentes para cima equilibram o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{P} \\sen\\theta_{P} + F_{C} \\sen\\theta_{C} = m\\, g"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-06T20:41:08.958Z"
+  }
 }

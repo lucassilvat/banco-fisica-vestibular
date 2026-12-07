@@ -1,174 +1,75 @@
 {
   "id": "unicamp-2021-exatas-e-humanas-q40",
+  "formato": "aula",
   "titulo": "Do diâmetro do feixe à frequência do laser",
   "conceitos": [
     "Equação fundamental da ondulatória"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "diâmetro do feixe Blu-Ray",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "480 nm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "÷ 1,2",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "comprimento de onda",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "400 nm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "c ÷ λ",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "frequência",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "7,5 × 10^{14} Hz",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O comprimento de onda",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Pela figura, d<sub>BR</sub> = 480 nm, e d<sub>BR</sub> ≈ 1,2 λ<sub>BR</sub>.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A frequência",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Resposta: <b>(d) 7,5 × 10<sup>14</sup> Hz</b>.",
-      "equacoes": [
-        "f = \\dfrac{3,0 \\times 10^{8}}{4,0 \\times 10^{-7}} = 7,5 \\times 10^{14}\\ \\text{Hz}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Equação fundamental",
+      "telas": [
+        {
+          "titulo": "O comprimento de onda",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela figura, d<sub>BR</sub> = 480 nm. Com d<sub>BR</sub> ≈ 1,2 λ<sub>BR</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "480 = 1,2\\, \\lambda_{BR}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{BR} = \\dfrac{480}{1,2} = 400\\ \\text{nm} = 4,0 \\cdot 10^{-7}\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Equação fundamental da ondulatória, com a velocidade da luz:"
+            },
+            {
+              "t": "eq",
+              "tex": "c = \\lambda\\, \\marca{f}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{f}{f} = \\dfrac{c}{\\lambda}",
+              "mover": [
+                "f"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{3,0 \\cdot 10^{8}}{4,0 \\cdot 10^{-7}} = 0,75 \\cdot 10^{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = 7,5 \\cdot 10^{14}\\ \\text{Hz}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T01:53:06.362Z"
+  }
 }

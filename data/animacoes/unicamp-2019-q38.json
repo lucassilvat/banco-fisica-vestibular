@@ -1,171 +1,88 @@
 {
   "id": "unicamp-2019-q38",
+  "formato": "aula",
   "titulo": "Quinze vezes mais lento que a luz",
   "conceitos": [
     "Movimento uniforme"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "velocidade da luz",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "3,0 × 10^{5} km/s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "velocidade do ônibus",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "2,0 × 10^{4} km/s = c/15",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "luz leva 100 anos",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "tempo para 100 anos-luz",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "15 · 100 = 1 500 anos",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Comparando com a luz",
-      "conceito": "Movimento uniforme",
-      "texto": "A velocidade do ônibus é 1/15 da velocidade da luz.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O tempo",
-      "conceito": "Movimento uniforme",
-      "texto": "A luz leva 100 anos para percorrer 100 anos-luz; 15 vezes mais devagar, o ônibus leva 15 vezes mais. Resposta: <b>(d) 1500 anos</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Velocidade média",
+      "telas": [
+        {
+          "titulo": "A distância",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Um ano-luz é a distância que a luz percorre em um ano. Então 100 anos-luz é a distância que a luz percorre em 100 anos:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = c \\cdot 100\\ \\text{anos}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Da velocidade média:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\marca{t}{\\Delta t}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{\\Delta t} = \\dfrac{\\Delta s}{v}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{c \\cdot 100\\ \\text{anos}}{v}"
+            }
+          ]
+        },
+        {
+          "titulo": "Os valores",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com as duas velocidades em km/s, as unidades se cancelam: c = 3,0 · 10<sup>8</sup> m/s = 3,0 · 10<sup>5</sup> km/s."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{3,0 \\cdot 10^{5}}{2,0 \\cdot 10^{4}} \\cdot 100\\ \\text{anos}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 15 \\cdot 100\\ \\text{anos}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 1\\,500\\ \\text{anos}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-04T20:30:39.574Z"
+  }
 }
