@@ -13,8 +13,9 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   normal); 2017 Q59 com as componentes do peso e a reação do apoio do pé; 2016 Q06 com o sentido positivo.
   Contas saem dos desenhos (2017 Q61 e Q63, 2016 Q06 e Q09) e ficam na lousa. Questões conceituais sem
   figura só na lousa (2017 Q32 e Q35, 2016 Q03 e Q05).
-- **Unesp 2016 Q83 aprovada pelo Lucas**: a Unesp 2016–2027 está completa no site público (184 animações).
-- Publicadas no app de revisão; as da Unicamp 2016–2018 aguardam a revisão do Lucas.
+- **Unesp 2016 Q83 aprovada pelo Lucas**: a Unesp 2016–2027 está completa no site público.
+- Revisão: 33 aprovadas (217 no site público). 2017 Q65 comentada (a imagem não estava no cruzamento dos
+  prolongamentos): raios recalculados sobre o espelho e imagem no ponto de encontro; de volta para revisão.
 
 ## v2.24.0 — 2026-12-04
 
