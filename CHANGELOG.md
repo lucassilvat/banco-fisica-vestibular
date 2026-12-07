@@ -23,8 +23,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   (`app/fontes/latinmodern-math.woff2`, copiada pelo `pipeline site`), para que a raiz quadrada cubra a
   fração inteira em qualquer navegador (comentário do Lucas na 2019 Q15 e na 2021 Biológicas Q50). Muda só
   a tipografia das equações em todas as resoluções animadas, não o conteúdo.
-- Revisão: 36 aprovadas (181 no site público); 2019 Q15 e 2021 Biológicas Q50 comentadas (raiz sobre a
-  fração), corrigidas pela fonte e de volta para revisão.
+- Revisão: as 38 aprovadas (183 no site público); 2019 Q15 e 2021 Biológicas Q50 aprovadas depois da
+  correção da fonte.
 
 ## v2.23.0 — 2026-11-30
 
