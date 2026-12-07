@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2016-q11",
+  "formato": "aula",
   "titulo": "Uma lente ou duas: imagem direita ou invertida",
   "conceitos": [
     "Instrumentos ópticos"
@@ -102,30 +103,52 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O desenho de Hooke",
-      "conceito": "Instrumentos ópticos",
-      "texto": "O microscópio composto, de duas lentes, forma imagem final invertida: girada de 180º em relação ao objeto. No desenho, o abdome está à esquerda.",
-      "cena": {
-        "mostrar": [
-          "hooke"
-        ]
-      }
-    },
-    {
-      "titulo": "Com uma lente só",
-      "conceito": "Instrumentos ópticos",
-      "texto": "A lente única, usada como lupa, forma imagem direita. A imagem de Leeuwenhoek é a de Hooke girada de 180º: o abdome passa para a direita dos pedipalpos. Resposta: <b>(d)</b>.",
-      "cena": {
-        "mostrar": [
-          "giro",
-          "leeuwenhoek"
-        ],
-        "destacar": [
-          "leeuwenhoek"
-        ]
-      }
+      "nome": "Uma lente ou duas",
+      "telas": [
+        {
+          "titulo": "O microscópio de Hooke",
+          "cena": {
+            "mostrar": [
+              "hooke"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Hooke usava duas lentes (microscópio composto): a imagem final é <b>invertida</b>, girada de 180° em relação ao animal."
+            }
+          ]
+        },
+        {
+          "titulo": "O microscópio de Leeuwenhoek",
+          "cena": {
+            "mostrar": [
+              "hooke",
+              "giro",
+              "leeuwenhoek"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Leeuwenhoek usava uma lente só, como lupa: imagem <b>direita</b>, na mesma posição do animal."
+            },
+            {
+              "t": "texto",
+              "html": "Logo, a imagem de Leeuwenhoek é o desenho de Hooke girado de 180°: o abdome, à esquerda no desenho, fica à <b>direita</b> dos pedipalpos."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

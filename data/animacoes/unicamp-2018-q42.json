@@ -1,171 +1,68 @@
 {
   "id": "unicamp-2018-q42",
+  "formato": "aula",
   "titulo": "O trabalho para pôr o satélite em órbita",
   "conceitos": [
     "Teorema da energia cinética"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "parte do repouso",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "E_{c,0} = 0",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "½ · 6,0 × 10^{3} · (3,0 × 10^{3})²",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "energia cinética na órbita",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "2,7 × 10^{10} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "ΔE_{c}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "trabalho da resultante",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "27 GJ",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Teorema da energia cinética",
-      "conceito": "Teorema da energia cinética",
-      "texto": "O trabalho da força resultante é a variação da energia cinética; o satélite parte do repouso.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O trabalho",
-      "conceito": "Teorema da energia cinética",
-      "texto": "Resposta: <b>(c) 27 GJ</b>.",
-      "equacoes": [
-        "\\tau_{R} = \\dfrac{6,0 \\times 10^{3} \\cdot (3,0 \\times 10^{3})^{2}}{2} = 2,7 \\times 10^{10}\\ \\text{J}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Teorema da energia cinética",
+      "telas": [
+        {
+          "titulo": "O teorema",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O trabalho da força resultante é igual à variação da energia cinética:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\Delta E_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{m\\, v^{2}}{2} - \\dfrac{m\\, v_{0}^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Desprezando a velocidade inicial (v<sub>0</sub> = 0):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{m\\, v^{2}}{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "O valor",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{6,0 \\cdot 10^{3} \\cdot (3,0 \\cdot 10^{3})^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{6,0 \\cdot 10^{3} \\cdot 9,0 \\cdot 10^{6}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = 3,0 \\cdot 10^{3} \\cdot 9,0 \\cdot 10^{6}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = 27 \\cdot 10^{9}\\ \\text{J} = 27\\ \\text{GJ}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

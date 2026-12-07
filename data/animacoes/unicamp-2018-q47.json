@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2018-q47",
+  "formato": "aula",
   "titulo": "A eficiência termoelétrica a 300 K",
   "conceitos": [
     "Leitura de gráficos",
@@ -9,164 +10,739 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "ρ em 300 K (gráfico)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 518,
-            "y": 36.0,
-            "txt": "1,5 × 10^{−3} Ω·cm = 1,5 × 10^{−5} Ω·m",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+        "eixos": [
           {
             "t": "seta",
             "de": [
-              280.0,
-              59
+              80,
+              330
             ],
             "para": [
-              280.0,
-              79
+              545,
+              330
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 1.6,
+            "vetor": false
           },
-          {
-            "t": "texto",
-            "x": 292.0,
-            "y": 69.0,
-            "txt": "(3 × 10^{−4})²",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "S²",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 518,
-            "y": 102.0,
-            "txt": "9 × 10^{−8} V²/K²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              280.0,
-              125
+              80,
+              330
             ],
             "para": [
-              280.0,
-              145
+              80,
+              28
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 1.6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 292.0,
-            "y": 135.0,
-            "txt": "2,7 × 10^{−5} ÷ 3,0 × 10^{−5}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "F = S²T/(ρκ)",
+            "x": 550,
+            "y": 334,
+            "txt": "T (K)",
             "mudo": true,
             "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 518,
-            "y": 168.0,
-            "txt": "0,9",
-            "negrito": true,
-            "ancora": "end"
+            "x": 88,
+            "y": 24,
+            "txt": "ρ (Ω·cm)",
+            "mudo": true,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80.0,
+                326
+              ],
+              [
+                80.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 348,
+            "txt": "0",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135.0,
+                326
+              ],
+              [
+                135.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 135.0,
+            "y": 348,
+            "txt": "50",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                135.0,
+                40
+              ],
+              [
+                135.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.0,
+                326
+              ],
+              [
+                190.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 190.0,
+            "y": 348,
+            "txt": "100",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.0,
+                40
+              ],
+              [
+                190.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                245.0,
+                326
+              ],
+              [
+                245.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 245.0,
+            "y": 348,
+            "txt": "150",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                245.0,
+                40
+              ],
+              [
+                245.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300.0,
+                326
+              ],
+              [
+                300.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 348,
+            "txt": "200",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300.0,
+                40
+              ],
+              [
+                300.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                355.0,
+                326
+              ],
+              [
+                355.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 355.0,
+            "y": 348,
+            "txt": "250",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                355.0,
+                40
+              ],
+              [
+                355.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410.0,
+                326
+              ],
+              [
+                410.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 410.0,
+            "y": 348,
+            "txt": "300",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410.0,
+                40
+              ],
+              [
+                410.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                465.0,
+                326
+              ],
+              [
+                465.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 465.0,
+            "y": 348,
+            "txt": "350",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                465.0,
+                40
+              ],
+              [
+                465.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520.0,
+                326
+              ],
+              [
+                520.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 520.0,
+            "y": 348,
+            "txt": "400",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520.0,
+                40
+              ],
+              [
+                520.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                76,
+                260
+              ],
+              [
+                84,
+                260
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 72,
+            "y": 264,
+            "txt": "1,0×10⁻³",
+            "mudo": true,
+            "ancora": "end",
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                260
+              ],
+              [
+                520,
+                260
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                76,
+                190
+              ],
+              [
+                84,
+                190
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 72,
+            "y": 194,
+            "txt": "2,0×10⁻³",
+            "mudo": true,
+            "ancora": "end",
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                190
+              ],
+              [
+                520,
+                190
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                76,
+                120
+              ],
+              [
+                84,
+                120
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 72,
+            "y": 124,
+            "txt": "3,0×10⁻³",
+            "mudo": true,
+            "ancora": "end",
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                120
+              ],
+              [
+                520,
+                120
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                76,
+                50
+              ],
+              [
+                84,
+                50
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 72,
+            "y": 54,
+            "txt": "4,0×10⁻³",
+            "mudo": true,
+            "ancora": "end",
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                50
+              ],
+              [
+                520,
+                50
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "curva": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                91.0,
+                43.0
+              ],
+              [
+                93.2,
+                120.0
+              ],
+              [
+                96.5,
+                176.0
+              ],
+              [
+                102.0,
+                218.0
+              ],
+              [
+                113.0,
+                242.5
+              ],
+              [
+                129.5,
+                249.5
+              ],
+              [
+                146.0,
+                260.0
+              ],
+              [
+                168.0,
+                274.0
+              ],
+              [
+                190.0,
+                286.6
+              ],
+              [
+                223.0,
+                295.0
+              ],
+              [
+                256.0,
+                300.6
+              ],
+              [
+                300.0,
+                307.6
+              ],
+              [
+                355.0,
+                267.0
+              ],
+              [
+                410.0,
+                225.0
+              ],
+              [
+                465.0,
+                186.5
+              ],
+              [
+                492.5,
+                165.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          }
+        ],
+        "leitura": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410.0,
+                330
+              ],
+              [
+                410.0,
+                225.0
+              ],
+              [
+                80,
+                225.0
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 410.0,
+            "y": 225.0,
+            "r": 7,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "rotulo",
+            "x": 400,
+            "y": 105,
+            "txt": "ρ ≈ 1,5×10⁻³ Ω·cm em T = 300 K",
+            "cor": "var(--danger)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A resistividade",
-      "conceito": "Leitura de gráficos",
-      "texto": "No gráfico, em T = 300 K, ρ ≈ 1,5 × 10<sup>−3</sup> Ω·cm. Como 1 cm = 10<sup>−2</sup> m, isso dá 1,5 × 10<sup>−5</sup> Ω·m.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor de F",
-      "conceito": "Resistividade (segunda lei de Ohm)",
-      "texto": "Resposta: <b>(c) 0,9</b>.",
-      "equacoes": [
-        "F = \\dfrac{9 \\times 10^{-8} \\cdot 300}{1,5 \\times 10^{-5} \\cdot 2,0} = 0,9"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Gráfico e substituição",
+      "telas": [
+        {
+          "titulo": "Leitura do gráfico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico, em T = 300 K, a resistividade vale cerca de 1,5 × 10<sup>−3</sup> Ω·cm."
+            },
+            {
+              "t": "eq",
+              "tex": "\\rho = 1,5 \\cdot 10^{-3}\\ \\Omega \\cdot \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Para o SI, 1 cm = 10<sup>−2</sup> m:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\rho = 1,5 \\cdot 10^{-3} \\cdot 10^{-2} = 1,5 \\cdot 10^{-5}\\ \\Omega \\cdot \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A grandeza F",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "S = 300\\ \\mu\\text{V/K} = 300 \\cdot 10^{-6} = 3 \\cdot 10^{-4}\\ \\text{V/K}"
+            },
+            {
+              "t": "eq",
+              "tex": "S^{2} = 9 \\cdot 10^{-8}"
+            },
+            {
+              "t": "texto",
+              "html": "Na fórmula dada:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{S^{2}}{\\rho\\, \\kappa}\\, T"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{9 \\cdot 10^{-8}}{1,5 \\cdot 10^{-5} \\cdot 2,0} \\cdot 300"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{9 \\cdot 10^{-8}}{3,0 \\cdot 10^{-5}} \\cdot 300"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 3 \\cdot 10^{-3} \\cdot 300"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 0,9"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

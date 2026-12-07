@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2017-q61",
+  "formato": "aula",
   "titulo": "Um ciclo da bomba de vácuo",
   "conceitos": [
     "Transformações gasosas"
@@ -60,62 +61,74 @@
             "mudo": true,
             "ancora": "start"
           }
-        ],
-        "contas": [
-          {
-            "t": "rotulo",
-            "x": 530,
-            "y": 100,
-            "txt": "isotérmica: P·V constante",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 530,
-            "y": 160,
-            "txt": "33 · 2,0 = P · 2,2",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 530,
-            "y": 220,
-            "txt": "pressão final: 30 Pa",
-            "cor": "var(--danger)"
-          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A expansão",
-      "conceito": "Transformações gasosas",
-      "texto": "Com a válvula A aberta, o ar da câmara passa a ocupar também o pistão: de 2,0 L para 2,2 L, a temperatura constante.",
-      "equacoes": [
-        "P_{i} V_{C} = P_{f}(V_{C} + V_{P})"
-      ],
-      "cena": {
-        "mostrar": [
-          "camara"
-        ]
-      }
-    },
-    {
-      "titulo": "A pressão final",
-      "conceito": "Transformações gasosas",
-      "texto": "Fechada a válvula A, o ar retirado pelo pistão não volta: a câmara fica com essa pressão. Resposta: <b>(a) 30,0 Pa</b>.",
-      "equacoes": [
-        "P_{f} = \\dfrac{33 \\cdot 2,0}{2,2} = 30\\ \\text{Pa}"
-      ],
-      "cena": {
-        "mostrar": [
-          "contas"
-        ],
-        "destacar": [
-          "contas"
-        ]
-      }
+      "nome": "Transformação isotérmica",
+      "telas": [
+        {
+          "titulo": "A expansão",
+          "cena": {
+            "mostrar": [
+              "camara"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com a válvula A aberta, o ar da câmara passa a ocupar também o pistão: V<sub>C</sub> + V<sub>P</sub> = 2,2 L."
+            },
+            {
+              "t": "texto",
+              "html": "A temperatura não varia: transformação isotérmica."
+            },
+            {
+              "t": "eq",
+              "tex": "P_{i}\\, V_{i} = P_{f}\\, V_{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "33 \\cdot 2,0 = P_{f} \\cdot 2,2"
+            }
+          ]
+        },
+        {
+          "titulo": "A pressão final",
+          "cena": {
+            "mostrar": [
+              "camara"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P_{f} = \\dfrac{33 \\cdot 2,0}{2,2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{f} = \\dfrac{66}{2,2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{f} = 30\\ \\text{Pa}"
+            },
+            {
+              "t": "texto",
+              "html": "Os volumes estão em litros dos dois lados: não precisa converter. Fechada a válvula A, o ar do pistão sai por B e não volta: a câmara fica com 30 Pa."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

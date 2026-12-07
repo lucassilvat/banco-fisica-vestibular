@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2018-q48",
+  "formato": "aula",
   "titulo": "O índice de refração do acrílico",
   "conceitos": [
     "Lei de Snell-Descartes"
@@ -110,8 +111,8 @@
           },
           {
             "t": "texto",
-            "x": 230,
-            "y": 262,
+            "x": 244,
+            "y": 252,
             "txt": "θ_{1}",
             "negrito": true,
             "cor": "atrito"
@@ -136,34 +137,185 @@
             "cor": "acel",
             "ancora": "start"
           }
+        ],
+        "original": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                210
+              ],
+              [
+                461.1,
+                155.8
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 466.8,
+            "y": 147.9,
+            "txt": "direção original",
+            "mudo": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "afasta": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                428.8,
+                169.4
+              ],
+              [
+                429.6,
+                172.2
+              ],
+              [
+                430.4,
+                175.1
+              ],
+              [
+                431.1,
+                177.9
+              ],
+              [
+                431.8,
+                180.8
+              ],
+              [
+                432.4,
+                183.7
+              ],
+              [
+                432.9,
+                186.6
+              ],
+              [
+                433.4,
+                189.5
+              ],
+              [
+                433.8,
+                192.4
+              ],
+              [
+                434.2,
+                195.3
+              ],
+              [
+                434.5,
+                198.2
+              ],
+              [
+                434.7,
+                201.2
+              ]
+            ],
+            "cor": "acel",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              434.5,
+              198.2
+            ],
+            "para": [
+              435.0,
+              207.6
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 270,
+            "txt": "afasta-se da normal",
+            "cor": "var(--anim-acel)"
+          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A refração na face inclinada",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "O raio sai do acrílico (ângulo θ<sub>1</sub> com a normal) para o ar (ângulo θ<sub>2</sub>), saindo paralelo ao eixo.",
-      "cena": {
-        "mostrar": [
-          "lente",
-          "raio"
-        ]
-      }
-    },
-    {
-      "titulo": "O índice",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "Resposta: <b>(a) 1,50</b>.",
-      "equacoes": [
-        "n\\,\\sen\\theta_{1} = 1 \\cdot \\sen\\theta_{2} \\quad \\Rightarrow \\quad n = \\dfrac{0,75}{0,5} = 1,50"
-      ],
-      "cena": {
-        "destacar": [
-          "raio"
-        ]
-      }
+      "nome": "Lei de Snell",
+      "telas": [
+        {
+          "titulo": "O desvio",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "raio",
+              "original",
+              "afasta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na face inclinada, o raio passa do acrílico (ângulo θ<sub>1</sub> com a normal) para o ar (ângulo θ<sub>2</sub>) e sai paralelo ao eixo."
+            },
+            {
+              "t": "texto",
+              "html": "Ao passar para o ar, ele se <b>afasta</b> da normal: θ<sub>2</sub> > θ<sub>1</sub>."
+            }
+          ]
+        },
+        {
+          "titulo": "O índice de refração",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "raio",
+              "original",
+              "afasta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Lei de Snell, com n<sub>ar</sub> = 1:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{1} \\sen\\theta_{1} = n_{2} \\sen\\theta_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "n \\cdot \\sen\\theta_{1} = 1 \\cdot \\sen\\theta_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "n \\cdot 0,5 = 0,75"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{0,75}{0,5}"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 1,50"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

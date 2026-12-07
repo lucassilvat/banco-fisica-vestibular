@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2016-q09",
+  "formato": "aula",
   "titulo": "A rotação do anemômetro",
   "conceitos": [
     "Movimento circular uniforme"
@@ -128,29 +129,6 @@
             ],
             "txt": "r = 25 cm"
           }
-        ],
-        "dados": [
-          {
-            "t": "rotulo",
-            "x": 520,
-            "y": 140,
-            "txt": "v = 18 km/h = 5 m/s",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 520,
-            "y": 200,
-            "txt": "f = 5 ÷ (2 · 3 · 0,25) = 10/3 Hz",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 520,
-            "y": 260,
-            "txt": "× 60 = 200 rpm",
-            "cor": "var(--danger)"
-          }
         ]
       },
       "animacoes": {
@@ -166,35 +144,107 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Velocidade das conchas",
-      "conceito": "Movimento circular uniforme",
-      "texto": "No anemômetro ideal, as conchas se movem com a velocidade do vento: v = 2πr f.",
-      "cena": {
-        "mostrar": [
-          "rotor",
-          "raio"
-        ],
-        "estado": {
-          "animar": [
-            "girar"
+      "nome": "Movimento circular",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "cena": {
+            "mostrar": [
+              "rotor",
+              "raio"
+            ],
+            "animar": [
+              "girar"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A velocidade do vento é a velocidade linear das conchas, que giram num círculo de raio r."
+            },
+            {
+              "t": "eq",
+              "tex": "v = 18\\ \\text{km/h} = \\dfrac{18}{3,6} = 5\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "r = 25\\ \\text{cm} = 0,25\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência",
+          "cena": {
+            "mostrar": [
+              "rotor",
+              "raio"
+            ],
+            "animar": [
+              "girar"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Numa volta, a concha percorre 2πr em um período T, e f = 1/T:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{2\\pi\\, r}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\marca{a}{2\\pi\\, r}\\, f"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{v}{\\marca{a}{2\\pi\\, r}}",
+              "mover": [
+                "a"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Em rpm",
+          "cena": {
+            "mostrar": [
+              "rotor",
+              "raio"
+            ],
+            "animar": [
+              "girar"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{5}{2 \\cdot 3 \\cdot 0,25}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{5}{1,5} = \\dfrac{10}{3}\\ \\text{Hz}"
+            },
+            {
+              "t": "texto",
+              "html": "Em rotações por minuto (1 min = 60 s):"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{10}{3} \\cdot 60 = 200\\ \\text{rpm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
           ]
         }
-      }
-    },
-    {
-      "titulo": "A frequência",
-      "conceito": "Movimento circular uniforme",
-      "texto": "Com π ≈ 3 e passando de Hz para rotações por minuto. Resposta: <b>(b) 200 rpm</b>.",
-      "cena": {
-        "mostrar": [
-          "dados"
-        ],
-        "destacar": [
-          "dados"
-        ]
-      }
+      ]
     }
   ],
   "status": "revisado",

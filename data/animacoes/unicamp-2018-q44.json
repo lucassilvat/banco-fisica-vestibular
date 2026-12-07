@@ -1,171 +1,63 @@
 {
   "id": "unicamp-2018-q44",
+  "formato": "aula",
   "titulo": "Quanto tempo o gelo combustível acende o painel",
   "conceitos": [
     "Potência e energia"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "energia liberada",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "7,2 MJ = 7,2 × 10^{6} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "potência do painel",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "2 kW = 2 × 10^{3} W",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "tempo (E/P)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "3 600 s = 1 h",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Energia e potência",
-      "conceito": "Potência e energia",
-      "texto": "Potência é energia por tempo: o tempo é a energia dividida pela potência.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O tempo",
-      "conceito": "Potência e energia",
-      "texto": "Resposta: <b>(c) 1 hora</b>.",
-      "equacoes": [
-        "\\Delta t = \\dfrac{7,2 \\times 10^{6}}{2 \\times 10^{3}} = 3\\,600\\ \\text{s}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Potência e energia",
+      "telas": [
+        {
+          "titulo": "A definição",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Potência é energia por tempo:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{E}{\\marca{t}{\\Delta t}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{\\Delta t} = \\dfrac{E}{P}",
+              "mover": [
+                "t"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{7,2 \\cdot 10^{6}\\ \\text{J}}{2 \\cdot 10^{3}\\ \\text{W}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 3,6 \\cdot 10^{3}\\ \\text{s} = 3\\,600\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "Uma hora tem 60 · 60 = 3600 s:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 1\\ \\text{h}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2017-q65",
+  "formato": "aula",
   "titulo": "A bola de Natal só diminui as imagens",
   "conceitos": [
     "Espelhos esféricos"
@@ -197,31 +198,57 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Um espelho convexo",
-      "conceito": "Espelhos esféricos",
-      "texto": "A face externa da bola é um espelho convexo.",
-      "cena": {
-        "mostrar": [
-          "bola",
-          "objeto"
-        ]
-      }
-    },
-    {
-      "titulo": "A imagem",
-      "conceito": "Espelhos esféricos",
-      "texto": "Para objetos reais, o espelho convexo forma sempre imagem virtual, direita e reduzida, atrás do espelho; o desenho mostra uma imagem ampliada, que não ocorre. Resposta: <b>(b)</b>.",
-      "cena": {
-        "mostrar": [
-          "raios",
-          "imagem"
-        ],
-        "destacar": [
-          "imagem"
-        ]
-      }
+      "nome": "Espelho convexo",
+      "telas": [
+        {
+          "titulo": "O espelho",
+          "cena": {
+            "mostrar": [
+              "bola",
+              "objeto"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A face externa da bola de Natal é um <b>espelho convexo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A imagem",
+          "cena": {
+            "mostrar": [
+              "bola",
+              "objeto",
+              "raios",
+              "imagem"
+            ],
+            "destacar": [
+              "imagem"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os raios refletidos divergem; seus prolongamentos se cruzam atrás do espelho, entre o vértice e o foco."
+            },
+            {
+              "t": "texto",
+              "html": "Para um objeto real, o espelho convexo forma imagem sempre <b>virtual, direita e reduzida</b>, ao contrário da imagem ampliada do desenho."
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

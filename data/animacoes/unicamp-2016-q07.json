@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2016-q07",
+  "formato": "aula",
   "titulo": "Menos resistência, mais potência no chuveiro",
   "conceitos": [
     "Potência elétrica",
@@ -274,32 +275,71 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Potência e resistência",
-      "conceito": "Potência elétrica",
-      "texto": "A tensão da rede é a mesma nas três posições. Assim, a maior potência (muito quente) exige a menor resistência.",
-      "equacoes": [
-        "P = \\dfrac{U^{2}}{R}"
-      ],
-      "cena": {
-        "mostrar": [
-          "circuito"
-        ]
-      }
-    },
-    {
-      "titulo": "O esquema certo",
-      "conceito": "Associação em série",
-      "texto": "Entre N e MQ há um resistor; entre N e Q, dois em série; entre N e M, três. Resposta: <b>(a)</b>.",
-      "cena": {
-        "mostrar": [
-          "resistencias"
-        ],
-        "destacar": [
-          "resistencias"
-        ]
-      }
+      "nome": "Potência e resistência",
+      "telas": [
+        {
+          "titulo": "A potência",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Todas as opções usam a mesma tensão U da rede. A potência dissipada é:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{U^{2}}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "Maior potência, <b>menor</b> resistência: o “muito quente” (MQ) tem a menor resistência, e o “morno” (M), a maior."
+            }
+          ]
+        },
+        {
+          "titulo": "O esquema",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "resistencias"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No esquema a), entre N e cada ponto há resistores iguais em série:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{MQ} = R"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{Q} = 2R"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{M} = 3R"
+            },
+            {
+              "t": "texto",
+              "html": "É o único esquema em que MQ tem a menor resistência e M, a maior."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,223 +1,61 @@
 {
   "id": "unicamp-2018-q38",
+  "formato": "aula",
   "titulo": "A segunda lei de Newton nos Principia",
   "conceitos": [
     "Leis de Newton",
     "Impulso e quantidade de movimento"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "(1) change in",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "motion",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "(2) e (4) motive … impressed",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "force",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              125
-            ],
-            "para": [
-              270.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "(3) along the … line",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "straight",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              191
-            ],
-            "para": [
-              270.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "(5) impulso instantâneo / (6) meio resistente",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 234.0,
-            "txt": "discrete / continuous",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O enunciado original",
-      "conceito": "Leis de Newton",
-      "texto": "Nos Principia, a variação do movimento (quantidade de movimento) é proporcional à força motriz imprimida e ocorre ao longo da linha reta em que essa força é imprimida.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "Casos discretos e contínuos",
-      "conceito": "Impulso e quantidade de movimento",
-      "texto": "Um impulso instantâneo, como num choque, é o caso discreto; a desaceleração num meio resistente é o caso contínuo. Resposta: <b>(a)</b>.",
-      "equacoes": [
-        "F\\,\\Delta t = \\Delta(mv) \\quad \\text{e} \\quad F = \\dfrac{\\Delta(mv)}{\\Delta t}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Leitura do texto",
+      "telas": [
+        {
+          "titulo": "A 2ª lei nos Principia",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na formulação dos <i>Principia</i>, a variação do <b>movimento</b> (quantidade de movimento) é proporcional à <b>força</b> motriz imprimida e ocorre ao longo da linha <b>reta</b> em que essa força é <b>imprimida</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Em linguagem atual:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{F}_{R} = \\dfrac{\\Delta \\vec{Q}}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "Lacunas (1) a (4): <i>motion, force, straight, impressed</i>. Isso já descarta b, c e d."
+            }
+          ]
+        },
+        {
+          "titulo": "Casos discretos e contínuos",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Um impulso instantâneo, como num choque, é o caso <b>discreto</b> (5). A desaceleração contínua num meio resistente é a ação <b>contínua</b> (6)."
+            },
+            {
+              "t": "texto",
+              "html": "O impulso cobre os dois casos:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{F}\\, \\Delta t = \\Delta \\vec{Q}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
