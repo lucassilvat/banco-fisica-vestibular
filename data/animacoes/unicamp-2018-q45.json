@@ -1,178 +1,86 @@
 {
   "id": "unicamp-2018-q45",
+  "formato": "aula",
   "titulo": "Aquecer 500 litros de água com eletricidade",
   "conceitos": [
     "Calor sensível",
     "Potência e energia elétrica"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "massa de água",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "500 kg",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "500 · 4,0 · 27",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "calor (mcΔθ)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "54 000 kJ = 5,4 × 10^{7} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "÷ 3,6 × 10^{6}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "em kWh",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "15 kWh",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O calor necessário",
-      "conceito": "Calor sensível",
-      "texto": "A água vai de 20 ºC a 47 ºC: Δθ = 27 ºC.",
-      "equacoes": [
-        "Q = 500 \\cdot 4,0 \\cdot 27 = 54\\,000\\ \\text{kJ}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Em quilowatt-hora",
-      "conceito": "Potência e energia elétrica",
-      "texto": "Resposta: <b>(a) 15 kWh</b>.",
-      "equacoes": [
-        "\\dfrac{5,4 \\times 10^{7}}{3,6 \\times 10^{6}} = 15\\ \\text{kWh}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A massa de água vem da densidade:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d \\cdot V = 1,0 \\cdot 500 = 500\\ \\text{kg}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta T = 47 - 20 = 27\\ \\text{ºC}"
+            }
+          ]
+        },
+        {
+          "titulo": "O calor",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A água só esquenta, sem mudar de estado: calor sensível."
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 500 \\cdot 4,0 \\cdot 27"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 54\\,000\\ \\text{kJ} = 5,4 \\cdot 10^{7}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "Em kWh",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Usando 1 kWh = 3,6 · 10<sup>6</sup> J:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{5,4 \\cdot 10^{7}}{3,6 \\cdot 10^{6}}\\ \\text{kWh}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 1,5 \\cdot 10 = 15\\ \\text{kWh}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T13:00:40.662Z"
+  }
 }

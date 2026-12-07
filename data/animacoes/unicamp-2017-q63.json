@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2017-q63",
+  "formato": "aula",
   "titulo": "A carga é a área sob a corrente",
   "conceitos": [
     "Corrente elétrica",
@@ -719,7 +720,7 @@
             "t": "rotulo",
             "x": 186.7,
             "y": 201.4,
-            "txt": "1,5 · 1,2 = 1,8 A·h",
+            "txt": "área 1",
             "cor": "var(--danger)"
           }
         ],
@@ -750,55 +751,114 @@
             "t": "rotulo",
             "x": 355.3,
             "y": 265.7,
-            "txt": "2,5 · 1,2 / 2 = 1,5 A·h",
+            "txt": "área 2",
             "cor": "var(--accent)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Área = carga",
-      "conceito": "Corrente elétrica",
-      "texto": "No gráfico corrente × tempo, a área sob a curva é a carga transferida (corrente vezes tempo).",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva"
-        ]
-      }
-    },
-    {
-      "titulo": "Retângulo e triângulo",
-      "conceito": "Leitura de gráficos",
-      "texto": "Com a corrente em A e o tempo em h, a área sai em A·h.",
-      "equacoes": [
-        "Q = 1,8 + 1,5 = 3,3\\ \\text{A·h}"
-      ],
-      "cena": {
-        "mostrar": [
-          "area-1",
-          "area-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Em coulombs",
-      "conceito": "Corrente elétrica",
-      "texto": "1 A·h = 1 A · 3 600 s. Resposta: <b>(b) 11 880 C</b>.",
-      "equacoes": [
-        "Q = 3,3 \\cdot 3\\,600 = 11\\,880\\ \\text{C}"
-      ],
-      "cena": {
-        "destacar": [
-          "area-1",
-          "area-2"
-        ]
-      }
+      "nome": "Área sob o gráfico",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Carga é corrente vezes tempo (q = i Δt): no gráfico i × t, a <b>área</b> sob a curva é a carga."
+            },
+            {
+              "t": "texto",
+              "html": "A corrente máxima é 1200 mA = 1,2 A."
+            }
+          ]
+        },
+        {
+          "titulo": "As duas áreas",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "area-1",
+              "area-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Área 1: retângulo de 0 a 1,5 h."
+            },
+            {
+              "t": "eq",
+              "tex": "q_{1} = 1,5 \\cdot 1,2 = 1,8\\ \\text{A·h}"
+            },
+            {
+              "t": "texto",
+              "html": "Área 2: triângulo de 1,5 h a 4,0 h (base 2,5 h)."
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{b\\, h}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "q_{2} = \\dfrac{2,5 \\cdot 1,2}{2} = 1,5\\ \\text{A·h}"
+            }
+          ]
+        },
+        {
+          "titulo": "A carga",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "area-1",
+              "area-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "q = 1,8 + 1,5 = 3,3\\ \\text{A·h}"
+            },
+            {
+              "t": "texto",
+              "html": "Em coulombs: 1 A·h = 1 A · 3600 s = 3600 C."
+            },
+            {
+              "t": "eq",
+              "tex": "q = 3,3 \\cdot 3\\,600"
+            },
+            {
+              "t": "eq",
+              "tex": "q = 11\\,880\\ \\text{C}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T12:38:08.253Z"
+  }
 }

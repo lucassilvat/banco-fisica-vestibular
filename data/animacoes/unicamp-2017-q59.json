@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2017-q59",
+  "formato": "aula",
   "titulo": "A perna só segura parte do peso",
   "conceitos": [
     "Decomposição vetorial",
@@ -137,80 +138,164 @@
             "rotulo": "P"
           },
           {
-            "t": "texto",
-            "x": 230.0,
-            "y": 362.5,
-            "txt": "P = 650 N",
-            "negrito": true,
-            "cor": "peso",
-            "ancora": "end"
+            "t": "circ",
+            "x": 300,
+            "y": 302.5,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ],
         "componente": [
           {
             "t": "seta",
             "de": [
-              300.0,
+              300,
               302.5
             ],
             "para": [
               347.6,
-              330.0
+              330
             ],
             "cor": "perigo",
             "larg": 3,
-            "tracejado": true
+            "tracejado": true,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 359.7,
-            "y": 341.5,
-            "txt": "P sen 30º = 325 N",
+            "x": 356,
+            "y": 342,
+            "txt": "P sen 30º",
             "negrito": true,
             "cor": "perigo",
             "ancora": "start"
           },
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 400,
-            "txt": "a perna equilibra essa componente: F = 325 N",
-            "cor": "var(--danger)"
+            "t": "seta",
+            "de": [
+              300,
+              302.5
+            ],
+            "para": [
+              252.4,
+              385
+            ],
+            "cor": "mudo",
+            "larg": 2.5,
+            "tracejado": true,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 244,
+            "y": 392,
+            "txt": "P cos 30º",
+            "negrito": true,
+            "mudo": true,
+            "ancora": "end"
+          }
+        ],
+        "apoio": [
+          {
+            "t": "seta",
+            "de": [
+              300,
+              302.5
+            ],
+            "para": [
+              252.4,
+              275
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "rot_em": [
+              244,
+              268
+            ],
+            "ancora": "end",
+            "rotulo": "−F"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O braço inclinado",
-      "conceito": "Equilíbrio de forças",
-      "texto": "O assento está preso a um braço que gira em torno do ponto de cima e forma 30º com a vertical. A pessoa está parada: o equipamento está em equilíbrio.",
-      "cena": {
-        "mostrar": [
-          "equipamento",
-          "peso"
-        ]
-      }
-    },
-    {
-      "titulo": "A componente perpendicular",
-      "conceito": "Decomposição vetorial",
-      "texto": "Ao longo do braço, o peso é sustentado pelo próprio braço. A perna precisa equilibrar só a componente do peso perpendicular ao braço. Resposta: <b>(c) 325 N</b>.",
-      "equacoes": [
-        "F = P\\,\\sen 30º = 650 \\cdot 0,5 = 325\\ \\text{N}"
-      ],
-      "cena": {
-        "mostrar": [
-          "componente"
-        ],
-        "destacar": [
-          "componente"
-        ]
-      }
+      "nome": "Decomposição do peso",
+      "telas": [
+        {
+          "titulo": "As forças na pessoa",
+          "cena": {
+            "mostrar": [
+              "equipamento",
+              "peso",
+              "componente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A pessoa está parada no assento, preso a um braço que pode girar em torno do ponto de cima e forma 30º com a vertical."
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g = 65 \\cdot 10 = 650\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Decompondo o peso: uma componente ao longo do braço e outra perpendicular a ele."
+            }
+          ]
+        },
+        {
+          "titulo": "O equilíbrio",
+          "cena": {
+            "mostrar": [
+              "equipamento",
+              "peso",
+              "componente",
+              "apoio"
+            ],
+            "destacar": [
+              "apoio"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Ao longo do braço, P cos 30º é equilibrada pelo próprio braço. Perpendicular a ele, quem segura é o apoio do pé: a perna empurra o apoio com \\(\\vec{F}\\), e o apoio empurra a pessoa com \\(-\\vec{F}\\) (ação e reação)."
+            },
+            {
+              "t": "eq",
+              "tex": "|\\vec{F}| = P \\sen 30^{\\circ}"
+            },
+            {
+              "t": "eq",
+              "tex": "|\\vec{F}| = 650 \\cdot 0,5"
+            },
+            {
+              "t": "eq",
+              "tex": "|\\vec{F}| = 325\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T12:21:17.064Z"
+  }
 }

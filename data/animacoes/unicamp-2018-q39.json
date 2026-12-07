@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2018-q39",
+  "formato": "aula",
   "titulo": "Pesos proporcionais às áreas na alavanca",
   "conceitos": [
     "Momento de uma força (torque)",
@@ -182,7 +183,7 @@
             "t": "seta",
             "de": [
               540,
-              186
+              186.7
             ],
             "para": [
               540,
@@ -197,6 +198,22 @@
             "ancora": "start",
             "rotulo": "P",
             "sub": "i"
+          },
+          {
+            "t": "circ",
+            "x": 120,
+            "y": 220,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 186.7,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ],
         "areas": [
@@ -218,34 +235,119 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os pesos",
-      "conceito": "Equilíbrio do corpo extenso",
-      "texto": "Mesmo material e mesma espessura: o peso de cada triângulo é proporcional à sua área. O retângulo isósceles de hipotenusa L tem catetos L/√2.",
-      "cena": {
-        "mostrar": [
-          "alavanca",
-          "pesos",
-          "areas"
-        ]
-      }
-    },
-    {
-      "titulo": "Momentos em O",
-      "conceito": "Momento de uma força (torque)",
-      "texto": "No equilíbrio, os momentos dos dois pesos em relação a O têm o mesmo módulo. Resposta: <b>(a) √3</b>.",
-      "equacoes": [
-        "P_{e}\\,e = P_{i}\\,i \\quad \\Rightarrow \\quad \\dfrac{i}{e} = \\dfrac{P_{e}}{P_{i}} = \\dfrac{\\sqrt{3}/4}{1/4} = \\sqrt{3}"
-      ],
-      "cena": {
-        "destacar": [
-          "areas"
-        ]
-      }
+      "nome": "Momentos em O",
+      "telas": [
+        {
+          "titulo": "Os pesos",
+          "cena": {
+            "mostrar": [
+              "alavanca",
+              "pesos",
+              "areas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Mesmo material e mesma espessura: o peso de cada triângulo é proporcional à sua <b>área</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Seja L o lado do equilátero:"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{e} = \\dfrac{\\sqrt{3}}{4}\\, L^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "No retângulo isósceles de hipotenusa L, os catetos c valem, por Pitágoras:"
+            },
+            {
+              "t": "eq",
+              "tex": "c^{2} + c^{2} = L^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "c^{2} = \\dfrac{L^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{i} = \\dfrac{c \\cdot c}{2} = \\dfrac{c^{2}}{2} = \\dfrac{L^{2}}{4}"
+            }
+          ]
+        },
+        {
+          "titulo": "Momentos em O",
+          "cena": {
+            "mostrar": [
+              "alavanca",
+              "pesos",
+              "areas"
+            ],
+            "destacar": [
+              "pesos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No equilíbrio, os momentos dos dois pesos em relação a O têm o mesmo módulo (momento = força × distância):"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{e} \\cdot e = P_{i} \\cdot i"
+            },
+            {
+              "t": "texto",
+              "html": "Dividindo os dois lados por P<sub>i</sub> · e:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{i}{e} = \\dfrac{P_{e}}{P_{i}} = \\dfrac{A_{e}}{A_{i}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{i}{e} = \\dfrac{\\sqrt{3}}{4}\\, L^{2} \\div \\dfrac{L^{2}}{4}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo seu inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{i}{e} = \\dfrac{\\sqrt{3}\\, \\marca{a}{L^{2}}}{\\marca{b}{4}} \\cdot \\dfrac{\\marca{c}{4}}{\\marca{d}{L^{2}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{i}{e} = \\sqrt{3}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T12:48:45.396Z"
+  }
 }

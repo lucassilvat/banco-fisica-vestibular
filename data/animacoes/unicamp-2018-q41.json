@@ -1,174 +1,76 @@
 {
   "id": "unicamp-2018-q41",
+  "formato": "aula",
   "titulo": "A gravidade do novo planeta",
   "conceitos": [
     "Lei da gravitação universal"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "massa",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "8 M_{T}",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "raio",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "2 R_{T}",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "gravidade (GM/R²)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "8/4 = 2 g_{T} = 20 m/s²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Massa e raio",
-      "conceito": "Lei da gravitação universal",
-      "texto": "A massa é 8 vezes maior, mas o raio dobra, e g depende de 1/R².",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A gravidade",
-      "conceito": "Lei da gravitação universal",
-      "texto": "Resposta: <b>(b) 20 m/s²</b>.",
-      "equacoes": [
-        "g_{P} = \\dfrac{G \\cdot 8M_{T}}{(2R_{T})^{2}} = 2\\,\\dfrac{GM_{T}}{R_{T}^{2}} = 20\\ \\text{m/s}^{2}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Gravidade na superfície",
+      "telas": [
+        {
+          "titulo": "Massa e raio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela fórmula dada, aplicada ao novo planeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{G\\, M}{R^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{P} = \\dfrac{G\\, M_{P}}{R_{P}^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{P} = \\dfrac{G \\cdot 8M_{T}}{(2R_{T})^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{P} = \\dfrac{8\\, G\\, M_{T}}{4\\, R_{T}^{2}}"
+            }
+          ]
+        },
+        {
+          "titulo": "A gravidade",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "g_{P} = 2 \\cdot \\dfrac{G\\, M_{T}}{R_{T}^{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "A fração é a gravidade na superfície da Terra, g<sub>T</sub> = 10 m/s<sup>2</sup>:"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{P} = 2\\, g_{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{P} = 2 \\cdot 10 = 20\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T12:53:46.678Z"
+  }
 }

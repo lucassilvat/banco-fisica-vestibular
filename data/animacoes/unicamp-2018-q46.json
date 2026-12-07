@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2018-q46",
+  "formato": "aula",
   "titulo": "Superfície e volume em paralelo",
   "conceitos": [
     "Associação em paralelo",
@@ -316,33 +317,93 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Mesma tensão",
-      "conceito": "Associação em paralelo",
-      "texto": "Os dois resistores estão em paralelo: ambos sob a mesma tensão U. A corrente em cada um é U/R.",
-      "cena": {
-        "mostrar": [
-          "circuito",
-          "correntes"
-        ]
-      }
-    },
-    {
-      "titulo": "A razão",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "A tensão se cancela na razão. Resposta: <b>(d) 500</b>.",
-      "equacoes": [
-        "F = \\dfrac{i_{S}}{i_{V}} = \\dfrac{R_{V}}{R_{S}} = \\dfrac{100}{0,2} = 500"
-      ],
-      "cena": {
-        "destacar": [
-          "correntes"
-        ]
-      }
+      "nome": "Resistores em paralelo",
+      "telas": [
+        {
+          "titulo": "Mesma tensão",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "R<sub>S</sub> e R<sub>V</sub> estão ligados entre os mesmos dois pontos: em paralelo, sob a mesma tensão U."
+            },
+            {
+              "t": "texto",
+              "html": "Pela 1ª lei de Ohm:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{i}{i} = \\dfrac{U}{R}",
+              "mover": [
+                "i"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A razão das correntes",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "correntes"
+            ],
+            "destacar": [
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "i_{S} = \\dfrac{U}{R_{S}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{V} = \\dfrac{U}{R_{V}}"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{i_{S}}{i_{V}} = \\dfrac{\\marca{a}{U} / R_{S}}{\\marca{b}{U} / R_{V}}"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{R_{V}}{R_{S}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{100}{0,2} = 500"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T13:01:50.023Z"
+  }
 }

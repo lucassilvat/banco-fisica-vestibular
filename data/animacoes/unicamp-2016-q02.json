@@ -1,174 +1,88 @@
 {
   "id": "unicamp-2016-q02",
+  "formato": "aula",
   "titulo": "A distância para o trem chegar a 1080 km/h",
   "conceitos": [
     "Movimento uniformemente variado"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "aceleração máxima",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 36.0,
-            "txt": "0,09 · 10 = 0,9 m/s²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              59
-            ],
-            "para": [
-              240.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 69.0,
-            "txt": "÷ 3,6",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "velocidade final",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 102.0,
-            "txt": "1 080 km/h = 300 m/s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              240.0,
-              125
-            ],
-            "para": [
-              240.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 252.0,
-            "y": 135.0,
-            "txt": "v² ÷ 2a",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 420,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "distância (Torricelli)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 438,
-            "y": 168.0,
-            "txt": "50 000 m = 50 km",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os dados no SI",
-      "conceito": "Movimento uniformemente variado",
-      "texto": "A aceleração é 9 % de g; a velocidade final vai para m/s.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Torricelli",
-      "conceito": "Movimento uniformemente variado",
-      "texto": "O tempo não é dado: usamos a equação de Torricelli, partindo do repouso. Resposta: <b>(c) 50 km</b>.",
-      "equacoes": [
-        "v^{2} = 2a\\,\\Delta s \\quad \\Rightarrow \\quad \\Delta s = \\dfrac{300^{2}}{2 \\cdot 0,9} = 50\\,000\\ \\text{m}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Torricelli",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "a = 0,09\\, g = 0,09 \\cdot 10 = 0,9\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 1\\,080\\ \\text{km/h} = \\dfrac{1\\,080}{3,6} = 300\\ \\text{m/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "A equação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Aceleração constante, sem o tempo: equação de Torricelli."
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = v_{0}^{2} + 2\\, a\\, \\Delta s"
+            },
+            {
+              "t": "texto",
+              "html": "Partindo do repouso (v<sub>0</sub> = 0):"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\marca{a}{2\\, a}\\, \\Delta s"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = \\dfrac{v^{2}}{\\marca{a}{2\\, a}}",
+              "mover": [
+                "a"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A distância",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\Delta s = \\dfrac{300^{2}}{2 \\cdot 0,9}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = \\dfrac{90\\,000}{1,8}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = 50\\,000\\ \\text{m} = 50\\ \\text{km}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T02:23:12.439Z"
+  }
 }

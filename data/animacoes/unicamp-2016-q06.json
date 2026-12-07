@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2016-q06",
+  "formato": "aula",
   "titulo": "Partículas grudam no satélite",
   "conceitos": [
     "Conservação da quantidade de movimento",
@@ -81,57 +82,122 @@
             "sub": "s"
           }
         ],
-        "momento": [
+        "positivo": [
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 300,
-            "txt": "Q = 5 · 2 × 10⁵ − 95 · 4 × 10³ = 6,2 × 10⁵ kg·m/s",
-            "cor": "var(--accent)"
-          }
-        ],
-        "depois": [
+            "t": "seta",
+            "de": [
+              260,
+              300
+            ],
+            "para": [
+              380,
+              300
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
           {
-            "t": "rotulo",
+            "t": "texto",
             "x": 320,
-            "y": 360,
-            "txt": "v = 6,2 × 10⁵ ÷ 100 = 6 200 m/s",
-            "cor": "var(--danger)"
+            "y": 288,
+            "txt": "sentido positivo (+)",
+            "negrito": true
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Antes da colisão",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "Na colisão, só agem forças internas: a quantidade de movimento total se conserva. Adotamos positivo o sentido das partículas; o satélite vem em sentido contrário.",
-      "cena": {
-        "mostrar": [
-          "antes",
-          "momento"
-        ]
-      }
-    },
-    {
-      "titulo": "Depois: tudo junto",
-      "conceito": "Colisões",
-      "texto": "As partículas aderem ao satélite: o conjunto de 100 kg segue com uma única velocidade. Resposta: <b>(c) 6.200 m/s</b>.",
-      "equacoes": [
-        "v = \\dfrac{6,2 \\times 10^{5}}{5 + 95} = 6\\,200\\ \\text{m/s}"
-      ],
-      "cena": {
-        "mostrar": [
-          "depois"
-        ],
-        "destacar": [
-          "depois"
-        ]
-      }
+      "nome": "Conservação da quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "Antes da colisão",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "positivo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As partículas aderem ao satélite: o sistema é isolado na colisão e a quantidade de movimento se conserva."
+            },
+            {
+              "t": "texto",
+              "html": "Sentido positivo: o das partículas. O satélite vem em sentido contrário, com velocidade negativa."
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = m_{p}\\, v_{p} + M_{s}\\, V_{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = 5 \\cdot 2 \\cdot 10^{5} + 95 \\cdot (-4 \\cdot 10^{3})"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = 1\\,000 \\cdot 10^{3} - 380 \\cdot 10^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = 620 \\cdot 10^{3}\\ \\text{kg·m/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Depois da colisão",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "positivo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "Q_{depois} = (m_{p} + M_{s})\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "(5 + 95)\\, v = 620 \\cdot 10^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "100\\, v = 620 \\cdot 10^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 6,2 \\cdot 10^{3} = 6\\,200\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "v é positiva: o conjunto segue no sentido das partículas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T02:28:47.213Z"
+  }
 }

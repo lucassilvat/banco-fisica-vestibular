@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2018-q43",
+  "formato": "aula",
   "titulo": "A diferença de pressão que sustenta o avião",
   "conceitos": [
     "Pressão",
@@ -28,86 +29,149 @@
           },
           {
             "t": "texto",
-            "x": 340,
-            "y": 120,
+            "x": 420,
+            "y": 130,
             "txt": "A = 500 m²",
-            "negrito": true
+            "negrito": true,
+            "ancora": "start"
           }
         ],
         "forcas": [
           {
             "t": "seta",
             "de": [
-              320,
-              200
+              312,
+              185
             ],
             "para": [
-              320,
-              300
+              312,
+              295
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              334,
-              292
+              300,
+              290
             ],
-            "ancora": "start",
+            "ancora": "end",
             "rotulo": "P"
           },
           {
             "t": "seta",
             "de": [
-              320,
-              170
+              328,
+              185
             ],
             "para": [
-              320,
-              70
+              328,
+              75
             ],
             "cor": "normal",
             "larg": 3,
             "rot_em": [
-              334,
-              80
+              342,
+              84
             ],
             "ancora": "start",
             "rotulo": "F",
             "sub": "sust"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 185,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Voo horizontal",
-      "conceito": "Equilíbrio de forças",
-      "texto": "Em voo horizontal, a força de sustentação, ΔP · A, equilibra o peso.",
-      "equacoes": [
-        "\\Delta P \\cdot A = mg"
-      ],
-      "cena": {
-        "mostrar": [
-          "aviao",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "A diferença de pressão",
-      "conceito": "Pressão",
-      "texto": "Resposta: <b>(b) 6 × 10<sup>3</sup> N/m²</b>.",
-      "equacoes": [
-        "\\Delta P = \\dfrac{3 \\times 10^{5} \\cdot 10}{500} = 6 \\times 10^{3}\\ \\text{N/m}^{2}"
-      ],
-      "cena": {
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Equilíbrio vertical",
+      "telas": [
+        {
+          "titulo": "As forças",
+          "cena": {
+            "mostrar": [
+              "aviao",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em voo horizontal, o avião não acelera na vertical: a sustentação equilibra o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{sust} = P"
+            },
+            {
+              "t": "texto",
+              "html": "A sustentação vem da diferença de pressão: força = pressão × área."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{sust} = \\Delta P \\cdot A"
+            }
+          ]
+        },
+        {
+          "titulo": "A diferença de pressão",
+          "cena": {
+            "mostrar": [
+              "aviao",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\Delta P\\, \\marca{a}{A} = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta P = \\dfrac{m\\, g}{\\marca{a}{A}}",
+              "mover": [
+                "a"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta P = \\dfrac{3 \\cdot 10^{5} \\cdot 10}{500}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta P = \\dfrac{3 \\cdot 10^{6}}{5 \\cdot 10^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta P = 0,6 \\cdot 10^{4} = 6 \\cdot 10^{3}\\ \\text{N/m}^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T12:58:43.310Z"
+  }
 }

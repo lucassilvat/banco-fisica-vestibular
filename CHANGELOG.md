@@ -4,6 +4,19 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.25.0 — 2026-12-06
+
+- **Unicamp 2018, 2017 e 2016 no formato aula** (34 questões: 2018 Q38 a Q48; 2017 Q32, Q35, Q38 e Q57 a
+  Q65; 2016 Q01 a Q11), seguindo as diretrizes de `docs/ANIMACOES.md`.
+- Desenhos: 2018 Q39 e Q43 com as forças saindo do ponto de aplicação; 2018 Q47 ganha o gráfico ρ × T com a
+  leitura em 300 K marcada; 2018 Q48 com a direção original tracejada e a seta curva (o raio se afasta da
+  normal); 2017 Q59 com as componentes do peso e a reação do apoio do pé; 2016 Q06 com o sentido positivo.
+  Contas saem dos desenhos (2017 Q61 e Q63, 2016 Q06 e Q09) e ficam na lousa. Questões conceituais sem
+  figura só na lousa (2017 Q32 e Q35, 2016 Q03 e Q05).
+- **Unesp 2016 Q83 aprovada pelo Lucas**: a Unesp 2016–2027 está completa no site público.
+- Revisão: as 34 aprovadas (218 no site público). A 2017 Q65 foi aprovada depois da correção (raios
+  recalculados sobre o espelho e imagem no cruzamento dos prolongamentos).
+
 ## v2.24.0 — 2026-12-04
 
 - **Unicamp 2021, 2020 e 2019 no formato aula** (38 questões: 2021 Biológicas e Saúde Q49 a Q56; 2021

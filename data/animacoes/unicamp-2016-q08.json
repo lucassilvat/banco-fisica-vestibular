@@ -1,5 +1,6 @@
 {
   "id": "unicamp-2016-q08",
+  "formato": "aula",
   "titulo": "Amplitude e frequência na tela do osciloscópio",
   "conceitos": [
     "Associação em série",
@@ -1425,37 +1426,86 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O resistor de maior resistência",
-      "conceito": "Associação em série",
-      "texto": "Em série, a corrente é a mesma nos dois resistores. Por U = R i, a maior resistência tem a maior tensão: a curva de amplitude 8 V.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva-1",
-          "curva-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A frequência",
-      "conceito": "Período e frequência",
-      "texto": "Dois máximos consecutivos estão separados por 2,5 ms. Resposta: <b>(d) 8 V e 400 Hz</b>.",
-      "equacoes": [
-        "f = \\dfrac{1}{2,5 \\times 10^{-3}} = 400\\ \\text{Hz}"
-      ],
-      "cena": {
-        "mostrar": [
-          "periodo"
-        ],
-        "destacar": [
-          "periodo"
-        ]
-      }
+      "nome": "Leitura do osciloscópio",
+      "telas": [
+        {
+          "titulo": "A amplitude",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-1",
+              "curva-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em série, a corrente é a mesma nos dois resistores. Pela 1ª lei de Ohm:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "O resistor de <b>maior</b> resistência tem a <b>maior</b> tensão: a curva de amplitude 8 V (R<sub>1</sub>)."
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-1",
+              "curva-2",
+              "periodo"
+            ],
+            "destacar": [
+              "periodo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Dois máximos consecutivos estão separados por 2,5 ms:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2,5\\ \\text{ms} = 2,5 \\cdot 10^{-3}\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{1}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{1}{2,5 \\cdot 10^{-3}}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = 0,4 \\cdot 10^{3} = 400\\ \\text{Hz}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T02:32:41.538Z"
+  }
 }
