@@ -194,6 +194,13 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .aula-lousa math, .aula-voo math, .ap-eqs math { font-family: "Banco Math", "STIX Two Math", "Cambria Math", math; }
 .aula-eq { font-size: 1.32rem; padding: 2px 0 2px 18px; border-left: 3px solid var(--soft); }
 .aula-gab { margin: 6px 0 0; font-size: 1.1rem; padding: 8px 12px; background: var(--ok-soft); border-left: 4px solid var(--ok); border-radius: 4px; }
+.aula-alt { margin: 0; padding: 10px 14px; background: var(--soft); border-radius: 6px; font-family: var(--f-body); font-size: 1.05rem; line-height: 1.55; }
+.aula-alt .letra { font-weight: 700; margin-right: 6px; }
+.aula-cit { margin: 0; padding: 2px 0 2px 12px; border-left: 3px solid var(--line); font-family: var(--f-body); font-style: italic; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+.aula-ver { margin: 0; font-family: var(--f-body); font-size: 1.05rem; line-height: 1.6; }
+.aula-ver .selo { display: inline-block; font-weight: 700; padding: 1px 10px; border-radius: 999px; margin-right: 8px; font-size: 0.95rem; }
+.aula-ver .selo.v { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+.aula-ver .selo.f { background: #fbe1df; color: var(--danger); border: 1px solid var(--danger); }
 .aula-fim { margin: 4px 0 0; font-family: var(--f-mono); font-size: 0.85rem; color: var(--muted); }
 .aula-lousa .entra { opacity: 0; transform: translateY(6px); animation: apIn .5s ease forwards; }
 .aula-lousa .espera { visibility: hidden; }
@@ -1997,9 +2004,12 @@ function openAula(q, rot) {
     onclick: () => mostrar(telas.findIndex(t => t.metodo === i)) })));
   let cur = 0, timers = [], fila = [];
   const limpar = () => { timers.forEach(clearTimeout); timers = []; fila = []; };
-  const espera = b => b.t === "texto" ? 900 + 30 * String(b.html || "").replace(/<[^>]+>|\\\(.*?\\\)/g, "").length : b.t === "eq" ? (b.cancelar || b.mover ? 2600 : 1500) : 1200;
+  const espera = b => ["texto", "alternativa", "citacao", "veredito"].includes(b.t) ? 900 + 30 * String(b.html || "").replace(/<[^>]+>|\\\(.*?\\\)/g, "").length : b.t === "eq" ? (b.cancelar || b.mover ? 2600 : 1500) : 1200;
   function bloco(b, ultimaEq, animar) {
     if (b.t === "texto") { const d = el("p", { class: "aula-txt" + (animar ? " entra" : "") }); d.innerHTML = safeInline(b.html || ""); lousa.append(d); return null; }
+    if (b.t === "alternativa") { const d = el("p", { class: "aula-alt" + (animar ? " entra" : "") }); d.innerHTML = '<span class="letra">(' + mesc(b.letra) + ')</span>' + safeInline(b.html || ""); lousa.append(d); return null; }
+    if (b.t === "citacao") { const d = el("p", { class: "aula-cit" + (animar ? " entra" : "") }); d.innerHTML = safeInline(b.html || ""); lousa.append(d); return null; }
+    if (b.t === "veredito") { const d = el("p", { class: "aula-ver" + (animar ? " entra" : "") }); d.innerHTML = '<span class="selo ' + (b.ok ? "v" : "f") + '">' + (b.ok ? "Verdadeira" : "Falsa") + '</span>' + safeInline(b.html || ""); lousa.append(d); return null; }
     if (b.t === "gabarito") { const d = el("p", { class: "aula-gab" + (animar ? " entra" : "") }); d.innerHTML = "Gabarito: <b>(" + mesc(b.letra) + ")</b>"; lousa.append(d); return null; }
     if (b.t === "fim") { lousa.append(el("p", { class: "aula-fim" + (animar ? " entra" : ""), text: "Fim da resolução." })); return null; }
     const d = el("div", { class: "aula-eq" + (animar ? " entra" : "") }); d.innerHTML = mathHTML(b.tex || "");

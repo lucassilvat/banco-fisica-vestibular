@@ -8,18 +8,50 @@
   ],
   "metodos": [
     {
-      "nome": "Calor latente",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "Para onde vai o calor",
+          "titulo": "Alternativa A",
           "blocos": [
             {
-              "t": "texto",
-              "html": "A combustão do álcool é <b>exotérmica</b>: libera calor. Isso descarta A."
+              "t": "alternativa",
+              "letra": "A",
+              "html": "a combustão do álcool é endotérmica, retirando energia do papel e impedindo sua queima."
             },
             {
-              "t": "texto",
-              "html": "Esse calor é gasto para aquecer e, sobretudo, <b>evaporar</b> a água em que o papel está embebido:"
+              "t": "veredito",
+              "ok": false,
+              "html": "A combustão é uma reação <b>exotérmica</b>: libera energia, e a própria chama mostra isso."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "o papel não queima porque a combustão do álcool, nessas condições, consome totalmente a chama, não permitindo a combustão do papel."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A chama não “consome” a si mesma: ela continua enquanto há álcool para queimar. O papel não queima por outro motivo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "a combustão do álcool é exotérmica, mas a água absorve grande parte do calor liberado, mantendo a temperatura do papel baixa e dificultando sua combustão."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O calor liberado pelo álcool é absorvido pela água em que o papel está embebido, sobretudo para evaporá-la:"
             },
             {
               "t": "eq",
@@ -27,20 +59,46 @@
             },
             {
               "t": "texto",
-              "html": "O calor latente de vaporização da água é grande: enquanto houver água, a temperatura do papel fica limitada a cerca de 100 ºC, abaixo da temperatura de ignição."
+              "html": "O calor latente de vaporização da água é grande. Enquanto houver água, o papel fica perto de 100 ºC, abaixo da sua temperatura de ignição."
             }
           ]
         },
         {
-          "titulo": "A alternativa",
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "a água reage com a estrutura química do papel e gera moléculas apolares que são menos voláteis, diminuindo sua inflamabilidade."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A água não reage com o papel; só o molha. O efeito que protege o papel é térmico, não químico."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "a liberação de energia em reações exotérmicas envolvendo soluções aquosas ocorre sempre de forma lenta, impedindo que o papel entre em combustão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Reações exotérmicas em meio aquoso não são “sempre lentas”. O que protege o papel não é a rapidez da reação, mas o calor absorvido pela água."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
           "blocos": [
             {
               "t": "texto",
-              "html": "O álcool queima e se esgota, e o papel não pega fogo."
-            },
-            {
-              "t": "texto",
-              "html": "A água não reage com o papel (descarta D), a chama não é “consumida” (descarta B) e as reações em meio aquoso não são sempre lentas (descarta E)."
+              "html": "Só a alternativa C é verdadeira."
             },
             {
               "t": "gabarito",
@@ -56,5 +114,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faço o mesmo comentário que fiz nas outras. Passe alternativa por alternativa, explicando o porque delas serem erradas ou verdadeira.",
+    "atualizadoEm": "2026-12-08T23:35:23.762Z"
+  }
 }

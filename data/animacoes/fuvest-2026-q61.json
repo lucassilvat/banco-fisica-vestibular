@@ -7,14 +7,14 @@
   ],
   "metodos": [
     {
-      "nome": "Equação de Einstein",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
           "titulo": "A equação",
           "blocos": [
             {
               "t": "texto",
-              "html": "A energia que sobra do fóton, depois de vencer a função trabalho φ, vira energia cinética do elétron:"
+              "html": "Pela equação de Einstein, a energia que sobra do fóton, depois de vencer a função trabalho φ, vira energia cinética do elétron:"
             },
             {
               "t": "eq",
@@ -22,20 +22,91 @@
             },
             {
               "t": "texto",
-              "html": "Aumentando f, com φ fixo, E<sub>c</sub> <b>aumenta</b>."
+              "html": "E<sub>c</sub> só aumenta se hf aumentar ou se φ diminuir."
             }
           ]
         },
         {
-          "titulo": "As outras alternativas",
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Aumentando a intensidade da luz incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A intensidade é a quantidade de fótons. Mais fótons ejetam mais elétrons, mas cada fóton continua com a mesma energia hf: E<sub>c</sub> não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Usando uma superfície maior."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Uma superfície maior recebe mais fótons e ejeta mais elétrons, mas a energia de cada fóton e a função trabalho do material não mudam: E<sub>c</sub> não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Aumentando a frequência da luz incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com f maior, hf aumenta. Com φ fixo, sobra mais energia: E<sub>c</sub> = hf − φ aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Usando um material com função trabalho maior."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com φ maior, sobra menos energia do fóton: E<sub>c</sub> = hf − φ diminui."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Diminuindo a energia do fóton incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com hf menor, sobra menos energia: E<sub>c</sub> diminui, e o elétron pode nem ser ejetado."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
           "blocos": [
             {
               "t": "texto",
-              "html": "A e B: intensidade e área mudam só o <b>número</b> de fótons e de elétrons, não a energia de cada um."
-            },
-            {
-              "t": "texto",
-              "html": "D: φ maior diminui E<sub>c</sub>. E: fóton com menos energia também diminui E<sub>c</sub>."
+              "html": "Só a alternativa C é verdadeira."
             },
             {
               "t": "gabarito",
@@ -51,5 +122,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Deixo o mesmo comentário que fiz nas outras. Enuncie as alternativas uma a uma em cada lousa, explique o porque de serem verdadeira ou falsas.",
+    "atualizadoEm": "2026-12-08T15:12:02.121Z"
+  }
 }

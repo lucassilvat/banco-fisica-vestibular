@@ -7,35 +7,109 @@
   ],
   "metodos": [
     {
-      "nome": "Leitura e Arquimedes",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "O que diz o texto",
+          "titulo": "Alternativa A",
           "blocos": [
             {
-              "t": "texto",
-              "html": "O texto afirma que as plataformas de gelo <b>regulam a velocidade das geleiras</b>: funcionam como um freio; sem elas, as geleiras escoam mais rápido para o oceano."
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A área da superfície de gelo já derretido é aproximadamente do tamanho da França."
             },
             {
-              "t": "texto",
-              "html": "A: quem tem o tamanho da França é a plataforma de Ross. D: as plataformas cercam três quartos da <b>costa</b> e somam cerca de 11% da área."
+              "t": "veredito",
+              "ok": false,
+              "html": "O texto compara à França o tamanho de <b>uma plataforma</b>, a de Ross, e não a área de gelo já derretido:"
+            },
+            {
+              "t": "citacao",
+              "html": "“One of the largest, the Ross Ice Shelf, is roughly the size of France.”"
             }
           ]
         },
         {
-          "titulo": "A física",
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "O princípio de Arquimedes afirma que as plataformas de gelo possuem uma força de empuxo muito menor que seu peso e, portanto, flutuam."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Um corpo que flutua em equilíbrio tem empuxo <b>igual</b> ao peso (E = P), e não muito menor. O texto diz que as plataformas já deslocaram o próprio peso de água:"
+            },
+            {
+              "t": "citacao",
+              "html": "“ice shelves floating on the water have already displaced their own weight”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Plataformas de gelo são importantes porque atuam para regular a velocidade das geleiras na Antártida."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O texto diz que as plataformas regulam a velocidade das geleiras e as seguram: sem elas, as geleiras escoam mais rápido para o oceano."
+            },
+            {
+              "t": "citacao",
+              "html": "“Ice shelves do, however, regulate the speed of glaciers on Antarctica’s land.”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Plataformas de gelo flutuantes são relevantes porque representam três quartos da área total da Antártida."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Três quartos é a fração da <b>costa</b> cercada pelas plataformas; na área total, elas somam cerca de 11%:"
+            },
+            {
+              "t": "citacao",
+              "html": "“Floating ice shelves surround three-quarters of Antarctica’s coast and make up about 11% of its total area.”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "O princípio de Arquimedes não se aplica no caso do derretimento do gelo flutuando na costa antártica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "É justamente pelo princípio de Arquimedes que o derretimento do gelo que já flutua não altera o nível da água:"
+            },
+            {
+              "t": "citacao",
+              "html": "“By Archimedes’s principle, ice shelves floating on the water have already displaced their own weight, so their disintegration or melting won’t change the water level.”"
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
           "blocos": [
             {
               "t": "texto",
-              "html": "Um corpo flutuando em equilíbrio tem empuxo <b>igual</b> ao peso (descarta B):"
-            },
-            {
-              "t": "eq",
-              "tex": "E = P"
-            },
-            {
-              "t": "texto",
-              "html": "É justamente pelo princípio de Arquimedes que o gelo que já flutua não altera o nível do mar ao derreter (descarta E)."
+              "html": "Só a alternativa C é verdadeira."
             },
             {
               "t": "gabarito",
@@ -51,5 +125,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Deixo o mesmo comentário que fiz numa questão anterior dessa mesma leva. Repita cada alternativa em uma lousa separada, julgue se é verdadeira ou falsa justificando. Se necessário, utilize excertos do texto.",
+    "atualizadoEm": "2026-12-08T15:04:09.143Z"
+  }
 }

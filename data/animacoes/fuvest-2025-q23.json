@@ -7,35 +7,117 @@
   ],
   "metodos": [
     {
-      "nome": "Força magnética",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "A alternativa D",
+          "titulo": "Alternativa A",
           "blocos": [
             {
-              "t": "texto",
-              "html": "Só partículas com carga sofrem força magnética:"
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A medida do padrão de polarização da luz mencionada no texto permite somente o mapeamento das linhas de campos magnéticos na direção paralela à direção da polarização."
             },
             {
-              "t": "eq",
-              "tex": "F = |q|\\, v\\, B\\, \\sen\\theta"
+              "t": "veredito",
+              "ok": false,
+              "html": "Segundo o texto, a polarização é <b>perpendicular</b> ao campo magnético, e não paralela. É medindo essa direção que os astrônomos mapeiam as linhas de campo:"
             },
             {
-              "t": "texto",
-              "html": "Se as partículas do plasma giram em torno das linhas de campo, em movimento circular perpendicular a B, elas são <b>eletricamente carregadas</b>."
+              "t": "citacao",
+              "html": "“conferem-lhe um padrão de polarização com orientação na direção perpendicular ao campo magnético do buraco negro”"
             }
           ]
         },
         {
-          "titulo": "As outras alternativas",
+          "titulo": "Alternativa B",
           "blocos": [
             {
-              "t": "texto",
-              "html": "A: a polarização é perpendicular ao campo, e é isso que permite mapeá-lo. B: o olho humano não distingue luz polarizada."
+              "t": "alternativa",
+              "letra": "B",
+              "html": "O olho humano pode discriminar as diferentes direções da luz polarizada dos buracos negros, mapeando suas linhas de campo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O texto diz o contrário: o olho humano não distingue a luz polarizada."
+            },
+            {
+              "t": "citacao",
+              "html": "“aos olhos humanos essa luz é indistinguível da luz dita ‘normal’”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Campos magnéticos como os mencionados no texto são criados apenas por cargas elétricas em repouso no plasma que rodeia os buracos negros."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Cargas em repouso criam apenas campo elétrico. Campo magnético é criado por cargas em <b>movimento</b>, como as partículas do plasma que giram:"
+            },
+            {
+              "t": "citacao",
+              "html": "“as partículas que giram em torno das linhas de campo magnético”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "O plasma é formado por partículas eletricamente carregadas, dado que essas partículas exibem um movimento circular perpendicular à direção do campo magnético."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Só partículas com carga sofrem força magnética:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = |q|\\, v\\, B \\sen\\theta"
             },
             {
               "t": "texto",
-              "html": "C: cargas em repouso criam só campo elétrico; campo magnético vem de cargas em movimento. E: o método depende da polarização ligada ao campo, não de qualquer onda."
+              "html": "Com q = 0, a força seria nula e não haveria movimento circular em torno das linhas de campo. Como o texto descreve esse giro, as partículas são carregadas:"
+            },
+            {
+              "t": "citacao",
+              "html": "“as partículas que giram em torno das linhas de campo magnético”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "O processo de mapeamento das linhas de campo magnético mencionado no texto pode ser realizado por meio da detecção de qualquer tipo de onda eletromagnética gerada em buracos negros."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O método depende da <b>polarização</b> da luz, cuja orientação está ligada ao campo magnético; não serve qualquer onda eletromagnética:"
+            },
+            {
+              "t": "citacao",
+              "html": "“Com observações feitas pela primeira vez em luz polarizada”"
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa D é verdadeira."
             },
             {
               "t": "gabarito",
@@ -51,5 +133,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Transcreva partes do texto quando for justificar.",
+    "atualizadoEm": "2026-12-07T17:37:37.799Z"
+  }
 }

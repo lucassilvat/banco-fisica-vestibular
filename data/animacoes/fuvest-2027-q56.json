@@ -8,31 +8,89 @@
   ],
   "metodos": [
     {
-      "nome": "Como vemos uma nebulosa",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "O que não é",
+          "titulo": "Alternativa A",
           "blocos": [
             {
-              "t": "texto",
-              "html": "Uma nebulosa é uma nuvem difusa e fria de gás e poeira: não há fusão nuclear nela, o que só ocorre no núcleo das estrelas (descarta A)."
+              "t": "alternativa",
+              "letra": "A",
+              "html": "emite luz visível devido à fusão nuclear em seu interior."
             },
             {
-              "t": "texto",
-              "html": "O atrito entre grãos de poeira não produz luz visível relevante (descarta C), e as nebulosas são observadas em luz visível, não “apenas” no infravermelho (descarta D)."
+              "t": "veredito",
+              "ok": false,
+              "html": "A fusão nuclear acontece no núcleo das estrelas, com temperatura e pressão altíssimas. Uma nebulosa é uma nuvem difusa de gás e poeira: não há fusão nela."
             }
           ]
         },
         {
-          "titulo": "O que é",
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "reflete a luz emitida por estrelas próximas e espalha essa radiação."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A poeira e o gás da nebulosa refletem e espalham a luz das estrelas próximas. É essa luz que chega até nós, como acontece com qualquer corpo iluminado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "produz luz por atrito entre partículas de poeira."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O atrito entre grãos de poeira não produz luz visível capaz de tornar a nebulosa observável da Terra."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "emite radiação apenas na faixa do infravermelho."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Nebulosas são observadas em várias faixas, inclusive na luz visível: foram vistas com telescópios comuns muito antes dos detectores de infravermelho."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "absorve completamente a luz incidente, tornando-se visível por contraste."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Um corpo que absorve toda a luz aparece escuro, só como silhueta contra um fundo brilhante. Existem nebulosas escuras assim, mas esse não é o motivo principal pelo qual as nebulosas são observadas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
           "blocos": [
             {
               "t": "texto",
-              "html": "Ela é iluminada pelas estrelas próximas: a poeira <b>reflete</b> e <b>espalha</b> essa luz, e a vemos como um corpo iluminado."
-            },
-            {
-              "t": "texto",
-              "html": "Uma nebulosa que absorve toda a luz aparece só como silhueta; não é o modo principal de observação (descarta E)."
+              "html": "Só a alternativa B é verdadeira."
             },
             {
               "t": "gabarito",
@@ -48,5 +106,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Mesmo comentário. Itere alternativa por alternativa.",
+    "atualizadoEm": "2026-12-08T23:55:38.848Z"
+  }
 }

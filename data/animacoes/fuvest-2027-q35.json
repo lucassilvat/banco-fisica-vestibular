@@ -954,7 +954,7 @@
   },
   "metodos": [
     {
-      "nome": "Superposição",
+      "nome": "Combinação linear das fontes",
       "telas": [
         {
           "titulo": "Circuito linear",
@@ -967,16 +967,24 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "O circuito só tem fontes e resistores ôhmicos: é <b>linear</b>. Cada tensão medida (x e y) é uma combinação linear das tensões das fontes (c<sub>1</sub>, c<sub>2</sub>)."
+              "html": "O circuito só tem fontes e resistores ideais. Cada tensão medida é uma combinação linear das tensões das fontes:"
+            },
+            {
+              "t": "eq",
+              "tex": "x = k_{1}\\, c_{1} + k_{2}\\, c_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "y = k_{3}\\, c_{1} + k_{4}\\, c_{2}"
             },
             {
               "t": "texto",
-              "html": "Se as fontes forem α vezes o 1º experimento mais β vezes o 2º, as medidas também serão α vezes as do 1º mais β vezes as do 2º."
+              "html": "Os coeficientes k dependem só dos resistores; não mudam de um experimento para outro."
             }
           ]
         },
         {
-          "titulo": "Combinando as fontes",
+          "titulo": "O sistema para x",
           "cena": {
             "mostrar": [
               "circuito",
@@ -986,44 +994,83 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Escrevemos (2, 1) como combinação de (5, 10) e (3, 3):"
+              "html": "1º experimento: c<sub>1</sub> = 5, c<sub>2</sub> = 10 e x = 5. 2º experimento: c<sub>1</sub> = 3, c<sub>2</sub> = 3 e x = 1."
             },
             {
               "t": "eq",
-              "tex": "(2, 1) = \\alpha\\, (5, 10) + \\beta\\, (3, 3)"
+              "tex": "5k_{1} + 10k_{2} = 5"
             },
             {
               "t": "eq",
-              "tex": "5\\alpha + 3\\beta = 2"
-            },
-            {
-              "t": "eq",
-              "tex": "10\\alpha + 3\\beta = 1"
+              "tex": "3k_{1} + 3k_{2} = 1"
             },
             {
               "t": "texto",
-              "html": "Subtraindo a primeira da segunda:"
+              "html": "Dividindo a 1ª equação por 5 e a 2ª por 3:"
             },
             {
               "t": "eq",
-              "tex": "5\\alpha = -1"
+              "tex": "k_{1} + 2k_{2} = 1"
             },
             {
               "t": "eq",
-              "tex": "\\alpha = -0,2"
+              "tex": "k_{1} + k_{2} = \\dfrac{1}{3}"
+            },
+            {
+              "t": "texto",
+              "html": "Subtraindo a 2ª da 1ª:"
             },
             {
               "t": "eq",
-              "tex": "3\\beta = 2 - 5 \\cdot (-0,2) = 3"
+              "tex": "k_{2} = 1 - \\dfrac{1}{3} = \\dfrac{2}{3}"
             },
             {
               "t": "eq",
-              "tex": "\\beta = 1"
+              "tex": "k_{1} = \\dfrac{1}{3} - \\dfrac{2}{3} = -\\dfrac{1}{3}"
             }
           ]
         },
         {
-          "titulo": "As medidas",
+          "titulo": "O sistema para y",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "medidas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "1º experimento: y = 3. 2º experimento: y = 2."
+            },
+            {
+              "t": "eq",
+              "tex": "5k_{3} + 10k_{4} = 3"
+            },
+            {
+              "t": "eq",
+              "tex": "3k_{3} + 3k_{4} = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{3} + 2k_{4} = \\dfrac{3}{5}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{3} + k_{4} = \\dfrac{2}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{4} = \\dfrac{3}{5} - \\dfrac{2}{3} = \\dfrac{9 - 10}{15} = -\\dfrac{1}{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{3} = \\dfrac{2}{3} + \\dfrac{1}{15} = \\dfrac{10 + 1}{15} = \\dfrac{11}{15}"
+            }
+          ]
+        },
+        {
+          "titulo": "O novo experimento",
           "cena": {
             "mostrar": [
               "circuito",
@@ -1035,20 +1082,20 @@
           },
           "blocos": [
             {
-              "t": "eq",
-              "tex": "(x, y) = -0,2\\, (5, 3) + 1 \\cdot (1, 2)"
+              "t": "texto",
+              "html": "Agora com c<sub>1</sub> = 2 e c<sub>2</sub> = 1:"
             },
             {
               "t": "eq",
-              "tex": "(x, y) = (-1 + 1;\\ -0,6 + 2)"
+              "tex": "x = -\\dfrac{1}{3} \\cdot 2 + \\dfrac{2}{3} \\cdot 1 = -\\dfrac{2}{3} + \\dfrac{2}{3} = 0"
             },
             {
               "t": "eq",
-              "tex": "(x, y) = (0;\\ 1,4)"
+              "tex": "y = \\dfrac{11}{15} \\cdot 2 - \\dfrac{1}{15} \\cdot 1 = \\dfrac{22 - 1}{15} = \\dfrac{21}{15} = 1,4\\ \\text{V}"
             },
             {
               "t": "eq",
-              "tex": "5\\,(x + y) = 5 \\cdot 1,4 = 7\\ \\text{V}"
+              "tex": "5\\,(x + y) = 5\\,(0 + 1,4) = 7\\ \\text{V}"
             },
             {
               "t": "gabarito",
@@ -1064,5 +1111,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não use a notação de par ordenado (x,y). No lugar, Dê preferência a escrever assim: x = k1 x c1 + k2 x c2. y = k3 x c1 + k4 x c2. Escreva o sistema para X e para Y. Ache o X, ache o Y quando c1 = 2 e c2 = 1.",
+    "atualizadoEm": "2026-12-08T23:25:09.491Z"
+  }
 }

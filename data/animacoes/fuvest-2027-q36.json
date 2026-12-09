@@ -8,39 +8,105 @@
   ],
   "metodos": [
     {
-      "nome": "Conservação da energia",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "De onde vem a energia",
+          "titulo": "Alternativa A",
           "blocos": [
             {
-              "t": "texto",
-              "html": "A energia não se cria: a que move o carro elétrico veio da rede elétrica que carregou a bateria."
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O carro elétrico elimina a pegada de carbono de um indivíduo, pois, como o circuito é fechado e opera por indução eletromagnética, não há troca de matéria ou energia com o meio ambiente externo."
             },
             {
-              "t": "texto",
-              "html": "O impacto ambiental depende de <b>como</b> essa energia foi gerada. Com termelétricas a carvão, as emissões só mudam de lugar, da cidade para a usina."
+              "t": "veredito",
+              "ok": false,
+              "html": "O carro troca energia com o ambiente: recebe energia elétrica da rede na recarga e dissipa calor no motor, nos freios e nos cabos. E a energia da rede pode vir de usinas que emitem carbono: a pegada não é eliminada."
             }
           ]
         },
         {
-          "titulo": "As outras alternativas",
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "A eficiência ambiental de um veículo elétrico está diretamente ligada à matriz energética do país; se a corrente elétrica que carrega a bateria for obtida de termelétricas a carvão, o veículo funciona apenas como um “deslocador” de emissões de gases poluentes da cidade para a região da usina termelétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A energia não se cria: a que move o carro vem da usina que gerou a eletricidade da recarga. Se a usina for uma termelétrica a carvão, os gases são emitidos lá, e não no escapamento: as emissões só mudam de lugar."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O calor dissipado pelo motor elétrico (Efeito Joule) é a principal causa do aquecimento global nas cidades, sendo mais prejudicial ao meio ambiente do que a queima de combustíveis fósseis em motores a combustão interna."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O calor dissipado por efeito Joule é pequeno diante das emissões. O aquecimento global vem do aumento dos gases de efeito estufa, como o CO<sub>2</sub> da queima de combustíveis fósseis."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Por ser um sistema elétrico resistivo, a bateria de um carro elétrico pode ser descartada em lixo comum ao final de sua vida útil, uma vez que os seus componentes químicos são convertidos integralmente em energia mecânica durante o uso."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A bateria transforma energia química em energia elétrica; seus componentes não “viram” energia e continuam nela ao fim da vida útil. Baterias exigem descarte e reciclagem adequados."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Aumentar a voltagem do sistema de 400 V para 800 V serve principalmente para aumentar a velocidade final do carro, não possuindo qualquer relação com a preservação de recursos naturais ou redução de perdas energéticas no circuito."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Para a mesma potência, maior tensão significa menor corrente:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = V\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "Dobrando V de 400 V para 800 V, a corrente cai à metade. A perda nos cabos cai a um quarto:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{perdida} = R\\, i^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Há, sim, relação com a redução de perdas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
           "blocos": [
             {
               "t": "texto",
-              "html": "A: o carro troca energia com o ambiente (recarga, calor dissipado)."
-            },
-            {
-              "t": "texto",
-              "html": "C: o aquecimento global vem dos gases de efeito estufa, não do efeito Joule do motor."
-            },
-            {
-              "t": "texto",
-              "html": "D: a bateria não vira energia mecânica; seus componentes exigem descarte adequado."
-            },
-            {
-              "t": "texto",
-              "html": "E: com P = V i fixa, tensão maior significa corrente menor e menos perda R i² nos cabos."
+              "html": "Só a alternativa B é verdadeira."
             },
             {
               "t": "gabarito",
@@ -56,5 +122,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Da mesma forma, faça a análise alternativa por alternativa, como pedido nas questões anteriores.",
+    "atualizadoEm": "2026-12-08T23:27:16.766Z"
+  }
 }

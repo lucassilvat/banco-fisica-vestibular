@@ -7,26 +7,22 @@
   ],
   "metodos": [
     {
-      "nome": "Calor sensível",
+      "nome": "Comparando as temperaturas",
       "telas": [
         {
-          "titulo": "A equação",
+          "titulo": "A ideia",
           "blocos": [
             {
               "t": "texto",
-              "html": "Clara e gema têm 25 g cada. Cada parte vai de 20 ºC à temperatura final da figura:"
+              "html": "Cada parte do ovo recebe calor sensível, a partir de 20 ºC:"
             },
             {
               "t": "eq",
               "tex": "Q = m\\, c\\, \\Delta T"
             },
             {
-              "t": "eq",
-              "tex": "Q_{n} = 25 \\cdot 3,8 \\cdot \\Delta T_{clara} + 25 \\cdot 3,1 \\cdot \\Delta T_{gema}"
-            },
-            {
-              "t": "eq",
-              "tex": "Q_{n} = 95\\, \\Delta T_{clara} + 77,5\\, \\Delta T_{gema}"
+              "t": "texto",
+              "html": "A massa e o calor específico de cada parte são os mesmos em todos os métodos. Então, quanto <b>maiores</b> as temperaturas finais da clara e da gema, maior o calor total."
             },
             {
               "t": "texto",
@@ -35,27 +31,27 @@
           ]
         },
         {
-          "titulo": "Os quatro métodos",
+          "titulo": "As comparações",
           "blocos": [
             {
-              "t": "eq",
-              "tex": "Q_{1} = 95 \\cdot 80 + 77,5 \\cdot 80 = 13\\,800\\ \\text{J}"
+              "t": "texto",
+              "html": "(3) e (4): 65 < 85 na clara e 65 < 67 na gema. Logo, Q<sub>3</sub> < Q<sub>4</sub>."
             },
             {
-              "t": "eq",
-              "tex": "Q_{2} = 95 \\cdot 77 + 77,5 \\cdot 62 = 12\\,120\\ \\text{J}"
+              "t": "texto",
+              "html": "(4) e (2): 85 < 97 na clara e 67 < 82 na gema. Logo, Q<sub>4</sub> < Q<sub>2</sub>."
             },
             {
-              "t": "eq",
-              "tex": "Q_{3} = 95 \\cdot 45 + 77,5 \\cdot 45 \\approx 7\\,763\\ \\text{J}"
-            },
-            {
-              "t": "eq",
-              "tex": "Q_{4} = 95 \\cdot 65 + 77,5 \\cdot 47 \\approx 9\\,818\\ \\text{J}"
+              "t": "texto",
+              "html": "(2) e (1): 97 < 100 na clara e 82 < 100 na gema. Logo, Q<sub>2</sub> < Q<sub>1</sub>."
             },
             {
               "t": "eq",
               "tex": "Q_{3} < Q_{4} < Q_{2} < Q_{1}"
+            },
+            {
+              "t": "texto",
+              "html": "Não é preciso fazer contas: em cada comparação, as duas temperaturas vão no mesmo sentido."
             },
             {
               "t": "gabarito",
@@ -71,5 +67,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não há necessidade alguma de calcular. Basta comparar as temperaturas entre os ovos.",
+    "atualizadoEm": "2026-12-08T15:16:46.664Z"
+  }
 }

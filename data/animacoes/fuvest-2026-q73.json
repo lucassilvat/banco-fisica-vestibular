@@ -6,37 +6,1423 @@
     "Equilíbrio do corpo extenso",
     "Energia potencial gravitacional"
   ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "xicara": [
+          {
+            "t": "caminho",
+            "d": "M160,190 L164,340 Q170,365 200,365 L300,365 Q330,365 336,340 L340,190",
+            "cor": "#8a7a5a",
+            "larg": 3,
+            "preench": "#f3ead2"
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 190,
+            "r": 5,
+            "cor": "tinta",
+            "borda": "tinta"
+          }
+        ],
+        "c1": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                93.2
+              ],
+              [
+                130,
+                101.8
+              ],
+              [
+                140,
+                110.0
+              ],
+              [
+                150,
+                117.8
+              ],
+              [
+                160,
+                125.2
+              ],
+              [
+                170,
+                132.2
+              ],
+              [
+                180,
+                138.8
+              ],
+              [
+                190,
+                145.0
+              ],
+              [
+                200,
+                150.8
+              ],
+              [
+                210,
+                156.2
+              ],
+              [
+                220,
+                161.2
+              ],
+              [
+                230,
+                165.8
+              ],
+              [
+                240,
+                170.0
+              ],
+              [
+                250,
+                173.8
+              ],
+              [
+                260,
+                177.2
+              ],
+              [
+                270,
+                180.2
+              ],
+              [
+                280,
+                182.8
+              ],
+              [
+                290,
+                185.0
+              ],
+              [
+                300,
+                186.8
+              ],
+              [
+                310,
+                188.2
+              ],
+              [
+                320,
+                189.2
+              ],
+              [
+                330,
+                189.8
+              ],
+              [
+                340,
+                190.0
+              ],
+              [
+                350,
+                189.8
+              ],
+              [
+                360,
+                189.2
+              ],
+              [
+                370,
+                188.2
+              ],
+              [
+                380,
+                186.8
+              ],
+              [
+                390,
+                185.0
+              ],
+              [
+                400,
+                182.8
+              ],
+              [
+                410,
+                180.2
+              ],
+              [
+                420,
+                177.2
+              ],
+              [
+                430,
+                173.8
+              ],
+              [
+                440,
+                170.0
+              ],
+              [
+                450,
+                165.8
+              ],
+              [
+                460,
+                161.2
+              ],
+              [
+                470,
+                156.2
+              ],
+              [
+                480,
+                150.8
+              ],
+              [
+                490,
+                145.0
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 6,
+            "tracejado": false
+          },
+          {
+            "t": "caminho",
+            "d": "M124.0,93.2 L123.5,95.5 L121.9,97.6 L119.4,99.7 L116.0,101.6 L111.9,103.2 L107.0,104.5 L101.6,105.4 L95.9,106.0 L90.0,106.2 L84.1,106.0 L78.4,105.4 L73.0,104.5 L68.1,103.2 L64.0,101.6 L60.6,99.7 L58.1,97.6 L56.5,95.5 L56.0,93.2 L56.5,90.9 L58.1,88.8 L60.6,86.7 L64.0,84.8 L68.1,83.2 L73.0,81.9 L78.4,81.0 L84.1,80.4 L90.0,80.2 L95.9,80.4 L101.6,81.0 L107.0,81.9 L111.9,83.2 L116.0,84.8 L119.4,86.7 L121.9,88.8 L123.5,90.9 L124.0,93.2 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": "#c9ced6",
+            "tracejado": false
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 168.8,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 310,
+            "y": 160.8,
+            "txt": "CM",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c1g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                109.4
+              ],
+              [
+                220,
+                118.0
+              ],
+              [
+                230,
+                126.2
+              ],
+              [
+                240,
+                134.0
+              ],
+              [
+                250,
+                141.4
+              ],
+              [
+                260,
+                148.4
+              ],
+              [
+                270,
+                155.0
+              ],
+              [
+                280,
+                161.2
+              ],
+              [
+                290,
+                167.0
+              ],
+              [
+                300,
+                172.4
+              ],
+              [
+                310,
+                177.4
+              ],
+              [
+                320,
+                182.0
+              ],
+              [
+                330,
+                186.2
+              ],
+              [
+                340,
+                190.0
+              ],
+              [
+                350,
+                193.4
+              ],
+              [
+                360,
+                196.4
+              ],
+              [
+                370,
+                199.0
+              ],
+              [
+                380,
+                201.2
+              ],
+              [
+                390,
+                203.0
+              ],
+              [
+                400,
+                204.4
+              ],
+              [
+                410,
+                205.4
+              ],
+              [
+                420,
+                206.0
+              ],
+              [
+                430,
+                206.2
+              ],
+              [
+                440,
+                206.0
+              ],
+              [
+                450,
+                205.4
+              ],
+              [
+                460,
+                204.4
+              ],
+              [
+                470,
+                203.0
+              ],
+              [
+                480,
+                201.2
+              ],
+              [
+                490,
+                199.0
+              ],
+              [
+                500,
+                196.4
+              ],
+              [
+                510,
+                193.4
+              ],
+              [
+                520,
+                190.0
+              ],
+              [
+                530,
+                186.2
+              ],
+              [
+                540,
+                182.0
+              ],
+              [
+                550,
+                177.4
+              ],
+              [
+                560,
+                172.4
+              ],
+              [
+                570,
+                167.0
+              ],
+              [
+                580,
+                161.2
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M214.0,109.4 L213.5,111.7 L211.9,113.8 L209.4,115.9 L206.0,117.8 L201.9,119.4 L197.0,120.7 L191.6,121.6 L185.9,122.2 L180.0,122.4 L174.1,122.2 L168.4,121.6 L163.0,120.7 L158.1,119.4 L154.0,117.8 L150.6,115.9 L148.1,113.8 L146.5,111.7 L146.0,109.4 L146.5,107.1 L148.1,105.0 L150.6,102.9 L154.0,101.0 L158.1,99.4 L163.0,98.1 L168.4,97.2 L174.1,96.6 L180.0,96.4 L185.9,96.6 L191.6,97.2 L197.0,98.1 L201.9,99.4 L206.0,101.0 L209.4,102.9 L211.9,105.0 L213.5,107.1 L214.0,109.4 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": null,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                168.8
+              ],
+              [
+                560,
+                168.8
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 390,
+            "y": 185.0,
+            "r": 6,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 177.0,
+            "txt": "CM desce",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                286.8
+              ],
+              [
+                130,
+                278.2
+              ],
+              [
+                140,
+                270.0
+              ],
+              [
+                150,
+                262.2
+              ],
+              [
+                160,
+                254.8
+              ],
+              [
+                170,
+                247.8
+              ],
+              [
+                180,
+                241.2
+              ],
+              [
+                190,
+                235.0
+              ],
+              [
+                200,
+                229.2
+              ],
+              [
+                210,
+                223.8
+              ],
+              [
+                220,
+                218.8
+              ],
+              [
+                230,
+                214.2
+              ],
+              [
+                240,
+                210.0
+              ],
+              [
+                250,
+                206.2
+              ],
+              [
+                260,
+                202.8
+              ],
+              [
+                270,
+                199.8
+              ],
+              [
+                280,
+                197.2
+              ],
+              [
+                290,
+                195.0
+              ],
+              [
+                300,
+                193.2
+              ],
+              [
+                310,
+                191.8
+              ],
+              [
+                320,
+                190.8
+              ],
+              [
+                330,
+                190.2
+              ],
+              [
+                340,
+                190.0
+              ],
+              [
+                350,
+                190.2
+              ],
+              [
+                360,
+                190.8
+              ],
+              [
+                370,
+                191.8
+              ],
+              [
+                380,
+                193.2
+              ],
+              [
+                390,
+                195.0
+              ],
+              [
+                400,
+                197.2
+              ],
+              [
+                410,
+                199.8
+              ],
+              [
+                420,
+                202.8
+              ],
+              [
+                430,
+                206.2
+              ],
+              [
+                440,
+                210.0
+              ],
+              [
+                450,
+                214.2
+              ],
+              [
+                460,
+                218.8
+              ],
+              [
+                470,
+                223.8
+              ],
+              [
+                480,
+                229.2
+              ],
+              [
+                490,
+                235.0
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 6,
+            "tracejado": false
+          },
+          {
+            "t": "caminho",
+            "d": "M124.0,286.8 L123.5,289.1 L121.9,291.2 L119.4,293.3 L116.0,295.2 L111.9,296.8 L107.0,298.1 L101.6,299.0 L95.9,299.6 L90.0,299.8 L84.1,299.6 L78.4,299.0 L73.0,298.1 L68.1,296.8 L64.0,295.2 L60.6,293.3 L58.1,291.2 L56.5,289.1 L56.0,286.8 L56.5,284.5 L58.1,282.4 L60.6,280.3 L64.0,278.4 L68.1,276.8 L73.0,275.5 L78.4,274.6 L84.1,274.0 L90.0,273.8 L95.9,274.0 L101.6,274.6 L107.0,275.5 L111.9,276.8 L116.0,278.4 L119.4,280.3 L121.9,282.4 L123.5,284.5 L124.0,286.8 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": "#c9ced6",
+            "tracejado": false
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 175.2,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 310,
+            "y": 167.2,
+            "txt": "CM",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c2g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                270.6
+              ],
+              [
+                220,
+                262.0
+              ],
+              [
+                230,
+                253.8
+              ],
+              [
+                240,
+                246.0
+              ],
+              [
+                250,
+                238.6
+              ],
+              [
+                260,
+                231.6
+              ],
+              [
+                270,
+                225.0
+              ],
+              [
+                280,
+                218.8
+              ],
+              [
+                290,
+                213.0
+              ],
+              [
+                300,
+                207.6
+              ],
+              [
+                310,
+                202.6
+              ],
+              [
+                320,
+                198.0
+              ],
+              [
+                330,
+                193.8
+              ],
+              [
+                340,
+                190.0
+              ],
+              [
+                350,
+                186.6
+              ],
+              [
+                360,
+                183.6
+              ],
+              [
+                370,
+                181.0
+              ],
+              [
+                380,
+                178.8
+              ],
+              [
+                390,
+                177.0
+              ],
+              [
+                400,
+                175.6
+              ],
+              [
+                410,
+                174.6
+              ],
+              [
+                420,
+                174.0
+              ],
+              [
+                430,
+                173.8
+              ],
+              [
+                440,
+                174.0
+              ],
+              [
+                450,
+                174.6
+              ],
+              [
+                460,
+                175.6
+              ],
+              [
+                470,
+                177.0
+              ],
+              [
+                480,
+                178.8
+              ],
+              [
+                490,
+                181.0
+              ],
+              [
+                500,
+                183.6
+              ],
+              [
+                510,
+                186.6
+              ],
+              [
+                520,
+                190.0
+              ],
+              [
+                530,
+                193.8
+              ],
+              [
+                540,
+                198.0
+              ],
+              [
+                550,
+                202.6
+              ],
+              [
+                560,
+                207.6
+              ],
+              [
+                570,
+                213.0
+              ],
+              [
+                580,
+                218.8
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M214.0,270.6 L213.5,272.9 L211.9,275.0 L209.4,277.1 L206.0,279.0 L201.9,280.6 L197.0,281.9 L191.6,282.8 L185.9,283.4 L180.0,283.6 L174.1,283.4 L168.4,282.8 L163.0,281.9 L158.1,280.6 L154.0,279.0 L150.6,277.1 L148.1,275.0 L146.5,272.9 L146.0,270.6 L146.5,268.3 L148.1,266.2 L150.6,264.1 L154.0,262.2 L158.1,260.6 L163.0,259.3 L168.4,258.4 L174.1,257.8 L180.0,257.6 L185.9,257.8 L191.6,258.4 L197.0,259.3 L201.9,260.6 L206.0,262.2 L209.4,264.1 L211.9,266.2 L213.5,268.3 L214.0,270.6 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": null,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                175.2
+              ],
+              [
+                560,
+                175.2
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 390,
+            "y": 159.0,
+            "r": 6,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 151.0,
+            "txt": "CM sobe",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c3": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.0,
+                150.0
+              ],
+              [
+                240.0,
+                168.0
+              ],
+              [
+                290.0,
+                182.0
+              ],
+              [
+                340.0,
+                190.0
+              ],
+              [
+                380.0,
+                208.0
+              ],
+              [
+                420.0,
+                240.0
+              ],
+              [
+                455.0,
+                280.0
+              ],
+              [
+                480.0,
+                325.0
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 6,
+            "tracejado": false
+          },
+          {
+            "t": "caminho",
+            "d": "M191.9,151.6 L190.7,153.6 L188.5,155.1 L185.4,156.2 L181.6,156.8 L177.1,156.8 L172.1,156.4 L166.7,155.5 L161.2,154.0 L155.6,152.2 L150.1,150.0 L144.9,147.5 L140.2,144.8 L136.1,141.9 L132.7,138.9 L130.1,136.0 L128.5,133.3 L127.8,130.7 L128.1,128.4 L129.3,126.4 L131.5,124.9 L134.6,123.8 L138.4,123.2 L142.9,123.2 L147.9,123.6 L153.3,124.5 L158.8,126.0 L164.4,127.8 L169.9,130.0 L175.1,132.5 L179.8,135.2 L183.9,138.1 L187.3,141.1 L189.9,144.0 L191.5,146.7 L192.2,149.3 L191.9,151.6 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": "#c9ced6",
+            "tracejado": false
+          },
+          {
+            "t": "circ",
+            "x": 370.0,
+            "y": 245.0,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 380.0,
+            "y": 237.0,
+            "txt": "CM",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c3g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                185.9,
+                209.1
+              ],
+              [
+                239.0,
+                207.1
+              ],
+              [
+                290.6,
+                201.3
+              ],
+              [
+                340.0,
+                190.0
+              ],
+              [
+                383.8,
+                191.7
+              ],
+              [
+                432.9,
+                206.4
+              ],
+              [
+                480.3,
+                230.4
+              ],
+              [
+                520.4,
+                262.7
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M188.4,209.9 L187.9,212.2 L186.5,214.4 L184.0,216.5 L180.7,218.5 L176.6,220.3 L171.8,221.7 L166.4,222.9 L160.7,223.7 L154.8,224.1 L148.9,224.1 L143.2,223.7 L137.8,222.9 L132.9,221.8 L128.6,220.3 L125.2,218.6 L122.6,216.6 L121.0,214.5 L120.4,212.3 L120.8,210.0 L122.3,207.7 L124.7,205.6 L128.1,203.6 L132.2,201.9 L137.0,200.4 L142.3,199.3 L148.0,198.5 L153.9,198.1 L159.8,198.1 L165.6,198.5 L171.0,199.2 L175.9,200.4 L180.1,201.8 L183.6,203.5 L186.2,205.5 L187.8,207.6 L188.4,209.9 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": null,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 388.4,
+            "y": 229.8,
+            "r": 6,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 398.4,
+            "y": 221.8,
+            "txt": "CM sobe",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                245
+              ],
+              [
+                540,
+                245
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          }
+        ],
+        "c4": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                186
+              ],
+              [
+                480,
+                186
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 6
+          },
+          {
+            "t": "caminho",
+            "d": "M546.0,186.0 L545.5,188.3 L543.9,190.4 L541.4,192.5 L538.0,194.4 L533.9,196.0 L529.0,197.3 L523.6,198.2 L517.9,198.8 L512.0,199.0 L506.1,198.8 L500.4,198.2 L495.0,197.3 L490.1,196.0 L486.0,194.4 L482.6,192.5 L480.1,190.4 L478.5,188.3 L478.0,186.0 L478.5,183.7 L480.1,181.6 L482.6,179.5 L486.0,177.6 L490.1,176.0 L495.0,174.7 L500.4,173.8 L506.1,173.2 L512.0,173.0 L517.9,173.2 L523.6,173.8 L529.0,174.7 L533.9,176.0 L538.0,177.6 L541.4,179.5 L543.9,181.6 L545.5,183.7 L546.0,186.0 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": "#c9ced6",
+            "tracejado": false
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 180,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 172,
+            "txt": "CM",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
+        "c4g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                186
+              ],
+              [
+                540,
+                186
+              ]
+            ],
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M606.0,186.0 L605.5,188.3 L603.9,190.4 L601.4,192.5 L598.0,194.4 L593.9,196.0 L589.0,197.3 L583.6,198.2 L577.9,198.8 L572.0,199.0 L566.1,198.8 L560.4,198.2 L555.0,197.3 L550.1,196.0 L546.0,194.4 L542.6,192.5 L540.1,190.4 L538.5,188.3 L538.0,186.0 L538.5,183.7 L540.1,181.6 L542.6,179.5 L546.0,177.6 L550.1,176.0 L555.0,174.7 L560.4,173.8 L566.1,173.2 L572.0,173.0 L577.9,173.2 L583.6,173.8 L589.0,174.7 L593.9,176.0 L598.0,177.6 L601.4,179.5 L603.9,181.6 L605.5,183.7 L606.0,186.0 Z",
+            "cor": "#5b6676",
+            "larg": 2.5,
+            "preench": null,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 180,
+            "r": 6,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 410,
+            "y": 172,
+            "txt": "CM",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          },
+          {
+            "t": "seta",
+            "de": [
+              400,
+              180
+            ],
+            "para": [
+              400,
+              250
+            ],
+            "cor": "peso",
+            "larg": 3,
+            "rotulo": "P",
+            "rot_em": [
+              412,
+              248
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                180
+              ],
+              [
+                340,
+                270
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                435.0,
+                150.0
+              ],
+              [
+                434.8,
+                154.0
+              ],
+              [
+                434.8,
+                158.0
+              ],
+              [
+                434.9,
+                161.9
+              ],
+              [
+                435.2,
+                165.7
+              ],
+              [
+                435.6,
+                169.5
+              ],
+              [
+                436.2,
+                173.3
+              ],
+              [
+                436.9,
+                176.9
+              ],
+              [
+                437.8,
+                180.6
+              ],
+              [
+                438.8,
+                184.2
+              ],
+              [
+                440.0,
+                187.7
+              ],
+              [
+                441.3,
+                191.2
+              ],
+              [
+                442.8,
+                194.6
+              ],
+              [
+                444.4,
+                197.9
+              ],
+              [
+                446.2,
+                201.3
+              ],
+              [
+                448.1,
+                204.5
+              ],
+              [
+                450.2,
+                207.7
+              ],
+              [
+                452.4,
+                210.9
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.2
+          },
+          {
+            "t": "seta",
+            "de": [
+              450.2,
+              207.7
+            ],
+            "para": [
+              460.0,
+              220.0
+            ],
+            "cor": "perigo",
+            "larg": 2.6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 300,
+            "txt": "o peso gira a colher",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "middle",
+            "tam": 12
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 316,
+            "txt": "para fora: não volta",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "middle",
+            "tam": 12
+          }
+        ]
+      },
+      "animacoes": {
+        "a1": {
+          "alvo": "c1",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              1.8
+            ],
+            [
+              60,
+              7.2
+            ],
+            [
+              90,
+              16.2
+            ],
+            [
+              120,
+              28.8
+            ]
+          ],
+          "duracao": 1.6,
+          "pausa": 1
+        },
+        "a2": {
+          "alvo": "c2",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              -4
+            ],
+            [
+              90,
+              -16.2
+            ],
+            [
+              45,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -45,
+              -4
+            ],
+            [
+              -90,
+              -16.2
+            ],
+            [
+              -45,
+              -4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "duracao": 3,
+          "pausa": 0.4
+        },
+        "a3": {
+          "alvo": "c3",
+          "tipo": "oscilar",
+          "graus": 18,
+          "centro": [
+            340,
+            190
+          ],
+          "periodo": 2.4
+        }
+      }
+    }
+  },
   "metodos": [
     {
-      "nome": "O centro de massa sobe ou desce",
+      "nome": "Imagem por imagem",
       "telas": [
         {
           "titulo": "O critério",
+          "cena": {
+            "mostrar": [
+              "xicara"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "Equilíbrio estável: um pequeno deslocamento faz o centro de massa <b>subir</b> (energia potencial mínima), ou o torque do peso traz o corpo de volta."
+              "html": "Equilíbrio estável: depois de um pequeno deslocamento, o corpo tende a voltar. Para a colher, isso acontece quando o deslocamento faz o <b>centro de massa (CM) subir</b>: o peso a traz de volta para a posição mais baixa."
+            },
+            {
+              "t": "texto",
+              "html": "Se o deslocamento faz o CM descer, o peso afasta ainda mais a colher: equilíbrio instável."
+            },
+            {
+              "t": "texto",
+              "html": "Nos esquemas, a curvatura da colher está exagerada para facilitar a visualização."
             }
           ]
         },
         {
-          "titulo": "As quatro imagens",
+          "titulo": "Imagem 1",
+          "cena": {
+            "mostrar": [
+              "xicara",
+              "c1",
+              "c1g"
+            ],
+            "animar": [
+              "a1"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "1: a colher se apoia pela parte côncava, como um vale; ao deslizar, o centro de massa desce: instável."
+              "html": "<b>Imagem 1.</b> A colher se apoia na borda por um trecho curvado para cima, como um vale."
             },
             {
               "t": "texto",
-              "html": "2: a colher está virada, como uma lombada; ao deslizar, ela precisa subir: <b>estável</b>."
+              "html": "<b>Instável.</b> Ao deslizar na horizontal, a borda passa a tocar um ponto mais alto do vale: a colher toda <b>desce</b>, e o centro de massa também. O deslocamento aumenta: instável."
+            }
+          ]
+        },
+        {
+          "titulo": "Imagem 2",
+          "cena": {
+            "mostrar": [
+              "xicara",
+              "c2",
+              "c2g"
+            ],
+            "animar": [
+              "a2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Imagem 2.</b> A colher se apoia na borda por um trecho curvado para baixo, como uma lombada."
             },
             {
               "t": "texto",
-              "html": "3: pendurada, com o centro de massa abaixo do apoio; o torque do peso a traz de volta: <b>estável</b>."
+              "html": "<b>Estável.</b> Ao deslizar, a borda passa a tocar um ponto mais baixo da lombada: a colher precisa <b>subir</b>, e o centro de massa sobe. O peso a traz de volta: estável."
+            }
+          ]
+        },
+        {
+          "titulo": "Imagem 3",
+          "cena": {
+            "mostrar": [
+              "xicara",
+              "c3",
+              "c3g"
+            ],
+            "animar": [
+              "a3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Imagem 3.</b> A colher está pendurada na borda, com o centro de massa <b>abaixo</b> do ponto de apoio."
             },
             {
               "t": "texto",
-              "html": "4: deslocada pelo cabo, o centro de massa sai da vertical do apoio e o torque aumenta o deslocamento: instável."
+              "html": "<b>Estável.</b> Ao girar a colher em torno da borda, o centro de massa sobe; o peso gera um torque que a traz de volta, como num pêndulo: estável."
+            }
+          ]
+        },
+        {
+          "titulo": "Imagem 4",
+          "cena": {
+            "mostrar": [
+              "xicara",
+              "c4",
+              "c4g"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Imagem 4.</b> A colher está equilibrada com o centro de massa exatamente sobre a borda."
+            },
+            {
+              "t": "texto",
+              "html": "<b>Instável.</b> Deslocada ao longo do cabo, o centro de massa sai da vertical do apoio. O peso passa a gerar um torque que gira a colher para fora e aumenta o deslocamento: instável."
+            }
+          ]
+        },
+        {
+          "titulo": "As alternativas",
+          "cena": {
+            "mostrar": [
+              "xicara"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Estáveis: imagens <b>2 e 3</b>."
+            },
+            {
+              "t": "texto",
+              "html": "(A) 1 e 2 e (C) 1 e 3 incluem a imagem 1, instável. (B) 2 e 4 e (D) 3 e 4 incluem a imagem 4, instável. Só (E) 2 e 3 reúne as duas estáveis."
             },
             {
               "t": "gabarito",
@@ -52,5 +1438,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faça desenhos e animações que ajudem o aluno a visualizar, por favor.",
+    "atualizadoEm": "2026-12-08T20:06:46.026Z"
+  }
 }

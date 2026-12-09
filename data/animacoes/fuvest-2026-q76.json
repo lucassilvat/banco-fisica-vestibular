@@ -599,7 +599,7 @@
           ]
         },
         {
-          "titulo": "As intensidades",
+          "titulo": "Isolando a intensidade",
           "cena": {
             "mostrar": [
               "audiograma",
@@ -609,7 +609,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Da definição dada:"
+              "html": "Da definição dada, isolando I:"
             },
             {
               "t": "eq",
@@ -622,10 +622,37 @@
             {
               "t": "eq",
               "tex": "\\dfrac{I}{I_{0}} = 10^{\\alpha/10}"
+            }
+          ]
+        },
+        {
+          "titulo": "Substituindo os valores",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em 8000 Hz, α = 50 dB:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I_{8000}}{I_{0}} = 10^{50/10} = 10^{5}"
             },
             {
               "t": "eq",
               "tex": "I_{8000} = 10^{5}\\, I_{0}"
+            },
+            {
+              "t": "texto",
+              "html": "Em 500 Hz, α = 20 dB:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I_{500}}{I_{0}} = 10^{20/10} = 10^{2}"
             },
             {
               "t": "eq",
@@ -668,5 +695,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Indique que o alfa vale 50 dB e 20 dB e substitua na fórmula que vc produziu.",
+    "atualizadoEm": "2026-12-08T20:10:40.645Z"
+  }
 }

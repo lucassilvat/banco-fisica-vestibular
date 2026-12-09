@@ -1284,56 +1284,26 @@
   },
   "metodos": [
     {
-      "nome": "Leitura do gráfico",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "A capacidade vital forçada",
+          "titulo": "O gráfico",
           "cena": {
             "mostrar": [
               "eixos",
               "curva-a",
-              "curva-b",
-              "cvf"
+              "curva-b"
             ]
           },
           "blocos": [
             {
               "t": "texto",
-              "html": "A CVF é o valor final das curvas: as duas chegam a cerca de 6,5 L (descarta A)."
+              "html": "Duas leituras das curvas resolvem a questão: a <b>CVF</b>, valor final de cada curva, e o <b>VEF1</b>, volume em t = 1 s."
             }
           ]
         },
         {
-          "titulo": "O primeiro segundo",
-          "cena": {
-            "mostrar": [
-              "eixos",
-              "curva-a",
-              "curva-b",
-              "cvf",
-              "leitura"
-            ],
-            "destacar": [
-              "leitura"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "O VEF1 é o volume em t = 1 s: cerca de 5,0 L para A e 4,0 L para B (descarta B)."
-            },
-            {
-              "t": "eq",
-              "tex": "\\dfrac{VEF1_{A}}{CVF} = \\dfrac{5,0}{6,5} \\approx 0,77 = 77\\%"
-            },
-            {
-              "t": "eq",
-              "tex": "\\dfrac{VEF1_{B}}{CVF} = \\dfrac{4,0}{6,5} \\approx 0,62 = 62\\%"
-            }
-          ]
-        },
-        {
-          "titulo": "O diagnóstico",
+          "titulo": "Alternativa A",
           "cena": {
             "mostrar": [
               "eixos",
@@ -1345,12 +1315,152 @@
           },
           "blocos": [
             {
-              "t": "texto",
-              "html": "B fica abaixo de 70%: padrão obstrutivo (descarta E)."
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A CVF do paciente B é maior que a do paciente A."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As duas curvas tendem ao mesmo valor final, cerca de 6,5 L: as CVF são iguais."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Os dois pacientes apresentam a mesma medida de VEF1."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em t = 1 s, a curva A está em cerca de 5,0 L e a curva B, em cerca de 4,0 L: os VEF1 são diferentes."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O paciente B apresenta um padrão obstrutivo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Calculando a razão VEF1/CVF de cada paciente:"
+            },
+            {
+              "t": "eq",
+              "tex": "A:\\ \\dfrac{5,0}{6,5} \\approx 0,77 = 77\\%"
+            },
+            {
+              "t": "eq",
+              "tex": "B:\\ \\dfrac{4,0}{6,5} \\approx 0,62 = 62\\%"
             },
             {
               "t": "texto",
-              "html": "No primeiro segundo, A expira 5 L/s e B, 4 L/s: o fluxo de A é maior (descarta D)."
+              "html": "B fica abaixo de 70%: padrão obstrutivo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "No primeiro segundo, o fluxo de ar expirado, em litros por segundo, é menor para o paciente A que para o B."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Fluxo médio é volume dividido por tempo. No primeiro segundo:"
+            },
+            {
+              "t": "eq",
+              "tex": "A:\\ \\dfrac{5,0\\ \\text{L}}{1\\ \\text{s}} = 5,0\\ \\text{L/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "B:\\ \\dfrac{4,0\\ \\text{L}}{1\\ \\text{s}} = 4,0\\ \\text{L/s}"
+            },
+            {
+              "t": "texto",
+              "html": "O fluxo de A é <b>maior</b> que o de B."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Não é possível diagnosticar um quadro de obstrução ao fluxo aéreo em nenhum dos pacientes."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Como visto na alternativa C, a razão de B (62%) é menor que 70%: é possível diagnosticar obstrução no paciente B."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
             },
             {
               "t": "gabarito",
@@ -1366,5 +1476,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Itere alternativa por alternativa, como pedido nas outras questões.",
+    "atualizadoEm": "2026-12-08T23:59:19.386Z"
+  }
 }

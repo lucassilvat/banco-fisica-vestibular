@@ -137,7 +137,7 @@
   },
   "metodos": [
     {
-      "nome": "Raiz cúbica da energia",
+      "nome": "Novos raios e alternativas",
       "telas": [
         {
           "titulo": "A energia da bomba",
@@ -195,24 +195,122 @@
           ]
         },
         {
-          "titulo": "Os pontos turísticos",
+          "titulo": "Alternativa A",
           "cena": {
             "mostrar": [
               "zonas",
               "locais"
-            ],
-            "destacar": [
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O Jumeirah Burj Al Arab seria completamente vaporizado pela zona da bola de fogo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O Burj Al Arab está a 11 km; a bola de fogo vai só até 1 km. Entre 10 km e 20 km, ele fica na zona de danos leves."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "A zona de destruição total se estenderia até um raio de 2,0 km, atingindo a área de Business Bay."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "2,0 km era o raio de destruição total para a energia de referência. Com a energia 8 vezes maior, o raio dobra: a destruição total vai até <b>4 km</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O Dubai Mall estaria dentro da zona de vaporização instantânea."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O Dubai Mall está a 0,4 km, dentro da bola de fogo, que agora vai até 1 km: é vaporizado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Pessoas localizadas em Port Rashid estariam seguras de qualquer efeito térmico, sofrendo apenas com vidros quebrados."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Port Rashid está a 8,2 km, dentro da zona de danos por calor (até 10 km): roupas pegam fogo e há queimaduras de 3º grau. Não estaria seguro."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Nenhum dos pontos turísticos mencionados teria danos leves."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O Burj Al Arab, a 11 km, fica entre 10 km e 20 km: sofre danos leves."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "zonas",
               "locais"
             ]
           },
           "blocos": [
             {
               "t": "texto",
-              "html": "O Dubai Mall, a 0,4 km, fica dentro da bola de fogo (1 km): é vaporizado."
-            },
-            {
-              "t": "texto",
-              "html": "O Burj Al Arab (11 km) sofre danos leves (descarta A e E); a destruição total vai até 4 km (descarta B); Port Rashid (8,2 km) está na zona de danos por calor (descarta D)."
+              "html": "Só a alternativa C é verdadeira."
             },
             {
               "t": "gabarito",
@@ -228,5 +326,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Depois de estabelecidos os novos raios, passe alternativa por alternativa julgando se são verdadeira ou falsas.",
+    "atualizadoEm": "2026-12-08T23:42:48.985Z"
+  }
 }

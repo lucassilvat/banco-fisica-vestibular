@@ -15,7 +15,15 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   2026 Q76/Q77 com as linhas de leitura; 2027 Q74 com o ângulo θ; 2024 Q27 com as forças nos pontos de
   aplicação. Contas saem dos desenhos e ficam na lousa; questões sem figura útil só na lousa.
 - 2025 Q61: a resolução não reproduz os versos citados no enunciado.
-- Publicadas no app de revisão; aguardam a revisão do Lucas.
+- **Análise de afirmativas, alternativa por alternativa** (pedido do Lucas): uma tela por alternativa, com
+  o texto literal da alternativa em destaque, o selo Verdadeira/Falsa e a justificativa, sem eliminação;
+  trechos do texto da prova citados quando justificam. Novos blocos do player: `alternativa`, `veredito`
+  e `citacao` (não mudam nenhuma resolução já aprovada). Regras em `docs/ANIMACOES.md`, seção 6.
+- Revisão: 28 aprovadas (246 no site público). As 17 comentadas foram refeitas e voltaram para revisão:
+  2027 Q28, Q36, Q41, Q42, Q54, Q56 e Q62, 2026 Q25 e Q61 e 2025 Q23 e Q59 no novo formato; 2027 Q35 com
+  x = k₁c₁ + k₂c₂ e um sistema para x e outro para y; 2026 Q71 só por comparação; 2026 Q73 com o
+  esquema de cada colher e animação; 2026 Q76 substituindo α = 50 dB e 20 dB; 2025 Q33 por Torricelli;
+  2024 Q73 com os fusos completos.
 
 ## v2.25.0 — 2026-12-06
 

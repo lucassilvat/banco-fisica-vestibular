@@ -7,14 +7,18 @@
   ],
   "metodos": [
     {
-      "nome": "MUV até parar",
+      "nome": "Torricelli",
       "telas": [
         {
           "titulo": "A velocidade inicial",
           "blocos": [
             {
               "t": "eq",
-              "tex": "a = 200\\, g = 200 \\cdot 10 = 2\\,000\\ \\text{m/s}^{2}"
+              "tex": "a = -200\\, g = -200 \\cdot 10 = -2\\,000\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica desaceleração (sentido positivo: o do movimento)."
             },
             {
               "t": "eq",
@@ -22,11 +26,11 @@
             },
             {
               "t": "texto",
-              "html": "O crânio freia até parar (v = 0), com aceleração contrária ao movimento:"
+              "html": "O crânio para no fim do intervalo (v = 0):"
             },
             {
               "t": "eq",
-              "tex": "v = v_{0} - a\\, t"
+              "tex": "v = v_{0} + a\\, t"
             },
             {
               "t": "eq",
@@ -43,19 +47,27 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "No MUV, a velocidade média é a média das velocidades inicial e final:"
+              "html": "Equação de Torricelli:"
             },
             {
               "t": "eq",
-              "tex": "d = \\dfrac{v_{0} + v}{2}\\, t"
+              "tex": "v^{2} = v_{0}^{2} + 2\\, a\\, \\Delta s"
             },
             {
               "t": "eq",
-              "tex": "d = \\dfrac{4 + 0}{2} \\cdot 2 \\cdot 10^{-3}"
+              "tex": "0 = 4^{2} + 2 \\cdot (-2\\,000) \\cdot \\Delta s"
             },
             {
               "t": "eq",
-              "tex": "d = 4 \\cdot 10^{-3}\\ \\text{m} = 4,0\\ \\text{mm}"
+              "tex": "0 = 16 - 4\\,000\\, \\Delta s"
+            },
+            {
+              "t": "eq",
+              "tex": "4\\,000\\, \\Delta s = 16"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = \\dfrac{16}{4\\,000} = 0,004\\ \\text{m} = 4,0\\ \\text{mm}"
             },
             {
               "t": "gabarito",
@@ -71,5 +83,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Resolva por Torricelli.",
+    "atualizadoEm": "2026-12-07T17:47:25.863Z"
+  }
 }

@@ -555,10 +555,10 @@
   },
   "metodos": [
     {
-      "nome": "Leitura do gráfico",
+      "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "As retas",
+          "titulo": "O gráfico",
           "cena": {
             "mostrar": [
               "eixos",
@@ -568,50 +568,141 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "As três barras medem 10,0 m a 0 ºC. A 200 ºC: polietileno 10,4 m; cobre 10,1 m; alumínio ≈ 10,04 m."
-            },
-            {
-              "t": "texto",
-              "html": "A: o comprimento comum é a 0 ºC. C: a reta do alumínio é menos inclinada que a do cobre, logo seu α é menor."
-            },
-            {
-              "t": "texto",
-              "html": "B: o cobre vai de 10,05 m (100 ºC) a 10,10 m (200 ºC): aumenta 0,05 m."
+              "html": "No gráfico, as três barras medem 10,0 m a 0 ºC. A 200 ºC: polietileno 10,4 m; cobre 10,1 m; alumínio cerca de 10,04 m."
             }
           ]
         },
         {
-          "titulo": "O polietileno",
+          "titulo": "Alternativa A",
           "cena": {
             "mostrar": [
               "eixos",
               "retas",
               "leitura"
-            ],
-            "destacar": [
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O gráfico mostra curvas para três barras que possuem o mesmo comprimento à temperatura de 30°C."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As três retas partem do mesmo ponto em <b>0 ºC</b> (10,0 m). A 30 ºC, elas já estão separadas: os comprimentos são diferentes."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Em um processo de aquecimento entre 100°C e 200°C, o comprimento da barra de cobre aumenta em 0,1 m."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Lendo a reta do cobre: 10,05 m em 100 ºC e 10,10 m em 200 ºC."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta L = 10,10 - 10,05 = 0,05\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "O aumento é de 0,05 m, e não de 0,1 m."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O coeficiente de expansão linear do alumínio é maior do que o do cobre."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As barras têm o mesmo L<sub>0</sub>; pela relação dada, ΔL = α L<sub>0</sub> ΔT, a reta mais inclinada tem o maior α. A reta do alumínio é <b>menos</b> inclinada que a do cobre: o α do alumínio é menor."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Partindo de 0°C, aumentar em 10 cm o comprimento da barra de polietileno requer elevar sua temperatura até 50°C."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na reta do polietileno, o comprimento chega a 10,1 m em 50 ºC: aumento de 0,1 m = 10 cm."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Duas barras de comprimentos 5 m e 10 m a 0°C, feitas do mesmo material, sofrem iguais incrementos de comprimento quando levadas de 0°C a 100°C."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Pela relação dada, ΔL = α L<sub>0</sub> ΔT: para o mesmo material e o mesmo ΔT, o aumento é proporcional a L<sub>0</sub>. A barra de 10 m dilata o dobro da de 5 m."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "retas",
               "leitura"
             ]
           },
           "blocos": [
             {
               "t": "texto",
-              "html": "Polietileno: pelo gráfico, o comprimento chega a 10,1 m (aumento de 10 cm) em 50 ºC. Conferindo com a fórmula:"
-            },
-            {
-              "t": "eq",
-              "tex": "\\Delta L = \\alpha\\, L_{0}\\, \\Delta T"
-            },
-            {
-              "t": "eq",
-              "tex": "\\alpha\\, L_{0} = \\dfrac{0,4}{200} = 0,002\\ \\text{m/ºC}"
-            },
-            {
-              "t": "eq",
-              "tex": "\\Delta T = \\dfrac{0,10}{0,002} = 50\\ \\text{ºC}"
-            },
-            {
-              "t": "texto",
-              "html": "E: ΔL é proporcional a L<sub>0</sub>; a barra de 10 m dilata o dobro da de 5 m."
+              "html": "Só a alternativa D é verdadeira."
             },
             {
               "t": "gabarito",
@@ -627,5 +718,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa conferir com a fórmula. Vamos fazer o seguinte também, a partir de agora, sempre que for fazer a questões desse tipo (julgar se a afirmação é verdadeira ou falsa), passe por TODAS as alternativas, mesmo as incorretas. Além disso, copie e cole na lousa cada alternativa, para que o estudante não precise voltar à questão para conferir o que a alternativa dizia. Por fim, separe cada \"página\" da lousa em uma alternativa. Não precisa alterar absolutamente nada das que já foram aprovadas nem das que já foram elaboradas nessa rodada.",
+    "atualizadoEm": "2026-12-08T14:35:50.505Z"
+  }
 }
