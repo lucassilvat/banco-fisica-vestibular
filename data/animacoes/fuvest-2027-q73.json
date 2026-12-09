@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2027-q73",
+  "formato": "aula",
   "titulo": "Energia que sobra no fundo da rampa",
   "conceitos": [
     "Energia mecânica",
@@ -118,60 +119,108 @@
             "ancora": "start",
             "txt": "60,3 m"
           }
-        ],
-        "energias": [
-          {
-            "t": "rotulo",
-            "x": 330,
-            "y": 120,
-            "txt": "perda de Ep: 70 · 10 · 60,3 = 42 210 J",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 330,
-            "y": 165,
-            "txt": "dissipado: 10 710 J",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 330,
-            "y": 210,
-            "txt": "Ec = 31 500 J",
-            "cor": "var(--anim-acel)"
-          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Energia potencial perdida",
-      "conceito": "Energia mecânica",
-      "texto": "Da plataforma (70 m) ao ponto mais baixo (9,7 m), Sandro desce 60,3 m. Parte da energia potencial é dissipada por atrito e arrasto.",
-      "cena": {
-        "mostrar": [
-          "rampa",
-          "energias"
-        ]
-      }
-    },
-    {
-      "titulo": "A velocidade",
-      "conceito": "Trabalho de forças dissipativas",
-      "texto": "O que sobra vira energia cinética. Resposta: <b>(D) 108</b>.",
-      "equacoes": [
-        "\\dfrac{70\\,v^{2}}{2} = 31\\,500 \\quad \\Rightarrow \\quad v = 30\\ \\text{m/s} = 108\\ \\text{km/h}"
-      ],
-      "cena": {
-        "destacar": [
-          "energias"
-        ]
-      }
+      "nome": "Energia e trabalho dissipado",
+      "telas": [
+        {
+          "titulo": "A energia potencial perdida",
+          "cena": {
+            "mostrar": [
+              "rampa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Entre a plataforma (70 m) e o ponto mais baixo (9,70 m), a altura cai:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta h = 70 - 9,70 = 60,3\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = m\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta E_{p} = 70 \\cdot 10 \\cdot 60,3 = 42\\,210\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia cinética",
+          "cena": {
+            "mostrar": [
+              "rampa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Parte dessa energia é dissipada pelo atrito e pelo arrasto (10 710 J). O resto vira energia cinética (Sandro parte do repouso):"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = 42\\,210 - 10\\,710 = 31\\,500\\ \\text{J}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{m\\, v^{2}}{2} = 31\\,500"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\dfrac{2 \\cdot 31\\,500}{70}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 900"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 30\\ \\text{m/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Em km/h",
+          "cena": {
+            "mostrar": [
+              "rampa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em km/h, multiplicando por 3,6:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 30 \\cdot 3,6 = 108\\ \\text{km/h}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-09T00:01:32.371Z"
+  }
 }

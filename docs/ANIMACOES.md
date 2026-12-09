@@ -29,7 +29,10 @@ A resolução é dada como um professor faria na lousa:
 - **Telas** de cada método, com **blocos** que aparecem um a um, com pausa proporcional ao
   tamanho: `{"t": "texto", "html": "..."}` (negrito com `<b>` onde importa; LaTeX entre `\(` e
   `\)`), `{"t": "eq", "tex": "..."}` (uma equação por bloco), `{"t": "gabarito", "letra": "A"}` e
-  `{"t": "fim"}`.
+  `{"t": "fim"}`. Para análise de afirmativas (v2.26.0): `{"t": "alternativa", "letra": "A",
+  "html": "..."}` (texto literal da alternativa, em destaque), `{"t": "veredito", "ok": true,
+  "html": "..."}` (selo Verdadeira/Falsa seguido da justificativa) e `{"t": "citacao", "html":
+  "..."}` (trecho do texto da prova entre aspas, em itálico).
 - **Álgebra animada**: marque trechos com `\marca{id}{...}`. No bloco seguinte,
   `"cancelar": ["id", ...]` risca esses trechos da equação anterior antes de mostrar a nova;
   `"mover": ["id"]` leva o trecho (com a mesma marca nas duas equações) da posição antiga para a
@@ -169,7 +172,36 @@ cada item antes de publicar no app para revisão.
   navegadores não esticam a raiz sobre a fração inteira (2019 Q15, 2021 Biológicas Q50). Conferir
   raízes e frações grandes também fora do navegador de teste.
 
-### 6. Processo
+### 6. Questões de afirmativas (Fuvest 2024–2027)
+
+- Questão de **análise de afirmativas** (julgar o que é verdadeiro ou falso): uma **tela por
+  alternativa**, passando por **todas**, inclusive as incorretas. Cada tela começa com o texto da
+  alternativa **copiado literalmente** (bloco `alternativa`, tirado do enunciado por `alts()` no
+  gerador), seguido do veredito (Verdadeira/Falsa) e da justificativa. **Não resolver por
+  eliminação.** Ao final, uma tela de conclusão com o gabarito.
+- Quando a justificativa vem do texto da questão, **transcrever o trecho** (bloco `citacao`).
+- **A cena acompanha a lousa**: em cada tela, a figura mostra a leitura ou o destaque da alternativa
+  daquela tela (e só ela), não a de outra alternativa nem a resposta final (Fuvest 2025 Q59: leitura em
+  30 ºC na A, cobre em 100 e 200 ºC na B, inclinações na C, polietileno em 50 ºC na D). Vale para
+  qualquer resolução: o desenho e a animação refletem o que está escrito na lousa naquele momento.
+- Quando os itens julgados não são as alternativas (imagens, afirmativas I, II, III), julgar item por
+  item, cada um na sua tela, e fechar com as alternativas.
+- O Lucas pode decidir que uma questão fica **sem resolução animada**, só com a resolução comentada
+  (Fuvest 2026 Q73, das colheres): nesse caso, apagar `data/animacoes/<id>.json` e tirar a questão do
+  gerador.
+- Questão direta (de cálculo): pode ir direto à alternativa correta. **Na dúvida, alternativa por
+  alternativa.**
+- Comparação que não exige conta não leva conta (Fuvest 2026 Q71: comparar as temperaturas basta).
+- Quando o enunciado dá uma relação, usá-la como dada, sem “conferir com a fórmula” à parte.
+- Ao substituir na fórmula deduzida, indicar o valor lido e substituir explicitamente (Fuvest 2026
+  Q76: α = 50 dB e α = 20 dB em I/I₀ = 10^(α/10)).
+- Sistemas lineares: escrever as relações como equações (x = k₁c₁ + k₂c₂), não como pares
+  ordenados, e resolver um sistema por incógnita (Fuvest 2027 Q35).
+
+### 7. Processo
+
+- Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de
+  novo **todas** as revisões do lote (`animacoes revisoes`), senão aprovadas voltam a “não revisada”.
 
 - **Cada método se sustenta sozinho**: o aluno pode abrir o método 2 sem ver o 1; um valor calculado
   em outro método é calculado de novo (Unicamp 2024 Q34).

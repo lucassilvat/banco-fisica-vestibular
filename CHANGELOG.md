@@ -4,6 +4,26 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.26.0 — 2026-12-07
+
+- **Fuvest 2027, 2026, 2025 e 2024 no formato aula** (45 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`; gabarito em maiúscula, como na Fuvest.
+- Desenhos novos: 2027 Q35 com o circuito da prova (fontes c₁ e c₂, medidas x e y); 2024 Q57 com o esquema
+  do circuito da protoboard (R₂ ∥ R₃ em série com R₁); 2024 Q27 com o gráfico da densidade do óleo e a
+  leitura em 0,90 g/cm³.
+- Desenhos ajustados: 2027 Q42 com os pontos turísticos na escala dos raios (e Business Bay); 2027 Q62 e
+  2026 Q76/Q77 com as linhas de leitura; 2027 Q74 com o ângulo θ; 2024 Q27 com as forças nos pontos de
+  aplicação. Contas saem dos desenhos e ficam na lousa; questões sem figura útil só na lousa.
+- 2025 Q61: a resolução não reproduz os versos citados no enunciado.
+- **Análise de afirmativas, alternativa por alternativa** (pedido do Lucas): uma tela por alternativa, com
+  o texto literal da alternativa em destaque, o selo Verdadeira/Falsa e a justificativa, sem eliminação;
+  trechos do texto da prova citados quando justificam. Novos blocos do player: `alternativa`, `veredito`
+  e `citacao` (não mudam nenhuma resolução já aprovada). Regras em `docs/ANIMACOES.md`, seção 6.
+- Revisão: as 44 aprovadas (262 no site público), depois de refeitas as comentadas (2027 Q35 com
+  x = k₁c₁ + k₂c₂ e um sistema para x e outro para y; 2026 Q71 só por comparação; 2026 Q76 substituindo
+  α = 50 dB e 20 dB; 2025 Q33 por Torricelli; 2024 Q73 com os fusos completos; as afirmativas no novo
+  formato; 2025 Q59 com o gráfico de cada tela mostrando a leitura da alternativa daquela tela). **2026 Q73 (colheres) fica sem resolução animada**, a pedido do Lucas (só a resolução comentada).
+
 ## v2.25.0 — 2026-12-06
 
 - **Unicamp 2018, 2017 e 2016 no formato aula** (34 questões: 2018 Q38 a Q48; 2017 Q32, Q35, Q38 e Q57 a

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2024-q57",
+  "formato": "aula",
   "titulo": "O circuito montado na protoboard",
   "conceitos": [
     "Associação mista de resistores",
@@ -9,167 +10,420 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "bateria": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                120
+              ],
+              [
+                100,
+                190
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                220
+              ],
+              [
+                100,
+                300
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                190
+              ],
+              [
+                120,
+                190
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                220
+              ],
+              [
+                110,
+                220
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "R₂ e R₃ nos mesmos nós",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "paralelo: 50 kΩ",
+            "x": 70,
+            "y": 210,
+            "txt": "5 V",
             "negrito": true,
             "ancora": "end"
           }
         ],
-        "etapa-2": [
+        "fios": [
           {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                120
+              ],
+              [
+                200,
+                120
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2.2
           },
           {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "150 + 50",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                120
+              ],
+              [
+                440,
+                120
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                120
+              ],
+              [
+                340,
+                180
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "em série com R₁",
-            "mudo": true,
-            "ancora": "start"
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                240
+              ],
+              [
+                340,
+                300
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "R_{eq} = 200 kΩ",
-            "negrito": true,
-            "ancora": "end"
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                120
+              ],
+              [
+                440,
+                180
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                240
+              ],
+              [
+                440,
+                300
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                300
+              ],
+              [
+                440,
+                300
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 120,
+            "r": 4,
+            "cor": "tinta",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 300,
+            "r": 4,
+            "cor": "tinta",
+            "borda": "tinta"
           }
         ],
-        "etapa-3": [
+        "resistores": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                120
+              ],
+              [
+                260,
+                120
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M200.0,111.0 L260.0,111.0 L260.0,129.0 L200.0,129.0 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                180
+              ],
+              [
+                340,
+                240
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M349.0,180.0 L349.0,240.0 L331.0,240.0 L331.0,180.0 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                180
+              ],
+              [
+                440,
+                240
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.2
+          },
+          {
+            "t": "caminho",
+            "d": "M449.0,180.0 L449.0,240.0 L431.0,240.0 L431.0,180.0 Z",
+            "cor": "tinta",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 230,
+            "y": 100,
+            "txt": "R₁ = 150 kΩ",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 326,
+            "y": 214,
+            "txt": "R₃ = 100 kΩ",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 456,
+            "y": 214,
+            "txt": "R₂ = 100 kΩ",
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "corrente": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              140,
+              108
             ],
             "para": [
-              250.0,
-              145
+              185,
+              108
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "5 ÷ 200 × 10^{3}",
+            "x": 150,
+            "y": 98,
+            "txt": "i",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "corrente em R₁ (toda a da fonte)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "25,0 μA",
-            "negrito": true,
-            "ancora": "end"
+            "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Lendo a placa",
-      "conceito": "Associação mista de resistores",
-      "texto": "Os furos de uma mesma linha estão em curto. R<sub>2</sub> e R<sub>3</sub> têm os terminais nas mesmas linhas: estão em paralelo, e o conjunto está em série com R<sub>1</sub>.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A corrente",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "Toda a corrente da fonte passa por R<sub>1</sub>. Resposta: <b>(C) 25,0 μA</b>.",
-      "equacoes": [
-        "i = \\dfrac{5}{200 \\times 10^{3}} = 2,5 \\times 10^{-5}\\ \\text{A}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Associação mista",
+      "telas": [
+        {
+          "titulo": "O esquema",
+          "cena": {
+            "mostrar": [
+              "bateria",
+              "fios",
+              "resistores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na protoboard, R<sub>2</sub> e R<sub>3</sub> têm os dois terminais nas mesmas linhas (nós): estão em <b>paralelo</b>. Esse conjunto está em série com R<sub>1</sub>, ligado ao cabo vermelho."
+            }
+          ]
+        },
+        {
+          "titulo": "A resistência equivalente",
+          "cena": {
+            "mostrar": [
+              "bateria",
+              "fios",
+              "resistores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Paralelo de dois resistores iguais:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{23} = \\dfrac{100 \\cdot 100}{100 + 100} = 50\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Em série com R<sub>1</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{eq} = 150 + 50 = 200\\ \\text{k}\\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente em R₁",
+          "cena": {
+            "mostrar": [
+              "bateria",
+              "fios",
+              "resistores",
+              "corrente"
+            ],
+            "destacar": [
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Toda a corrente da fonte passa por R<sub>1</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R_{eq}\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{i}{i} = \\dfrac{U}{R_{eq}}",
+              "mover": [
+                "i"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{5}{200 \\cdot 10^{3}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 2,5 \\cdot 10^{-5}\\ \\text{A} = 25,0\\ \\mu\\text{A}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T16:49:51.491Z"
+  }
 }

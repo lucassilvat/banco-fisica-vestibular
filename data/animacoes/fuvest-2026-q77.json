@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2026-q77",
+  "formato": "aula",
   "titulo": "O comprimento de onda da melhor audição",
   "conceitos": [
     "Equação fundamental da ondulatória",
@@ -509,43 +510,104 @@
             "larg": 3
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                110
+              ],
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                50
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
             "t": "rotulo",
-            "x": 330,
-            "y": 380,
-            "txt": "menor α: 15 dB em 1 000 Hz",
+            "x": 380,
+            "y": 92,
+            "txt": "menor α: 15 dB em 1000 Hz",
             "cor": "var(--danger)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A melhor resposta",
-      "conceito": "Leitura de gráficos",
-      "texto": "Quanto menor α, melhor a audição. O menor valor, 15 dB, ocorre em 1 000 Hz.",
-      "cena": {
-        "mostrar": [
-          "audiograma",
-          "leitura"
-        ]
-      }
-    },
-    {
-      "titulo": "O comprimento de onda",
-      "conceito": "Equação fundamental da ondulatória",
-      "texto": "Resposta: <b>(D) 34 cm</b>.",
-      "equacoes": [
-        "\\lambda = \\dfrac{340}{1\\,000} = 0,34\\ \\text{m} = 34\\ \\text{cm}"
-      ],
-      "cena": {
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Equação fundamental",
+      "telas": [
+        {
+          "titulo": "Leitura do gráfico",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A melhor resposta é a de <b>menor</b> α: 15 dB, em f = 1000 Hz."
+            }
+          ]
+        },
+        {
+          "titulo": "O comprimento de onda",
+          "cena": {
+            "mostrar": [
+              "audiograma",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "v = \\lambda\\, \\marca{f}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = \\dfrac{v}{\\marca{f}{f}}",
+              "mover": [
+                "f"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = \\dfrac{340}{1\\,000}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = 0,34\\ \\text{m} = 34\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-08T20:23:23.350Z"
+  }
 }

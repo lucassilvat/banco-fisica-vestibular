@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2024-q55",
+  "formato": "aula",
   "titulo": "O campo no ponto médio entre os geradores",
   "conceitos": [
     "Campo elétrico"
@@ -162,36 +163,83 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Cada esfera como carga pontual",
-      "conceito": "Campo elétrico",
-      "texto": "Fora da esfera, o campo é o de uma carga pontual no centro. Em P, o campo de A aponta para longe de A (direita); o de B, para longe de B (esquerda), com o dobro do módulo.",
-      "cena": {
-        "mostrar": [
-          "geradores",
-          "campos"
-        ]
-      }
-    },
-    {
-      "titulo": "A resultante",
-      "conceito": "Campo elétrico",
-      "texto": "Resposta: <b>(C) ←</b>.",
-      "equacoes": [
-        "E_{P} = \\dfrac{2kQ}{d^{2}} - \\dfrac{kQ}{d^{2}} = \\dfrac{kQ}{d^{2}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "resultante"
-        ],
-        "destacar": [
-          "resultante"
-        ]
-      }
+      "nome": "Campo de cargas pontuais",
+      "telas": [
+        {
+          "titulo": "Os dois campos",
+          "cena": {
+            "mostrar": [
+              "geradores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fora da cúpula, a carga esférica gera o campo de uma carga pontual no centro:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{k\\, |q|}{d^{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "Em P, à mesma distância d dos dois centros. As cargas são positivas: cada campo aponta para <b>longe</b> da sua carga."
+            }
+          ]
+        },
+        {
+          "titulo": "A resultante",
+          "cena": {
+            "mostrar": [
+              "geradores",
+              "campos",
+              "resultante"
+            ],
+            "destacar": [
+              "resultante"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "E_{A} = \\dfrac{k\\, Q}{d^{2}}\\ \\text{(para a direita)}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{B} = \\dfrac{2\\, k\\, Q}{d^{2}}\\ \\text{(para a esquerda)}"
+            },
+            {
+              "t": "texto",
+              "html": "Com o sentido positivo para a direita:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{R} = \\dfrac{k\\, Q}{d^{2}} - \\dfrac{2\\, k\\, Q}{d^{2}} = -\\dfrac{k\\, Q}{d^{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica que a resultante aponta para a <b>esquerda</b> (←)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T16:48:05.362Z"
+  }
 }

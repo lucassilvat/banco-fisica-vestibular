@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2027-q62",
+  "formato": "aula",
   "titulo": "Lendo a espirometria no gráfico",
   "conceitos": [
     "Leitura de gráficos",
@@ -1207,51 +1208,278 @@
             "borda": "tinta"
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                115.7
+              ],
+              [
+                158.8,
+                115.7
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                158.6
+              ],
+              [
+                158.8,
+                158.6
+              ]
+            ],
+            "cor": "normal",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
             "t": "rotulo",
-            "x": 393.8,
-            "y": 141.4,
-            "txt": "A: 5,0/6,5 ≈ 77 %",
+            "x": 290,
+            "y": 118,
+            "txt": "VEF1 de A ≈ 5,0 L",
             "cor": "var(--danger)"
           },
           {
             "t": "rotulo",
-            "x": 393.8,
-            "y": 184.3,
-            "txt": "B: 4,0/6,5 ≈ 62 % < 70 %",
+            "x": 290,
+            "y": 172,
+            "txt": "VEF1 de B ≈ 4,0 L",
             "cor": "var(--accent)"
+          }
+        ],
+        "cvf": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                51.4
+              ],
+              [
+                570,
+                51.4
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 30,
+            "txt": "CVF ≈ 6,5 L (A e B)",
+            "cor": "var(--ink)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "CVF e VEF1",
-      "conceito": "Leitura de gráficos",
-      "texto": "A CVF é o valor final das curvas: cerca de 6,5 L para os dois. O VEF1 é o volume em t = 1 s: A ≈ 5,0 L e B ≈ 4,0 L.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva-a",
-          "curva-b"
-        ]
-      }
-    },
-    {
-      "titulo": "A razão",
-      "conceito": "Leitura de gráficos",
-      "texto": "Para B, a razão fica abaixo de 70 %: padrão obstrutivo. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "leitura"
-        ],
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O gráfico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Duas leituras das curvas resolvem a questão: a <b>CVF</b>, valor final de cada curva, e o <b>VEF1</b>, volume em t = 1 s."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A CVF do paciente B é maior que a do paciente A."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As duas curvas tendem ao mesmo valor final, cerca de 6,5 L: as CVF são iguais."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Os dois pacientes apresentam a mesma medida de VEF1."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em t = 1 s, a curva A está em cerca de 5,0 L e a curva B, em cerca de 4,0 L: os VEF1 são diferentes."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O paciente B apresenta um padrão obstrutivo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Calculando a razão VEF1/CVF de cada paciente:"
+            },
+            {
+              "t": "eq",
+              "tex": "A:\\ \\dfrac{5,0}{6,5} \\approx 0,77 = 77\\%"
+            },
+            {
+              "t": "eq",
+              "tex": "B:\\ \\dfrac{4,0}{6,5} \\approx 0,62 = 62\\%"
+            },
+            {
+              "t": "texto",
+              "html": "B fica abaixo de 70%: padrão obstrutivo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "No primeiro segundo, o fluxo de ar expirado, em litros por segundo, é menor para o paciente A que para o B."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Fluxo médio é volume dividido por tempo. No primeiro segundo:"
+            },
+            {
+              "t": "eq",
+              "tex": "A:\\ \\dfrac{5,0\\ \\text{L}}{1\\ \\text{s}} = 5,0\\ \\text{L/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "B:\\ \\dfrac{4,0\\ \\text{L}}{1\\ \\text{s}} = 4,0\\ \\text{L/s}"
+            },
+            {
+              "t": "texto",
+              "html": "O fluxo de A é <b>maior</b> que o de B."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Não é possível diagnosticar um quadro de obstrução ao fluxo aéreo em nenhum dos pacientes."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Como visto na alternativa C, a razão de B (62%) é menor que 70%: é possível diagnosticar obstrução no paciente B."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva-a",
+              "curva-b",
+              "cvf",
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Itere alternativa por alternativa, como pedido nas outras questões.",
+    "atualizadoEm": "2026-12-09T01:52:55.017Z"
+  }
 }

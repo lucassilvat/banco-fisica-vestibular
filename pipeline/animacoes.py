@@ -170,7 +170,9 @@ def checar_aula(a: dict, q: dict) -> list[str]:
             for j, b in enumerate(t.get("blocos", []), 1):
                 ob = f"{onde}, bloco {j}"
                 tipo = b.get("t")
-                if tipo == "texto":
+                if tipo in ("texto", "alternativa", "citacao", "veredito"):
+                    if tipo == "alternativa" and not b.get("letra"): e.append(f"{ob}: alternativa sem letra")
+                    if tipo == "veredito" and not isinstance(b.get("ok"), bool): e.append(f"{ob}: veredito sem ok (true/false)")
                     e.extend(checar_latex(b.get("html", ""), ob))
                     if re.search(r"&(?:lt|gt|amp|quot|nbsp);", b.get("html", "")): e.append(f"{ob}: entidade HTML aparece escrita na lousa; use o próprio caractere")
                     resto = TAGS_OK.sub("", re.sub(r"\\\(.+?\\\)", "", b.get("html", "")))

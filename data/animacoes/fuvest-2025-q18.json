@@ -1,174 +1,79 @@
 {
   "id": "fuvest-2025-q18",
+  "formato": "aula",
   "titulo": "A força média que freou o navio",
   "conceitos": [
     "Impulso e quantidade de movimento"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "variação de velocidade (gráfico, 38 s)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 36.0,
-            "txt": "5,32 m.p.h. ≈ 2,66 m/s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              59
-            ],
-            "para": [
-              260.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "massa do navio",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 102.0,
-            "txt": "100 mil t = 10^{8} kg",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              260.0,
-              125
-            ],
-            "para": [
-              260.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 272.0,
-            "y": 135.0,
-            "txt": "m Δv ÷ Δt",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 460,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "força média",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 478,
-            "y": 168.0,
-            "txt": "≈ 7 × 10^{6} N",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os dados",
-      "conceito": "Impulso e quantidade de movimento",
-      "texto": "No gráfico, em 38 s a velocidade cai de 7,82 para 2,5 m.p.h. A massa vai para quilogramas.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Teorema do impulso",
-      "conceito": "Impulso e quantidade de movimento",
-      "texto": "Resposta: <b>(E)</b>.",
-      "equacoes": [
-        "F = \\dfrac{m\\,\\Delta v}{\\Delta t} = \\dfrac{10^{8} \\cdot 2,66}{38} \\approx 7 \\times 10^{6}\\ \\text{N}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Teorema do impulso",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico, durante os 38 s da colisão, a velocidade cai de 7,82 m.p.h. para 2,5 m.p.h."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta v = 7,82 - 2,5 = 5,32\\ \\text{m.p.h.}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta v = 5,32 \\cdot 0,5 \\approx 2,66\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 100\\,000\\ \\text{t} = 10^{5} \\cdot 10^{3} = 10^{8}\\ \\text{kg}"
+            }
+          ]
+        },
+        {
+          "titulo": "A força média",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O impulso da força média é a variação da quantidade de movimento (em módulo):"
+            },
+            {
+              "t": "eq",
+              "tex": "F\\, \\marca{t}{\\Delta t} = m\\, \\Delta v"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{m\\, \\Delta v}{\\marca{t}{\\Delta t}}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{10^{8} \\cdot 2,66}{38}"
+            },
+            {
+              "t": "eq",
+              "tex": "F \\approx 0,07 \\cdot 10^{8} = 7 \\cdot 10^{6}\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T17:07:19.269Z"
+  }
 }

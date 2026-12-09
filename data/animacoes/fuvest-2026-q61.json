@@ -1,214 +1,131 @@
 {
   "id": "fuvest-2026-q61",
+  "formato": "aula",
   "titulo": "O que muda a energia do elétron ejetado",
   "conceitos": [
     "Efeito fotoelétrico"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "falsas": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 30,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 58.0,
-            "txt": "A",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 58.0,
-            "txt": "mais intensidade: mais elétrons, mesma energia",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 58.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 96,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 124.0,
-            "txt": "B",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 124.0,
-            "txt": "superfície maior: mais elétrons",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 124.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 228,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 256.0,
-            "txt": "D",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 256.0,
-            "txt": "função trabalho maior: E_{c} menor",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 256.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 294,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 322.0,
-            "txt": "E",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 322.0,
-            "txt": "fóton menos energético: E_{c} menor",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 322.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          }
-        ],
-        "verdadeiras": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 162,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "normal",
-            "larg": 3,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 190.0,
-            "txt": "C",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 190.0,
-            "txt": "maior frequência: hf maior, E_{c} maior",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 190.0,
-            "txt": "V",
-            "negrito": true,
-            "cor": "normal"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O que está errado",
-      "conceito": "Efeito fotoelétrico",
-      "texto": "Pela equação de Einstein, a energia cinética máxima depende só da energia de cada fóton e da função trabalho. Intensidade e área mudam o número de elétrons, não a energia de cada um.",
-      "equacoes": [
-        "E_{c} = hf - \\varphi"
-      ],
-      "cena": {
-        "mostrar": [
-          "falsas"
-        ]
-      }
-    },
-    {
-      "titulo": "A correta",
-      "conceito": "Efeito fotoelétrico",
-      "texto": "Aumentar a frequência aumenta hf e, com φ fixo, aumenta E<sub>c</sub>. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "verdadeiras"
-        ],
-        "destacar": [
-          "verdadeiras"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A equação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela equação de Einstein, a energia que sobra do fóton, depois de vencer a função trabalho φ, vira energia cinética do elétron:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = h\\, f - \\varphi"
+            },
+            {
+              "t": "texto",
+              "html": "E<sub>c</sub> só aumenta se hf aumentar ou se φ diminuir."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Aumentando a intensidade da luz incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A intensidade é a quantidade de fótons. Mais fótons ejetam mais elétrons, mas cada fóton continua com a mesma energia hf: E<sub>c</sub> não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Usando uma superfície maior."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Uma superfície maior recebe mais fótons e ejeta mais elétrons, mas a energia de cada fóton e a função trabalho do material não mudam: E<sub>c</sub> não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Aumentando a frequência da luz incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com f maior, hf aumenta. Com φ fixo, sobra mais energia: E<sub>c</sub> = hf − φ aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Usando um material com função trabalho maior."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com φ maior, sobra menos energia do fóton: E<sub>c</sub> = hf − φ diminui."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Diminuindo a energia do fóton incidente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com hf menor, sobra menos energia: E<sub>c</sub> diminui, e o elétron pode nem ser ejetado."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Deixo o mesmo comentário que fiz nas outras. Enuncie as alternativas uma a uma em cada lousa, explique o porque de serem verdadeira ou falsas.",
+    "atualizadoEm": "2026-12-09T01:01:39.139Z"
+  }
 }

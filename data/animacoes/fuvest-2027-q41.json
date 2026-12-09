@@ -1,172 +1,123 @@
 {
   "id": "fuvest-2027-q41",
+  "formato": "aula",
   "titulo": "Por que o papel molhado não queima",
   "conceitos": [
     "Calor latente",
     "Mudanças de estado físico"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "combustão do álcool",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "exotérmica (libera calor)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "calor latente alto",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "água no papel",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "aquece e evapora",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "temperatura do papel",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "≈ 100 ºC, abaixo da ignição",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Para onde vai o calor",
-      "conceito": "Calor latente",
-      "texto": "A combustão do álcool libera calor (A é falsa). Esse calor é gasto para aquecer e, sobretudo, evaporar a água do papel.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O papel fica frio demais",
-      "conceito": "Mudanças de estado físico",
-      "texto": "Enquanto há água, a temperatura do papel fica limitada a cerca de 100 ºC, abaixo da temperatura de ignição. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "a combustão do álcool é endotérmica, retirando energia do papel e impedindo sua queima."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A combustão é uma reação <b>exotérmica</b>: libera energia, e a própria chama mostra isso."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "o papel não queima porque a combustão do álcool, nessas condições, consome totalmente a chama, não permitindo a combustão do papel."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A chama não “consome” a si mesma: ela continua enquanto há álcool para queimar. O papel não queima por outro motivo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "a combustão do álcool é exotérmica, mas a água absorve grande parte do calor liberado, mantendo a temperatura do papel baixa e dificultando sua combustão."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O calor liberado pelo álcool é absorvido pela água em que o papel está embebido, sobretudo para evaporá-la:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, L"
+            },
+            {
+              "t": "texto",
+              "html": "O calor latente de vaporização da água é grande. Enquanto houver água, o papel fica perto de 100 ºC, abaixo da sua temperatura de ignição."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "a água reage com a estrutura química do papel e gera moléculas apolares que são menos voláteis, diminuindo sua inflamabilidade."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A água não reage com o papel; só o molha. O efeito que protege o papel é térmico, não químico."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "a liberação de energia em reações exotérmicas envolvendo soluções aquosas ocorre sempre de forma lenta, impedindo que o papel entre em combustão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Reações exotérmicas em meio aquoso não são “sempre lentas”. O que protege o papel não é a rapidez da reação, mas o calor absorvido pela água."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Faço o mesmo comentário que fiz nas outras. Passe alternativa por alternativa, explicando o porque delas serem erradas ou verdadeira.",
+    "atualizadoEm": "2026-12-09T01:46:43.716Z"
+  }
 }

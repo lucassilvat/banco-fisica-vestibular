@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2024-q27",
+  "formato": "aula",
   "titulo": "Quando o fio deixa de ser esticado",
   "conceitos": [
     "Empuxo (princípio de Arquimedes)",
@@ -40,7 +41,7 @@
           {
             "t": "texto",
             "x": 320,
-            "y": 210,
+            "y": 64,
             "txt": "M = 18 g, V = 20 cm³",
             "negrito": true
           },
@@ -64,67 +65,599 @@
           {
             "t": "seta",
             "de": [
-              300,
-              250
+              328,
+              210
             ],
             "para": [
-              300,
-              320
+              328,
+              110
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "rot_em": [
+              340,
+              118
+            ],
+            "ancora": "start",
+            "rotulo": "E"
+          },
+          {
+            "t": "seta",
+            "de": [
+              312,
+              210
+            ],
+            "para": [
+              312,
+              260
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              288,
-              312
+              300,
+              258
             ],
             "ancora": "end",
             "rotulo": "P"
           },
           {
-            "t": "seta",
-            "de": [
-              340,
-              250
-            ],
-            "para": [
-              340,
-              300
-            ],
-            "cor": "acel",
-            "larg": 3,
-            "rot_em": [
-              352,
-              296
-            ],
-            "ancora": "start",
-            "rotulo": "T"
+            "t": "circ",
+            "x": 320,
+            "y": 210,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           },
           {
             "t": "seta",
             "de": [
               320,
-              170
+              250
             ],
             "para": [
               320,
-              70
+              300
             ],
-            "cor": "normal",
+            "cor": "acel",
             "larg": 3,
             "rot_em": [
-              334,
-              80
+              332,
+              298
             ],
             "ancora": "start",
-            "rotulo": "E"
+            "rotulo": "T"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 250,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ],
-        "condicao": [
+        "grafico": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              330
+            ],
+            "para": [
+              600,
+              330
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              330
+            ],
+            "para": [
+              110,
+              22
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 370,
+            "txt": "temperatura (ºC)",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 118,
+            "y": 20,
+            "txt": "densidade (g/cm³)",
+            "mudo": true,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110.0,
+                326
+              ],
+              [
+                110.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 110.0,
+            "y": 348,
+            "txt": "0",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.0,
+                326
+              ],
+              [
+                190.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 190.0,
+            "y": 348,
+            "txt": "50",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.0,
+                30
+              ],
+              [
+                190.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                270.0,
+                326
+              ],
+              [
+                270.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 270.0,
+            "y": 348,
+            "txt": "100",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                270.0,
+                30
+              ],
+              [
+                270.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350.0,
+                326
+              ],
+              [
+                350.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 350.0,
+            "y": 348,
+            "txt": "150",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350.0,
+                30
+              ],
+              [
+                350.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430.0,
+                326
+              ],
+              [
+                430.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 430.0,
+            "y": 348,
+            "txt": "200",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430.0,
+                30
+              ],
+              [
+                430.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                510.0,
+                326
+              ],
+              [
+                510.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 510.0,
+            "y": 348,
+            "txt": "250",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                510.0,
+                30
+              ],
+              [
+                510.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590.0,
+                326
+              ],
+              [
+                590.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 590.0,
+            "y": 348,
+            "txt": "300",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590.0,
+                30
+              ],
+              [
+                590.0,
+                330
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106,
+                257.5000000000001
+              ],
+              [
+                114,
+                257.5000000000001
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 261.5000000000001,
+            "txt": "0,85",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                257.5000000000001
+              ],
+              [
+                590,
+                257.5000000000001
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106,
+                185.00000000000003
+              ],
+              [
+                114,
+                185.00000000000003
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 189.00000000000003,
+            "txt": "0,90",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                185.00000000000003
+              ],
+              [
+                590,
+                185.00000000000003
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106,
+                112.50000000000014
+              ],
+              [
+                114,
+                112.50000000000014
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 116.50000000000014,
+            "txt": "0,95",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                112.50000000000014
+              ],
+              [
+                590,
+                112.50000000000014
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106,
+                40.00000000000006
+              ],
+              [
+                114,
+                40.00000000000006
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 44.00000000000006,
+            "txt": "1,00",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                40.00000000000006
+              ],
+              [
+                590,
+                40.00000000000006
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110.0,
+                40.00000000000006
+              ],
+              [
+                190.0,
+                83.50000000000011
+              ],
+              [
+                270.0,
+                127.00000000000014
+              ],
+              [
+                350.0,
+                185.00000000000003
+              ],
+              [
+                430.0,
+                228.50000000000006
+              ],
+              [
+                510.0,
+                264.7500000000001
+              ],
+              [
+                590.0,
+                308.2500000000001
+              ]
+            ],
+            "cor": "#d9682b",
+            "larg": 3
+          }
+        ],
+        "leitura": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                185.00000000000003
+              ],
+              [
+                350.0,
+                185.00000000000003
+              ],
+              [
+                350.0,
+                330
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 350.0,
+            "y": 185.00000000000003,
+            "r": 7,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 3
+          },
           {
             "t": "rotulo",
-            "x": 320,
-            "y": 400,
-            "txt": "T = 0 quando E = P: densidade 18/20 = 0,90 g/cm³ (150 ºC)",
+            "x": 470.0,
+            "y": 159.00000000000003,
+            "txt": "0,90 g/cm³ em 150 ºC",
             "cor": "var(--danger)"
           }
         ]
@@ -132,39 +665,105 @@
       "largura": 680
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças",
-      "conceito": "Empuxo (princípio de Arquimedes)",
-      "texto": "No objeto agem o peso \\(\\vec{P}\\) e a tração \\(\\vec{T}\\) do fio, para baixo, e o empuxo \\(\\vec{E}\\), para cima.",
-      "equacoes": [
-        "E = P + T"
-      ],
-      "cena": {
-        "mostrar": [
-          "recipiente",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "Tração nula",
-      "conceito": "Densidade",
-      "texto": "A tração se anula quando o empuxo iguala o peso, isto é, quando a densidade do óleo é igual à do objeto. No gráfico, 0,90 g/cm³ ocorre em 150 ºC. Resposta: <b>(D) 150 ºC</b>.",
-      "equacoes": [
-        "d_{\\text{óleo}}\\,V g = M g \\quad \\Rightarrow \\quad d_{\\text{óleo}} = \\dfrac{18}{20} = 0,90\\ \\text{g/cm}^{3}"
-      ],
-      "cena": {
-        "mostrar": [
-          "condicao"
-        ],
-        "destacar": [
-          "condicao"
-        ]
-      }
+      "nome": "Empuxo e densidade",
+      "telas": [
+        {
+          "titulo": "As forças",
+          "cena": {
+            "mostrar": [
+              "recipiente",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O objeto está parado, preso ao fundo: o empuxo \\(\\vec{E}\\) para cima equilibra o peso \\(\\vec{P}\\) e a tração \\(\\vec{T}\\) do fio, ambos para baixo."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P + T"
+            },
+            {
+              "t": "texto",
+              "html": "A tração se anula quando:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P"
+            }
+          ]
+        },
+        {
+          "titulo": "A densidade",
+          "cena": {
+            "mostrar": [
+              "recipiente",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "d_{óleo}\\, V\\, \\marca{g}{g} = M\\, \\marca{h}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{óleo}\\, \\marca{v}{V} = M",
+              "cancelar": [
+                "g",
+                "h"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "d_{óleo} = \\dfrac{M}{\\marca{v}{V}}",
+              "mover": [
+                "v"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "d_{óleo} = \\dfrac{18}{20} = 0,90\\ \\text{g/cm}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "A temperatura",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico, a densidade do óleo vale 0,90 g/cm³ em <b>150 ºC</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T16:05:32.504Z"
+  }
 }

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2027-q42",
+  "formato": "aula",
   "titulo": "Raios das zonas de impacto pela raiz cúbica",
   "conceitos": [
     "Equivalência massa-energia",
@@ -9,36 +10,6 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "calculo": [
-          {
-            "t": "rotulo",
-            "x": 540,
-            "y": 60,
-            "txt": "E = 0,08 · (3 × 10⁸)² = 7,2 × 10¹⁵ J",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 540,
-            "y": 110,
-            "txt": "8 × energia de referência",
-            "cor": "var(--accent)"
-          },
-          {
-            "t": "rotulo",
-            "x": 540,
-            "y": 160,
-            "txt": "raios × ∛8 = × 2",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 540,
-            "y": 210,
-            "txt": "bola de fogo: 1 km",
-            "cor": "var(--danger)"
-          }
-        ],
         "zonas": [
           {
             "t": "circ",
@@ -89,7 +60,7 @@
           {
             "t": "texto",
             "x": 230,
-            "y": 272,
+            "y": 274,
             "txt": "destruição total: 4 km",
             "mudo": true
           }
@@ -97,85 +68,268 @@
         "locais": [
           {
             "t": "circ",
-            "x": 233.8,
-            "y": 220,
-            "r": 4,
+            "x": 233.7,
+            "y": 219.3,
+            "r": 4.5,
             "cor": "tinta",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 246,
-            "y": 208,
+            "x": 243.7,
+            "y": 211.3,
             "txt": "Dubai Mall 0,4 km",
-            "negrito": true,
-            "ancora": "start"
+            "ancora": "start",
+            "negrito": true
           },
           {
             "t": "circ",
-            "x": 307.9,
-            "y": 240,
-            "r": 5,
+            "x": 213.9,
+            "y": 225.8,
+            "r": 4.5,
             "cor": "tinta",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 317.9,
-            "y": 246,
+            "x": 205.9,
+            "y": 213.8,
+            "txt": "Business Bay 1,8 km",
+            "ancora": "end",
+            "negrito": false
+          },
+          {
+            "t": "circ",
+            "x": 305.2,
+            "y": 240.2,
+            "r": 4.5,
+            "cor": "tinta",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 315.2,
+            "y": 246.2,
             "txt": "Port Rashid 8,2 km",
-            "ancora": "start"
+            "ancora": "start",
+            "negrito": false
           },
           {
             "t": "circ",
-            "x": 334.5,
-            "y": 280,
-            "r": 5,
+            "x": 320.5,
+            "y": 272.2,
+            "r": 4.5,
             "cor": "tinta",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 344.5,
-            "y": 286,
+            "x": 330.5,
+            "y": 278.2,
             "txt": "Burj Al Arab 11 km",
-            "ancora": "start"
+            "ancora": "start",
+            "negrito": false
           }
         ]
       },
       "largura": 720
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A energia da bomba",
-      "conceito": "Equivalência massa-energia",
-      "texto": "Só 2 % de 4 kg, isto é, 0,08 kg, viram energia, oito vezes a energia de referência da tabela.",
-      "equacoes": [
-        "E = mc^{2} = 7,2 \\times 10^{15}\\ \\text{J}"
-      ],
-      "cena": {
-        "mostrar": [
-          "calculo"
-        ]
-      }
-    },
-    {
-      "titulo": "Os novos raios",
-      "conceito": "Proporcionalidade",
-      "texto": "Como R ∝ ∛E, todos os raios dobram: bola de fogo 1 km, destruição total 4 km, calor 10 km, danos leves 20 km. O Dubai Mall (0,4 km) fica dentro da bola de fogo. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "zonas",
-          "locais"
-        ],
-        "destacar": [
-          "locais"
-        ]
-      }
+      "nome": "Novos raios e alternativas",
+      "telas": [
+        {
+          "titulo": "A energia da bomba",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Massa convertida: 2% de 4 kg."
+            },
+            {
+              "t": "eq",
+              "tex": "m = 0,02 \\cdot 4 = 0,08\\ \\text{kg}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = m\\, c^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,08 \\cdot (3 \\cdot 10^{8})^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,08 \\cdot 9 \\cdot 10^{16} = 7,2 \\cdot 10^{15}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "Os novos raios",
+          "cena": {
+            "mostrar": [
+              "zonas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Comparando com a energia de referência da tabela:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{E}{E_{ref}} = \\dfrac{7,2 \\cdot 10^{15}}{9 \\cdot 10^{14}} = 8"
+            },
+            {
+              "t": "texto",
+              "html": "Como R ∝ ∛E, os raios ficam multiplicados por ∛8:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R}{R_{ref}} = \\sqrt[3]{8} = 2"
+            },
+            {
+              "t": "texto",
+              "html": "Novos raios: bola de fogo 1 km; destruição total 4 km; danos por calor 10 km; danos leves 20 km."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O Jumeirah Burj Al Arab seria completamente vaporizado pela zona da bola de fogo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O Burj Al Arab está a 11 km; a bola de fogo vai só até 1 km. Entre 10 km e 20 km, ele fica na zona de danos leves."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "A zona de destruição total se estenderia até um raio de 2,0 km, atingindo a área de Business Bay."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "2,0 km era o raio de destruição total para a energia de referência. Com a energia 8 vezes maior, o raio dobra: a destruição total vai até <b>4 km</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O Dubai Mall estaria dentro da zona de vaporização instantânea."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O Dubai Mall está a 0,4 km, dentro da bola de fogo, que agora vai até 1 km: é vaporizado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Pessoas localizadas em Port Rashid estariam seguras de qualquer efeito térmico, sofrendo apenas com vidros quebrados."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Port Rashid está a 8,2 km, dentro da zona de danos por calor (até 10 km): roupas pegam fogo e há queimaduras de 3º grau. Não estaria seguro."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Nenhum dos pontos turísticos mencionados teria danos leves."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O Burj Al Arab, a 11 km, fica entre 10 km e 20 km: sofre danos leves."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "zonas",
+              "locais"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Depois de estabelecidos os novos raios, passe alternativa por alternativa julgando se são verdadeira ou falsas.",
+    "atualizadoEm": "2026-12-09T01:48:28.846Z"
+  }
 }

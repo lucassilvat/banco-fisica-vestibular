@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2025-q52",
+  "formato": "aula",
   "titulo": "Triplicar a frequência comprime o gráfico",
   "conceitos": [
     "Período e frequência",
@@ -1814,33 +1815,65 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O período",
-      "conceito": "Período e frequência",
-      "texto": "O período de cos(2πft) é T = 1/f.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "original"
-        ]
-      }
-    },
-    {
-      "titulo": "Com 3f",
-      "conceito": "Funções trigonométricas",
-      "texto": "O ciclo se completa em T/3: a curva é comprimida horizontalmente; a amplitude não muda. Resposta: <b>(D) contração horizontal</b>.",
-      "cena": {
-        "mostrar": [
-          "triplicada"
-        ],
-        "destacar": [
-          "triplicada"
-        ]
-      }
+      "nome": "Período e frequência",
+      "telas": [
+        {
+          "titulo": "O período",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "original"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O período de cos(2πf t) é:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{1}{f}"
+            },
+            {
+              "t": "texto",
+              "html": "Multiplicando f por 3, o período passa a T/3: o gráfico completa um ciclo em um terço do tempo."
+            }
+          ]
+        },
+        {
+          "titulo": "O gráfico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "original",
+              "triplicada"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A amplitude (escala vertical) não muda; a curva é <b>comprimida horizontalmente</b>. Com a mesma velocidade, λ = v/f também fica 3 vezes menor."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-07T17:50:24.046Z"
+  }
 }
