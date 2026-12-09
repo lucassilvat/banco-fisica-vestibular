@@ -19,11 +19,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   o texto literal da alternativa em destaque, o selo Verdadeira/Falsa e a justificativa, sem eliminação;
   trechos do texto da prova citados quando justificam. Novos blocos do player: `alternativa`, `veredito`
   e `citacao` (não mudam nenhuma resolução já aprovada). Regras em `docs/ANIMACOES.md`, seção 6.
-- Revisão: 43 aprovadas (261 no site público), depois de refeitas as comentadas (2027 Q35 com
+- Revisão: as 44 aprovadas (262 no site público), depois de refeitas as comentadas (2027 Q35 com
   x = k₁c₁ + k₂c₂ e um sistema para x e outro para y; 2026 Q71 só por comparação; 2026 Q76 substituindo
   α = 50 dB e 20 dB; 2025 Q33 por Torricelli; 2024 Q73 com os fusos completos; as afirmativas no novo
-  formato). 2025 Q59 em nova revisão: o gráfico de cada tela mostra a leitura da alternativa daquela
-  tela. **2026 Q73 (colheres) fica sem resolução animada**, a pedido do Lucas (só a resolução comentada).
+  formato; 2025 Q59 com o gráfico de cada tela mostrando a leitura da alternativa daquela tela). **2026 Q73 (colheres) fica sem resolução animada**, a pedido do Lucas (só a resolução comentada).
 
 ## v2.25.0 — 2026-12-06
 

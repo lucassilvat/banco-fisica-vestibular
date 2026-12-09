@@ -238,15 +238,15 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     aprovadas: 183 no site público.
 48. v2.25.0: Unicamp 2018, 2017 e 2016 (34 questões) no formato aula; Unesp 2016 Q83 aprovada. As 34
     aprovadas (218 no site público); a 2017 Q65 foi corrigida (imagem no cruzamento dos prolongamentos) e aprovada.
-49. v2.26.0: Fuvest 2027, 2026, 2025 e 2024 (45 questões) no formato aula. 43 aprovadas (261 no site
-    público); 2025 Q59 em nova revisão; 2026 Q73 sem resolução animada (decisão do Lucas). Nova regra: afirmativas analisadas
+49. v2.26.0: Fuvest 2027, 2026, 2025 e 2024 (45 questões) no formato aula. As 44 aprovadas (262 no
+    site público); 2026 Q73 sem resolução animada (decisão do Lucas). Nova regra: afirmativas analisadas
     alternativa por alternativa (blocos `alternativa`, `veredito`, `citacao`; `docs/ANIMACOES.md`, seção 6).
 
 ## Pendências
 
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025
   aprovada (item 38); 17 no site público. Unesp 2024 e 2023 aprovadas (item 39): 34 no site público. Unesp 2022 e 2021 aprovadas (item 40):
-  49 no site público. Unesp 2020 e 2019 aprovadas (item 41): 70 no site público. Unesp 2018 a 2016 aprovadas (itens 43 e 48), e Unesp 2027 aprovada (item 44): 101 no site público; a Unesp (2016 a 2027) está toda no formato aula. Unicamp 2027 a 2022 refeitas e aprovadas (itens 45 e 46): 145 no site público; Unicamp 2021 a 2019 refeitas e aprovadas (item 47) e Unesp 2016 Q83 aprovada: 184 no site público; Unicamp 2018 a 2016 refeitas e aprovadas (item 48): 218 no site público; Fuvest 2027 a 2024 refeitas (item 49): 261 no site público, 2025 Q59 em revisão; seguem as demais provas da Unicamp e a Fuvest, conforme o Lucas pedir. Seguir prova a prova conforme o Lucas pedir. Em revisão pelo Lucas no app do Claude (item 36). Só as aprovadas vão
+  49 no site público. Unesp 2020 e 2019 aprovadas (item 41): 70 no site público. Unesp 2018 a 2016 aprovadas (itens 43 e 48), e Unesp 2027 aprovada (item 44): 101 no site público; a Unesp (2016 a 2027) está toda no formato aula. Unicamp 2027 a 2022 refeitas e aprovadas (itens 45 e 46): 145 no site público; Unicamp 2021 a 2019 refeitas e aprovadas (item 47) e Unesp 2016 Q83 aprovada: 184 no site público; Unicamp 2018 a 2016 refeitas e aprovadas (item 48): 218 no site público; Fuvest 2027 a 2024 refeitas e aprovadas (item 49): 262 no site público; seguem as demais provas da Unicamp e a Fuvest, conforme o Lucas pedir. Seguir prova a prova conforme o Lucas pedir. Em revisão pelo Lucas no app do Claude (item 36). Só as aprovadas vão
   para o site público. As comentadas esperam ajustes: ler os comentários da coleção `revisoes`,
   corrigir os roteiros e republicar no app. Não produzir animações novas sem novo pedido.
 
