@@ -513,7 +513,293 @@
             "ancora": "end"
           }
         ],
-        "leitura": [
+        "leit-200": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                570.0,
+                330
+              ],
+              [
+                570.0,
+                63.3
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 570.0,
+            "y": 63.3,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 570.0,
+            "y": 263.3,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 570.0,
+            "y": 303.3,
+            "r": 6,
+            "cor": "normal",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 500.0,
+            "y": 67.3,
+            "txt": "10,4 m",
+            "cor": "var(--danger)"
+          },
+          {
+            "t": "rotulo",
+            "x": 500.0,
+            "y": 245.3,
+            "txt": "10,1 m",
+            "cor": "var(--anim-acel)"
+          },
+          {
+            "t": "rotulo",
+            "x": 490.0,
+            "y": 325.3,
+            "txt": "≈ 10,04 m",
+            "cor": "var(--accent)"
+          }
+        ],
+        "leit-a": [
+          {
+            "t": "circ",
+            "x": 100.0,
+            "y": 330.0,
+            "r": 6,
+            "cor": "tinta",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 200,
+            "y": 150,
+            "txt": "0 ºC: 10,0 m (iguais)",
+            "cor": "var(--ink)"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                104,
+                324
+              ],
+              [
+                150,
+                162
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170.5,
+                330
+              ],
+              [
+                170.5,
+                117
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 170.5,
+            "y": 290.0,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 170.5,
+            "y": 320.0,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 170.5,
+            "y": 326.0,
+            "r": 6,
+            "cor": "normal",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 225,
+            "y": 105,
+            "txt": "30 ºC: comprimentos diferentes",
+            "cor": "var(--ink)"
+          }
+        ],
+        "leit-b": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                296.7
+              ],
+              [
+                335.0,
+                296.7
+              ],
+              [
+                335.0,
+                330
+              ]
+            ],
+            "cor": "atrito",
+            "larg": 1.8,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                263.3
+              ],
+              [
+                570.0,
+                263.3
+              ]
+            ],
+            "cor": "atrito",
+            "larg": 1.8,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 335.0,
+            "y": 296.7,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 570.0,
+            "y": 263.3,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 315.0,
+            "y": 272.7,
+            "txt": "10,05 m em 100 ºC",
+            "cor": "var(--anim-acel)"
+          },
+          {
+            "t": "rotulo",
+            "x": 490.0,
+            "y": 239.3,
+            "txt": "10,10 m em 200 ºC",
+            "cor": "var(--anim-acel)"
+          }
+        ],
+        "leit-c": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100.0,
+                330.0
+              ],
+              [
+                570.0,
+                263.3
+              ]
+            ],
+            "cor": "atrito",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100.0,
+                330.0
+              ],
+              [
+                570.0,
+                303.3
+              ]
+            ],
+            "cor": "normal",
+            "larg": 6
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 215,
+            "txt": "cobre: mais inclinada (α maior)",
+            "cor": "var(--anim-acel)"
+          },
+          {
+            "t": "rotulo",
+            "x": 490,
+            "y": 170,
+            "txt": "alumínio: menos inclinada (α menor)",
+            "cor": "var(--accent)"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                227
+              ],
+              [
+                520,
+                266.39574468085107
+              ]
+            ],
+            "cor": "atrito",
+            "larg": 1.4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                555,
+                182
+              ],
+              [
+                545,
+                300.72021276595746
+              ]
+            ],
+            "cor": "normal",
+            "larg": 1.4
+          }
+        ],
+        "leit-d": [
           {
             "t": "linha",
             "pontos": [
@@ -562,7 +848,11 @@
           "cena": {
             "mostrar": [
               "eixos",
-              "retas"
+              "retas",
+              "leit-200"
+            ],
+            "destacar": [
+              "leit-200"
             ]
           },
           "blocos": [
@@ -578,7 +868,10 @@
             "mostrar": [
               "eixos",
               "retas",
-              "leitura"
+              "leit-a"
+            ],
+            "destacar": [
+              "leit-a"
             ]
           },
           "blocos": [
@@ -590,7 +883,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "As três retas partem do mesmo ponto em <b>0 ºC</b> (10,0 m). A 30 ºC, elas já estão separadas: os comprimentos são diferentes."
+              "html": "As três retas partem do mesmo ponto em <b>0 ºC</b> (10,0 m). Na vertical de 30 ºC, elas já estão separadas: os comprimentos são diferentes."
             }
           ]
         },
@@ -600,7 +893,10 @@
             "mostrar": [
               "eixos",
               "retas",
-              "leitura"
+              "leit-b"
+            ],
+            "destacar": [
+              "leit-b"
             ]
           },
           "blocos": [
@@ -630,7 +926,10 @@
             "mostrar": [
               "eixos",
               "retas",
-              "leitura"
+              "leit-c"
+            ],
+            "destacar": [
+              "leit-c"
             ]
           },
           "blocos": [
@@ -652,7 +951,10 @@
             "mostrar": [
               "eixos",
               "retas",
-              "leitura"
+              "leit-d"
+            ],
+            "destacar": [
+              "leit-d"
             ]
           },
           "blocos": [
@@ -673,8 +975,7 @@
           "cena": {
             "mostrar": [
               "eixos",
-              "retas",
-              "leitura"
+              "retas"
             ]
           },
           "blocos": [
@@ -696,7 +997,7 @@
             "mostrar": [
               "eixos",
               "retas",
-              "leitura"
+              "leit-d"
             ]
           },
           "blocos": [
@@ -721,7 +1022,7 @@
   "atualizadoEm": "2026-11-15T09:00:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "Não precisa conferir com a fórmula. Vamos fazer o seguinte também, a partir de agora, sempre que for fazer a questões desse tipo (julgar se a afirmação é verdadeira ou falsa), passe por TODAS as alternativas, mesmo as incorretas. Além disso, copie e cole na lousa cada alternativa, para que o estudante não precise voltar à questão para conferir o que a alternativa dizia. Por fim, separe cada \"página\" da lousa em uma alternativa. Não precisa alterar absolutamente nada das que já foram aprovadas nem das que já foram elaboradas nessa rodada.",
-    "atualizadoEm": "2026-12-08T14:35:50.505Z"
+    "comentario": "Quase lá. Quando julgar a alternativa A, B, C, etc... o gráfico deve refletir o que está sendo afirmado na alternativa. Por exemplo, você faz a leitura do gráfico para justificar a letra A (leitura feita em 30ºC), mas o gráfico já está representando a leitura feita na alternativa D. Grave isso nas regras também. A figura/animação tem que refletir o que está sendo dito na lousa.",
+    "atualizadoEm": "2026-12-09T00:58:15.911Z"
   }
 }

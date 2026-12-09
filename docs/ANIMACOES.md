@@ -180,8 +180,15 @@ cada item antes de publicar no app para revisão.
   gerador), seguido do veredito (Verdadeira/Falsa) e da justificativa. **Não resolver por
   eliminação.** Ao final, uma tela de conclusão com o gabarito.
 - Quando a justificativa vem do texto da questão, **transcrever o trecho** (bloco `citacao`).
-- Quando os itens julgados não são as alternativas (ex.: imagens 1 a 4 da Fuvest 2026 Q73), julgar
-  item por item, cada um na sua tela, com desenho quando houver figura, e fechar com as alternativas.
+- **A cena acompanha a lousa**: em cada tela, a figura mostra a leitura ou o destaque da alternativa
+  daquela tela (e só ela), não a de outra alternativa nem a resposta final (Fuvest 2025 Q59: leitura em
+  30 ºC na A, cobre em 100 e 200 ºC na B, inclinações na C, polietileno em 50 ºC na D). Vale para
+  qualquer resolução: o desenho e a animação refletem o que está escrito na lousa naquele momento.
+- Quando os itens julgados não são as alternativas (imagens, afirmativas I, II, III), julgar item por
+  item, cada um na sua tela, e fechar com as alternativas.
+- O Lucas pode decidir que uma questão fica **sem resolução animada**, só com a resolução comentada
+  (Fuvest 2026 Q73, das colheres): nesse caso, apagar `data/animacoes/<id>.json` e tirar a questão do
+  gerador.
 - Questão direta (de cálculo): pode ir direto à alternativa correta. **Na dúvida, alternativa por
   alternativa.**
 - Comparação que não exige conta não leva conta (Fuvest 2026 Q71: comparar as temperaturas basta).
@@ -192,6 +199,9 @@ cada item antes de publicar no app para revisão.
   ordenados, e resolver um sistema por incógnita (Fuvest 2027 Q35).
 
 ### 7. Processo
+
+- Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de
+  novo **todas** as revisões do lote (`animacoes revisoes`), senão aprovadas voltam a “não revisada”.
 
 - **Cada método se sustenta sozinho**: o aluno pode abrir o método 2 sem ver o 1; um valor calculado
   em outro método é calculado de novo (Unicamp 2024 Q34).
