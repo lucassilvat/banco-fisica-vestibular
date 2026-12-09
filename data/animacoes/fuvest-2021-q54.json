@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2021-q54",
+  "formato": "aula",
   "titulo": "Trabalhos ao erguer a esfera no campo",
   "conceitos": [
     "Trabalho de uma força",
@@ -247,55 +248,78 @@
             "rotulo": "F",
             "sub": "e"
           }
-        ],
-        "trabalhos": [
-          {
-            "t": "rotulo",
-            "x": 160,
-            "y": 400,
-            "txt": "peso: −mgh",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 480,
-            "y": 400,
-            "txt": "elétrica: 0 (90º)",
-            "cor": "var(--accent)"
-          }
         ]
       },
       "altura": 440
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças e o deslocamento",
-      "conceito": "Trabalho de uma força",
-      "texto": "A esfera sobe na vertical. O peso \\(\\vec{P}\\) aponta para baixo; a força elétrica \\(\\vec{F}_{e}\\), na direção horizontal do campo.",
-      "equacoes": [
-        "W = F\\,d\\cos\\alpha"
-      ],
-      "cena": {
-        "mostrar": [
-          "placas",
-          "esfera",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "Os trabalhos",
-      "conceito": "Força elétrica",
-      "texto": "Peso oposto ao deslocamento (α = 180º): −mgh. Força elétrica perpendicular (α = 90º): zero. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "trabalhos"
-        ],
-        "destacar": [
-          "trabalhos"
-        ]
-      }
+      "nome": "Trabalho de forças constantes",
+      "telas": [
+        {
+          "titulo": "A definição",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "esfera",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Trabalho de uma força constante:"
+            },
+            {
+              "t": "eq",
+              "tex": "W = F\\, d \\cos\\alpha"
+            },
+            {
+              "t": "texto",
+              "html": "α é o ângulo entre a força e o deslocamento, que é vertical para cima, de altura h."
+            }
+          ]
+        },
+        {
+          "titulo": "Os dois trabalhos",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "esfera",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Peso: para baixo, oposto ao deslocamento (α = 180º):"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{P} = m\\, g\\, h \\cos 180^{\\circ} = -m\\, g\\, h"
+            },
+            {
+              "t": "texto",
+              "html": "Força elétrica: horizontal, perpendicular ao deslocamento (α = 90º):"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{el} = q\\, E\\, h \\cos 90^{\\circ} = 0"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,168 +1,131 @@
 {
   "id": "fuvest-2023-q70",
+  "formato": "aula",
   "titulo": "Hidrelétrica reversível como bateria",
   "conceitos": [
     "Transformações de energia"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "sobra energia",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "água bombeada para cima",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "energia mecânica",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "falta energia",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "a água desce e gira a turbina",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "indução",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "o gerador",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "converte em energia elétrica",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Armazenar com água",
-      "conceito": "Transformações de energia",
-      "texto": "O texto destaca as hidrelétricas reversíveis: quando sobra energia, a água é bombeada para um reservatório mais alto.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Devolver a energia",
-      "conceito": "Transformações de energia",
-      "texto": "Liberada, a água desce, gira a turbina e o gerador produz eletricidade: energia mecânica em elétrica. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que diz o texto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para cobrir a falta de sol e de vento, o texto apresenta como solução de armazenamento já existente as hidrelétricas reversíveis:"
+            },
+            {
+              "t": "citacao",
+              "html": "“Motors pump water uphill from a river or a reservoir to a higher reservoir; when the water is released downhill, it spins a turbine, generating power.”"
+            },
+            {
+              "t": "texto",
+              "html": "Na descida, a energia potencial gravitacional da água vira energia cinética (mecânica), que a turbina e o gerador transformam em energia elétrica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "energia nuclear em elétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O texto não menciona energia nuclear; a solução citada é o bombeamento de água."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "energia mecânica em térmica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Na hidrelétrica reversível, a energia mecânica da água vira energia <b>elétrica</b>, e não térmica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "energia mecânica em elétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A água que desce gira a turbina: a energia mecânica é convertida em elétrica."
+            },
+            {
+              "t": "citacao",
+              "html": "“when the water is released downhill, it spins a turbine, generating power”"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "energia solar em mecânica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A fonte alternativa é usada justamente quando falta sol; e a conversão citada é de mecânica em elétrica, não de solar em mecânica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "energia química em elétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Baterias convertem energia química em elétrica, mas o texto as apresenta como solução limitada e cara para longos períodos:"
+            },
+            {
+              "t": "citacao",
+              "html": "“typical models exhaust their stored energy after only three or four hours of maximum output”"
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

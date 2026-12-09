@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q77",
+  "formato": "aula",
   "titulo": "Forças elétrica e magnética dentro do solenoide",
   "conceitos": [
     "Campo magnético de um solenoide",
@@ -917,30 +918,182 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os campos",
-      "conceito": "Campo magnético de um solenoide",
-      "texto": "Com a corrente saindo do papel em cima e entrando embaixo, a regra da mão direita dá, no interior, \\(\\vec{B}\\) ao longo do eixo, para a direita. \\(\\vec{E}\\) também aponta para a direita.",
-      "cena": {
-        "mostrar": [
-          "solenoide",
-          "particula"
-        ]
-      }
-    },
-    {
-      "titulo": "As forças",
-      "conceito": "Força magnética sobre cargas",
-      "texto": "\\(\\vec{F}_{E} = q\\vec{E}\\): para a direita. \\(\\vec{F}_{B} = q\\vec{v} \\times \\vec{B}\\), com \\(\\vec{v}\\) entrando no papel: para baixo. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "forcas"
-        ],
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Os campos",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Força elétrica: a carga é positiva, então \\(\\vec{F}_{E}\\) tem o sentido de \\(\\vec{E}\\): para a direita."
+            },
+            {
+              "t": "texto",
+              "html": "Campo do solenoide: corrente saindo do papel em cima e entrando embaixo. Pela regra da mão direita, no interior \\(\\vec{B}\\) aponta para a direita, ao longo do eixo."
+            }
+          ]
+        },
+        {
+          "titulo": "A força magnética",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita espalmada (carga positiva): polegar no sentido de \\(\\vec{v}\\) (entrando no papel), dedos no sentido de \\(\\vec{B}\\) (para a direita); a palma empurra para <b>baixo</b>."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo, como encontrado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}_{B}\\) aparece para cima: o sentido está invertido."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}_{E}\\) aparece para a esquerda, contra \\(\\vec{E}\\), e \\(\\vec{F}_{B}\\) para a direita, paralela a \\(\\vec{B}\\): a força magnética é sempre perpendicular ao campo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}_{B}\\) aparece entrando no papel, paralela a \\(\\vec{v}\\): a força magnética é perpendicular à velocidade."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}_{E}\\) aparece para a esquerda e \\(\\vec{F}_{B}\\) saindo do papel, paralela a \\(\\vec{v}\\): os dois sentidos estão errados."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

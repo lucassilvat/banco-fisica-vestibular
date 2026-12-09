@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q52",
+  "formato": "aula",
   "titulo": "Colisão elástica oblíqua no bilhar",
   "conceitos": [
     "Colisões",
@@ -168,36 +169,90 @@
               275.0,
               26
             ],
-            "txt": "d = 40 + 40 = 80 cm"
+            "txt": "d"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Antes da colisão",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "A vermelha está a 40 cm das duas bordas; a branca vem com \\(\\vec{v}_0\\) paralela à borda lateral.",
-      "cena": {
-        "mostrar": [
-          "mesa",
-          "antes"
-        ]
-      }
-    },
-    {
-      "titulo": "Depois: 45º para cada lado",
-      "conceito": "Colisões",
-      "texto": "Em colisão elástica entre massas iguais, uma em repouso, as velocidades finais são perpendiculares. A vermelha vai a 45º para a caçapa; a branca, a 45º para o outro lado, com a mesma velocidade. Ambas sobem 40 cm no mesmo tempo. Resposta: <b>(D) 80 cm</b>.",
-      "cena": {
-        "mostrar": [
-          "trajetorias"
-        ],
-        "destacar": [
-          "trajetorias"
-        ]
-      }
+      "nome": "Colisão elástica oblíqua",
+      "telas": [
+        {
+          "titulo": "A bola vermelha",
+          "cena": {
+            "mostrar": [
+              "mesa",
+              "antes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A bola vermelha vai em linha reta até a caçapa do canto: anda 40 cm para a esquerda e 40 cm para cima, numa direção a 45º."
+            }
+          ]
+        },
+        {
+          "titulo": "A colisão",
+          "cena": {
+            "mostrar": [
+              "mesa",
+              "antes",
+              "trajetorias"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A quantidade de movimento se conserva. Com massas iguais:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{v}_{0} = \\vec{v}_{verm} + \\vec{v}_{branca}"
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{v}_{0}\\) é vertical: as componentes horizontais das duas bolas se cancelam. A vermelha sai a 45º para a esquerda, então a branca sai a 45º para a direita."
+            },
+            {
+              "t": "texto",
+              "html": "Numa colisão elástica entre massas iguais, com uma delas parada, as velocidades depois do choque são perpendiculares. Com os dois ângulos iguais, as velocidades têm o mesmo módulo."
+            }
+          ]
+        },
+        {
+          "titulo": "A distância d",
+          "cena": {
+            "mostrar": [
+              "mesa",
+              "antes",
+              "trajetorias"
+            ],
+            "destacar": [
+              "trajetorias"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No mesmo intervalo de tempo, as duas percorrem a mesma distância: a branca sobe 40 cm, chegando à borda superior junto com a vermelha, e anda 40 cm para a direita."
+            },
+            {
+              "t": "eq",
+              "tex": "d = 40 + 40 = 80\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

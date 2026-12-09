@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2021-q51",
+  "formato": "aula",
   "titulo": "A lente divergente que corrige a miopia",
   "conceitos": [
     "Óptica da visão",
@@ -9,6 +10,117 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
+        "base": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                210
+              ],
+              [
+                560,
+                210
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 40,
+            "y": 210,
+            "r": 8,
+            "cor": "tinta",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 40,
+            "y": 236,
+            "txt": "objeto",
+            "mudo": true
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 210,
+            "r": 6,
+            "cor": "#ffffff",
+            "borda": "acel",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 110,
+            "y": 236,
+            "txt": "PR",
+            "negrito": true,
+            "cor": "acel"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                120
+              ],
+              [
+                200,
+                300
+              ]
+            ],
+            "cor": "acel",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                112
+              ],
+              [
+                200,
+                120
+              ],
+              [
+                210,
+                112
+              ]
+            ],
+            "cor": "acel",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                308
+              ],
+              [
+                200,
+                300
+              ],
+              [
+                210,
+                308
+              ]
+            ],
+            "cor": "acel",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 100,
+            "txt": "lente divergente",
+            "negrito": true,
+            "cor": "acel"
+          }
+        ],
         "olho": [
           {
             "t": "caminho",
@@ -33,14 +145,6 @@
             "larg": 4
           },
           {
-            "t": "texto",
-            "x": 336,
-            "y": 96,
-            "txt": "cristalino",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
             "t": "caminho",
             "d": "M520,150 A120,120 0 0,1 520,270",
             "cor": "perigo",
@@ -48,7 +152,7 @@
           },
           {
             "t": "texto",
-            "x": 540,
+            "x": 538,
             "y": 210,
             "txt": "retina",
             "negrito": true,
@@ -56,76 +160,71 @@
             "ancora": "start"
           }
         ],
-        "lente": [
+        "raios-a": [
           {
             "t": "linha",
             "pontos": [
               [
-                170,
-                110
+                40,
+                210
               ],
               [
-                170,
-                310
+                200,
+                170
+              ],
+              [
+                330,
+                170
+              ],
+              [
+                520,
+                210
               ]
             ],
-            "cor": "acel",
-            "larg": 4
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
           },
           {
             "t": "linha",
             "pontos": [
               [
-                160,
-                110
+                40,
+                210
               ],
               [
-                180,
-                110
-              ]
-            ],
-            "cor": "acel",
-            "larg": 3
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                310
+                200,
+                250
               ],
               [
-                180,
-                310
+                330,
+                250
+              ],
+              [
+                520,
+                210
               ]
             ],
-            "cor": "acel",
-            "larg": 3
-          },
-          {
-            "t": "texto",
-            "x": 170,
-            "y": 96,
-            "txt": "lente divergente",
-            "negrito": true,
-            "cor": "acel"
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
           }
         ],
-        "raios": [
+        "raios-b": [
           {
             "t": "linha",
             "pontos": [
               [
                 40,
-                160
+                210
               ],
               [
-                170,
-                160
+                200,
+                170
               ],
               [
                 330,
-                140
+                112.2
               ],
               [
                 520,
@@ -133,22 +232,23 @@
               ]
             ],
             "cor": "luz",
-            "larg": 2.5
+            "larg": 2.5,
+            "tracejado": false
           },
           {
             "t": "linha",
             "pontos": [
               [
                 40,
-                260
+                210
               ],
               [
-                170,
-                260
+                200,
+                250
               ],
               [
                 330,
-                280
+                307.8
               ],
               [
                 520,
@@ -156,17 +256,18 @@
               ]
             ],
             "cor": "luz",
-            "larg": 2.5
+            "larg": 2.5,
+            "tracejado": false
           },
           {
             "t": "linha",
             "pontos": [
               [
-                170,
-                160
+                200,
+                170
               ],
               [
-                70,
+                110,
                 210
               ]
             ],
@@ -178,62 +279,345 @@
             "t": "linha",
             "pontos": [
               [
-                170,
-                260
+                200,
+                250
               ],
               [
-                70,
+                110,
                 210
               ]
             ],
             "cor": "luz",
             "larg": 1.5,
             "tracejado": true
+          }
+        ],
+        "raios-c": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                200,
+                170
+              ],
+              [
+                330,
+                192
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
           },
           {
-            "t": "circ",
-            "x": 70,
-            "y": 210,
-            "r": 6,
-            "cor": "acel",
-            "borda": "tinta"
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                200,
+                250
+              ],
+              [
+                330,
+                228
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
+          }
+        ],
+        "raios-d": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                194,
+                160
+              ],
+              [
+                206,
+                196
+              ],
+              [
+                330,
+                160
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
           },
           {
-            "t": "texto",
-            "x": 70,
-            "y": 236,
-            "txt": "PR",
-            "negrito": true,
-            "cor": "acel"
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                194,
+                260
+              ],
+              [
+                206,
+                224
+              ],
+              [
+                330,
+                260
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
+          }
+        ],
+        "raios-e": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                200,
+                170
+              ],
+              [
+                240,
+                170
+              ],
+              [
+                330,
+                192
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                200,
+                250
+              ],
+              [
+                240,
+                250
+              ],
+              [
+                330,
+                228
+              ],
+              [
+                520,
+                210
+              ]
+            ],
+            "cor": "luz",
+            "larg": 2.5,
+            "tracejado": false
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O míope",
-      "conceito": "Óptica da visão",
-      "texto": "O míope só focaliza bem objetos até o ponto remoto (PR); de objetos mais distantes, a imagem se forma antes da retina.",
-      "cena": {
-        "mostrar": [
-          "olho"
-        ]
-      }
-    },
-    {
-      "titulo": "A correção",
-      "conceito": "Lentes esféricas",
-      "texto": "A lente divergente abre os raios de um objeto distante como se viessem do PR; o olho, então, os focaliza na retina. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "lente",
-          "raios"
-        ],
-        "destacar": [
-          "raios"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A correção",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O míope enxerga com nitidez objetos até o ponto remoto (PR). De objetos mais distantes, a imagem se forma antes da retina."
+            },
+            {
+              "t": "texto",
+              "html": "A lente <b>divergente</b> corrige isso: os raios que saem dela divergem mais, como se viessem do PR. O olho, então, consegue focalizá-los na retina."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os raios saem da lente paralelos, como se viessem do infinito. O olho míope focaliza raios paralelos <b>antes</b> da retina; o esquema não corresponde a ele."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Os raios saem da lente divergindo mais, e seus prolongamentos passam pelo PR: o olho míope os focaliza na retina."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois da lente, os raios <b>convergem</b>: é o efeito de uma lente convergente, que pioraria a miopia."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Ao entrar pela face plana, os raios mudam de inclinação e se cruzam dentro da lente: a refração numa face plana não faz isso, e o desvio desenhado não corresponde a uma lente divergente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois da lente, os raios <b>convergem</b> para o eixo: de novo o comportamento de uma lente convergente."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "base",
+              "olho",
+              "raios-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só o esquema B descreve a correção."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

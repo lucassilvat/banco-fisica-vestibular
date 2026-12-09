@@ -1,220 +1,70 @@
 {
   "id": "fuvest-2020-q02",
+  "formato": "aula",
   "titulo": "Quanto do ferro a vapor vai para vaporizar a água",
   "conceitos": [
     "Calor latente",
     "Potência e energia"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "energia elétrica (20 min)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "1 920 kJ",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "÷ 18 g/mol",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "água",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "540 g = 30 mol",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "vaporização",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "30 · 40 = 1 200 kJ",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
-            ],
-            "para": [
-              250.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "fração",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "1 200 ÷ 1 920 ≈ 62 %",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Energia total e de vaporização",
-      "conceito": "Calor latente",
-      "texto": "A energia elétrica é potência vezes tempo; a vaporização, mols vezes a entalpia de vaporização.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "A fração",
-      "conceito": "Potência e energia",
-      "texto": "Resposta: <b>(E) 62%</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Energia elétrica e calor latente",
+      "telas": [
+        {
+          "titulo": "A energia consumida",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "E_{total} = P\\, \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{total} = 1\\,600 \\cdot 20 \\cdot 60 = 1\\,920\\,000\\ \\text{J} = 1\\,920\\ \\text{kJ}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia para vaporizar",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "540 mL de água = 540 g:"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{540}{18} = 30\\ \\text{mol}"
+            },
+            {
+              "t": "texto",
+              "html": "Para vaporizar a água já a 100 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{vap} = 30 \\cdot 40 = 1\\,200\\ \\text{kJ}"
+            }
+          ]
+        },
+        {
+          "titulo": "A fração",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{E_{vap}}{E_{total}} = \\dfrac{1\\,200}{1\\,920} = 0,625"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{E_{vap}}{E_{total}} \\approx 62\\%"
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

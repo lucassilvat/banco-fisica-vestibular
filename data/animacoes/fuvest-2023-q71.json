@@ -1,168 +1,152 @@
 {
   "id": "fuvest-2023-q71",
+  "formato": "aula",
   "titulo": "O subproduto da fusão de deutério e trítio",
   "conceitos": [
     "Reações nucleares"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "²H + ³H → ⁴He + X",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "conserva A e Z",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "2 + 3 − 4; 1 + 1 − 2",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "número de massa e atômico de X",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "A = 1, Z = 0: nêutron",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "E = Δm c²",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "libera energia",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "exotérmica: ΔH < 0",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Balanço da reação",
-      "conceito": "Reações nucleares",
-      "texto": "Número de massa e número atômico se conservam: a partícula tem massa 1 e carga zero, um nêutron.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A entalpia",
-      "conceito": "Reações nucleares",
-      "texto": "A fusão libera grande energia: é exotérmica. Resposta: <b>(C) nêutron; ΔH &lt; 0</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O subproduto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na reação nuclear, o número de massa (em cima) e o número atômico (embaixo) se conservam:"
+            },
+            {
+              "t": "eq",
+              "tex": "{}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He} + {}^{A}_{Z}\\text{X}"
+            },
+            {
+              "t": "eq",
+              "tex": "2 + 3 = 4 + A"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 1"
+            },
+            {
+              "t": "eq",
+              "tex": "1 + 1 = 2 + Z"
+            },
+            {
+              "t": "eq",
+              "tex": "Z = 0"
+            },
+            {
+              "t": "texto",
+              "html": "Massa 1 e carga 0: é um <b>nêutron</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A variação de entalpia",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O processo <b>libera</b> grande quantidade de energia: é exotérmico."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta H < 0"
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Próton; ΔH<0"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O próton tem Z = 1; a partícula formada tem Z = 0."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Próton; ΔH>0"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Nem próton (Z = 1) nem ΔH > 0: a fusão libera energia."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Nêutron; ΔH<0"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Nêutron (A = 1, Z = 0) e ΔH < 0, porque a reação libera energia."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Nêutron; ΔH>0"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O subproduto é o nêutron, mas a reação libera energia: ΔH < 0, e não ΔH > 0."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Elétron; ΔH<0"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O elétron tem carga −1 e massa desprezível; não fecha a conservação de A e de Z."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

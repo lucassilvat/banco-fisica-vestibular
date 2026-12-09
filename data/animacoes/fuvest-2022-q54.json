@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q54",
+  "formato": "aula",
   "titulo": "Dois fios, campos que se somam",
   "conceitos": [
     "Campo magnético de um fio retilíneo",
@@ -154,13 +155,6 @@
             "negrito": true,
             "cor": "normal",
             "ancora": "start"
-          },
-          {
-            "t": "rotulo",
-            "x": 300,
-            "y": 390,
-            "txt": "B = 2 · μ₀I/(2πR) = μ₀I/(πR)",
-            "cor": "var(--accent)"
           }
         ],
         "forca": [
@@ -195,33 +189,98 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O campo na carga",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Correntes opostas, carga entre os fios: pela regra da mão direita, os dois campos apontam para dentro do papel (−x) e se somam.",
-      "cena": {
-        "mostrar": [
-          "fios",
-          "campo"
-        ]
-      }
-    },
-    {
-      "titulo": "A força",
-      "conceito": "Força magnética sobre cargas",
-      "texto": "Com \\(\\vec{v}\\) para +z e \\(\\vec{B}\\) para −x, \\(\\vec{F} = Q\\vec{v} \\times \\vec{B}\\) aponta para −y. O módulo correto inclui v, que falta nas alternativas: a Fuvest anulou a questão; o sentido pretendido é o da alternativa <b>(B)</b>.",
-      "equacoes": [
-        "F = \\dfrac{Q\\,v\\,\\mu_{0} I}{\\pi R}"
-      ],
-      "cena": {
-        "mostrar": [
-          "forca"
-        ],
-        "destacar": [
-          "forca"
-        ]
-      }
+      "nome": "Regras da mão direita",
+      "telas": [
+        {
+          "titulo": "Antes de começar",
+          "cena": {
+            "mostrar": [
+              "fios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Atenção:</b> esta questão foi <b>anulada</b> pela Fuvest. O sentido pretendido é o da alternativa B, mas o módulo correto da força depende da velocidade v, que não aparece nas alternativas."
+            },
+            {
+              "t": "texto",
+              "html": "Eixos da figura: z para cima, y para a direita e x saindo do papel."
+            }
+          ]
+        },
+        {
+          "titulo": "O campo dos fios",
+          "cena": {
+            "mostrar": [
+              "fios",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita envolvente: polegar no sentido da corrente, os dedos dão o sentido do campo."
+            },
+            {
+              "t": "texto",
+              "html": "Fio da esquerda (corrente para cima), com a carga à sua direita: campo <b>entrando</b> no papel. Fio da direita (corrente para baixo), com a carga à sua esquerda: campo também entrando no papel."
+            },
+            {
+              "t": "eq",
+              "tex": "B = \\dfrac{\\mu_{0}\\, I}{2\\pi\\, r}"
+            },
+            {
+              "t": "eq",
+              "tex": "B_{total} = 2 \\cdot \\dfrac{\\mu_{0}\\, I}{2\\pi\\, R} = \\dfrac{\\mu_{0}\\, I}{\\pi\\, R}"
+            }
+          ]
+        },
+        {
+          "titulo": "A força",
+          "cena": {
+            "mostrar": [
+              "fios",
+              "campo",
+              "forca"
+            ],
+            "destacar": [
+              "forca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita espalmada (carga positiva): polegar no sentido de \\(\\vec{v}\\) (para cima), dedos no sentido de \\(\\vec{B}\\) (entrando no papel); a palma empurra no sentido da força: para a <b>esquerda</b>, −y."
+            },
+            {
+              "t": "eq",
+              "tex": "F = |q|\\, v\\, B \\sen\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{Q\\, v\\, \\mu_{0}\\, I}{\\pi\\, R}"
+            },
+            {
+              "t": "texto",
+              "html": "As alternativas trazem Qμ<sub>0</sub>I/πR, sem v; por isso a questão foi anulada."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "texto",
+              "html": "(gabarito pretendido; questão anulada)"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

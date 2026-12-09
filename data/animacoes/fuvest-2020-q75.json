@@ -1,143 +1,96 @@
 {
   "id": "fuvest-2020-q75",
+  "formato": "aula",
   "titulo": "Resistores errados podem queimar a lâmpada",
   "conceitos": [
     "Associação mista de resistores",
     "Primeira lei de Ohm"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "nao-queima": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 30,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "linha",
-            "larg": 1,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 58.0,
-            "txt": "1",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 58.0,
-            "txt": "R/2 + R/2 = R em série: corrente no limite, não passa",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 58.0,
-            "txt": "F",
-            "negrito": true,
-            "cor": "perigo"
-          }
-        ],
-        "queima": [
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 96,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "normal",
-            "larg": 3,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 124.0,
-            "txt": "2",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 124.0,
-            "txt": "R/2 ∥ R/2 = R/4 em série: corrente maior, queima",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 124.0,
-            "txt": "V",
-            "negrito": true,
-            "cor": "normal"
-          },
-          {
-            "t": "ret",
-            "x": 40,
-            "y": 162,
-            "w": 580,
-            "h": 56,
-            "cor": "papel",
-            "borda": "normal",
-            "larg": 3,
-            "rx": 6
-          },
-          {
-            "t": "texto",
-            "x": 64,
-            "y": 190.0,
-            "txt": "3",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 90,
-            "y": 190.0,
-            "txt": "só R/2 em série com a lâmpada: corrente maior, queima",
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 596,
-            "y": 190.0,
-            "txt": "V",
-            "negrito": true,
-            "cor": "normal"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O limite",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "V/(R + L) é a corrente com um resistor R em série com a lâmpada. A lâmpada queima se o que está em série com ela tiver resistência menor que R.",
-      "cena": {
-        "mostrar": [
-          "nao-queima"
-        ]
-      }
-    },
-    {
-      "titulo": "Os circuitos 2 e 3",
-      "conceito": "Associação mista de resistores",
-      "texto": "No 2, os dois R/2 em paralelo dão R/4; no 3, o ramo da lâmpada tem só R/2. Resposta: <b>(D) 2 e 3</b>.",
-      "cena": {
-        "mostrar": [
-          "queima"
-        ],
-        "destacar": [
-          "queima"
-        ]
-      }
+      "nome": "Circuito por circuito",
+      "telas": [
+        {
+          "titulo": "O critério",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A corrente máxima, V/(R + L), é a da lâmpada em série com um resistor R. A lâmpada queima se a resistência em série com ela for <b>menor</b> que R:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{V}{R_{s} + L}"
+            }
+          ]
+        },
+        {
+          "titulo": "Circuito 1",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Circuito 1.</b> Dois R<sub>D</sub> em série com a lâmpada:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{s} = \\dfrac{R}{2} + \\dfrac{R}{2} = R"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente é V/(R + L), igual ao limite, e não superior: <b>não queima</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Circuito 2",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Circuito 2.</b> Dois R<sub>D</sub> em paralelo, em série com a lâmpada:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{s} = \\dfrac{R/2}{2} = \\dfrac{R}{4} < R"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente fica maior que V/(R + L): <b>queima</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Circuito 3",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Circuito 3.</b> O ramo da lâmpada tem só um R<sub>D</sub> em série e está ligado direto à fonte:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{s} = \\dfrac{R}{2} < R"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente na lâmpada fica maior que V/(R + L): <b>queima</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A lâmpada queima nos circuitos 2 e 3, apenas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

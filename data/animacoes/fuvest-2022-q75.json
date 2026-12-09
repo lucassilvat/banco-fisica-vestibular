@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q75",
+  "formato": "aula",
   "titulo": "O marcador radioativo denuncia o vazamento",
   "conceitos": [
     "Radioatividade"
@@ -62,23 +63,6 @@
             "y": 40,
             "txt": "detector",
             "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "circ",
-            "x": 330,
-            "y": 150,
-            "r": 10,
-            "cor": "#c49a52",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 345,
-            "y": 176,
-            "txt": "fissura: marcador vaza para o solo",
-            "negrito": true,
-            "cor": "perigo",
             "ancora": "start"
           }
         ],
@@ -165,33 +149,181 @@
             "txt": "3",
             "negrito": true
           }
+        ],
+        "fissura": [
+          {
+            "t": "circ",
+            "x": 330,
+            "y": 150,
+            "r": 10,
+            "cor": "#c49a52",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 345,
+            "y": 176,
+            "txt": "fissura: marcador vaza para o solo",
+            "negrito": true,
+            "cor": "perigo",
+            "ancora": "start"
+          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O perfil",
-      "conceito": "Radioatividade",
-      "texto": "No trecho 1, a radioatividade é constante: o marcador é levado pela água. No 2 há um pico; no 3, a radioatividade cai.",
-      "cena": {
-        "mostrar": [
-          "grafico"
-        ]
-      }
-    },
-    {
-      "titulo": "A explicação",
-      "conceito": "Radioatividade",
-      "texto": "Uma fissura deixa a água com marcador sair e se acumular no solo, entre o cano e o detector; menos marcador segue adiante. Se o cano estivesse entupido, nada chegaria ao trecho 3. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "solo"
-        ],
-        "destacar": [
-          "solo"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O gráfico",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Trecho 1: radioatividade quase constante, com o marcador sendo levado pela água. Trecho 2: um pico. Trecho 3: radioatividade menor que no trecho 1."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "No trecho 2 o cano está completamente entupido, por isso a radioatividade diminui no trecho 3."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Se o cano estivesse completamente entupido no trecho 2, nada chegaria ao trecho 3; o gráfico ainda mostra radioatividade ali."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico",
+              "fissura"
+            ],
+            "destacar": [
+              "fissura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "No trecho 2 há uma fissura no cano, o que resulta em acúmulo de marcador nesse trecho do solo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Uma fissura deixa a água com marcador sair e se acumular no solo, mais perto do detector: o pico no trecho 2. Como parte do marcador saiu, menos chega adiante, e a radioatividade cai no trecho 3."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O marcador radioativo flui no sentido contrário ao fluxo da água, acumulando-se no meio do cano."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O marcador é arrastado pela água, no sentido do fluxo; não se move contra ele."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "No trecho 3 a radioatividade é menor porque foi consumida por reações químicas ao longo do trecho 2."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A radioatividade é um fenômeno nuclear: não é “consumida” por reações químicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "No trecho 2 a radioatividade diminui devido ao fato de a meia-vida do marcador ser curta."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No trecho 2 a radioatividade <b>aumenta</b> (o pico); e a meia-vida de 15 h é longa diante do tempo da medição."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "solo",
+              "grafico",
+              "fissura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa B é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

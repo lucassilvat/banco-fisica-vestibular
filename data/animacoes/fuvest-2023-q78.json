@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q78",
+  "formato": "aula",
   "titulo": "Terra e Webb giram juntos em torno do Sol",
   "conceitos": [
     "Resultante centrípeta",
@@ -138,32 +139,72 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Mesmo período",
-      "conceito": "Resultante centrípeta",
-      "texto": "No ponto de Lagrange, o Webb acompanha a Terra: os dois dão uma volta no mesmo tempo, com a mesma velocidade angular ω.",
-      "cena": {
-        "mostrar": [
-          "sistema"
-        ]
-      }
-    },
-    {
-      "titulo": "As resultantes",
-      "conceito": "Lei da gravitação universal",
-      "texto": "A força gravitacional resultante sobre cada corpo é a resultante centrípeta (sobre o Webb, Sol e Terra juntos). Resposta: <b>(C)</b>.",
-      "equacoes": [
-        "\\dfrac{F_{W}}{F_{T}} = \\dfrac{m_{W}\\,\\omega^{2}R_{W}}{m_{T}\\,\\omega^{2}R_{T}} = \\dfrac{m_{W}R_{W}}{m_{T}R_{T}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "forcas"
-        ],
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Mesma velocidade angular",
+      "telas": [
+        {
+          "titulo": "As resultantes",
+          "cena": {
+            "mostrar": [
+              "sistema",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O Webb orbita o Sol com o mesmo período da Terra: os dois têm a mesma velocidade angular ω."
+            },
+            {
+              "t": "texto",
+              "html": "A força gravitacional resultante sobre cada um é a resultante centrípeta, dada no enunciado:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = m\\, \\omega^{2}\\, R"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{T} = m_{T}\\, \\omega^{2}\\, R_{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{W} = m_{W}\\, \\omega^{2}\\, R_{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A razão",
+          "cena": {
+            "mostrar": [
+              "sistema",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{F_{W}}{F_{T}} = \\dfrac{m_{W}\\, \\marca{a}{\\omega^{2}}\\, R_{W}}{m_{T}\\, \\marca{b}{\\omega^{2}}\\, R_{T}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{F_{W}}{F_{T}} = \\dfrac{m_{W}\\, R_{W}}{m_{T}\\, R_{T}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

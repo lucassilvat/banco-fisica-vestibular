@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q76",
+  "formato": "aula",
   "titulo": "O lagarto que corre sobre a água",
   "conceitos": [
     "Terceira lei de Newton",
@@ -164,30 +165,154 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Ação e reação",
-      "conceito": "Terceira lei de Newton",
-      "texto": "Ao empurrar a água para baixo e para trás com as patas, o lagarto recebe da água uma reação \\(\\vec{F}\\) para cima e para a frente.",
-      "cena": {
-        "mostrar": [
-          "cena",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "As componentes",
-      "conceito": "Decomposição vetorial",
-      "texto": "A componente vertical da reação compensa o peso a cada passada: é um equilíbrio dinâmico, não flutuação por empuxo. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "componentes"
-        ],
-        "destacar": [
-          "componentes"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela 3ª lei de Newton, ao empurrar a água para baixo e para trás com as patas, o lagarto recebe da água uma reação para cima e para a frente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "componentes"
+            ],
+            "destacar": [
+              "componentes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A componente vertical da reação à força gerada pelas patadas na água compensa o peso do animal, fazendo com que ele não afunde."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A componente vertical da reação da água, a cada passada, compensa o peso e mantém o lagarto na superfície; a horizontal o empurra para a frente. É o equilíbrio dinâmico descrito no texto."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "O mecanismo de flutuação do lagarto advém de um equilíbrio hidrostático, que pode ser explicado pelo princípio de Arquimedes."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O lagarto não flutua parado: se parar, afunda. O empuxo sobre as patas é pequeno demais para sustentar o peso; o que o sustenta é a reação às patadas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Por ser um meio viscoso, a água possui um atrito desprezível, facilitando a flutuação."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Um meio viscoso tem atrito (resistência) apreciável, e é justamente a resistência da água às patadas que fornece o apoio."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "A alta salinidade da água é uma condição necessária para que ocorra um equilíbrio entre as forças envolvidas no movimento."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O texto não fala em salinidade, e o mecanismo funciona em água doce: depende das patadas, não da densidade da água."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "A tensão superficial da água, por si só, é suficiente para impedir que o animal afunde."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A tensão superficial sustenta insetos pequenos, não um animal com a massa do lagarto; o texto atribui o apoio às forças das patadas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "componentes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

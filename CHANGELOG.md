@@ -4,6 +4,18 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.27.0 — 2026-12-09
+
+- **Fuvest 2023, 2022, 2021 e 2020 no formato aula** (48 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`, com as questões de análise **alternativa por alternativa** (ou afirmação por
+  afirmação, nas de I, II e III) e a cena de cada tela mostrando só o que a alternativa daquela tela diz.
+- Desenhos novos: 2023 Q67 com o gráfico do termistor e a faixa de cada alternativa (verde abaixo de
+  40 ºC, vermelha acima); 2021 Q53 com os cinco circuitos da figura, um por tela; 2021 Q51 com o esquema de
+  raios de cada alternativa; 2022 Q75 com a fissura só na alternativa B.
+- 2022 Q54 (anulada pela Fuvest) avisa a anulação logo no início e usa as regras da mão direita.
+- Alternativas que são figuras aparecem como “(esquema da figura desta alternativa)”, sem inventar texto.
+- Publicadas no app de revisão; aguardam a revisão do Lucas.
+
 ## v2.26.0 — 2026-12-07
 
 - **Fuvest 2027, 2026, 2025 e 2024 no formato aula** (45 questões), seguindo as diretrizes de

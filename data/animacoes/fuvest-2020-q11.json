@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q11",
+  "formato": "aula",
   "titulo": "Liofilização natural nos Andes",
   "conceitos": [
     "Mudanças de estado físico",
@@ -1112,29 +1113,156 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A sublimação no diagrama",
-      "conceito": "Diagrama de fases",
-      "texto": "A passagem direta de sólido para vapor só ocorre abaixo do ponto triplo: pressão e temperatura baixas.",
-      "cena": {
-        "mostrar": [
-          "diagrama"
-        ]
-      }
-    },
-    {
-      "titulo": "Nas montanhas",
-      "conceito": "Mudanças de estado físico",
-      "texto": "No alto dos Andes, o frio congela os alimentos e a pressão atmosférica é baixa: o gelo sublima e o alimento desidrata. Resposta: <b>(D)</b>.",
-      "cena": {
-        "mostrar": [
-          "sublimacao"
-        ],
-        "destacar": [
-          "sublimacao"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O diagrama",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "sublimacao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No diagrama de fases, a passagem direta de sólido para vapor (sublimação) só acontece com <b>pressão baixa</b> e <b>temperatura baixa</b>, abaixo do ponto triplo."
+            },
+            {
+              "t": "texto",
+              "html": "Nas altas montanhas, a pressão atmosférica é baixa, porque há menos ar acima."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "A sublimação da água ocorria devido às baixas temperaturas e à alta pressão atmosférica nas montanhas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Nas montanhas, a pressão atmosférica é <b>baixa</b>, e não alta; e pressão alta desfavorece a sublimação."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Os alimentos, após congelados naturalmente nos períodos frios, eram levados para a parte mais baixa das montanhas, onde a pressão atmosférica era menor, o que possibilitava a sublimação."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "É o contrário: a pressão atmosférica é <b>maior</b> na parte baixa das montanhas, onde há mais ar acima."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Os alimentos eram expostos ao sol para aumentar a temperatura, e a baixa pressão atmosférica local favorecia a solidificação."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Aquecer ao sol levaria o gelo a derreter (fusão); e a baixa pressão favorece a sublimação, não a solidificação."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "sublimacao"
+            ],
+            "destacar": [
+              "sublimacao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "As temperaturas eram baixas o suficiente nos períodos frios para congelar os alimentos, e a baixa pressão atmosférica nas altas montanhas possibilitava a sublimação."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O frio congela os alimentos e a baixa pressão das grandes altitudes permite que o gelo passe direto a vapor: o alimento desidrata."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Os alimentos, após congelados naturalmente, eram prensados para aumentar a pressão, de forma que a sublimação ocorresse."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Aumentar a pressão afasta o gelo da região de sublimação do diagrama."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "sublimacao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa D é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

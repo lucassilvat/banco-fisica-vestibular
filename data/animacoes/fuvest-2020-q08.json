@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q08",
+  "formato": "aula",
   "titulo": "Quantidade de movimento na troca de íons",
   "conceitos": [
     "Conservação da quantidade de movimento"
@@ -177,32 +178,145 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Antes",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "As moléculas neutras estão paradas antes e depois; só os íons se movem. Antes, o F<sup>−</sup> (massa 19) vem com velocidade v.",
-      "cena": {
-        "mostrar": [
-          "antes"
-        ]
-      }
-    },
-    {
-      "titulo": "Depois",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "O Cl<sup>−</sup> (massa 35) sai com velocidade menor, no mesmo sentido: cerca de metade. Resposta: <b>(C)</b>.",
-      "equacoes": [
-        "19\\,v = 35\\,v' \\quad \\Rightarrow \\quad v' \\approx 0,54\\,v"
-      ],
-      "cena": {
-        "mostrar": [
-          "depois"
-        ],
-        "destacar": [
-          "depois"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que se procura",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No referencial adotado, as moléculas neutras estão paradas antes e depois. Só os íons se movem: antes, o F<sup>−</sup> (massa 19); depois, o Cl<sup>−</sup> (massa 35)."
+            },
+            {
+              "t": "texto",
+              "html": "A quantidade de movimento se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "19\\, v_{F} = 35\\, v_{Cl}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{Cl} = \\dfrac{19}{35}\\, v_{F} \\approx 0,54\\, v_{F}"
+            },
+            {
+              "t": "texto",
+              "html": "Depois, o íon é <b>maior</b> (Cl) e sua seta, cerca de <b>metade</b> da seta de antes."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois da colisão, a molécula neutra aparece como duas esferas iguais e o íon como CH<sub>3</sub>: os produtos não são CH<sub>3</sub>F e Cl<sup>−</sup>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Antes da colisão, o íon desenhado é grande (do tamanho do Cl), mas deveria ser o F<sup>−</sup>, pequeno; e, depois, a molécula neutra aparece em movimento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Antes: íon pequeno (F<sup>−</sup>) com seta longa e CH<sub>3</sub>Cl parada. Depois: CH<sub>3</sub>F parada e íon grande (Cl<sup>−</sup>) com seta de cerca de metade."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois da colisão, a molécula neutra está em movimento e o íon Cl<sup>−</sup>, parado: contraria o referencial adotado e a conservação da quantidade de movimento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Antes, o íon é grande e, depois, pequeno com seta longa: os tamanhos estão trocados (o F<sup>−</sup> é que é pequeno) e a seta depois deveria ser mais curta."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C representa a colisão."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

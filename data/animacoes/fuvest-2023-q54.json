@@ -1,168 +1,127 @@
 {
   "id": "fuvest-2023-q54",
+  "formato": "aula",
   "titulo": "A areia molhada que facilita o trenó",
   "conceitos": [
     "Força de atrito estático e cinético"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "atrito cinético",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "F_{at} = μ_{c} N",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "normal (horizontal)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "igual ao peso, não depende da água",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "menor μ_{c} da tabela",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "0,50 com 3,2 % de água",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O que muda com a água",
-      "conceito": "Força de atrito estático e cinético",
-      "texto": "Em superfície horizontal, a normal é o peso do trenó com a carga. O transporte é mais fácil quando a força de atrito, μ<sub>c</sub> N, é menor.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O melhor teor de água",
-      "conceito": "Força de atrito estático e cinético",
-      "texto": "O menor coeficiente é 0,50, com 3,2 % de água; com 7,4 % ele volta a subir. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O critério",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com o trenó em movimento, o atrito é cinético:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at} = \\mu_{c}\\, N"
+            },
+            {
+              "t": "texto",
+              "html": "Na areia horizontal, a normal é o peso do trenó com a carga, que não depende da água. O transporte é mais fácil quando a força de atrito é <b>menor</b>, isto é, com o <b>menor</b> μ<sub>c</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "Tabela: 0% → 0,57; 1,5% → 0,54; 3,2% → 0,50; 7,4% → 0,61."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "0% (areia seca)"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com a areia seca, μ<sub>c</sub> = 0,57: maior que 0,54 e 0,50. Não é o caso mais fácil."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "1,5%"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com 1,5% de água, μ<sub>c</sub> = 0,54: melhor que a areia seca, mas ainda maior que 0,50."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "3,2%"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com 3,2% de água, μ<sub>c</sub> = 0,50, o menor valor da tabela: a força de atrito é a menor, e o transporte, o mais fácil."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "7,4%"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com 7,4% de água, μ<sub>c</sub> = 0,61, o maior da tabela: o transporte fica ainda mais difícil que na areia seca."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "O conteúdo de água não afeta o transporte."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os coeficientes mudam com o conteúdo de água (de 0,50 a 0,61): a água afeta, sim, a força de atrito."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

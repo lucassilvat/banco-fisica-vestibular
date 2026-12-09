@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2021-q46",
+  "formato": "aula",
   "titulo": "Momentos em torno da borda da mesa",
   "conceitos": [
     "Momento de uma força (torque)",
@@ -218,33 +219,92 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Prestes a girar",
-      "conceito": "Equilíbrio do corpo extenso",
-      "texto": "Na iminência de rotacionar, o palito 1 gira em torno de A. A soma dos momentos em relação a A é nula. \\(\\vec{P}\\) é vertical, a uma distância d.",
-      "cena": {
-        "mostrar": [
-          "palitos",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "O momento de F",
-      "conceito": "Momento de uma força (torque)",
-      "texto": "Só a componente de \\(\\vec{F}\\) perpendicular ao palito, F cos θ, produz momento, a uma distância L. Resposta: <b>(A)</b>.",
-      "equacoes": [
-        "|\\vec{F}|\\,L\\cos\\theta = |\\vec{P}|\\,d \\quad \\Rightarrow \\quad |\\vec{F}| = \\dfrac{|\\vec{P}|\\,d}{L\\cos\\theta}"
-      ],
-      "cena": {
-        "mostrar": [
-          "componente"
-        ],
-        "destacar": [
-          "componente"
-        ]
-      }
+      "nome": "Momentos em torno de A",
+      "telas": [
+        {
+          "titulo": "A condição",
+          "cena": {
+            "mostrar": [
+              "palitos",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na iminência de rotacionar, o palito 1 está prestes a girar em torno do ponto A, na borda da mesa. A soma dos momentos em relação a A é nula."
+            },
+            {
+              "t": "eq",
+              "tex": "M = F \\cdot b"
+            },
+            {
+              "t": "texto",
+              "html": "(momento = força × braço, a distância de A à linha de ação da força)"
+            }
+          ]
+        },
+        {
+          "titulo": "Os dois momentos",
+          "cena": {
+            "mostrar": [
+              "palitos",
+              "forcas",
+              "componente"
+            ],
+            "destacar": [
+              "componente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "\\(\\vec{P}\\) é vertical, a uma distância d de A:"
+            },
+            {
+              "t": "eq",
+              "tex": "M_{P} = |\\vec{P}| \\cdot d"
+            },
+            {
+              "t": "texto",
+              "html": "De \\(\\vec{F}\\), só a componente vertical, |F⃗| cos θ, gera momento; a horizontal tem a linha de ação ao longo do palito:"
+            },
+            {
+              "t": "eq",
+              "tex": "M_{F} = |\\vec{F}| \\cos\\theta \\cdot L"
+            }
+          ]
+        },
+        {
+          "titulo": "O equilíbrio",
+          "cena": {
+            "mostrar": [
+              "palitos",
+              "forcas",
+              "componente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "|\\vec{F}| \\cos\\theta \\cdot L = |\\vec{P}| \\cdot d"
+            },
+            {
+              "t": "eq",
+              "tex": "|\\vec{F}| = \\dfrac{|\\vec{P}|\\, d}{L \\cos\\theta}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

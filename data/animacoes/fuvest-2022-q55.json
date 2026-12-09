@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q55",
+  "formato": "aula",
   "titulo": "A resistência no trecho ôhmico",
   "conceitos": [
     "Primeira lei de Ohm",
@@ -613,33 +614,67 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O trecho ôhmico",
-      "conceito": "Leitura de gráficos",
-      "texto": "O componente é ôhmico onde a curva é uma reta passando pela origem: no trecho inicial.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "curva"
-        ]
-      }
-    },
-    {
-      "titulo": "A resistência",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "Resposta: <b>(C) 0,8 Ω</b>.",
-      "equacoes": [
-        "R = \\dfrac{0,4}{0,5} = 0,8\\ \\Omega"
-      ],
-      "cena": {
-        "mostrar": [
-          "leitura"
-        ],
-        "destacar": [
-          "leitura"
-        ]
-      }
+      "nome": "Leitura do gráfico",
+      "telas": [
+        {
+          "titulo": "O trecho ôhmico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O componente é ôhmico onde a curva ddp × corrente é uma <b>reta pela origem</b>: no trecho inicial, de correntes baixas."
+            }
+          ]
+        },
+        {
+          "titulo": "A resistência",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "leitura"
+            ],
+            "destacar": [
+              "leitura"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nesse trecho, lê-se 0,4 V para 0,5 A:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{U}{\\marca{i}{i}}",
+              "mover": [
+                "i"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{0,4}{0,5} = 0,8\\ \\Omega"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
