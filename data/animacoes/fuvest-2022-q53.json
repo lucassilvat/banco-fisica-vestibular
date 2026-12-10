@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q53",
+  "formato": "aula",
   "titulo": "Velocidade constante com polia fixa",
   "conceitos": [
     "Leis de Newton",
@@ -89,10 +90,11 @@
           },
           {
             "t": "texto",
-            "x": 290,
+            "x": 240,
             "y": 290,
             "txt": "12 kg",
-            "negrito": true
+            "negrito": true,
+            "ancora": "end"
           },
           {
             "t": "ret",
@@ -134,20 +136,20 @@
           {
             "t": "seta",
             "de": [
-              270,
-              320
+              290,
+              290
             ],
             "para": [
-              270,
-              380
+              290,
+              360
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              258,
-              374
+              302,
+              354
             ],
-            "ancora": "end",
+            "ancora": "start",
             "rotulo": "P"
           },
           {
@@ -168,38 +170,88 @@
             ],
             "ancora": "end",
             "rotulo": "T"
+          },
+          {
+            "t": "circ",
+            "x": 290,
+            "y": 290,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A caixa",
-      "conceito": "Leis de Newton",
-      "texto": "Velocidade constante: resultante nula, e a tração \\(\\vec{T}\\) iguala o peso \\(\\vec{P}\\).",
-      "equacoes": [
-        "T = mg = 12 \\cdot 10 = 120\\ \\text{N}"
-      ],
-      "cena": {
-        "mostrar": [
-          "montagem",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "A polia fixa",
-      "conceito": "Polias",
-      "texto": "Presa ao teto, a polia só muda a direção da força; a tração é a mesma em todo o fio. Resposta: <b>(D) 120 N</b>.",
-      "cena": {
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Velocidade constante",
+      "telas": [
+        {
+          "titulo": "A caixa",
+          "cena": {
+            "mostrar": [
+              "montagem",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A caixa sobe com velocidade constante: a resultante sobre ela é nula (1ª lei de Newton)."
+            },
+            {
+              "t": "eq",
+              "tex": "T = P"
+            },
+            {
+              "t": "eq",
+              "tex": "T = m\\, g = 12 \\cdot 10 = 120\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "O motor",
+          "cena": {
+            "mostrar": [
+              "montagem",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A polia é fixa: só muda a direção da força. Sem atrito, a tração é a mesma ao longo de todo o fio."
+            },
+            {
+              "t": "texto",
+              "html": "O motor puxa a outra ponta do fio com a mesma tração:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{motor} = 120\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Aplique o peso no centro do bloco.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

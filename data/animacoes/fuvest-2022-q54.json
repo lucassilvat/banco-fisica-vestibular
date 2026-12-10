@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2022-q54",
+  "formato": "aula",
   "titulo": "Dois fios, campos que se somam",
   "conceitos": [
     "Campo magnético de um fio retilíneo",
@@ -9,10 +10,82 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
+        "eixos": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              260
+            ],
+            "para": [
+              110,
+              150
+            ],
+            "cor": "tinta",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 110,
+            "y": 138,
+            "txt": "z",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              260
+            ],
+            "para": [
+              220,
+              260
+            ],
+            "cor": "tinta",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 234,
+            "y": 265,
+            "txt": "y",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 260,
+            "r": 11,
+            "cor": "papel",
+            "borda": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 260,
+            "r": 3,
+            "cor": "tinta",
+            "borda": null
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 290,
+            "txt": "x (saindo do papel)",
+            "negrito": true,
+            "ancora": "start",
+            "tam": 12
+          }
+        ],
         "fios": [
           {
             "t": "ret",
-            "x": 120,
+            "x": 319,
             "y": 40,
             "w": 22,
             "h": 330,
@@ -21,7 +94,7 @@
           },
           {
             "t": "ret",
-            "x": 500,
+            "x": 549,
             "y": 40,
             "w": 22,
             "h": 330,
@@ -31,11 +104,11 @@
           {
             "t": "seta",
             "de": [
-              131,
+              330,
               260
             ],
             "para": [
-              131,
+              330,
               140
             ],
             "cor": "luz",
@@ -44,11 +117,11 @@
           {
             "t": "seta",
             "de": [
-              511,
+              560,
               140
             ],
             "para": [
-              511,
+              560,
               260
             ],
             "cor": "luz",
@@ -56,7 +129,7 @@
           },
           {
             "t": "circ",
-            "x": 400,
+            "x": 445.0,
             "y": 210,
             "r": 16,
             "cor": "papel",
@@ -64,7 +137,7 @@
           },
           {
             "t": "texto",
-            "x": 400,
+            "x": 445.0,
             "y": 210,
             "txt": "+Q",
             "negrito": true
@@ -72,17 +145,17 @@
           {
             "t": "seta",
             "de": [
-              400,
+              445.0,
               190
             ],
             "para": [
-              400,
+              445.0,
               120
             ],
             "cor": "tinta",
             "larg": 2.5,
             "rot_em": [
-              412,
+              457.0,
               130
             ],
             "ancora": "start",
@@ -91,17 +164,34 @@
           {
             "t": "cota",
             "de": [
-              400,
-              300
+              445.0,
+              320
             ],
             "para": [
-              511,
-              300
+              560,
+              320
             ],
             "cor": "normal",
             "rot_em": [
-              455,
-              316
+              502.5,
+              336
+            ],
+            "txt": "R"
+          },
+          {
+            "t": "cota",
+            "de": [
+              330,
+              320
+            ],
+            "para": [
+              445.0,
+              320
+            ],
+            "cor": "normal",
+            "rot_em": [
+              387.5,
+              336
             ],
             "txt": "R"
           }
@@ -109,9 +199,9 @@
         "campo": [
           {
             "t": "circ",
-            "x": 400,
-            "y": 260,
-            "r": 14,
+            "x": 445.0,
+            "y": 265,
+            "r": 13,
             "cor": "papel",
             "borda": "normal",
             "larg": 2.5
@@ -120,12 +210,12 @@
             "t": "linha",
             "pontos": [
               [
-                390,
-                250
+                436.0,
+                256
               ],
               [
-                410,
-                270
+                454.0,
+                274
               ]
             ],
             "cor": "normal",
@@ -135,12 +225,12 @@
             "t": "linha",
             "pontos": [
               [
-                410,
-                250
+                454.0,
+                256
               ],
               [
-                390,
-                270
+                436.0,
+                274
               ]
             ],
             "cor": "normal",
@@ -148,36 +238,28 @@
           },
           {
             "t": "texto",
-            "x": 420,
-            "y": 264,
-            "txt": "B (entrando, −x)",
+            "x": 445.0,
+            "y": 296,
+            "txt": "B entrando (−x)",
             "negrito": true,
-            "cor": "normal",
-            "ancora": "start"
-          },
-          {
-            "t": "rotulo",
-            "x": 300,
-            "y": 390,
-            "txt": "B = 2 · μ₀I/(2πR) = μ₀I/(πR)",
-            "cor": "var(--accent)"
+            "cor": "normal"
           }
         ],
         "forca": [
           {
             "t": "seta",
             "de": [
-              390,
+              429.0,
               210
             ],
             "para": [
-              300,
+              355.0,
               210
             ],
             "cor": "perigo",
             "larg": 3.5,
             "rot_em": [
-              296,
+              353.0,
               196
             ],
             "ancora": "end",
@@ -185,8 +267,8 @@
           },
           {
             "t": "texto",
-            "x": 240,
-            "y": 230,
+            "x": 385.0,
+            "y": 232,
             "txt": "−y",
             "negrito": true,
             "cor": "perigo"
@@ -195,36 +277,109 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O campo na carga",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Correntes opostas, carga entre os fios: pela regra da mão direita, os dois campos apontam para dentro do papel (−x) e se somam.",
-      "cena": {
-        "mostrar": [
-          "fios",
-          "campo"
-        ]
-      }
-    },
-    {
-      "titulo": "A força",
-      "conceito": "Força magnética sobre cargas",
-      "texto": "Com \\(\\vec{v}\\) para +z e \\(\\vec{B}\\) para −x, \\(\\vec{F} = Q\\vec{v} \\times \\vec{B}\\) aponta para −y. O módulo correto inclui v, que falta nas alternativas: a Fuvest anulou a questão; o sentido pretendido é o da alternativa <b>(B)</b>.",
-      "equacoes": [
-        "F = \\dfrac{Q\\,v\\,\\mu_{0} I}{\\pi R}"
-      ],
-      "cena": {
-        "mostrar": [
-          "forca"
-        ],
-        "destacar": [
-          "forca"
-        ]
-      }
+      "nome": "Regras da mão direita",
+      "telas": [
+        {
+          "titulo": "Antes de começar",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "fios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Atenção:</b> esta questão foi <b>anulada</b> pela Fuvest. O sentido pretendido é o da alternativa B, mas o módulo correto da força depende da velocidade v, que não aparece nas alternativas."
+            },
+            {
+              "t": "texto",
+              "html": "Eixos da figura: z para cima, y para a direita e x saindo do papel. A carga está no meio, a uma distância R de cada fio."
+            }
+          ]
+        },
+        {
+          "titulo": "O campo dos fios",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "fios",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita envolvente: polegar no sentido da corrente, os dedos dão o sentido do campo."
+            },
+            {
+              "t": "texto",
+              "html": "Fio da esquerda (corrente para cima), com a carga à sua direita: campo <b>entrando</b> no papel. Fio da direita (corrente para baixo), com a carga à sua esquerda: campo também entrando no papel."
+            },
+            {
+              "t": "eq",
+              "tex": "B = \\dfrac{\\mu_{0}\\, I}{2\\pi\\, r}"
+            },
+            {
+              "t": "eq",
+              "tex": "B_{total} = 2 \\cdot \\dfrac{\\mu_{0}\\, I}{2\\pi\\, R} = \\dfrac{\\mu_{0}\\, I}{\\pi\\, R}"
+            }
+          ]
+        },
+        {
+          "titulo": "A força",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "fios",
+              "campo",
+              "forca"
+            ],
+            "destacar": [
+              "forca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita espalmada (carga positiva): polegar no sentido de \\(\\vec{v}\\) (para cima), dedos no sentido de \\(\\vec{B}\\) (entrando no papel); a palma empurra no sentido da força: para a <b>esquerda</b>, −y."
+            },
+            {
+              "t": "eq",
+              "tex": "F = |q|\\, v\\, B \\sen\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{Q\\, v\\, \\mu_{0}\\, I}{\\pi\\, R}"
+            },
+            {
+              "t": "texto",
+              "html": "As alternativas trazem Qμ<sub>0</sub>I/πR, sem v; por isso a questão foi anulada."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "texto",
+              "html": "(gabarito pretendido; questão anulada)"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "A carga tem que estar no meio dos fios no desenho. Além disso, trace os eixos coordenados, indicando com \"x\" ou \".\" se ele entra ou sai do papel.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

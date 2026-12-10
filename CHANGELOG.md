@@ -4,6 +4,29 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.27.0 — 2026-12-09
+
+- **Fuvest 2023, 2022, 2021 e 2020 no formato aula** (48 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`, com as questões de análise **alternativa por alternativa** (ou afirmação por
+  afirmação, nas de I, II e III) e a cena de cada tela mostrando só o que a alternativa daquela tela diz.
+- Desenhos novos: 2023 Q67 com o gráfico do termistor e a faixa de cada alternativa (verde abaixo de
+  40 ºC, vermelha acima); 2021 Q53 com os cinco circuitos da figura, um por tela; 2021 Q51 com o esquema de
+  raios de cada alternativa; 2022 Q75 com a fissura só na alternativa B.
+- 2022 Q54 (anulada pela Fuvest) avisa a anulação logo no início e usa as regras da mão direita.
+- Alternativas que são figuras aparecem como “(esquema da figura desta alternativa)”, sem inventar texto.
+- Revisão do Lucas: 25 aprovadas; as 23 comentadas foram refeitas — sem iterar onde a conclusão já dá a
+  resposta (2023 Q54, Q71, Q73; 2022 Q51; 2020 Q77, Q78), 2023 Q76 sem desenho, 2023 Q77 animada (as
+  bolinhas descem, grudam e sobem até h/4), 2022 Q52 com Q⃗<sub>antes</sub> = Q⃗<sub>depois</sub> e
+  cancelamento das massas, 2022 Q54 com eixos e carga no meio, pesos no centro (2022 Q53, 2021 Q54),
+  2021 Q46 com F⃗ na direção do palito, 2021 Q47 com os 6 ciclos no gráfico, 2021 Q49 com os desenhos
+  (T = P, fuso), 2021 Q51 com a lente desenhada em cada alternativa, 2021 Q52 com cargas iguais, 2020 Q76
+  com o arco s = θD, 2020 Q71 com dois pontos do gráfico, 2020 Q69 com o método da velocidade linear,
+  2020 Q11 com o diagrama de fases e o caminho, 2020 Q08 com todas as alternativas desenhadas e 2020 Q02
+  com n = m/M.
+- Segunda rodada: as 23 refeitas foram aprovadas; 2021 Q49 refeita com a lei de Taylor, v = √(T/μ), e
+  a divisão das raízes passo a passo; aprovada. As 48 questões do lote estão aprovadas.
+- Player: novo tipo de animação `rodar` (rotação em torno de um ponto, com fases).
+
 ## v2.26.0 — 2026-12-07
 
 - **Fuvest 2027, 2026, 2025 e 2024 no formato aula** (45 questões), seguindo as diretrizes de

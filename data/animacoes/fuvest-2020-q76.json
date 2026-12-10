@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q76",
+  "formato": "aula",
   "titulo": "O tamanho de um pixel na foto do buraco negro",
   "conceitos": [
     "Difração",
@@ -9,164 +10,188 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "terra": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "circ",
+            "x": 70,
+            "y": 210,
+            "r": 26,
+            "cor": "#5b8fd9",
+            "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "diâmetro do EHT",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "≈ 10^{4} km",
-            "negrito": true,
-            "ancora": "end"
+            "x": 70,
+            "y": 252,
+            "txt": "Terra",
+            "negrito": true
           }
         ],
-        "etapa-2": [
+        "raios": [
           {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                210
+              ],
+              [
+                560,
+                140
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                210
+              ],
+              [
+                560,
+                280
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M 125.5,202.1 A 56,56 0 0,1 125.5,217.9",
+            "cor": "acel",
+            "larg": 2.5
           },
           {
             "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "Rayleigh: 1,22 λ/D",
+            "x": 140,
+            "y": 214,
+            "txt": "θ",
             "negrito": true,
             "cor": "acel",
             "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "resolução angular (gráfico)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "≈ 10^{−10} rad",
-            "negrito": true,
-            "ancora": "end"
           }
         ],
-        "etapa-3": [
+        "arco": [
           {
-            "t": "seta",
+            "t": "caminho",
+            "d": "M 554.9,140.7 A 490,490 0 0,1 554.9,279.3",
+            "cor": "perigo",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 215,
+            "txt": "s",
+            "negrito": true,
+            "cor": "perigo",
+            "tam": 20,
+            "ancora": "start"
+          },
+          {
+            "t": "cota",
             "de": [
-              270.0,
-              125
+              70,
+              330
             ],
             "para": [
-              270.0,
-              145
+              555,
+              330
             ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "separação mínima (θ · distância)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "10^{−10} · 5 × 10^{20} = 5 × 10^{10} km",
-            "negrito": true,
-            "ancora": "end"
+            "cor": "normal",
+            "rot_em": [
+              312,
+              348
+            ],
+            "txt": "D = 5 · 10²⁰ km"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A resolução do telescópio",
-      "conceito": "Difração",
-      "texto": "Para um diâmetro efetivo de cerca de 10<sup>4</sup> km, o gráfico dá uma resolução angular de cerca de 10<sup>−10</sup> rad.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O pixel",
-      "conceito": "Leitura de gráficos",
-      "texto": "Para ângulos pequenos, a separação mínima é o ângulo vezes a distância. Resposta: <b>(D)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Leitura do gráfico",
+      "telas": [
+        {
+          "titulo": "A resolução angular",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Diâmetro efetivo do EHT: 12 700 km, da ordem de 10<sup>4</sup> km. No gráfico (escala logarítmica), para 10<sup>4</sup> km o limite de resolução é cerca de 10<sup>−10</sup> rad."
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta \\approx 10^{-10}\\ \\text{rad}"
+            }
+          ]
+        },
+        {
+          "titulo": "O arco",
+          "cena": {
+            "mostrar": [
+              "terra",
+              "raios",
+              "arco"
+            ],
+            "destacar": [
+              "arco"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Visto da Terra, o pixel é um pequeno arco s de uma circunferência de raio D, com ângulo central θ. Com θ em radianos, o comprimento do arco é:"
+            },
+            {
+              "t": "eq",
+              "tex": "s = \\theta\\, D"
+            },
+            {
+              "t": "texto",
+              "html": "Como θ é muito pequeno, o arco praticamente coincide com a distância em linha reta entre os dois objetos."
+            }
+          ]
+        },
+        {
+          "titulo": "O tamanho do pixel",
+          "cena": {
+            "mostrar": [
+              "terra",
+              "raios",
+              "arco"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "s = 10^{-10} \\cdot 5 \\cdot 10^{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "s = 5 \\cdot 10^{10}\\ \\text{km}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Desenhe um arco para que o aluno consiga compreender porque o \"s\" é igual a \"d x theta\".",
+    "atualizadoEm": "2026-12-10"
+  }
 }

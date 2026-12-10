@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q13",
+  "formato": "aula",
   "titulo": "A energia interna se conserva na mistura",
   "conceitos": [
     "Energia interna de um gás ideal",
@@ -49,51 +50,106 @@
             "txt": "n₂ = 2 mol, T₂ = T",
             "negrito": true
           }
-        ],
-        "mistura": [
-          {
-            "t": "rotulo",
-            "x": 320,
-            "y": 330,
-            "txt": "U = (3/2)R(1·4T + 2·T) = (3/2)R·3Tₘ  ⇒  Tₘ = 2T",
-            "cor": "var(--danger)"
-          }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Sistema isolado",
-      "conceito": "Primeira lei da termodinâmica",
-      "texto": "Sem trabalho e sem troca de calor com o exterior, a energia interna total não muda quando a parede é removida.",
-      "equacoes": [
-        "Q = 0,\\ \\tau = 0 \\quad \\Rightarrow \\quad \\Delta U = 0"
-      ],
-      "cena": {
-        "mostrar": [
-          "recipiente"
-        ]
-      }
-    },
-    {
-      "titulo": "A temperatura final",
-      "conceito": "Energia interna de um gás ideal",
-      "texto": "É a média das temperaturas ponderada pelo número de mols. Resposta: <b>(C) 2T</b>.",
-      "equacoes": [
-        "\\dfrac{3}{2}R(1 \\cdot 4T + 2 \\cdot T) = \\dfrac{3}{2}(1 + 2)R\\,T_{m} \\quad \\Rightarrow \\quad T_{m} = 2T"
-      ],
-      "cena": {
-        "mostrar": [
-          "mistura"
-        ],
-        "destacar": [
-          "mistura"
-        ]
-      }
+      "nome": "Conservação da energia interna",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "recipiente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sistema isolado, sem trabalho e sem troca de calor com o exterior. Pela 1ª lei da termodinâmica, a energia interna total se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = W + \\Delta U"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 0 + \\Delta U"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{depois} = U_{antes}"
+            },
+            {
+              "t": "texto",
+              "html": "A energia interna de cada gás é dada no enunciado:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = \\dfrac{3}{2}\\, n\\, R\\, T"
+            }
+          ]
+        },
+        {
+          "titulo": "Antes e depois",
+          "cena": {
+            "mostrar": [
+              "recipiente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "U_{antes} = \\dfrac{3}{2} R \\cdot 1 \\cdot 4T + \\dfrac{3}{2} R \\cdot 2 \\cdot T"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{antes} = \\dfrac{3}{2} R \\cdot 6T"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{depois} = \\dfrac{3}{2} R \\cdot 3 \\cdot T_{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Igualando:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{\\tfrac{3}{2} R} \\cdot 3\\, T_{m} = \\marca{b}{\\tfrac{3}{2} R} \\cdot 6T"
+            },
+            {
+              "t": "eq",
+              "tex": "3\\, T_{m} = 6T",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "T_{m} = 2T"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

@@ -1,225 +1,117 @@
 {
   "id": "fuvest-2023-q36",
+  "formato": "aula",
   "titulo": "Tons e semitons entre 220 Hz e 990 Hz",
   "conceitos": [
     "Qualidades fisiológicas do som"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 520,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "razão das frequências",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 538,
-            "y": 36.0,
-            "txt": "990/220 = 9/2 = 3²/2",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              290.0,
-              59
-            ],
-            "para": [
-              290.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 302.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 520,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "tom = 9/8 = 3²/2³; semitom = 256/243 = 2⁸/3⁵",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 538,
-            "y": 102.0,
-            "txt": "potências de 2 e 3",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              290.0,
-              125
-            ],
-            "para": [
-              290.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 302.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 520,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "expoentes de 3 e de 2",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 538,
-            "y": 168.0,
-            "txt": "2n − 5m = 2; −3n + 8m = −1",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              290.0,
-              191
-            ],
-            "para": [
-              290.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 302.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 520,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "solução",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 538,
-            "y": 234.0,
-            "txt": "n = 11, m = 4: m + n = 15",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Intervalos são razões",
-      "conceito": "Qualidades fisiológicas do som",
-      "texto": "Somar intervalos é multiplicar razões de frequências. O intervalo procurado tem razão 9/2.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Contando tons e semitons",
-      "conceito": "Qualidades fisiológicas do som",
-      "texto": "Igualando os expoentes de 3 e de 2. Resposta: <b>(C) 15</b>.",
-      "equacoes": [
-        "\\left(\\dfrac{9}{8}\\right)^{11}\\left(\\dfrac{256}{243}\\right)^{4} = \\dfrac{9}{2}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Potências de 2 e de 3",
+      "telas": [
+        {
+          "titulo": "As razões",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A razão entre as frequências é:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{990}{220} = \\dfrac{9}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Escrevendo tudo com potências de 2 e de 3:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{tom} = \\dfrac{9}{8} = \\dfrac{3^{2}}{2^{3}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{semitom} = \\dfrac{256}{243} = \\dfrac{2^{8}}{3^{5}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{9}{2} = \\dfrac{3^{2}}{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "O sistema",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "n tons e m semitons: a soma de intervalos é o produto das razões."
+            },
+            {
+              "t": "eq",
+              "tex": "\\left(\\dfrac{3^{2}}{2^{3}}\\right)^{n} \\cdot \\left(\\dfrac{2^{8}}{3^{5}}\\right)^{m} = \\dfrac{3^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Comparando os expoentes do 3 e do 2:"
+            },
+            {
+              "t": "eq",
+              "tex": "2n - 5m = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "-3n + 8m = -1"
+            }
+          ]
+        },
+        {
+          "titulo": "A solução",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Multiplicando a 1ª equação por 3 e a 2ª por 2, e somando:"
+            },
+            {
+              "t": "eq",
+              "tex": "6n - 15m = 6"
+            },
+            {
+              "t": "eq",
+              "tex": "-6n + 16m = -2"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 4"
+            },
+            {
+              "t": "eq",
+              "tex": "2n = 2 + 5 \\cdot 4 = 22"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 11"
+            },
+            {
+              "t": "eq",
+              "tex": "m + n = 15"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

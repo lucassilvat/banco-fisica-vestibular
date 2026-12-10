@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q77",
+  "formato": "aula",
   "titulo": "Forças elétrica e magnética dentro do solenoide",
   "conceitos": [
     "Campo magnético de um solenoide",
@@ -917,33 +918,68 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os campos",
-      "conceito": "Campo magnético de um solenoide",
-      "texto": "Com a corrente saindo do papel em cima e entrando embaixo, a regra da mão direita dá, no interior, \\(\\vec{B}\\) ao longo do eixo, para a direita. \\(\\vec{E}\\) também aponta para a direita.",
-      "cena": {
-        "mostrar": [
-          "solenoide",
-          "particula"
-        ]
-      }
-    },
-    {
-      "titulo": "As forças",
-      "conceito": "Força magnética sobre cargas",
-      "texto": "\\(\\vec{F}_{E} = q\\vec{E}\\): para a direita. \\(\\vec{F}_{B} = q\\vec{v} \\times \\vec{B}\\), com \\(\\vec{v}\\) entrando no papel: para baixo. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "forcas"
-        ],
-        "destacar": [
-          "forcas"
-        ]
-      }
+      "nome": "Regras da mão direita",
+      "telas": [
+        {
+          "titulo": "Os campos",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Força elétrica: a carga é positiva, então \\(\\vec{F}_{E}\\) tem o sentido de \\(\\vec{E}\\): para a direita."
+            },
+            {
+              "t": "texto",
+              "html": "Campo do solenoide: corrente saindo do papel em cima e entrando embaixo. Pela regra da mão direita, no interior \\(\\vec{B}\\) aponta para a direita, ao longo do eixo."
+            }
+          ]
+        },
+        {
+          "titulo": "A força magnética",
+          "cena": {
+            "mostrar": [
+              "solenoide",
+              "particula",
+              "forcas"
+            ],
+            "destacar": [
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Regra da mão direita espalmada (carga positiva): polegar no sentido de \\(\\vec{v}\\) (entrando no papel), dedos no sentido de \\(\\vec{B}\\) (para a direita); a palma empurra para <b>baixo</b>."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo: é o diagrama da alternativa A."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Não precisa ir alternativa por alternativa nesse caso. Como já definiu as orientações do Fb e do Fe, basta indicar qual a alternativa correta.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

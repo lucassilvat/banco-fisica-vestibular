@@ -1,223 +1,73 @@
 {
   "id": "fuvest-2020-q79",
+  "formato": "aula",
   "titulo": "Temperatura e gravidade no período do pêndulo",
   "conceitos": [
     "Pêndulo simples",
     "Dilatação térmica dos sólidos"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "conversões",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "0 ºC = 273 K = 32 ºF; 250 K = −23 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "P ∝ √(ℓ/g)",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "2 × 1: mais frio, haste mais curta",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "P₂ < P₁",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              125
-            ],
-            "para": [
-              270.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "3 × 1: mesmo ℓ, g seis vezes menor",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "P₃ = √6 P₁ > P₁",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              191
-            ],
-            "para": [
-              270.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "ordem",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 234.0,
-            "txt": "P₂ < P₁ < P₃",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As temperaturas",
-      "conceito": "Dilatação térmica dos sólidos",
-      "texto": "A haste metálica se contrai no frio. As situações 1 e 3 estão a 0 ºC; a 2, a −23 ºC.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A gravidade",
-      "conceito": "Pêndulo simples",
-      "texto": "Na Lua, mesmo comprimento e gravidade menor: período maior. Resposta: <b>(C)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Dilatação e gravidade",
+      "telas": [
+        {
+          "titulo": "As três situações",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pelo enunciado:"
+            },
+            {
+              "t": "eq",
+              "tex": "P \\propto \\sqrt{\\dfrac{\\ell}{g}}"
+            },
+            {
+              "t": "texto",
+              "html": "O comprimento ℓ da haste metálica depende da temperatura (dilatação térmica)."
+            },
+            {
+              "t": "texto",
+              "html": "Temperaturas: 0 ºC = 273 K; 250 K = −23 ºC; 32 ºF = 0 ºC."
+            }
+          ]
+        },
+        {
+          "titulo": "A comparação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Situações 1 e 2: mesma g, mas em 2 está mais frio. A haste fica mais curta: P<sub>2</sub> < P<sub>1</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "Situações 1 e 3: mesma temperatura (0 ºC), mesmo ℓ, mas g é seis vezes menor:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{3} = \\sqrt{6} \\cdot P_{1} > P_{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{2} < P_{1} < P_{3}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q77",
+  "formato": "aula",
   "titulo": "Bolinhas que grudam sobem a um quarto da altura",
   "conceitos": [
     "Conservação da energia mecânica",
@@ -9,7 +10,7 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "pendulo": [
+        "suporte": [
           {
             "t": "linha",
             "pontos": [
@@ -26,6 +27,16 @@
             "larg": 4
           },
           {
+            "t": "circ",
+            "x": 320,
+            "y": 50,
+            "r": 4,
+            "cor": "tinta",
+            "borda": "tinta"
+          }
+        ],
+        "e1": [
+          {
             "t": "linha",
             "pontos": [
               [
@@ -33,28 +44,30 @@
                 50
               ],
               [
-                320,
-                260
+                306,
+                246
               ]
             ],
             "cor": "mudo",
-            "larg": 1.5
+            "larg": 1.6
           },
           {
             "t": "circ",
-            "x": 320,
-            "y": 272,
+            "x": 306,
+            "y": 260,
             "r": 14,
             "cor": "#7fd3e0",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 272,
-            "txt": "2",
+            "x": 306,
+            "y": 260,
+            "txt": "1",
             "negrito": true
-          },
+          }
+        ],
+        "e2": [
           {
             "t": "linha",
             "pontos": [
@@ -62,103 +75,285 @@
                 320,
                 50
               ],
+              [
+                334,
+                246
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 334,
+            "y": 260,
+            "r": 14,
+            "cor": "#7fd3e0",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 260,
+            "txt": "2",
+            "negrito": true
+          }
+        ],
+        "inicio": [
+          {
+            "t": "linha",
+            "pontos": [
               [
                 110,
                 50
+              ],
+              [
+                320,
+                50
               ]
             ],
             "cor": "mudo",
-            "larg": 1.5,
+            "larg": 1.2,
             "tracejado": true
           },
           {
-            "t": "circ",
-            "x": 110,
-            "y": 50,
-            "r": 14,
-            "cor": "#7fd3e0",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 110,
-            "y": 50,
-            "txt": "1",
-            "negrito": true
+            "t": "caminho",
+            "d": "M110,50 A210,210 0 0,0 320,260",
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
           },
           {
             "t": "cota",
             "de": [
-              470,
+              480,
               50
             ],
             "para": [
-              470,
-              272
+              480,
+              274
             ],
             "cor": "normal",
             "rot_em": [
-              482,
+              492,
               160
             ],
             "ancora": "start",
             "txt": "h"
           }
         ],
-        "etapas": [
+        "final": [
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 330,
-            "txt": "descida: v₁ = √(2gh)",
-            "cor": "var(--accent)"
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                221.5
+              ],
+              [
+                500,
+                221.5
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.4,
+            "tracejado": true
           },
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 370,
-            "txt": "colisão grudando: m v₁ = 2m v ⇒ v = v₁/2",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 320,
-            "y": 410,
-            "txt": "subida: h' = v²/2g = h/4",
-            "cor": "var(--anim-acel)"
+            "t": "cota",
+            "de": [
+              520,
+              274
+            ],
+            "para": [
+              520,
+              221.5
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              530,
+              247.75
+            ],
+            "ancora": "start",
+            "txt": "h/4"
           }
         ]
       },
-      "altura": 440
+      "animacoes": {
+        "a1": {
+          "alvo": "e1",
+          "tipo": "rodar",
+          "centro": [
+            320,
+            50
+          ],
+          "fases": [
+            {
+              "de": 90,
+              "ate": 0,
+              "duracao": 1.3,
+              "acelerado": true
+            },
+            {
+              "de": 0,
+              "ate": -41.40962210927086,
+              "duracao": 1.1,
+              "velocidades": [
+                1,
+                0
+              ]
+            }
+          ],
+          "pausa": 1.2
+        },
+        "a2": {
+          "alvo": "e2",
+          "tipo": "rodar",
+          "centro": [
+            320,
+            50
+          ],
+          "fases": [
+            {
+              "de": 0,
+              "ate": 0,
+              "duracao": 1.3
+            },
+            {
+              "de": 0,
+              "ate": -41.40962210927086,
+              "duracao": 1.1,
+              "velocidades": [
+                1,
+                0
+              ]
+            }
+          ],
+          "pausa": 1.2
+        }
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Descida e colisão",
-      "conceito": "Colisões",
-      "texto": "A esfera 1 desce e chega com v<sub>1</sub> = √(2gh). Na colisão em que ficam unidas, conserva-se a quantidade de movimento: o conjunto de massa 2m sai com metade da velocidade.",
-      "cena": {
-        "mostrar": [
-          "pendulo",
-          "etapas"
-        ]
-      }
-    },
-    {
-      "titulo": "A subida",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "A altura depende do quadrado da velocidade: metade da velocidade, um quarto da altura. Resposta: <b>(B) h/4</b>.",
-      "equacoes": [
-        "h' = \\dfrac{(v_{1}/2)^{2}}{2g} = \\dfrac{h}{4}"
-      ],
-      "cena": {
-        "destacar": [
-          "etapas"
-        ]
-      }
+      "nome": "Energia e quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "A descida",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "e1",
+              "e2",
+              "inicio"
+            ],
+            "animar": [
+              "a1",
+              "a2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A esfera 1 desce da horizontal, sem perdas:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, g\\, h = \\dfrac{\\marca{b}{m}\\, v_{1}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{1}^{2} = 2\\, g\\, h",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A colisão",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "e1",
+              "e2",
+              "inicio"
+            ],
+            "animar": [
+              "a1",
+              "a2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As esferas ficam unidas (colisão perfeitamente inelástica). A quantidade de movimento se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "m\\, v_{1} = 2m\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{v_{1}}{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A subida",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "e1",
+              "e2",
+              "inicio",
+              "final"
+            ],
+            "animar": [
+              "a1",
+              "a2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O conjunto sobe, sem perdas:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{2m\\, v^{2}}{2} = 2m\\, g\\, h'"
+            },
+            {
+              "t": "eq",
+              "tex": "h' = \\dfrac{v^{2}}{2g} = \\dfrac{(v_{1}/2)^{2}}{2g}"
+            },
+            {
+              "t": "eq",
+              "tex": "h' = \\dfrac{1}{4} \\cdot \\dfrac{v_{1}^{2}}{2g} = \\dfrac{1}{4} \\cdot \\dfrac{2gh}{2g}"
+            },
+            {
+              "t": "eq",
+              "tex": "h' = \\dfrac{h}{4}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Anime o desenho, por favor.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

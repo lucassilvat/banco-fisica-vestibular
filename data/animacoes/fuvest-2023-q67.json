@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q67",
+  "formato": "aula",
   "titulo": "Até que temperatura o termistor aguenta",
   "conceitos": [
     "Primeira lei de Ohm",
@@ -9,218 +10,884 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "faixa-a": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "caminho",
+            "d": "M162.0,30 L317.0,30 L317.0,330 L162.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#dff1e7"
+          },
+          {
+            "t": "rotulo",
+            "x": 239.5,
+            "y": 46,
+            "txt": "10 ºC a 35 ºC",
+            "cor": "var(--ink)"
+          }
+        ],
+        "faixa-b": [
+          {
+            "t": "caminho",
+            "d": "M224.0,30 L348.0,30 L348.0,330 L224.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#dff1e7"
+          },
+          {
+            "t": "caminho",
+            "d": "M348.0,30 L379.0,30 L379.0,330 L348.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#fbe1df"
+          },
+          {
+            "t": "rotulo",
+            "x": 301.5,
+            "y": 46,
+            "txt": "20 ºC a 45 ºC",
+            "cor": "var(--ink)"
+          }
+        ],
+        "faixa-c": [
+          {
+            "t": "caminho",
+            "d": "M286.0,30 L348.0,30 L348.0,330 L286.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#dff1e7"
+          },
+          {
+            "t": "caminho",
+            "d": "M348.0,30 L441.0,30 L441.0,330 L348.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#fbe1df"
+          },
+          {
+            "t": "rotulo",
+            "x": 363.5,
+            "y": 46,
+            "txt": "30 ºC a 55 ºC",
+            "cor": "var(--ink)"
+          }
+        ],
+        "faixa-d": [
+          {
+            "t": "caminho",
+            "d": "M348.0,30 L503.0,30 L503.0,330 L348.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#fbe1df"
+          },
+          {
+            "t": "rotulo",
+            "x": 425.5,
+            "y": 46,
+            "txt": "40 ºC a 65 ºC",
+            "cor": "var(--ink)"
+          }
+        ],
+        "faixa-e": [
+          {
+            "t": "caminho",
+            "d": "M410.0,30 L565.0,30 L565.0,330 L410.0,330 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#fbe1df"
+          },
+          {
+            "t": "rotulo",
+            "x": 487.5,
+            "y": 46,
+            "txt": "50 ºC a 75 ºC",
+            "cor": "var(--ink)"
+          }
+        ],
+        "eixos": [
+          {
+            "t": "seta",
+            "de": [
+              100,
+              330
+            ],
+            "para": [
+              575,
+              330
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              100,
+              330
+            ],
+            "para": [
+              100,
+              22
+            ],
+            "cor": "tinta",
+            "larg": 1.6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "corrente máxima",
+            "x": 580,
+            "y": 334,
+            "txt": "T (ºC)",
             "mudo": true,
             "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "10 mA com 5 V",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "5 ÷ 0,010",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "resistência mínima",
+            "x": 108,
+            "y": 18,
+            "txt": "R (kΩ)",
             "mudo": true,
             "ancora": "start"
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "R ≥ 500 Ω = 0,5 kΩ",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
+            "t": "linha",
+            "pontos": [
+              [
+                100.0,
+                326
+              ],
+              [
+                100.0,
+                334
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "x": 100.0,
+            "y": 348,
+            "txt": "0",
+            "mudo": true
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                162.0,
+                326
+              ],
+              [
+                162.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "no gráfico, R cai com T",
+            "x": 162.0,
+            "y": 348,
+            "txt": "10",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                224.0,
+                326
+              ],
+              [
+                224.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 224.0,
+            "y": 348,
+            "txt": "20",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                286.0,
+                326
+              ],
+              [
+                286.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 286.0,
+            "y": 348,
+            "txt": "30",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                348.0,
+                326
+              ],
+              [
+                348.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 348.0,
+            "y": 348,
+            "txt": "40",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410.0,
+                326
+              ],
+              [
+                410.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 410.0,
+            "y": 348,
+            "txt": "50",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                472.0,
+                326
+              ],
+              [
+                472.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 472.0,
+            "y": 348,
+            "txt": "60",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                534.0,
+                326
+              ],
+              [
+                534.0,
+                334
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 534.0,
+            "y": 348,
+            "txt": "70",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                280.0
+              ],
+              [
+                104,
+                280.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 92,
+            "y": 284.0,
+            "txt": "0,5",
             "mudo": true,
-            "ancora": "start"
+            "ancora": "end"
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "R = 0,5 kΩ em ≈ 40 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                280.0
+              ],
+              [
+                565,
+                280.0
+              ]
             ],
-            "para": [
-              250.0,
-              211
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                230.0
+              ],
+              [
+                104,
+                230.0
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
+            "x": 92,
             "y": 234.0,
-            "txt": "faixa segura",
+            "txt": "1,0",
             "mudo": true,
-            "ancora": "start"
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                230.0
+              ],
+              [
+                565,
+                230.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                180.0
+              ],
+              [
+                104,
+                180.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "abaixo de 40 ºC: 10 ºC a 35 ºC",
-            "negrito": true,
+            "x": 92,
+            "y": 184.0,
+            "txt": "1,5",
+            "mudo": true,
             "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                180.0
+              ],
+              [
+                565,
+                180.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                130.0
+              ],
+              [
+                104,
+                130.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 92,
+            "y": 134.0,
+            "txt": "2,0",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                130.0
+              ],
+              [
+                565,
+                130.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                80.0
+              ],
+              [
+                104,
+                80.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 92,
+            "y": 84.0,
+            "txt": "2,5",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                80.0
+              ],
+              [
+                565,
+                80.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                96,
+                30.0
+              ],
+              [
+                104,
+                30.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 92,
+            "y": 34.0,
+            "txt": "3,0",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                30.0
+              ],
+              [
+                565,
+                30.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "curva": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                137.2,
+                30.0
+              ],
+              [
+                149.6,
+                90.0
+              ],
+              [
+                162.0,
+                130.0
+              ],
+              [
+                193.0,
+                190.0
+              ],
+              [
+                224.0,
+                230.0
+              ],
+              [
+                255.0,
+                248.0
+              ],
+              [
+                286.0,
+                262.0
+              ],
+              [
+                317.0,
+                272.0
+              ],
+              [
+                348.0,
+                280.0
+              ],
+              [
+                379.0,
+                285.0
+              ],
+              [
+                410.0,
+                290.0
+              ],
+              [
+                441.0,
+                294.0
+              ],
+              [
+                472.0,
+                297.0
+              ],
+              [
+                503.0,
+                300.0
+              ],
+              [
+                534.0,
+                302.0
+              ],
+              [
+                565.0,
+                304.0
+              ]
+            ],
+            "cor": "normal",
+            "larg": 3
+          }
+        ],
+        "limite": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                280.0
+              ],
+              [
+                348.0,
+                280.0
+              ],
+              [
+                348.0,
+                330
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 348.0,
+            "y": 280.0,
+            "r": 7,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "rotulo",
+            "x": 443.0,
+            "y": 240.0,
+            "txt": "R = 0,5 kΩ em 40 ºC",
+            "cor": "var(--danger)"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A resistência mínima",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "Para a corrente não passar de 10 mA com 5 V, a resistência precisa ser de pelo menos 500 Ω.",
-      "equacoes": [
-        "R \\geq \\dfrac{5}{0,010} = 500\\ \\Omega"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A faixa de temperatura",
-      "conceito": "Leitura de gráficos",
-      "texto": "A resistência diminui com a temperatura e vale 0,5 kΩ em cerca de 40 ºC; acima disso a corrente passa do limite. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A resistência mínima",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela relação dada, a corrente no termistor é:"
+            },
+            {
+              "t": "eq",
+              "tex": "V = R\\, I"
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{V}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "Para não romper, I ≤ 10 mA = 0,010 A:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{5}{R} \\leq 0,010"
+            },
+            {
+              "t": "eq",
+              "tex": "R \\geq \\dfrac{5}{0,010} = 500\\ \\Omega = 0,5\\ \\text{k}\\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "Leitura do gráfico",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "curva",
+              "limite"
+            ],
+            "destacar": [
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No gráfico, a resistência <b>diminui</b> com a temperatura e vale 0,5 kΩ em cerca de 40 ºC."
+            },
+            {
+              "t": "texto",
+              "html": "Abaixo de 40 ºC, R > 0,5 kΩ e a corrente fica abaixo de 10 mA. Acima de 40 ºC, R < 0,5 kΩ e a corrente passa de 10 mA: o termistor rompe."
+            },
+            {
+              "t": "texto",
+              "html": "A faixa precisa ficar <b>inteira</b> abaixo de 40 ºC."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "faixa-a",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "10℃ < <i>T</i> < 35℃"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "De 10 ºC a 35 ºC, toda a faixa fica abaixo de 40 ºC: R > 0,5 kΩ e I < 10 mA. O termistor sempre funciona."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "faixa-b",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "20℃ < <i>T</i> < 45℃"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A faixa vai até 45 ºC. Entre 40 ºC e 45 ºC, R < 0,5 kΩ e a corrente passa de 10 mA: o termistor pode romper."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "faixa-c",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "30℃ < <i>T</i> < 55℃"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A faixa vai até 55 ºC. Acima de 40 ºC, R < 0,5 kΩ e a corrente passa de 10 mA."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "faixa-d",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "40℃ < <i>T</i> < 65℃"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Toda a faixa fica acima de 40 ºC: R < 0,5 kΩ e a corrente passa sempre de 10 mA."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "faixa-e",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "50℃ < <i>T</i> < 75℃"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Toda a faixa fica acima de 40 ºC: a corrente passa sempre de 10 mA."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "faixa-a",
+              "eixos",
+              "curva",
+              "limite"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2021-q52",
+  "formato": "aula",
   "titulo": "Indução nas latas entre dois balões",
   "conceitos": [
     "Eletrização por indução"
@@ -116,7 +117,7 @@
             "t": "texto",
             "x": 320,
             "y": 195,
-            "txt": "− − −",
+            "txt": "− − − −",
             "negrito": true,
             "cor": "normal"
           },
@@ -166,32 +167,66 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Um só condutor",
-      "conceito": "Eletrização por indução",
-      "texto": "As três latas em contato formam um único condutor neutro. Os balões, negativos, nunca tocam as latas.",
-      "cena": {
-        "mostrar": [
-          "latas"
-        ]
-      }
-    },
-    {
-      "titulo": "A separação de cargas",
-      "conceito": "Eletrização por indução",
-      "texto": "Cada balão repele os elétrons livres da ponta mais próxima para o centro: as latas 1 e 3 ficam positivas e a 2, negativa. A soma continua zero. Resposta: <b>(D)</b>.",
-      "cena": {
-        "mostrar": [
-          "cargas"
-        ],
-        "destacar": [
-          "cargas"
-        ]
-      }
+      "nome": "Indução",
+      "telas": [
+        {
+          "titulo": "A indução",
+          "cena": {
+            "mostrar": [
+              "latas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As três latas em contato formam um único condutor, neutro no total."
+            },
+            {
+              "t": "texto",
+              "html": "Os balões negativos, um em cada ponta, repelem os elétrons livres das latas das pontas para a lata do meio."
+            }
+          ]
+        },
+        {
+          "titulo": "As cargas",
+          "cena": {
+            "mostrar": [
+              "latas",
+              "cargas"
+            ],
+            "destacar": [
+              "cargas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Latas 1 e 3: perdem elétrons, ficam <b>positivas</b>. Lata 2: recebe esses elétrons, fica <b>negativa</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A soma continua zero: o ar é isolante e os balões não tocam as latas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Deixe as quantidades de + e - iguais. Por exemplo, dois + em cada lata das extremidades e quatro - no meio.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

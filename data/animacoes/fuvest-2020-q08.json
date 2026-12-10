@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2020-q08",
+  "formato": "aula",
   "titulo": "Quantidade de movimento na troca de íons",
   "conceitos": [
     "Conservação da quantidade de movimento"
@@ -8,204 +9,1153 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "antes": [
+        "alt-a": [
           {
             "t": "texto",
-            "x": 70,
-            "y": 70,
-            "txt": "antes",
-            "negrito": true,
-            "ancora": "start"
+            "x": 140,
+            "y": 120,
+            "txt": "antes da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 120,
+            "txt": "depois da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1.2,
+            "tracejado": true
           },
           {
             "t": "circ",
-            "x": 140,
-            "y": 160,
-            "r": 14,
-            "cor": "#9ccc65",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 140,
-            "y": 160,
-            "txt": "F⁻",
-            "negrito": true
+            "x": 80,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
             "t": "seta",
             "de": [
-              156,
-              160
+              80,
+              210
             ],
             "para": [
-              256,
-              160
+              112,
+              210
             ],
             "cor": "perigo",
-            "larg": 3
-          },
-          {
-            "t": "texto",
-            "x": 206,
-            "y": 144,
-            "txt": "v",
-            "negrito": true,
-            "cor": "perigo"
+            "larg": 2.5,
+            "vetor": false
           },
           {
             "t": "circ",
-            "x": 400,
-            "y": 160,
+            "x": 188.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 186.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 205,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 242,
+            "y": 210,
             "r": 26,
-            "cor": "#c9c9c9",
-            "borda": "tinta"
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
             "t": "circ",
-            "x": 436,
-            "y": 160,
-            "r": 20,
-            "cor": "#7cb342",
-            "borda": "tinta"
+            "x": 410,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
-            "t": "texto",
-            "x": 400,
-            "y": 160,
-            "txt": "CH₃",
-            "negrito": true
+            "t": "circ",
+            "x": 460,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
-            "t": "texto",
-            "x": 436,
-            "y": 160,
-            "txt": "Cl",
-            "negrito": true
+            "t": "circ",
+            "x": 513.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
-            "t": "texto",
-            "x": 418,
-            "y": 200,
-            "txt": "parada",
-            "mudo": true
+            "t": "circ",
+            "x": 513.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 511.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 530,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              210
+            ],
+            "para": [
+              562,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
           }
         ],
-        "depois": [
-          {
-            "t": "texto",
-            "x": 70,
-            "y": 250,
-            "txt": "depois",
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
-            "t": "circ",
-            "x": 140,
-            "y": 320,
-            "r": 26,
-            "cor": "#c9c9c9",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 172,
-            "y": 320,
-            "r": 12,
-            "cor": "#9ccc65",
-            "borda": "tinta"
-          },
+        "alt-b": [
           {
             "t": "texto",
             "x": 140,
-            "y": 320,
-            "txt": "CH₃",
+            "y": 120,
+            "txt": "antes da colisão",
             "negrito": true
           },
           {
             "t": "texto",
-            "x": 172,
-            "y": 320,
-            "txt": "F",
+            "x": 470,
+            "y": 120,
+            "txt": "depois da colisão",
             "negrito": true
           },
           {
             "t": "texto",
-            "x": 156,
-            "y": 358,
-            "txt": "parada",
+            "x": 90,
+            "y": 150,
+            "txt": "íon",
             "mudo": true
           },
           {
-            "t": "circ",
-            "x": 430,
-            "y": 320,
-            "r": 20,
-            "cor": "#7cb342",
-            "borda": "tinta"
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
           },
           {
             "t": "texto",
-            "x": 430,
-            "y": 320,
-            "txt": "Cl⁻",
-            "negrito": true
+            "x": 420,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
           },
           {
             "t": "seta",
             "de": [
-              452,
-              320
+              80,
+              210
             ],
             "para": [
-              506,
-              320
+              145,
+              210
             ],
             "cor": "perigo",
-            "larg": 3
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 186.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 205,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 242,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 393.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 393.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 391.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 410,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              410,
+              210
+            ],
+            "para": [
+              475,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 500,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 541,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 120,
+            "txt": "antes da colisão",
+            "negrito": true
           },
           {
             "t": "texto",
-            "x": 479,
-            "y": 304,
-            "txt": "≈ 0,54 v",
-            "negrito": true,
-            "cor": "perigo"
+            "x": 470,
+            "y": 120,
+            "txt": "depois da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              210
+            ],
+            "para": [
+              145,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 186.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 205,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 242,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 432.0,
+            "y": 191.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 530,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              210
+            ],
+            "para": [
+              566,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 120,
+            "txt": "antes da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 120,
+            "txt": "depois da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              210
+            ],
+            "para": [
+              112,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 186.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 205,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 242,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 432.0,
+            "y": 191.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              440,
+              210
+            ],
+            "para": [
+              510,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 120,
+            "txt": "antes da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 120,
+            "txt": "depois da colisão",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 150,
+            "txt": "neutro",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 150,
+            "txt": "íon",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                110
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              210
+            ],
+            "para": [
+              112,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 188.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 186.0,
+            "y": 210.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 205,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 242,
+            "y": 210,
+            "r": 26,
+            "cor": "#8fbf5a",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 210,
+            "r": 15,
+            "cor": "#b8b8b8",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 219.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 448.5,
+            "y": 200.5,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 432.0,
+            "y": 191.0,
+            "r": 8,
+            "cor": "#eeeeee",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "circ",
+            "x": 520,
+            "y": 210,
+            "r": 17,
+            "cor": "#a9d18e",
+            "borda": "tinta",
+            "larg": 1.6
+          },
+          {
+            "t": "seta",
+            "de": [
+              520,
+              210
+            ],
+            "para": [
+              585,
+              210
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "vetor": false
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Antes",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "As moléculas neutras estão paradas antes e depois; só os íons se movem. Antes, o F<sup>−</sup> (massa 19) vem com velocidade v.",
-      "cena": {
-        "mostrar": [
-          "antes"
-        ]
-      }
-    },
-    {
-      "titulo": "Depois",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "O Cl<sup>−</sup> (massa 35) sai com velocidade menor, no mesmo sentido: cerca de metade. Resposta: <b>(C)</b>.",
-      "equacoes": [
-        "19\\,v = 35\\,v' \\quad \\Rightarrow \\quad v' \\approx 0,54\\,v"
-      ],
-      "cena": {
-        "mostrar": [
-          "depois"
-        ],
-        "destacar": [
-          "depois"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que se procura",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No referencial adotado, as moléculas neutras estão paradas antes e depois. Só os íons se movem: antes, o F<sup>−</sup> (massa 19); depois, o Cl<sup>−</sup> (massa 35)."
+            },
+            {
+              "t": "texto",
+              "html": "A quantidade de movimento se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "19\\, v_{F} = 35\\, v_{Cl}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{Cl} = \\dfrac{19}{35}\\, v_{F} \\approx 0,54\\, v_{F}"
+            },
+            {
+              "t": "texto",
+              "html": "Depois, o íon é <b>maior</b> (Cl) e sua seta tem cerca de <b>metade</b> do tamanho da seta de antes."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois da colisão, a molécula neutra aparece como duas esferas grandes iguais e o íon é o grupo CH<sub>3</sub>: os produtos não são CH<sub>3</sub>F e Cl<sup>−</sup>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Antes, o íon desenhado é grande (do tamanho do Cl), mas deveria ser o F<sup>−</sup>, pequeno; depois, o grupo CH<sub>3</sub> aparece em movimento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Antes: íon pequeno (F<sup>−</sup>) com seta longa e CH<sub>3</sub>Cl parada. Depois: CH<sub>3</sub>F parada e íon grande (Cl<sup>−</sup>) com seta de cerca de metade."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Depois, a molécula neutra está em movimento e o íon Cl<sup>−</sup>, parado: contraria o referencial adotado e a conservação da quantidade de movimento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Antes, o íon é grande e, depois, pequeno com seta longa: os tamanhos estão trocados (o F<sup>−</sup> é que é pequeno) e a seta depois deveria ser mais curta."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C representa a colisão."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Faltam os desenhos das \"erradas\". Além disso, não represente como CH3, represente as bolinhas mesmo como o desenho original. Se quiser, pode copiar as imagens e trabalhar em cima delas.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

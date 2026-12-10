@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2021-q50",
+  "formato": "aula",
   "titulo": "Calor e trabalho em cada etapa do ciclo",
   "conceitos": [
     "Primeira lei da termodinâmica",
@@ -731,39 +732,143 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "AB e BC",
-      "conceito": "Transformações gasosas",
-      "texto": "Em AB, expansão a pressão constante: a temperatura sobe. Em BC, o volume não muda (trabalho nulo) e a pressão cai: a temperatura cai e o gás libera calor.",
-      "equacoes": [
-        "Q = W + \\Delta U"
-      ],
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "rotulos",
-          "ab",
-          "bc"
-        ]
-      }
-    },
-    {
-      "titulo": "CA",
-      "conceito": "Primeira lei da termodinâmica",
-      "texto": "Em CA, a temperatura é constante (ΔU = 0) e o gás é comprimido (W &lt; 0): Q = W &lt; 0, libera calor. Só I é correta. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "ca"
-        ],
-        "destacar": [
-          "bc",
-          "ca"
-        ]
-      }
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "As ferramentas",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "rotulos",
+              "ab",
+              "bc",
+              "ca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "1ª lei da termodinâmica e equação de Clapeyron:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = W + \\Delta U"
+            },
+            {
+              "t": "eq",
+              "tex": "P\\, V = n\\, R\\, T"
+            },
+            {
+              "t": "texto",
+              "html": "Num gás ideal, ΔU acompanha ΔT. W > 0 na expansão, W < 0 na compressão e W = 0 a volume constante."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação I",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "rotulos",
+              "bc",
+              "ca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "O gás libera calor tanto na etapa BC quanto na etapa CA."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "BC (isocórica, pressão caindo): W = 0 e T cai, então ΔU < 0 e Q < 0. CA (isotérmica, compressão): ΔU = 0 e W < 0, então Q < 0. Nas duas, o gás libera calor."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "rotulos",
+              "ab",
+              "bc"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "O módulo do trabalho realizado pelo gás é não nulo tanto na etapa AB quanto na etapa BC."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em BC o volume não muda: o trabalho é <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "rotulos",
+              "ab",
+              "ca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "O gás tem sua temperatura aumentada tanto na etapa AB quanto na etapa CA."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em AB a temperatura aumenta (expansão a pressão constante), mas em CA ela é constante (isotérmica)."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "rotulos",
+              "ab",
+              "bc",
+              "ca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a afirmação I é correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

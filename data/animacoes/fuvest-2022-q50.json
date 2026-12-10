@@ -1,174 +1,80 @@
 {
   "id": "fuvest-2022-q50",
+  "formato": "aula",
   "titulo": "Leite gelado para esfriar o café",
   "conceitos": [
     "Calorimetria"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "café cede (80 → 65 ºC)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "60 · 15 = 900",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "leite recebe (5 → 65 ºC)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "V · 60",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "900 ÷ 60",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "equilíbrio",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "V = 15 mL",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Calor cedido e recebido",
-      "conceito": "Calorimetria",
-      "texto": "Mesma densidade e mesmo calor específico: as massas são proporcionais aos volumes, e c se cancela.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O volume de leite",
-      "conceito": "Calorimetria",
-      "texto": "Resposta: <b>(C) 15 mL</b>.",
-      "equacoes": [
-        "60 \\cdot (80 - 65) = V \\cdot (65 - 5) \\quad \\Rightarrow \\quad V = 15\\ \\text{mL}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Trocas de calor",
+      "telas": [
+        {
+          "titulo": "A equação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sistema isolado: a soma dos calores trocados é zero."
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{café} + Q_{leite} = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "texto",
+              "html": "Mesma densidade: as massas são proporcionais aos volumes. Mesmo calor específico: c se cancela."
+            },
+            {
+              "t": "eq",
+              "tex": "60 \\cdot \\marca{a}{c} \\cdot (65 - 80) + V \\cdot \\marca{b}{c} \\cdot (65 - 5) = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "60 \\cdot (-15) + V \\cdot 60 = 0",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "O volume de leite",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "-900 + 60\\, V = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "60\\, V = 900"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 15\\ \\text{mL}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-10"
+  }
 }

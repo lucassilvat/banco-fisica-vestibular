@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2023-q73",
+  "formato": "aula",
   "titulo": "Mais desvio, maior índice de refração",
   "conceitos": [
     "Dispersão da luz",
@@ -172,35 +173,75 @@
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Entrando no vidro",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "Todas as cores chegam com o mesmo ângulo de incidência. Ao entrar no vidro, se aproximam da normal: n > 1 para todas.",
-      "equacoes": [
-        "\\sen\\theta_{r} = \\dfrac{\\sen\\theta_{i}}{n}"
-      ],
-      "cena": {
-        "mostrar": [
-          "prisma"
-        ]
-      }
-    },
-    {
-      "titulo": "Quem desvia mais",
-      "conceito": "Dispersão da luz",
-      "texto": "Índice maior, ângulo de refração menor e mais desvio para a base. A cor 1 é a mais desviada, depois a 2 e a 3. Resposta: <b>(B) n<sub>1</sub> > n<sub>2</sub> > n<sub>3</sub> > 1</b>.",
-      "cena": {
-        "mostrar": [
-          "cores"
-        ],
-        "destacar": [
-          "cores"
-        ]
-      }
+      "nome": "Lei de Snell",
+      "telas": [
+        {
+          "titulo": "A lei de Snell",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "cores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na primeira face, as três cores chegam do ar (n = 1) com o mesmo ângulo de incidência θ<sub>i</sub>. Pela lei de Snell:"
+            },
+            {
+              "t": "eq",
+              "tex": "1 \\cdot \\sen\\theta_{i} = n_{\\lambda} \\sen\\theta_{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen\\theta_{r} = \\dfrac{\\sen\\theta_{i}}{n_{\\lambda}}"
+            },
+            {
+              "t": "texto",
+              "html": "Os raios se aproximam da normal ao entrar no vidro: n > 1 para todas as cores. Quanto <b>maior</b> o índice, menor θ<sub>r</sub> e mais o raio é desviado."
+            }
+          ]
+        },
+        {
+          "titulo": "Na figura",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "cores"
+            ],
+            "destacar": [
+              "cores"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na figura, a cor 1 é a mais desviada, depois a 2 e por último a 3:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{1} > n_{2} > n_{3} > 1"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Não precisa iterar pelas alternativas. Basta indicar a alternativa correta após a conclusão de que n1 > N2 > n3 > 1.",
+    "atualizadoEm": "2026-12-10"
+  }
 }
