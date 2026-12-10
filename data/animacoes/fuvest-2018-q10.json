@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q10",
+  "formato": "aula",
   "titulo": "O resistor que protege o LED",
   "conceitos": [
     "Primeira lei de Ohm",
@@ -9,161 +10,372 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "circuito": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                220
+              ],
+              [
+                120,
+                110
+              ],
+              [
+                260,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                110
+              ],
+              [
+                270.0,
+                118.0
+              ],
+              [
+                280.0,
+                102.0
+              ],
+              [
+                290.0,
+                118.0
+              ],
+              [
+                300.0,
+                102.0
+              ],
+              [
+                310.0,
+                118.0
+              ],
+              [
+                320.0,
+                102.0
+              ],
+              [
+                330.0,
+                118.0
+              ],
+              [
+                340.0,
+                102.0
+              ],
+              [
+                350.0,
+                118.0
+              ],
+              [
+                360.0,
+                102.0
+              ],
+              [
+                370.0,
+                118.0
+              ],
+              [
+                380,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "corrente nominal do LED",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "8 W ÷ 4 V = 2 A",
+            "x": 320,
+            "y": 84,
+            "txt": "R",
             "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                110
+              ],
+              [
+                480,
+                110
+              ],
+              [
+                480,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M455,205 L505,205 L480,245 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                455,
+                245
+              ],
+              [
+                505,
+                245
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                480,
+                245
+              ],
+              [
+                480,
+                360
+              ],
+              [
+                120,
+                360
+              ],
+              [
+                120,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 445,
+            "y": 232,
+            "txt": "L",
+            "negrito": true,
+            "tam": 18,
             "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              512,
+              220
             ],
             "para": [
-              250.0,
-              79
+              545,
+              205
+            ],
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              512,
+              234
+            ],
+            "para": [
+              545,
+              219
+            ],
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                104,
+                230
+              ],
+              [
+                136,
+                230
+              ]
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                112,
+                240
+              ],
+              [
+                128,
+                240
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "em série",
+            "x": 84,
+            "y": 240,
+            "txt": "F",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "tam": 18,
+            "ancora": "end"
+          }
+        ],
+        "tensoes": [
+          {
+            "t": "rotulo",
+            "x": 60,
+            "y": 290,
+            "txt": "6 V",
+            "cor": "normal"
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "rotulo",
+            "x": 570,
+            "y": 280,
+            "txt": "4 V",
+            "cor": "perigo"
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "tensão no resistor",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
+            "t": "rotulo",
+            "x": 320,
+            "y": 150,
             "txt": "6 − 4 = 2 V",
-            "negrito": true,
-            "ancora": "end"
+            "cor": "acel"
           }
         ],
-        "etapa-3": [
+        "corrente": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              180,
+              110
             ],
             "para": [
-              250.0,
-              145
+              230,
+              110
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
+            "x": 205,
+            "y": 96,
+            "txt": "i = 2 A",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "perigo"
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "resistência",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "2 ÷ 2 = 1,0 Ω",
-            "negrito": true,
-            "ancora": "end"
+            "t": "seta",
+            "de": [
+              480,
+              290
+            ],
+            "para": [
+              480,
+              330
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O LED",
-      "conceito": "Associação em série",
-      "texto": "LED e resistor estão em série: mesma corrente, e as tensões se somam.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O resistor",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "Resposta: <b>(A) 1,0</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Circuito em série",
+      "telas": [
+        {
+          "titulo": "A corrente",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "LED e resistor estão em série: a mesma corrente passa pelos dois. Para o LED funcionar com os valores nominais (8 W, 4 V):"
+            },
+            {
+              "t": "eq",
+              "tex": "P = U\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{P}{U} = \\dfrac{8}{4} = 2\\ \\text{A}"
+            }
+          ]
+        },
+        {
+          "titulo": "O resistor",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente",
+              "tensoes"
+            ],
+            "destacar": [
+              "tensoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em série, as tensões se somam: a fonte de 6 V se divide entre o resistor e o LED."
+            },
+            {
+              "t": "eq",
+              "tex": "U_{F} = U_{R} + U_{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "6 = U_{R} + 4"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{R} = 2\\ \\text{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{U_{R}}{i} = \\dfrac{2}{2} = 1,0\\ \\Omega"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

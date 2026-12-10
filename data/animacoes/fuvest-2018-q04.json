@@ -1,172 +1,69 @@
 {
   "id": "fuvest-2018-q04",
+  "formato": "aula",
   "titulo": "Queda livre e o som subindo",
   "conceitos": [
     "Queda livre",
     "Movimento uniforme"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "queda de 45 m",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "t = 3 s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "45 ÷ 360",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "som subindo 45 m",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "t = 0,125 s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "tempo total",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "≈ 3,1 s",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A queda",
-      "conceito": "Queda livre",
-      "texto": "O jovem cai 45 m a partir do repouso.",
-      "equacoes": [
-        "h = \\dfrac{g t^{2}}{2} \\quad \\Rightarrow \\quad 45 = 5t^{2}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "O som",
-      "conceito": "Movimento uniforme",
-      "texto": "O som sobe os mesmos 45 m com velocidade constante. Resposta: <b>(A) 3,1</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Queda livre e som",
+      "telas": [
+        {
+          "titulo": "A queda",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O jovem cai 45 m a partir do repouso:"
+            },
+            {
+              "t": "eq",
+              "tex": "h = \\dfrac{g\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "45 = \\dfrac{10\\, t^{2}}{2} = 5\\, t^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "t^{2} = 9"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{queda} = 3\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "O som",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O som do impacto sobe os mesmos 45 m com velocidade constante:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t_{som} = \\dfrac{45}{360} = 0,125\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{total} = 3 + 0,125 \\approx 3,1\\ \\text{s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

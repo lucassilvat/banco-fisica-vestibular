@@ -1,168 +1,72 @@
 {
   "id": "fuvest-2016-q28",
+  "formato": "aula",
   "titulo": "A gravidade dentro da estação espacial",
   "conceitos": [
     "Lei da gravitação universal"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "g a uma distância r",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "GM/r²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "na estação",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "r = R_{T} + h",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "não é nula",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "razão",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "g = g_{T}(R_{T}/(R_{T} + h))²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Gravidade e distância",
-      "conceito": "Lei da gravitação universal",
-      "texto": "A aceleração da gravidade cai com o quadrado da distância ao centro da Terra.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Na estação",
-      "conceito": "Lei da gravitação universal",
-      "texto": "Os astronautas flutuam porque estão em queda livre em torno da Terra, junto com a estação, e não por falta de gravidade. Resposta: <b>(d)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Lei da gravitação",
+      "telas": [
+        {
+          "titulo": "Gravidade e distância",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A aceleração da gravidade a uma distância r do centro da Terra:"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{G\\, M}{r^{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "Na superfície (r = R<sub>T</sub>) e na estação (r = R<sub>T</sub> + h):"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{T} = \\dfrac{G\\, M}{R_{T}^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{G\\, M}{(R_{T} + h)^{2}}"
+            }
+          ]
+        },
+        {
+          "titulo": "Na estação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Dividindo a segunda pela primeira:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{g}{g_{T}} = \\dfrac{\\marca{a}{G\\, M}}{(R_{T} + h)^{2}} \\cdot \\dfrac{R_{T}^{2}}{\\marca{b}{G\\, M}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g = g_{T} \\left(\\dfrac{R_{T}}{R_{T} + h}\\right)^{2}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Não é nula: os astronautas “flutuam” porque estão em queda livre em torno da Terra, junto com a estação."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q20",
+  "formato": "aula",
   "titulo": "A potência no resistor com resistência interna",
   "conceitos": [
     "Geradores elétricos",
@@ -9,164 +10,431 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "circuito": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                250
+              ],
+              [
+                140,
+                380
+              ],
+              [
+                440,
+                380
+              ],
+              [
+                440,
+                260
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                213
+              ],
+              [
+                140,
+                60
+              ],
+              [
+                440,
+                60
+              ],
+              [
+                440,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                160
+              ],
+              [
+                432.0,
+                168.3
+              ],
+              [
+                448.0,
+                176.7
+              ],
+              [
+                432.0,
+                185.0
+              ],
+              [
+                448.0,
+                193.3
+              ],
+              [
+                432.0,
+                201.7
+              ],
+              [
+                448.0,
+                210.0
+              ],
+              [
+                432.0,
+                218.3
+              ],
+              [
+                448.0,
+                226.7
+              ],
+              [
+                432.0,
+                235.0
+              ],
+              [
+                448.0,
+                243.3
+              ],
+              [
+                432.0,
+                251.7
+              ],
+              [
+                440,
+                260
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "circuito série",
-            "mudo": true,
+            "x": 470,
+            "y": 214,
+            "txt": "R",
+            "negrito": true,
+            "tam": 18,
             "ancora": "start"
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                213
+              ],
+              [
+                140,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                124,
+                213
+              ],
+              [
+                156,
+                213
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                132,
+                223
+              ],
+              [
+                148,
+                223
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
             "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "i = V/(R + R_{i})",
+            "x": 112,
+            "y": 200,
+            "txt": "V",
             "negrito": true,
+            "tam": 18,
             "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                223
+              ],
+              [
+                140,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                250
+              ],
+              [
+                132.0,
+                255.8
+              ],
+              [
+                148.0,
+                261.7
+              ],
+              [
+                132.0,
+                267.5
+              ],
+              [
+                148.0,
+                273.3
+              ],
+              [
+                132.0,
+                279.2
+              ],
+              [
+                148.0,
+                285.0
+              ],
+              [
+                132.0,
+                290.8
+              ],
+              [
+                148.0,
+                296.7
+              ],
+              [
+                132.0,
+                302.5
+              ],
+              [
+                148.0,
+                308.3
+              ],
+              [
+                132.0,
+                314.2
+              ],
+              [
+                140,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                320
+              ],
+              [
+                140,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 112,
+            "y": 290,
+            "txt": "Rᵢ",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "end"
+          },
+          {
+            "t": "ret",
+            "x": 88,
+            "y": 170,
+            "w": 100,
+            "h": 170,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 138,
+            "y": 360,
+            "txt": "bateria",
+            "mudo": true,
+            "tam": 11
           }
         ],
-        "etapa-2": [
+        "corrente": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              230,
+              60
             ],
             "para": [
-              250.0,
-              79
+              300,
+              60
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
+            "x": 265,
+            "y": 46,
+            "txt": "i",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "perigo",
+            "tam": 16
           },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "potência em R",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "P = R i²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              440,
+              300
             ],
             "para": [
-              250.0,
-              145
+              440,
+              340
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           },
           {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "resultado",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "V²R/(R + R_{i})²",
-            "negrito": true,
-            "ancora": "end"
+            "t": "seta",
+            "de": [
+              330,
+              380
+            ],
+            "para": [
+              260,
+              380
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A corrente",
-      "conceito": "Geradores elétricos",
-      "texto": "A resistência interna fica em série com R.",
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "A potência",
-      "conceito": "Potência elétrica",
-      "texto": "Resposta: <b>(C)</b>.",
-      "equacoes": [
-        "P = R\\left(\\dfrac{V}{R + R_{i}}\\right)^{2} = \\dfrac{V^{2}R}{(R + R_{i})^{2}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Gerador e resistor",
+      "telas": [
+        {
+          "titulo": "A corrente",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Tensão nos terminais da bateria (gerador com resistência interna):"
+            },
+            {
+              "t": "eq",
+              "tex": "U = V - R_{i}\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "No resistor R, ligado a esses terminais:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "Igualando:"
+            },
+            {
+              "t": "eq",
+              "tex": "R\\, i = V - R_{i}\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "R\\, i + R_{i}\\, i = V"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{V}{R + R_{i}}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Potência dissipada no resistor:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = R\\, i^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = R \\left(\\dfrac{V}{R + R_{i}}\\right)^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{V^{2}\\, R}{(R + R_{i})^{2}}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

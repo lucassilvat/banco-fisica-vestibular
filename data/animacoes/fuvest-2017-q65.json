@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q65",
+  "formato": "aula",
   "titulo": "O prisma de poliestireno para micro-ondas",
   "conceitos": [
     "Lei de Snell-Descartes"
@@ -10,150 +11,313 @@
       "elementos": {
         "prisma": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                200,
-                60
-              ],
-              [
-                200,
-                330
-              ],
-              [
-                325.9,
-                330
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2,
-            "fechada": true,
-            "preench": "#e8e8e8"
+            "t": "caminho",
+            "d": "M230,50 L230,390 L388.5,390 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#e4e4e4"
+          },
+          {
+            "t": "texto",
+            "x": 270,
+            "y": 330,
+            "txt": "poliestireno",
+            "mudo": true
+          },
+          {
+            "t": "ret",
+            "x": 20,
+            "y": 126,
+            "w": 110,
+            "h": 48,
+            "cor": "#f4f4f4",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 75,
+            "y": 154,
+            "txt": "gerador",
+            "mudo": true,
+            "tam": 11
           },
           {
             "t": "angulo",
             "centro": [
-              200,
-              60
+              230,
+              50
             ],
             "de": 90,
             "ate": 65,
-            "r": 60,
-            "cor": "acel"
-          },
-          {
-            "t": "texto",
-            "x": 203,
-            "y": 140,
-            "txt": "25º",
-            "negrito": true,
+            "r": 48,
             "cor": "acel",
-            "ancora": "start"
+            "rotulo": "25°"
           }
         ],
         "raio": [
           {
             "t": "seta",
             "de": [
-              60,
-              230
+              130,
+              150
             ],
             "para": [
-              279.3,
-              230
+              200,
+              150
             ],
             "cor": "perigo",
-            "larg": 3
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "linha",
             "pontos": [
               [
-                206.8,
-                263.8
+                200,
+                150
               ],
               [
-                388.0,
-                179.3
+                276.6,
+                150
               ]
             ],
-            "cor": "mudo",
-            "larg": 1.5,
-            "tracejado": true
+            "cor": "perigo",
+            "larg": 3
           },
           {
             "t": "seta",
             "de": [
-              279.3,
-              230
+              276.6,
+              150
             ],
             "para": [
-              472.5,
-              281.8
+              518.1,
+              214.7
             ],
             "cor": "perigo",
-            "larg": 3
+            "larg": 3,
+            "vetor": false
           },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 136,
+            "txt": "incidente",
+            "mudo": true,
+            "tam": 11
+          }
+        ],
+        "normal": [
           {
             "t": "linha",
             "pontos": [
               [
-                279.3,
-                230
+                167.9,
+                200.7
               ],
               [
-                479.3,
-                230
+                421.6,
+                82.4
               ]
             ],
             "cor": "mudo",
-            "larg": 1,
+            "larg": 1.4,
             "tracejado": true
           },
           {
             "t": "texto",
-            "x": 489.3,
-            "y": 270,
-            "txt": "desvio 15º",
-            "negrito": true,
-            "cor": "perigo",
+            "x": 426.2,
+            "y": 74.3,
+            "txt": "normal",
+            "mudo": true,
             "ancora": "start"
+          }
+        ],
+        "inc": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                276.6,
+                150
+              ],
+              [
+                186.6,
+                150
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1,
+            "tracejado": true
           },
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 390,
-            "txt": "dentro: 25º com a normal; fora: 25º + 15º = 40º",
-            "cor": "var(--danger)"
+            "t": "angulo",
+            "centro": [
+              276.6,
+              150
+            ],
+            "de": 180,
+            "ate": 155,
+            "r": 60,
+            "cor": "acel",
+            "rotulo": "25°"
+          }
+        ],
+        "ref": [
+          {
+            "t": "angulo",
+            "centro": [
+              276.6,
+              150
+            ],
+            "de": -25,
+            "ate": 15,
+            "r": 90,
+            "cor": "normal",
+            "rotulo": "40°"
+          }
+        ],
+        "desvio": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                276.6,
+                150
+              ],
+              [
+                536.6,
+                150
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              276.6,
+              150
+            ],
+            "de": 0,
+            "ate": 15,
+            "r": 200,
+            "cor": "peso",
+            "rotulo": "15°"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Os ângulos",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "Na primeira face, a incidência é perpendicular: sem desvio. Na face inclinada, o ângulo de incidência é o próprio ângulo de 25º do prisma; a onda sai desviada 15º, afastando-se da normal: 40º.",
-      "cena": {
-        "mostrar": [
-          "prisma",
-          "raio"
-        ]
-      }
-    },
-    {
-      "titulo": "O índice",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "Resposta: <b>(b) 1,5</b>.",
-      "equacoes": [
-        "n\\,\\sen 25º = 1,0 \\cdot \\sen 40º \\quad \\Rightarrow \\quad n = \\dfrac{0,6}{0,4} = 1,5"
-      ],
-      "cena": {
-        "destacar": [
-          "raio"
-        ]
-      }
+      "nome": "Lei de Snell",
+      "telas": [
+        {
+          "titulo": "A primeira face",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "raio"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na primeira face, a incidência é perpendicular: a micro-onda entra no bloco sem desvio."
+            }
+          ]
+        },
+        {
+          "titulo": "O ângulo de incidência",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "raio",
+              "normal",
+              "inc"
+            ],
+            "destacar": [
+              "inc"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na face inclinada, a normal faz com a horizontal o mesmo ângulo que essa face faz com a vertical: 25º. O ângulo de incidência dentro do bloco é:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 25^{\\circ}"
+            }
+          ]
+        },
+        {
+          "titulo": "O ângulo de refração",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "raio",
+              "normal",
+              "inc",
+              "ref",
+              "desvio"
+            ],
+            "destacar": [
+              "ref"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Ao passar para o ar, a onda se afasta da normal, desviando 15º em relação à direção de incidência:"
+            },
+            {
+              "t": "eq",
+              "tex": "r = 25^{\\circ} + 15^{\\circ} = 40^{\\circ}"
+            }
+          ]
+        },
+        {
+          "titulo": "O índice de refração",
+          "cena": {
+            "mostrar": [
+              "prisma",
+              "raio",
+              "normal",
+              "inc",
+              "ref"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "n_{1} \\sen i = n_{2} \\sen r"
+            },
+            {
+              "t": "eq",
+              "tex": "n \\cdot \\sen 25^{\\circ} = 1,0 \\cdot \\sen 40^{\\circ}"
+            },
+            {
+              "t": "eq",
+              "tex": "n \\cdot 0,4 = 0,6"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{0,6}{0,4} = 1,5"
+            },
+            {
+              "t": "gabarito",
+              "letra": "b"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

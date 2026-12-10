@@ -1,168 +1,89 @@
 {
   "id": "fuvest-2018-q11",
+  "formato": "aula",
   "titulo": "Fluorescente ou incandescente em 10 000 h",
   "conceitos": [
     "Potência e energia elétrica"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "fluorescente (28 W)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 518,
-            "y": 36.0,
-            "txt": "280 kWh = R$ 70 + R$ 20 = R$ 90",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              280.0,
-              59
-            ],
-            "para": [
-              280.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 292.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "incandescente (100 W)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 518,
-            "y": 102.0,
-            "txt": "1 000 kWh = R$ 250 + 10 · R$ 4 = R$ 290",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              280.0,
-              125
-            ],
-            "para": [
-              280.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 292.0,
-            "y": 135.0,
-            "txt": "290 − 90",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 500,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "economia",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 518,
-            "y": 168.0,
-            "txt": "R$ 200,00",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O custo de cada uma",
-      "conceito": "Potência e energia elétrica",
-      "texto": "Em 10 000 h, a fluorescente dura todo o período; a incandescente precisa ser trocada 10 vezes. Energia é potência vezes tempo, a R$ 0,25 por kWh.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A economia",
-      "conceito": "Potência e energia elétrica",
-      "texto": "Resposta: <b>(C) 200,00</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Energia e custo",
+      "telas": [
+        {
+          "titulo": "A fluorescente",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Período: a vida útil da fluorescente, 10.000 h."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P\\, \\Delta t"
+            },
+            {
+              "t": "texto",
+              "html": "Fluorescente (28 W = 0,028 kW):"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,028 \\cdot 10\\,000 = 280\\ \\text{kWh}"
+            },
+            {
+              "t": "eq",
+              "tex": "280 \\cdot 0,25 = 70,00\\ \\text{reais}"
+            },
+            {
+              "t": "texto",
+              "html": "Com a lâmpada de R$ 20,00: total de <b>R$ 90,00</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A incandescente",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Incandescente (100 W = 0,100 kW):"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,100 \\cdot 10\\,000 = 1\\,000\\ \\text{kWh}"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\,000 \\cdot 0,25 = 250,00\\ \\text{reais}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada uma dura 1.000 h: são 10 lâmpadas em 10.000 h."
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\cdot 4,00 = 40,00\\ \\text{reais}"
+            },
+            {
+              "t": "texto",
+              "html": "Total: <b>R$ 290,00</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A economia",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "290,00 - 90,00 = 200,00\\ \\text{reais}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

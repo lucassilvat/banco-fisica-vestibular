@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q23",
+  "formato": "aula",
   "titulo": "A poça d'água como lente",
   "conceitos": [
     "Lentes esféricas"
@@ -8,164 +9,465 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
+        "poca": [
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "raio da calota (base 7 cm, altura 1 cm)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "R = (7² + 1²)/2 = 25 cm",
+            "x": 170,
+            "y": 24,
+            "txt": "Sol a pino",
             "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+            "cor": "luz"
+          },
           {
             "t": "seta",
             "de": [
-              270.0,
-              59
+              80,
+              34
             ],
             "para": [
-              270.0,
-              79
+              80,
+              86
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
           },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "n − 1 = 0,33",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "equação do fabricante (plano-convexa)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "1/f = 0,33/25",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              270.0,
-              125
+              125,
+              34
             ],
             "para": [
-              270.0,
-              145
+              125,
+              86
             ],
-            "cor": "tinta",
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              170,
+              34
+            ],
+            "para": [
+              170,
+              86
+            ],
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              215,
+              34
+            ],
+            "para": [
+              215,
+              86
+            ],
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              260,
+              34
+            ],
+            "para": [
+              260,
+              86
+            ],
+            "cor": "luz",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                50,
+                95
+              ],
+              [
+                290,
+                95
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M50,95 Q170,135 290,95 Z",
+            "cor": "normal",
+            "larg": 2.5,
+            "preench": "#bfe3f7"
+          },
+          {
+            "t": "texto",
+            "x": 170,
+            "y": 150,
+            "txt": "poça (lente plano-convexa)",
+            "cor": "normal",
+            "negrito": true,
+            "tam": 11
+          }
+        ],
+        "raios": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                103.8
+              ],
+              [
+                170,
+                390
+              ]
+            ],
+            "cor": "luz",
             "larg": 1.8
           },
           {
+            "t": "linha",
+            "pontos": [
+              [
+                125,
+                112.2
+              ],
+              [
+                170,
+                390
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                215,
+                112.2
+              ],
+              [
+                170,
+                390
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                103.8
+              ],
+              [
+                170,
+                390
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                115
+              ],
+              [
+                170,
+                390
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.8
+          },
+          {
+            "t": "circ",
+            "x": 170,
+            "y": 392,
+            "r": 6,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
             "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
+            "x": 185,
+            "y": 396,
+            "txt": "palha",
             "negrito": true,
-            "cor": "acel",
+            "cor": "perigo",
             "ancora": "start"
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "cota",
+            "de": [
+              30,
+              105
+            ],
+            "para": [
+              30,
+              392
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              22,
+              250
+            ],
+            "ancora": "end",
+            "txt": "f"
+          }
+        ],
+        "geometria": [
+          {
+            "t": "caminho",
+            "d": "M320,120 A150,150 0 0,0 620,120",
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M385,243.59207094308275 A150,150 0 0,0 555,243.59207094308275 Z",
+            "cor": "normal",
+            "larg": 2.5,
+            "preench": "#bfe3f7"
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 120,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "distância focal",
+            "x": 462,
+            "y": 112,
+            "txt": "centro",
             "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                120
+              ],
+              [
+                470,
+                243.6
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                120
+              ],
+              [
+                555,
+                243.6
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 186,
+            "txt": "R",
+            "negrito": true,
+            "tam": 16,
             "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "f ≈ 76 cm ≈ 75 cm",
+            "x": 462,
+            "y": 181.8,
+            "txt": "R − 1",
             "negrito": true,
             "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 512.5,
+            "y": 233.6,
+            "txt": "7",
+            "negrito": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              575,
+              243.6
+            ],
+            "para": [
+              575,
+              270
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              585,
+              257.5920709430827
+            ],
+            "ancora": "start",
+            "txt": "1"
+          },
+          {
+            "t": "cota",
+            "de": [
+              385,
+              294
+            ],
+            "para": [
+              555,
+              294
+            ],
+            "cor": "normal",
+            "rot_em": [
+              470,
+              314
+            ],
+            "txt": "14 cm"
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 410,
+            "txt": "(fora de escala)",
+            "mudo": true,
+            "tam": 11
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O raio de curvatura",
-      "conceito": "Lentes esféricas",
-      "texto": "A poça é uma lente plano-convexa de água, com forma de calota.",
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "O foco",
-      "conceito": "Lentes esféricas",
-      "texto": "Os raios do Sol a pino chegam paralelos e convergem no foco. Resposta: <b>(A) 75</b>.",
-      "equacoes": [
-        "\\dfrac{1}{f} = (n - 1)\\dfrac{1}{R} \\quad \\Rightarrow \\quad f = \\dfrac{25}{0,33} \\approx 76\\ \\text{cm}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Lente plano-convexa",
+      "telas": [
+        {
+          "titulo": "O raio de curvatura",
+          "cena": {
+            "mostrar": [
+              "poca",
+              "geometria"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A poça é uma lente <b>plano-convexa</b> de água: plana em cima, com a forma de uma calota esférica embaixo."
+            },
+            {
+              "t": "texto",
+              "html": "A calota tem base de 14 cm (raio 7 cm) e profundidade 1 cm. No triângulo retângulo, pelo teorema de Pitágoras:"
+            },
+            {
+              "t": "eq",
+              "tex": "R^{2} = 7^{2} + (R - 1)^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{R^{2}} = 49 + \\marca{b}{R^{2}} - 2R + 1"
+            },
+            {
+              "t": "eq",
+              "tex": "2R = 50",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "R = 25\\ \\text{cm}"
+            }
+          ]
+        },
+        {
+          "titulo": "A distância focal",
+          "cena": {
+            "mostrar": [
+              "poca",
+              "geometria"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = (n - 1)\\, \\dfrac{1}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = (1,33 - 1) \\cdot \\dfrac{1}{25}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{0,33}{25}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{25}{0,33} \\approx 76\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Na prova, aproximar ajuda: 0,33 ≈ 1/3."
+            },
+            {
+              "t": "eq",
+              "tex": "f \\approx \\dfrac{25}{1/3} = 25 \\cdot 3 = 75\\ \\text{cm}"
+            }
+          ]
+        },
+        {
+          "titulo": "Onde pôr a palha",
+          "cena": {
+            "mostrar": [
+              "poca",
+              "raios"
+            ],
+            "destacar": [
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com o Sol a pino, os raios chegam paralelos ao eixo da lente e convergem no <b>foco</b>. A palha deve ficar a cerca de 75 cm do centro do filme."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

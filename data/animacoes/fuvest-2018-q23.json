@@ -1,169 +1,133 @@
 {
   "id": "fuvest-2018-q23",
+  "formato": "aula",
   "titulo": "As duas esferas do átomo",
   "conceitos": [
     "Estrutura do átomo",
     "Radioatividade"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "reações químicas",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "elétrons externos (eletrosfera)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "esfera profunda",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "radioatividade",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "núcleo: o elemento muda",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "energias nucleares",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "muito maiores que as químicas",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Química e núcleo",
-      "conceito": "Estrutura do átomo",
-      "texto": "As reações químicas envolvem os elétrons mais externos; a radioatividade muda o núcleo e transforma o elemento em outro.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A leitura do texto",
-      "conceito": "Radioatividade",
-      "texto": "A esfera superficial é a eletrosfera; a profunda, o núcleo. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-2"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Reações químicas envolvem os elétrons mais externos dos átomos, na eletrosfera. A radioatividade é um fenômeno do <b>núcleo</b>: ao emitir partículas, o núcleo muda o número de prótons e o elemento se transforma em outro, com energias muito maiores que as das reações químicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "o trecho “eles próprios fixos, invariáveis e eternos” (L. 3) remete à dificuldade para a quebra de ligações químicas, que são muito estáveis."
+            },
+            {
+              "t": "citacao",
+              "html": "dúzias de elementos, eles próprios fixos, invariáveis e eternos"
+            },
+            {
+              "t": "texto",
+              "html": "O trecho fala dos <b>elementos</b>, que não mudam nas reações químicas, e não das ligações: estas se quebram e se refazem nas transformações químicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "“esfera relativamente superficial” (L. 12) e “esfera mais profunda” (L. 14) dizem respeito, respectivamente, à eletrosfera e ao núcleo dos átomos."
+            },
+            {
+              "t": "citacao",
+              "html": "uma esfera relativamente superficial e acessível, que governava a reatividade e a combinação química"
+            },
+            {
+              "t": "texto",
+              "html": "É a eletrosfera."
+            },
+            {
+              "t": "citacao",
+              "html": "uma esfera mais profunda (...) onde qualquer mudança produzia uma alteração fundamental de identidade"
+            },
+            {
+              "t": "texto",
+              "html": "É o núcleo: mudar o número de prótons muda o elemento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "“esfera relativamente superficial” (L. 12) e “esfera mais profunda” (L. 14) referem-se, respectivamente, aos elétrons da camada de valência, envolvidos nas reações químicas, e aos elétrons das camadas internas dos átomos, que não estão envolvidos nas reações químicas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A identidade do elemento é dada pelo número de prótons, no núcleo. Mexer nos elétrons, internos ou de valência, não transforma um elemento em outro."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "as energias envolvidas nos processos de transformação de um átomo em outro, como ocorre com materiais radioativos, são “relativamente pequenas” (L. 15-16)."
+            },
+            {
+              "t": "citacao",
+              "html": "inacessível a todos os agentes químicos e físicos usuais e suas energias relativamente pequenas"
+            },
+            {
+              "t": "texto",
+              "html": "As energias “relativamente pequenas” são as dos agentes usuais. As transformações nucleares envolvem energias muito maiores."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "a expressão “uma alteração fundamental de identidade” (L. 16-17) relaciona-se à capacidade que um mesmo átomo tem de fazer ligações químicas diferentes, formando compostos com propriedades distintas das dos átomos isolados."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A “alteração fundamental de identidade” é a transformação de um elemento em outro, na radioatividade, e não a formação de compostos diferentes por ligações químicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa B está de acordo com o texto."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q59",
+  "formato": "aula",
   "titulo": "A constante de arrasto pela inclinação da reta",
   "conceitos": [
     "Resistência do ar",
@@ -9,16 +10,31 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "eixos": [
+        "grafico": [
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 395,
+            "txt": "v (10⁻⁴ m/s)",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 36,
+            "txt": "Fʀ (10⁻¹⁴ N)",
+            "mudo": true,
+            "ancora": "start"
+          },
           {
             "t": "seta",
             "de": [
               110,
-              320.0
+              340.0
             ],
             "para": [
               562,
-              320.0
+              340.0
             ],
             "cor": "tinta",
             "larg": 1.6
@@ -27,11 +43,11 @@
             "t": "seta",
             "de": [
               110.0,
-              320
+              340
             ],
             "para": [
               110.0,
-              28
+              38
             ],
             "cor": "tinta",
             "larg": 1.6
@@ -40,12 +56,164 @@
             "t": "linha",
             "pontos": [
               [
+                183.3,
+                336.0
+              ],
+              [
+                183.3,
+                344.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 183.3,
+            "y": 356.0,
+            "txt": "0,2",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                183.3,
+                50
+              ],
+              [
+                183.3,
+                340
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                256.7,
+                336.0
+              ],
+              [
+                256.7,
+                344.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 256.7,
+            "y": 356.0,
+            "txt": "0,4",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                256.7,
+                50
+              ],
+              [
+                256.7,
+                340
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330.0,
+                336.0
+              ],
+              [
+                330.0,
+                344.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 330.0,
+            "y": 356.0,
+            "txt": "0,6",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330.0,
+                50
+              ],
+              [
+                330.0,
+                340
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                403.3,
+                336.0
+              ],
+              [
+                403.3,
+                344.0
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 403.3,
+            "y": 356.0,
+            "txt": "0,8",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                403.3,
+                50
+              ],
+              [
+                403.3,
+                340
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
                 476.7,
-                316.0
+                336.0
               ],
               [
                 476.7,
-                324.0
+                344.0
               ]
             ],
             "cor": "tinta",
@@ -54,20 +222,36 @@
           {
             "t": "texto",
             "x": 476.7,
-            "y": 336.0,
-            "txt": "1 × 10⁻⁴",
+            "y": 356.0,
+            "txt": "1,0",
             "mudo": true
           },
           {
             "t": "linha",
             "pontos": [
               [
+                476.7,
+                50
+              ],
+              [
+                476.7,
+                340
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
                 106.0,
-                80.0
+                257.1
               ],
               [
                 114.0,
-                80.0
+                257.1
               ]
             ],
             "cor": "tinta",
@@ -76,102 +260,228 @@
           {
             "t": "texto",
             "x": 102.0,
-            "y": 80.0,
-            "txt": "3 × 10⁻¹⁴",
+            "y": 257.1,
+            "txt": "1",
             "ancora": "end",
             "mudo": true
           },
           {
-            "t": "texto",
-            "x": 550.0,
-            "y": 354.0,
-            "txt": "v (m/s)",
-            "mudo": true,
-            "ancora": "end"
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                257.1
+              ],
+              [
+                550,
+                257.1
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106.0,
+                174.3
+              ],
+              [
+                114.0,
+                174.3
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 118.0,
-            "y": 28.0,
-            "txt": "F_{R} (N)",
-            "mudo": true,
-            "ancora": "start"
-          }
-        ],
-        "reta": [
+            "x": 102.0,
+            "y": 174.3,
+            "txt": "2",
+            "ancora": "end",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                174.3
+              ],
+              [
+                550,
+                174.3
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                106.0,
+                91.4
+              ],
+              [
+                114.0,
+                91.4
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 102.0,
+            "y": 91.4,
+            "txt": "3",
+            "ancora": "end",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                91.4
+              ],
+              [
+                550,
+                91.4
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
           {
             "t": "linha",
             "pontos": [
               [
                 110.0,
-                80.0
+                91.4
               ],
               [
                 476.7,
-                320.0
+                340.0
               ]
             ],
-            "cor": "normal",
+            "cor": "#111111",
             "larg": 3
-          },
+          }
+        ],
+        "mg": [
           {
             "t": "circ",
             "x": 110.0,
-            "y": 80.0,
-            "r": 6,
-            "cor": "peso",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 476.7,
-            "y": 320.0,
+            "y": 91.4,
             "r": 6,
             "cor": "perigo",
             "borda": "tinta"
           },
           {
             "t": "rotulo",
-            "x": 315.0,
-            "y": 80.0,
-            "txt": "v = 0: resultante = mg",
-            "cor": "var(--accent)"
+            "x": 220.0,
+            "y": 79.4,
+            "txt": "v = 0: resultante = m g",
+            "cor": "perigo"
+          }
+        ],
+        "terminal": [
+          {
+            "t": "circ",
+            "x": 476.7,
+            "y": 340.0,
+            "r": 6,
+            "cor": "normal",
+            "borda": "tinta"
           },
           {
             "t": "rotulo",
-            "x": 436.7,
-            "y": 264.0,
+            "x": 456.7,
+            "y": 300.0,
             "txt": "resultante nula: velocidade terminal",
-            "cor": "var(--danger)"
+            "cor": "normal"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A resultante",
-      "conceito": "Leis de Newton",
-      "texto": "Caindo, a partícula sofre o peso e a força do ar, que cresce com a velocidade: F<sub>R</sub> = mg − bv. Em v = 0, F<sub>R</sub> = mg = 3 × 10<sup>−14</sup> N.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "reta"
-        ]
-      }
-    },
-    {
-      "titulo": "A constante b",
-      "conceito": "Resistência do ar",
-      "texto": "A resultante se anula na velocidade terminal, 1 × 10<sup>−4</sup> m/s. Resposta: <b>(e) 3,0 × 10<sup>−10</sup></b>.",
-      "equacoes": [
-        "b = \\dfrac{3 \\times 10^{-14}}{10^{-4}} = 3,0 \\times 10^{-10}\\ \\text{N·s/m}"
-      ],
-      "cena": {
-        "destacar": [
-          "reta"
-        ]
-      }
+      "nome": "Leitura do gráfico",
+      "telas": [
+        {
+          "titulo": "A resultante",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "mg"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Caindo, a partícula sofre o peso, para baixo, e a força do ar, para cima, que cresce com a velocidade:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = m\\, g - b\\, v"
+            },
+            {
+              "t": "texto",
+              "html": "Em v = 0, só há o peso:"
+            },
+            {
+              "t": "eq",
+              "tex": "m\\, g = 3 \\cdot 10^{-14}\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "A constante b",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "mg",
+              "terminal"
+            ],
+            "destacar": [
+              "terminal"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A resultante se anula na velocidade terminal, v = 1 · 10<sup>−4</sup> m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = m\\, g - b\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "b = \\dfrac{m\\, g}{v}"
+            },
+            {
+              "t": "eq",
+              "tex": "b = \\dfrac{3 \\cdot 10^{-14}}{1 \\cdot 10^{-4}} = 3,0 \\cdot 10^{-10}\\ \\text{N·s/m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "e"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

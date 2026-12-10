@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q27",
+  "formato": "aula",
   "titulo": "A potência em R₂",
   "conceitos": [
     "Associação mista de resistores",
@@ -9,215 +10,633 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "circuito": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "ligações",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "R₁ + R₂ em paralelo com R₃",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                240
+              ],
+              [
+                80,
+                90
+              ],
+              [
+                160,
+                90
+              ]
             ],
-            "para": [
-              270.0,
-              79
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 178,
+            "y": 90,
+            "r": 18,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "texto",
+            "x": 178,
+            "y": 95,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                196,
+                90
+              ],
+              [
+                260,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 90,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                90
+              ],
+              [
+                260,
+                60
+              ],
+              [
+                310,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                60
+              ],
+              [
+                316.7,
+                68.0
+              ],
+              [
+                323.3,
+                52.0
+              ],
+              [
+                330.0,
+                68.0
+              ],
+              [
+                336.7,
+                52.0
+              ],
+              [
+                343.3,
+                68.0
+              ],
+              [
+                350.0,
+                52.0
+              ],
+              [
+                356.7,
+                68.0
+              ],
+              [
+                363.3,
+                52.0
+              ],
+              [
+                370.0,
+                68.0
+              ],
+              [
+                376.7,
+                52.0
+              ],
+              [
+                383.3,
+                68.0
+              ],
+              [
+                390,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 38,
+            "txt": "R₁",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                60
+              ],
+              [
+                440,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                60
+              ],
+              [
+                446.7,
+                68.0
+              ],
+              [
+                453.3,
+                52.0
+              ],
+              [
+                460.0,
+                68.0
+              ],
+              [
+                466.7,
+                52.0
+              ],
+              [
+                473.3,
+                68.0
+              ],
+              [
+                480.0,
+                52.0
+              ],
+              [
+                486.7,
+                68.0
+              ],
+              [
+                493.3,
+                52.0
+              ],
+              [
+                500.0,
+                68.0
+              ],
+              [
+                506.7,
+                52.0
+              ],
+              [
+                513.3,
+                68.0
+              ],
+              [
+                520,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 38,
+            "txt": "R₂",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520,
+                60
+              ],
+              [
+                560,
+                60
+              ],
+              [
+                560,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                90
+              ],
+              [
+                260,
+                200
+              ],
+              [
+                360,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                360,
+                200
+              ],
+              [
+                366.7,
+                208.0
+              ],
+              [
+                373.3,
+                192.0
+              ],
+              [
+                380.0,
+                208.0
+              ],
+              [
+                386.7,
+                192.0
+              ],
+              [
+                393.3,
+                208.0
+              ],
+              [
+                400.0,
+                192.0
+              ],
+              [
+                406.7,
+                208.0
+              ],
+              [
+                413.3,
+                192.0
+              ],
+              [
+                420.0,
+                208.0
+              ],
+              [
+                426.7,
+                192.0
+              ],
+              [
+                433.3,
+                208.0
+              ],
+              [
+                440,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 228,
+            "txt": "R₃",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                200
+              ],
+              [
+                560,
+                200
+              ],
+              [
+                560,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 560,
+            "y": 90,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                200
+              ],
+              [
+                560,
+                380
+              ],
+              [
+                80,
+                380
+              ],
+              [
+                80,
+                270
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                250
+              ],
+              [
+                96,
+                250
+              ]
             ],
             "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                260
+              ],
+              [
+                88,
+                260
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 52,
+            "y": 260,
+            "txt": "F",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                60
+              ],
+              [
+                300,
+                130
+              ]
+            ],
+            "cor": "acel",
             "larg": 1.8
           },
           {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                60
+              ],
+              [
+                400,
+                130
+              ]
+            ],
             "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "divisão da corrente (2R ∥ R)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "i + 2i = 2 A ⇒ i = 2/3 A",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              125
-            ],
-            "para": [
-              270.0,
-              145
-            ],
-            "cor": "tinta",
             "larg": 1.8
           },
           {
-            "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                130
+              ],
+              [
+                332,
+                130
+              ]
+            ],
             "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "voltímetro em R₁",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "R · 2/3 = 6 ⇒ R = 9 Ω",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              191
-            ],
-            "para": [
-              270.0,
-              211
-            ],
-            "cor": "tinta",
             "larg": 1.8
           },
           {
-            "t": "texto",
-            "x": 282.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
+            "t": "linha",
+            "pontos": [
+              [
+                368,
+                130
+              ],
+              [
+                400,
+                130
+              ]
+            ],
             "cor": "acel",
-            "ancora": "start"
+            "larg": 1.8
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "potência em R₂",
-            "mudo": true,
-            "ancora": "start"
+            "t": "circ",
+            "x": 350,
+            "y": 130,
+            "r": 18,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.2
           },
           {
             "t": "texto",
-            "x": 498,
-            "y": 234.0,
-            "txt": "9 · (2/3)² = 4 W",
+            "x": 350,
+            "y": 135,
+            "txt": "V",
             "negrito": true,
-            "ancora": "end"
+            "tam": 15
+          }
+        ],
+        "correntes": [
+          {
+            "t": "rotulo",
+            "x": 178,
+            "y": 130,
+            "txt": "2 A",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 480,
+            "y": 100,
+            "txt": "i₁ (R₁ e R₂)",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 480,
+            "y": 240,
+            "txt": "i₃ (R₃)",
+            "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O circuito",
-      "conceito": "Associação mista de resistores",
-      "texto": "O ramo R<sub>1</sub> + R<sub>2</sub> tem o dobro da resistência de R<sub>3</sub>: recebe metade da corrente dele.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "A potência",
-      "conceito": "Potência elétrica",
-      "texto": "Resposta: <b>(a) 4 W</b>.",
-      "equacoes": [
-        "P = R\\,i^{2} = 9 \\cdot \\left(\\dfrac{2}{3}\\right)^{2} = 4\\ \\text{W}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Associação mista",
+      "telas": [
+        {
+          "titulo": "O circuito",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Seguindo os fios: R<sub>1</sub> e R<sub>2</sub> estão em série, e esse ramo está em paralelo com R<sub>3</sub>. O amperímetro mede a corrente total (2 A) e o voltímetro, a tensão em R<sub>1</sub> (6 V)."
+            },
+            {
+              "t": "texto",
+              "html": "Os dois ramos estão sob a mesma tensão. Com resistências iguais a R:"
+            },
+            {
+              "t": "eq",
+              "tex": "2R \\cdot i_{1} = R \\cdot i_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{3} = 2\\, i_{1}"
+            }
+          ]
+        },
+        {
+          "titulo": "As correntes",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "i_{1} + i_{3} = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} + 2\\, i_{1} = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} = \\dfrac{2}{3}\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "No voltímetro, em R<sub>1</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "6 = R \\cdot \\dfrac{2}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = 9\\ \\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência em R₂",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "R<sub>2</sub> tem a mesma corrente de R<sub>1</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = R\\, i^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 9 \\cdot \\left(\\dfrac{2}{3}\\right)^{2} = 9 \\cdot \\dfrac{4}{9} = 4\\ \\text{W}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

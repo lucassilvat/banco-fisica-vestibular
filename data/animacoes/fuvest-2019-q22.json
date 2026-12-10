@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q22",
+  "formato": "aula",
   "titulo": "Mesma variação de energia, trabalhos diferentes",
   "conceitos": [
     "Primeira lei da termodinâmica",
@@ -9,248 +10,372 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "eixos": [
+        "diagrama": [
           {
             "t": "seta",
             "de": [
-              100,
-              330.0
+              80,
+              390
             ],
             "para": [
-              572,
-              330.0
+              80,
+              40
             ],
             "cor": "tinta",
-            "larg": 1.6
+            "larg": 2,
+            "vetor": false
           },
           {
             "t": "seta",
             "de": [
-              100.0,
-              330
+              80,
+              390
             ],
             "para": [
-              100.0,
-              18
+              600,
+              390
             ],
             "cor": "tinta",
-            "larg": 1.6
+            "larg": 2,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 560.0,
-            "y": 360.0,
-            "txt": "V",
-            "mudo": true,
-            "ancora": "end"
-          },
-          {
-            "t": "texto",
-            "x": 108.0,
-            "y": 18.0,
+            "x": 66,
+            "y": 44,
             "txt": "P",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "circ",
-            "x": 192.0,
-            "y": 90.0,
-            "r": 5,
-            "cor": "tinta",
-            "borda": "tinta"
+            "negrito": true,
+            "tam": 18
           },
           {
             "t": "texto",
-            "x": 182.0,
-            "y": 80.0,
+            "x": 598,
+            "y": 414,
+            "txt": "V",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                180,
+                150
+              ],
+              [
+                480,
+                150
+              ],
+              [
+                480,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                180,
+                150
+              ],
+              [
+                180,
+                300
+              ],
+              [
+                480,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                180,
+                150
+              ],
+              [
+                480,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              316.0,
+              150.0
+            ],
+            "para": [
+              344.0,
+              150.0
+            ],
+            "cor": "#111111",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              480.0,
+              211.0
+            ],
+            "para": [
+              480.0,
+              239.0
+            ],
+            "cor": "#111111",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              180.0,
+              211.0
+            ],
+            "para": [
+              180.0,
+              239.0
+            ],
+            "cor": "#111111",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              316.0,
+              300.0
+            ],
+            "para": [
+              344.0,
+              300.0
+            ],
+            "cor": "#111111",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              317.5,
+              218.7
+            ],
+            "para": [
+              342.5,
+              231.3
+            ],
+            "cor": "#111111",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 168,
+            "y": 140,
             "txt": "I",
             "negrito": true,
+            "tam": 18,
             "ancora": "end"
           },
           {
-            "t": "circ",
-            "x": 468.0,
-            "y": 240.0,
-            "r": 5,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
             "t": "texto",
-            "x": 478.0,
-            "y": 254.0,
-            "txt": "II",
-            "negrito": true,
-            "ancora": "start"
-          }
-        ],
-        "caminho-a": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                192.0,
-                90.0
-              ],
-              [
-                192.0,
-                240.0
-              ],
-              [
-                468.0,
-                240.0
-              ]
-            ],
-            "cor": "normal",
-            "larg": 3
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                192.0,
-                240.0
-              ],
-              [
-                468.0,
-                240.0
-              ],
-              [
-                468.0,
-                330.0
-              ],
-              [
-                192.0,
-                330.0
-              ]
-            ],
-            "cor": "normal",
-            "larg": 0.5,
-            "fechada": true,
-            "preench": "#7fb8e0",
-            "opac": 0.35
-          },
-          {
-            "t": "texto",
-            "x": 182.0,
-            "y": 240.0,
-            "txt": "A",
-            "negrito": true,
-            "cor": "normal",
-            "ancora": "end"
-          }
-        ],
-        "caminho-b": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                192.0,
-                90.0
-              ],
-              [
-                468.0,
-                240.0
-              ]
-            ],
-            "cor": "acel",
-            "larg": 3
-          },
-          {
-            "t": "texto",
-            "x": 342.0,
-            "y": 165.0,
-            "txt": "B",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          }
-        ],
-        "caminho-c": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                192.0,
-                90.0
-              ],
-              [
-                468.0,
-                90.0
-              ],
-              [
-                468.0,
-                240.0
-              ]
-            ],
-            "cor": "perigo",
-            "larg": 3
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                192.0,
-                90.0
-              ],
-              [
-                468.0,
-                90.0
-              ],
-              [
-                468.0,
-                330.0
-              ],
-              [
-                192.0,
-                330.0
-              ]
-            ],
-            "cor": "perigo",
-            "larg": 0.5,
-            "fechada": true,
-            "preench": "#f4a6a6",
-            "opac": 0.3
-          },
-          {
-            "t": "texto",
-            "x": 468.0,
-            "y": 78.0,
+            "x": 492,
+            "y": 140,
             "txt": "C",
             "negrito": true,
+            "tam": 18,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 168,
+            "y": 312,
+            "txt": "A",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 492,
+            "y": 312,
+            "txt": "II",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 340,
+            "y": 206,
+            "txt": "B",
+            "negrito": true,
+            "tam": 18
+          }
+        ],
+        "area-a": [
+          {
+            "t": "ret",
+            "x": 180,
+            "y": 300,
+            "w": 300,
+            "h": 90,
+            "cor": "rgba(58,154,106,0.30)",
+            "borda": "atrito",
+            "larg": 2
+          },
+          {
+            "t": "rotulo",
+            "x": 330,
+            "y": 346,
+            "txt": "trabalho em A",
+            "cor": "atrito"
+          }
+        ],
+        "area-b": [
+          {
+            "t": "caminho",
+            "d": "M180,150 L480,300 L480,390 L180,390 Z",
+            "cor": "acel",
+            "larg": 2,
+            "preench": "rgba(106,90,215,0.25)"
+          },
+          {
+            "t": "rotulo",
+            "x": 330,
+            "y": 330,
+            "txt": "trabalho em B",
+            "cor": "acel"
+          }
+        ],
+        "area-c": [
+          {
+            "t": "ret",
+            "x": 180,
+            "y": 150,
+            "w": 300,
+            "h": 240,
+            "cor": "rgba(215,90,90,0.22)",
+            "borda": "perigo",
+            "larg": 2
+          },
+          {
+            "t": "rotulo",
+            "x": 330,
+            "y": 270,
+            "txt": "trabalho em C",
             "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Energia interna",
-      "conceito": "Primeira lei da termodinâmica",
-      "texto": "A energia interna é função de estado: os três caminhos ligam I a II, então ΔU é o mesmo.",
-      "cena": {
-        "mostrar": [
-          "eixos",
-          "caminho-b"
-        ]
-      }
-    },
-    {
-      "titulo": "O trabalho é a área",
-      "conceito": "Trabalho em transformações gasosas",
-      "texto": "O trabalho é a área sob a curva. C passa pela pressão mais alta (maior área); A, pela mais baixa (menor área); B fica entre elas. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "caminho-a",
-          "caminho-c"
-        ],
-        "destacar": [
-          "caminho-a",
-          "caminho-c"
-        ]
-      }
+      "nome": "Energia interna e área",
+      "telas": [
+        {
+          "titulo": "A energia interna",
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A energia interna depende só do estado do gás. As três transformações começam em I e terminam em II:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U_{A} = \\Delta U_{B} = \\Delta U_{C}"
+            }
+          ]
+        },
+        {
+          "titulo": "O trabalho em A",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "area-a"
+            ],
+            "destacar": [
+              "area-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Numa expansão, o trabalho realizado pelo gás é a <b>área sob a curva</b> no diagrama P × V."
+            },
+            {
+              "t": "texto",
+              "html": "Em A, o primeiro trecho é a volume constante (trabalho nulo); depois, a expansão é na pressão <b>mais baixa</b>:"
+            }
+          ]
+        },
+        {
+          "titulo": "O trabalho em B",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "area-b"
+            ],
+            "destacar": [
+              "area-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em B, a área sob a reta diagonal é um trapézio, maior que a área de A."
+            }
+          ]
+        },
+        {
+          "titulo": "O trabalho em C",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "area-c"
+            ],
+            "destacar": [
+              "area-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em C, a expansão é na pressão <b>mais alta</b>; depois, o trecho a volume constante não tem trabalho. É a maior área:"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{C} > W_{B} > W_{A}"
+            },
+            {
+              "t": "texto",
+              "html": "Com ΔU igual nos três: alternativa A."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

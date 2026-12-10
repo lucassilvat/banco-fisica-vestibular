@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q29",
+  "formato": "aula",
   "titulo": "O êmbolo que sobe com o calor",
   "conceitos": [
     "Transformações gasosas"
@@ -8,161 +9,184 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "garrafa": [
+          {
+            "t": "caminho",
+            "d": "M250,400 L250,200 Q250,160 290,140 L290,120 L350,120 L350,140 Q390,160 390,200 L390,400 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#e8eef4"
+          },
           {
             "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 300,
+            "y": 40,
+            "w": 40,
+            "h": 100,
+            "cor": "#f4f4f4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 300,
+            "y": 92,
+            "w": 40,
+            "h": 12,
+            "cor": "#555555",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                92
+              ],
+              [
+                320,
+                50
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "pressão constante",
+            "x": 320,
+            "y": 300,
+            "txt": "ar: 600 cm³",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 324,
+            "txt": "27 ºC = 300 K",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 98,
+            "txt": "êmbolo (3 cm²)",
             "mudo": true,
             "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "V/T constante",
-            "negrito": true,
-            "ancora": "end"
           }
         ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
+        "subida": [
           {
             "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 300,
+            "y": 72,
+            "w": 40,
+            "h": 12,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2,
+            "tracejado": true
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "+1 K a partir de 300 K",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "ΔV = 600/300 = 2 cm³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
+            "t": "cota",
             "de": [
-              250.0,
-              125
+              280,
+              98
             ],
             "para": [
-              250.0,
-              145
+              280,
+              78
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "rot_em": [
+              270,
+              90
+            ],
+            "ancora": "end",
+            "txt": "Δh"
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "ΔV ÷ A",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "subida do êmbolo",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "2 ÷ 3 ≈ 0,7 cm",
-            "negrito": true,
-            "ancora": "end"
+            "x": 420,
+            "y": 72,
+            "txt": "1 ºC a mais (exagerado)",
+            "cor": "perigo",
+            "ancora": "start",
+            "tam": 11
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Isobárica",
-      "conceito": "Transformações gasosas",
-      "texto": "O êmbolo é livre e a pressão atmosférica é constante: o volume é proporcional à temperatura absoluta.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A subida",
-      "conceito": "Transformações gasosas",
-      "texto": "Resposta: <b>(a) 0,7 cm</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Transformação isobárica",
+      "telas": [
+        {
+          "titulo": "O aumento de volume",
+          "cena": {
+            "mostrar": [
+              "garrafa",
+              "subida"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O êmbolo é livre e a pressão atmosférica é constante: a transformação é <b>isobárica</b>."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{1}}{T_{1}} = \\dfrac{V_{2}}{T_{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{600}{300} = \\dfrac{V_{2}}{301}"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{2} = 602\\ \\text{cm}^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = 2\\ \\text{cm}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "A subida do êmbolo",
+          "cena": {
+            "mostrar": [
+              "garrafa",
+              "subida"
+            ],
+            "destacar": [
+              "subida"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O volume a mais ocupa o cilindro, de área 3 cm²:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = A\\, \\Delta h"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta h = \\dfrac{2}{3} \\approx 0,7\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

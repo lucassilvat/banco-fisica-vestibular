@@ -1,169 +1,73 @@
 {
   "id": "fuvest-2019-q24",
+  "formato": "aula",
   "titulo": "Chuveiro no inverno: metade da resistência",
   "conceitos": [
     "Potência elétrica",
     "Calor sensível"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "verão (22 Ω)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "P = 220²/22 = 2 200 W",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "inverno (11 Ω)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "P = 4 400 W (o dobro)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "mesmo fluxo: Δθ ∝ P",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "5 ºC × 2 = 10 ºC",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As potências",
-      "conceito": "Potência elétrica",
-      "texto": "Com a tensão fixa, P = U²/R: resistência pela metade, potência dobrada.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O aquecimento",
-      "conceito": "Calor sensível",
-      "texto": "Com o mesmo fluxo de água, o aumento de temperatura é proporcional à potência. Resposta: <b>(C) 10,0</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Potência e aquecimento",
+      "telas": [
+        {
+          "titulo": "As potências",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A tensão é a mesma (220 V) nas duas posições:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{U^{2}}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{verão} = \\dfrac{220^{2}}{22} = \\dfrac{48\\,400}{22} = 2\\,200\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{inverno} = \\dfrac{220^{2}}{11} = \\dfrac{48\\,400}{11} = 4\\,400\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "O aquecimento da água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Num intervalo Δt, a energia elétrica aquece a massa m de água que passa pelo chuveiro:"
+            },
+            {
+              "t": "eq",
+              "tex": "P\\, \\Delta t = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = \\dfrac{P\\, \\Delta t}{m\\, c}"
+            },
+            {
+              "t": "texto",
+              "html": "Com o mesmo fluxo de água, m e Δt são os mesmos nas duas posições: Δθ é proporcional a P."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta\\theta_{inverno}}{\\Delta\\theta_{verão}} = \\dfrac{4\\,400}{2\\,200} = 2"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta_{inverno} = 2 \\cdot 5 = 10\\ ^{\\circ}\\text{C}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

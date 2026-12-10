@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q06",
+  "formato": "aula",
   "titulo": "A perícia do acidente",
   "conceitos": [
     "Colisões",
@@ -9,212 +10,453 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "antes": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 26,
+            "txt": "imediatamente antes da colisão",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                140
+              ],
+              [
+                620,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
           {
             "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 60,
+            "y": 85,
+            "w": 120,
+            "h": 34,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 90.0,
+            "y": 67,
+            "w": 54.0,
+            "h": 20,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "circ",
+            "x": 76,
+            "y": 121,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 164,
+            "y": 121,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "desaceleração pelo atrito",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "a = μg = 5 m/s²",
+            "x": 120.0,
+            "y": 103,
+            "txt": "2.000 kg",
             "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+            "tam": 11
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              185,
+              90
             ],
             "para": [
-              250.0,
-              79
+              250,
+              90
             ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "V² = 2 · 5 · 10",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "normal",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              218,
+              76
+            ]
           },
           {
             "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 330,
+            "y": 85,
+            "w": 90,
+            "h": 34,
+            "cor": "#9ec5e8",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 352.5,
+            "y": 67,
+            "w": 40.5,
+            "h": 20,
+            "cor": "#9ec5e8",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "circ",
+            "x": 346,
+            "y": 121,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 404,
+            "y": 121,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "logo após a colisão (Torricelli, 10 m)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "V = 10 m/s",
+            "x": 375.0,
+            "y": 103,
+            "txt": "1.000 kg",
             "negrito": true,
-            "ancora": "end"
+            "tam": 11
+          },
+          {
+            "t": "texto",
+            "x": 375,
+            "y": 64,
+            "txt": "parado",
+            "mudo": true
           }
         ],
-        "etapa-3": [
+        "depois": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 196,
+            "txt": "depois: juntos, deslizando até parar",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                320
+              ],
+              [
+                620,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 265,
+            "w": 120,
+            "h": 34,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 70.0,
+            "y": 247,
+            "w": 54.0,
+            "h": 20,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "circ",
+            "x": 56,
+            "y": 301,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 144,
+            "y": 301,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 100.0,
+            "y": 283,
+            "txt": "2.000 kg",
+            "negrito": true,
+            "tam": 11
+          },
+          {
+            "t": "ret",
+            "x": 162,
+            "y": 265,
+            "w": 90,
+            "h": 34,
+            "cor": "#9ec5e8",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 184.5,
+            "y": 247,
+            "w": 40.5,
+            "h": 20,
+            "cor": "#9ec5e8",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "circ",
+            "x": 178,
+            "y": 301,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 236,
+            "y": 301,
+            "r": 9,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 207.0,
+            "y": 283,
+            "txt": "1.000 kg",
+            "negrito": true,
+            "tam": 11
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              258,
+              270
             ],
             "para": [
-              250.0,
-              145
+              320,
+              270
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 3,
+            "rotulo": "V",
+            "rot_em": [
+              290,
+              256
+            ]
           },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "colisão grudando",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "2 000 v = 3 000 · 10",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              191
+              150,
+              340
             ],
             "para": [
-              250.0,
-              211
+              90,
+              340
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "atrito",
+            "larg": 3,
+            "rotulo": "F",
+            "rot_em": [
+              120,
+              362
+            ],
+            "sub": "at"
           },
           {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "t": "cota",
+            "de": [
+              252,
+              390
+            ],
+            "para": [
+              590,
+              390
+            ],
+            "cor": "normal",
+            "rot_em": [
+              421,
+              410
+            ],
+            "txt": "10 m"
           },
           {
             "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
+            "x": 560,
+            "y": 280,
+            "w": 30,
             "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "cor": null,
+            "borda": "mudo",
+            "larg": 1.5,
+            "tracejado": true
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "velocidade da caminhonete",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "15 m/s = 54 km/h",
-            "negrito": true,
-            "ancora": "end"
+            "x": 575,
+            "y": 270,
+            "txt": "para",
+            "mudo": true
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Depois da batida",
-      "conceito": "Força de atrito estático e cinético",
-      "texto": "Os veículos deslizam juntos, freados pelo atrito, por 10 m até parar.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Antes da batida",
-      "conceito": "Colisões",
-      "texto": "Na colisão, conserva-se a quantidade de movimento. Resposta: <b>(E) 54</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Atrito, Torricelli e colisão",
+      "telas": [
+        {
+          "titulo": "A desaceleração",
+          "cena": {
+            "mostrar": [
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Depois da batida, o conjunto (3.000 kg) desliza freado só pelo atrito. Na horizontal, N = P = m g:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = m\\, a"
+            },
+            {
+              "t": "eq",
+              "tex": "\\mu\\, \\marca{a}{m}\\, g = \\marca{b}{m}\\, |a|"
+            },
+            {
+              "t": "eq",
+              "tex": "|a| = \\mu\\, g = 0,5 \\cdot 10 = 5\\ \\text{m/s}^{2}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "A aceleração é contrária ao movimento: a = −5 m/s²."
+            }
+          ]
+        },
+        {
+          "titulo": "Logo depois da batida",
+          "cena": {
+            "mostrar": [
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O conjunto para depois de 10 m. Pela equação de Torricelli:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{f}^{2} = V^{2} + 2\\, a\\, \\Delta s"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = V^{2} + 2 \\cdot (-5) \\cdot 10"
+            },
+            {
+              "t": "eq",
+              "tex": "V^{2} = 100"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 10\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "(velocidade logo depois da colisão)"
+            }
+          ]
+        },
+        {
+          "titulo": "Antes da batida",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na colisão, a quantidade de movimento se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = Q_{depois}"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\,000\\, v = 3\\,000 \\cdot 10"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 15\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 15 \\cdot 3,6 = 54\\ \\text{km/h}"
+            },
+            {
+              "t": "texto",
+              "html": "Bem acima dos 20 km/h alegados."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

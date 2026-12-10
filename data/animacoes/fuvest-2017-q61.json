@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q61",
+  "formato": "aula",
   "titulo": "Quando os campos dos quatro fios se anulam",
   "conceitos": [
     "Campo magnético de um fio retilíneo"
@@ -8,402 +9,1147 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "cancela": [
+        "arr-I": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                80,
-                80
-              ],
-              [
-                240,
-                80
-              ],
-              [
-                240,
-                240
-              ],
-              [
-                80,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "fechada": true,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                80,
-                80
-              ],
-              [
-                240,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                240,
-                80
-              ],
-              [
-                80,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "texto",
-            "x": 160,
-            "y": 50,
-            "txt": "II: diagonais com mesmo sentido",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                232,
-                72
-              ],
-              [
-                248,
-                88
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                248,
-                72
-              ],
-              [
-                232,
-                88
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 240,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                72,
-                232
-              ],
-              [
-                88,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                88,
-                232
-              ],
-              [
-                72,
-                248
-              ]
-            ],
-            "cor": "tinta",
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
             "larg": 2
           },
           {
             "t": "texto",
-            "x": 160,
-            "y": 290,
-            "txt": "campos se cancelam: B = 0",
+            "x": 320,
+            "y": 60,
+            "txt": "I",
             "negrito": true,
-            "cor": "normal"
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              264.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              264.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              320.0,
+              323.9
+            ],
+            "cor": "perigo",
+            "larg": 5,
+            "rotulo": "B",
+            "rot_em": [
+              334.0,
+              323.8944443027283
+            ],
+            "ancora": "start",
+            "sub": "total"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 380,
+            "txt": "campo total não nulo",
+            "cor": "perigo"
           }
         ],
-        "soma": [
+        "arr-II": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                80
-              ],
-              [
-                560,
-                80
-              ],
-              [
-                560,
-                240
-              ],
-              [
-                400,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "fechada": true,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                80
-              ],
-              [
-                560,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                560,
-                80
-              ],
-              [
-                400,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "texto",
-            "x": 480,
-            "y": 50,
-            "txt": "I: diagonais com sentidos opostos",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                552,
-                232
-              ],
-              [
-                568,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                568,
-                232
-              ],
-              [
-                552,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                392,
-                232
-              ],
-              [
-                408,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                408,
-                232
-              ],
-              [
-                392,
-                248
-              ]
-            ],
-            "cor": "tinta",
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
             "larg": 2
           },
           {
             "t": "texto",
-            "x": 480,
-            "y": 290,
-            "txt": "campos se somam: B ≠ 0",
+            "x": 320,
+            "y": 60,
+            "txt": "II",
             "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              165.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              165.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              264.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 380,
+            "txt": "campo total nulo",
+            "cor": "atrito"
+          }
+        ],
+        "arr-III": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 60,
+            "txt": "III",
+            "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              165.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              264.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                336
+              ],
+              [
+                459,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                354
+              ],
+              [
+                459,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              165.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 6,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 380,
+            "txt": "campo total nulo",
+            "cor": "atrito"
+          }
+        ],
+        "arr-IV": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 60,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              165.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              369.5,
+              264.5
+            ],
+            "cor": "acel",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              270.5,
+              264.5
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              265.6,
+              269.4
+            ],
+            "cor": "perigo",
+            "larg": 5,
+            "rotulo": "B",
+            "rot_em": [
+              279.55277784863586,
+              269.44722215136414
+            ],
+            "ancora": "start",
+            "sub": "total"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 380,
+            "txt": "campo total não nulo",
             "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Fios em vértices opostos",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Cada fio gera no centro um campo de mesmo módulo, perpendicular à diagonal. Dois fios opostos com correntes de mesmo sentido geram campos opostos, que se cancelam; com sentidos opostos, os campos se somam.",
-      "cena": {
-        "mostrar": [
-          "cancela",
-          "soma"
-        ]
-      }
-    },
-    {
-      "titulo": "Os arranjos",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Em II e III, as duas diagonais têm correntes de mesmo sentido: campo nulo. Em I e IV, ao menos uma diagonal soma. Resposta: <b>(d) II e III</b>.",
-      "cena": {
-        "destacar": [
-          "cancela"
-        ]
-      }
+      "nome": "Arranjo por arranjo",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "arr-III"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada fio gera no centro um campo de mesmo módulo (mesma corrente, mesma distância), perpendicular à diagonal que liga o fio ao centro, com o sentido dado pela regra da mão direita envolvente."
+            },
+            {
+              "t": "texto",
+              "html": "Dois fios em vértices opostos:"
+            },
+            {
+              "t": "texto",
+              "html": "• correntes no <b>mesmo</b> sentido: campos opostos no centro, que se cancelam;"
+            },
+            {
+              "t": "texto",
+              "html": "• correntes em sentidos <b>opostos</b>: campos no mesmo sentido, que se somam."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I",
+          "cena": {
+            "mostrar": [
+              "arr-I"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nas duas diagonais, as correntes têm sentidos <b>opostos</b>: em cada diagonal os campos se somam. Os dois resultados são perpendiculares entre si, e o campo total não é nulo."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II",
+          "cena": {
+            "mostrar": [
+              "arr-II"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada diagonal, as correntes têm o <b>mesmo</b> sentido: os campos se cancelam nas duas diagonais. Campo total <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III",
+          "cena": {
+            "mostrar": [
+              "arr-III"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As quatro correntes entram no papel: em cada diagonal, mesmo sentido, e os campos se cancelam. Campo total <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV",
+          "cena": {
+            "mostrar": [
+              "arr-IV"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Numa diagonal, as correntes têm o mesmo sentido (os campos se cancelam); na outra, sentidos opostos (os campos se somam). O campo total não é nulo."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "arr-II"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O campo total é nulo apenas em II e III."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

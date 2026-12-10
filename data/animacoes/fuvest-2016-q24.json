@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q24",
+  "formato": "aula",
   "titulo": "Energia mecânica em qualquer ponto da queda",
   "conceitos": [
     "Conservação da energia mecânica"
@@ -8,161 +9,173 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "cena": [
           {
             "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 80,
+            "y": 60,
+            "w": 110,
+            "h": 300,
+            "cor": "#e6e6e6",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                30,
+                360
+              ],
+              [
+                620,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "sem resistência do ar",
-            "mudo": true,
-            "ancora": "start"
+            "x": 560,
+            "y": 380,
+            "txt": "solo (y = h₀): Eₚ = 0",
+            "mudo": true
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "E é a mesma em toda a queda",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+            "t": "circ",
+            "x": 300,
+            "y": 140,
+            "r": 12,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              300,
+              156
             ],
             "para": [
-              250.0,
-              79
+              300,
+              210
             ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
+            "cor": "normal",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              314,
+              196
+            ],
             "ancora": "start"
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                140
+              ],
+              [
+                480,
+                140
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "em y = h (zero em h₀)",
-            "mudo": true,
+            "x": 490,
+            "y": 144,
+            "txt": "y = h",
+            "negrito": true,
             "ancora": "start"
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "Ep = mg(h − h₀); Ec = mv²/2",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
+            "t": "cota",
             "de": [
-              250.0,
-              125
+              420,
+              140
             ],
             "para": [
-              250.0,
-              145
+              420,
+              360
             ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "energia mecânica",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "mg(h − h₀) + mv²/2",
-            "negrito": true,
-            "ancora": "end"
+            "cor": "perigo",
+            "rot_em": [
+              430,
+              250
+            ],
+            "ancora": "start",
+            "txt": "h − h₀"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Basta um ponto",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "A energia mecânica não muda durante a queda: calculamos em y = h, onde conhecemos a velocidade.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O valor",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "Vale também na posição pedida. Resposta: <b>(e)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Conservação da energia",
+      "telas": [
+        {
+          "titulo": "Em y = h",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sem resistência do ar, a energia mecânica é a mesma em todos os pontos da queda. Basta calculá-la em y = h, onde conhecemos a velocidade."
+            },
+            {
+              "t": "texto",
+              "html": "O zero da energia potencial está no solo (y = h<sub>0</sub>): em y = h, a bola está h − h<sub>0</sub> acima dele."
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = m\\, g\\, (h - h_{0})"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = \\dfrac{m\\, v^{2}}{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia mecânica",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "E = E_{p} + E_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = m\\, g\\, (h - h_{0}) + \\dfrac{1}{2}\\, m\\, v^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "É também a energia mecânica na posição pedida, y = (h − h<sub>0</sub>)/2."
+            },
+            {
+              "t": "gabarito",
+              "letra": "e"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

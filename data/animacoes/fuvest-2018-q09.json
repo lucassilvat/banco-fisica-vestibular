@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q09",
+  "formato": "aula",
   "titulo": "Trabalho elétrico não depende do caminho",
   "conceitos": [
     "Potencial elétrico",
@@ -14,54 +15,72 @@
             "t": "linha",
             "pontos": [
               [
-                60,
-                330
+                80,
+                80
               ],
               [
-                580,
-                330
+                560,
+                80
               ]
             ],
-            "cor": "tinta",
-            "larg": 4
-          },
-          {
-            "t": "texto",
-            "x": 600,
-            "y": 330,
-            "txt": "A",
-            "negrito": true,
-            "ancora": "start"
+            "cor": "#111111",
+            "larg": 3
           },
           {
             "t": "linha",
             "pontos": [
               [
-                60,
-                90
+                80,
+                330
               ],
               [
-                580,
-                90
+                560,
+                330
               ]
             ],
-            "cor": "tinta",
-            "larg": 4
+            "cor": "#111111",
+            "larg": 3
           },
           {
             "t": "texto",
-            "x": 600,
-            "y": 90,
+            "x": 580,
+            "y": 85,
             "txt": "B",
             "negrito": true,
+            "tam": 18,
             "ancora": "start"
           },
           {
             "t": "texto",
+            "x": 580,
+            "y": 335,
+            "txt": "A",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 330,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 356,
+            "txt": "X",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "rotulo",
             "x": 320,
-            "y": 360,
-            "txt": "V_{A} − V_{B} = −2,0 × 10^{4} V",
-            "mudo": true
+            "y": 45,
+            "txt": "ddp entre B e A: 2,0 · 10⁴ V (B no potencial maior)",
+            "cor": "tinta"
           }
         ],
         "trajetorias": [
@@ -69,99 +88,250 @@
             "t": "linha",
             "pontos": [
               [
-                400,
+                440,
                 330
               ],
               [
-                400,
-                90
+                440,
+                80
               ]
             ],
-            "cor": "normal",
+            "cor": "perigo",
             "larg": 2.5,
             "tracejado": true
           },
           {
             "t": "texto",
-            "x": 412,
-            "y": 210,
+            "x": 458,
+            "y": 205,
             "txt": "1",
             "negrito": true,
-            "cor": "normal",
+            "tam": 18,
+            "cor": "perigo",
             "ancora": "start"
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                330
-              ],
-              [
-                330,
-                260
-              ],
-              [
-                240,
-                160
-              ],
-              [
-                180,
-                90
-              ]
-            ],
+            "t": "caminho",
+            "d": "M440,330 Q300,320 230,80",
             "cor": "acel",
             "larg": 2.5,
             "tracejado": true
           },
           {
             "t": "texto",
-            "x": 240,
-            "y": 210,
+            "x": 290,
+            "y": 250,
             "txt": "2",
             "negrito": true,
+            "tam": 18,
             "cor": "acel"
           }
         ],
-        "trabalho": [
+        "campo": [
           {
-            "t": "rotulo",
-            "x": 320,
-            "y": 40,
-            "txt": "W = q · ddp = 3,2 × 10⁻¹⁵ J nos dois caminhos",
-            "cor": "var(--danger)"
+            "t": "seta",
+            "de": [
+              110,
+              110
+            ],
+            "para": [
+              110,
+              300
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              560,
+              110
+            ],
+            "para": [
+              560,
+              300
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 116,
+            "y": 150,
+            "txt": "E",
+            "negrito": true,
+            "cor": "mudo",
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              440,
+              330
+            ],
+            "para": [
+              440,
+              260
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              470,
+              282
+            ],
+            "ancora": "start",
+            "sub": "e"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O trabalho",
-      "conceito": "Trabalho da força elétrica",
-      "texto": "O trabalho da força elétrica de A até B é a carga vezes a diferença de potencial.",
-      "equacoes": [
-        "W = (-1,6 \\times 10^{-19})(-2,0 \\times 10^{4}) = 3,2 \\times 10^{-15}\\ \\text{J}"
-      ],
-      "cena": {
-        "mostrar": [
-          "placas",
-          "trajetorias"
-        ]
-      }
-    },
-    {
-      "titulo": "Os caminhos",
-      "conceito": "Potencial elétrico",
-      "texto": "Partindo do repouso, a energia cinética final é esse trabalho (I correta). A força elétrica é conservativa: o trabalho é o mesmo nos dois caminhos (II correta, III errada). Resposta: <b>(D)</b>.",
-      "cena": {
-        "mostrar": [
-          "trabalho"
-        ],
-        "destacar": [
-          "trabalho"
-        ]
-      }
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "O trabalho",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "trajetorias",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "V<sub>B</sub> > V<sub>A</sub>: o campo aponta de B para A, e a força sobre o elétron (carga negativa) aponta para B."
+            },
+            {
+              "t": "texto",
+              "html": "Trabalho da força elétrica de A até B:"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{AB} = q\\, (V_{A} - V_{B})"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{AB} = (-1,6 \\cdot 10^{-19}) \\cdot (-2,0 \\cdot 10^{4})"
+            },
+            {
+              "t": "eq",
+              "tex": "W_{AB} = 3,2 \\cdot 10^{-15}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação I",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "Se o elétron tiver velocidade inicial nula, sua energia cinética, ao atingir a placa B, será 3,2 × 10<sup>−15</sup> J."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Pelo teorema da energia cinética, o trabalho da resultante é a variação da energia cinética:"
+            },
+            {
+              "t": "eq",
+              "tex": "W = E_{c,final} - E_{c,inicial}"
+            },
+            {
+              "t": "eq",
+              "tex": "3,2 \\cdot 10^{-15} = E_{c,final} - 0"
+            },
+            {
+              "t": "texto",
+              "html": "E<sub>c,final</sub> = 3,2 · 10<sup>−15</sup> J."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "trajetorias",
+              "campo"
+            ],
+            "destacar": [
+              "trajetorias"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "A variação da energia cinética do elétron é a mesma, independentemente de ele ter percorrido as trajetórias 1 ou 2."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A força elétrica é conservativa: o trabalho depende só dos potenciais do início e do fim, V<sub>A</sub> e V<sub>B</sub>, e não do caminho. A variação da energia cinética é a mesma nas trajetórias 1 e 2."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "trajetorias",
+              "campo"
+            ],
+            "destacar": [
+              "trajetorias"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "O trabalho realizado pela força elétrica sobre o elétron na trajetória 2 é maior do que o realizado sobre o elétron na trajetória 1."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Pelo mesmo motivo, o trabalho é igual nas duas trajetórias: W = q (V<sub>A</sub> − V<sub>B</sub>)."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "trajetorias",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As afirmações I e II estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

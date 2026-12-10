@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q45",
+  "formato": "aula",
   "titulo": "A pressão dentro do grão de pipoca",
   "conceitos": [
     "Equação de Clapeyron"
@@ -8,215 +9,195 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "grao": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "caminho",
+            "d": "M250,60 C150,60 120,130 130,220 C140,300 200,370 250,380 C300,370 360,300 370,220 C380,130 350,60 250,60 Z",
+            "cor": "#111111",
+            "larg": 5,
+            "preench": "#e2e2e2"
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "tecido de reserva (A)",
-            "mudo": true,
-            "ancora": "start"
+            "t": "caminho",
+            "d": "M195,330 Q250,300 305,330 C290,360 270,376 250,380 C230,376 210,360 195,330 Z",
+            "cor": "mudo",
+            "larg": 3,
+            "preench": "#ffffff"
           },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "endosperma",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              440,
+              150
             ],
             "para": [
-              250.0,
-              79
+              260,
+              150
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "0,405 mg ÷ 18",
+            "x": 452,
+            "y": 155,
+            "txt": "A",
             "negrito": true,
-            "cor": "acel",
+            "tam": 18,
             "ancora": "start"
           },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "vapor: 9 % de 4,5 mg",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "n = 2,25 × 10^{−5} mol",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              440,
+              350
             ],
             "para": [
-              250.0,
-              145
+              260,
+              350
             ],
             "cor": "tinta",
-            "larg": 1.8
+            "larg": 2,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
+            "x": 452,
+            "y": 355,
+            "txt": "B",
             "negrito": true,
-            "cor": "acel",
+            "tam": 18,
             "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "T e V",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "450 K; 1 × 10^{−4} L",
-            "negrito": true,
-            "ancora": "end"
           }
         ],
-        "etapa-4": [
+        "endosperma": [
           {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
-            ],
-            "para": [
-              250.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
+            "t": "rotulo",
+            "x": 500,
+            "y": 120,
+            "txt": "A: endosperma (amido)",
+            "cor": "normal"
+          }
+        ],
+        "vapor": [
           {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "pressão (nRT/V)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "≈ 8,3 atm",
-            "negrito": true,
-            "ancora": "end"
+            "t": "rotulo",
+            "x": 500,
+            "y": 260,
+            "txt": "vapor: 0,1 mL a 177 ºC",
+            "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A região e a quantidade de vapor",
-      "conceito": "Equação de Clapeyron",
-      "texto": "O tecido que acumula amido é o endosperma (A). Só 9 % da água vira vapor.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "A pressão",
-      "conceito": "Equação de Clapeyron",
-      "texto": "Resposta: <b>(A)</b>.",
-      "equacoes": [
-        "P = \\dfrac{2,25 \\times 10^{-5} \\cdot 0,082 \\cdot 450}{10^{-4}} \\approx 8,3\\ \\text{atm}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Equação de Clapeyron",
+      "telas": [
+        {
+          "titulo": "A região do grão",
+          "cena": {
+            "mostrar": [
+              "grao",
+              "endosperma"
+            ],
+            "destacar": [
+              "endosperma"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A região A guarda o tecido que acumula amido para nutrir o embrião: o <b>endosperma</b>. (O xilema é o tecido que conduz água.)"
+            },
+            {
+              "t": "texto",
+              "html": "Só as alternativas A e C falam da região A; a C chama-a de xilema. Falta conferir a pressão."
+            }
+          ]
+        },
+        {
+          "titulo": "A quantidade de vapor",
+          "cena": {
+            "mostrar": [
+              "grao",
+              "endosperma",
+              "vapor"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Massa de vapor: 9% dos 4,5 mg de água."
+            },
+            {
+              "t": "eq",
+              "tex": "m = 0,09 \\cdot 4,5 = 0,405\\ \\text{mg} = 0,405 \\cdot 10^{-3}\\ \\text{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "M_{H_{2}O} = 2 \\cdot 1 + 16 = 18\\ \\text{g/mol}"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{m}{M}"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{0,405 \\cdot 10^{-3}}{18} = 2,25 \\cdot 10^{-5}\\ \\text{mol}"
+            }
+          ]
+        },
+        {
+          "titulo": "A pressão",
+          "cena": {
+            "mostrar": [
+              "grao",
+              "endosperma",
+              "vapor"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P\\, V = n\\, R\\, T"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{n\\, R\\, T}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 177 + 273 = 450\\ \\text{K}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 0,1\\ \\text{mL} = 10^{-4}\\ \\text{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{2,25 \\cdot 10^{-5} \\cdot 0,082 \\cdot 450}{10^{-4}}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 83,0 \\cdot 10^{-1} \\approx 8,3\\ \\text{atm}"
+            },
+            {
+              "t": "texto",
+              "html": "Região A = endosperma e P<sub>final</sub> ≈ 8,3 atm."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

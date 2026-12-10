@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q25",
+  "formato": "aula",
   "titulo": "Cargas que aceleram o elétron em linha reta",
   "conceitos": [
     "Força elétrica",
@@ -9,217 +10,1082 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "esferas": [
+        "alt-a": [
           {
             "t": "linha",
             "pontos": [
               [
-                180,
+                200,
                 80
               ],
               [
-                460,
+                440,
                 80
               ],
               [
-                460,
+                440,
                 320
               ],
               [
-                180,
+                200,
                 320
+              ],
+              [
+                200,
+                80
               ]
             ],
             "cor": "mudo",
-            "larg": 1,
-            "fechada": true,
+            "larg": 1.5,
             "tracejado": true
           },
           {
             "t": "circ",
-            "x": 180,
+            "x": 200,
             "y": 80,
-            "r": 18,
-            "cor": "#f4a6a6",
-            "borda": "tinta"
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
           },
           {
             "t": "texto",
-            "x": 180,
-            "y": 80,
-            "txt": "+Q",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 152,
-            "y": 80,
+            "x": 200,
+            "y": 74,
             "txt": "I",
             "negrito": true,
-            "ancora": "end"
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 96,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
           },
           {
             "t": "circ",
-            "x": 180,
-            "y": 320,
-            "r": 18,
-            "cor": "#f4a6a6",
-            "borda": "tinta"
+            "x": 440,
+            "y": 80,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
           },
           {
             "t": "texto",
-            "x": 180,
-            "y": 320,
-            "txt": "+Q",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 152,
-            "y": 320,
+            "x": 440,
+            "y": 74,
             "txt": "II",
             "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 96,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 314,
+            "txt": "III",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 336,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 320,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 314,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 336,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 320,
+            "r": 7,
+            "cor": "normal",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 344,
+            "txt": "e⁻",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              275,
+              400
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              262,
+              382
+            ],
             "ancora": "end"
           },
           {
-            "t": "circ",
-            "x": 460,
-            "y": 80,
-            "r": 18,
-            "cor": "#9fc6e8",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 460,
-            "y": 80,
-            "txt": "−Q",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 488,
-            "y": 80,
-            "txt": "III",
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
-            "t": "circ",
-            "x": 460,
-            "y": 320,
-            "r": 18,
-            "cor": "#9fc6e8",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 460,
-            "y": 320,
-            "txt": "−Q",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 488,
-            "y": 320,
-            "txt": "IV",
-            "negrito": true,
-            "ancora": "start"
-          }
-        ],
-        "eletron": [
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 320,
-            "r": 8,
-            "cor": "normal",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 338,
-            "y": 330,
-            "txt": "elétron",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
             "t": "seta",
             "de": [
               320,
-              310
+              320
             ],
             "para": [
-              320,
-              230
-            ],
-            "cor": "acel",
-            "larg": 3,
-            "rot_em": [
-              332,
-              240
-            ],
-            "ancora": "start",
-            "rotulo": "v"
-          }
-        ],
-        "forca": [
-          {
-            "t": "seta",
-            "de": [
-              320,
-              290
-            ],
-            "para": [
-              320,
-              170
+              405.0,
+              320.0
             ],
             "cor": "perigo",
-            "larg": 4,
+            "larg": 4.5,
+            "rotulo": "F",
             "rot_em": [
-              334,
-              176
+              419.0,
+              314.0
             ],
             "ancora": "start",
-            "rotulo": "F"
+            "sub": "R"
+          }
+        ],
+        "alt-b": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                80
+              ],
+              [
+                440,
+                80
+              ],
+              [
+                440,
+                320
+              ],
+              [
+                200,
+                320
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "tracejado": true
           },
           {
-            "t": "rotulo",
+            "t": "circ",
+            "x": 200,
+            "y": 80,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 74,
+            "txt": "I",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 96,
+            "txt": "+2Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 80,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 74,
+            "txt": "II",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 96,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 320,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 314,
+            "txt": "III",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 336,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 314,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 336,
+            "txt": "−2Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
             "x": 320,
-            "y": 140,
-            "txt": "I e II atraem para cima; III e IV repelem para cima",
-            "cor": "var(--danger)"
+            "y": 320,
+            "r": 7,
+            "cor": "normal",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 344,
+            "txt": "e⁻",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              275,
+              400
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              262,
+              382
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              320
+            ],
+            "para": [
+              235.1,
+              315.4
+            ],
+            "cor": "perigo",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              249.1270320105636,
+              309.35464698175656
+            ],
+            "ancora": "start",
+            "sub": "R"
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                80
+              ],
+              [
+                440,
+                80
+              ],
+              [
+                440,
+                320
+              ],
+              [
+                200,
+                320
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 80,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 74,
+            "txt": "I",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 96,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 80,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 74,
+            "txt": "II",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 96,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 314,
+            "txt": "III",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 336,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 314,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 336,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 320,
+            "r": 7,
+            "cor": "normal",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 344,
+            "txt": "e⁻",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              275,
+              400
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              262,
+              382
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              320
+            ],
+            "para": [
+              320.0,
+              235.0
+            ],
+            "cor": "perigo",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              334.0,
+              229.0
+            ],
+            "ancora": "start",
+            "sub": "R"
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                80
+              ],
+              [
+                440,
+                80
+              ],
+              [
+                440,
+                320
+              ],
+              [
+                200,
+                320
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 80,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 74,
+            "txt": "I",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 96,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 80,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 74,
+            "txt": "II",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 96,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 320,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 314,
+            "txt": "III",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 336,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 320,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 314,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 336,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 320,
+            "r": 7,
+            "cor": "normal",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 344,
+            "txt": "e⁻",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              275,
+              400
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              262,
+              382
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              320
+            ],
+            "para": [
+              320.0,
+              405.0
+            ],
+            "cor": "perigo",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              334.0,
+              399.0
+            ],
+            "ancora": "start",
+            "sub": "R"
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                80
+              ],
+              [
+                440,
+                80
+              ],
+              [
+                440,
+                320
+              ],
+              [
+                200,
+                320
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 80,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 74,
+            "txt": "I",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 96,
+            "txt": "+Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 80,
+            "r": 46,
+            "cor": "#f2b8b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 74,
+            "txt": "II",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 96,
+            "txt": "+2Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 314,
+            "txt": "III",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 336,
+            "txt": "−2Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 320,
+            "r": 46,
+            "cor": "#b8cff2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 314,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 336,
+            "txt": "−Q",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 320,
+            "r": 7,
+            "cor": "normal",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 344,
+            "txt": "e⁻",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              275,
+              400
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              262,
+              382
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              320
+            ],
+            "para": [
+              396.3,
+              282.4
+            ],
+            "cor": "perigo",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              410.25076103540704,
+              276.43909690221426
+            ],
+            "ancora": "start",
+            "sub": "R"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Linha reta",
-      "conceito": "Simetria",
-      "texto": "Para não haver desvio lateral, as forças horizontais precisam se anular: as cargas de cada lado devem ser iguais aos pares. Isso elimina a, b e e.",
-      "cena": {
-        "mostrar": [
-          "esferas",
-          "eletron"
-        ]
-      }
-    },
-    {
-      "titulo": "Velocidade crescente",
-      "conceito": "Força elétrica",
-      "texto": "A força sobre o elétron deve apontar no sentido de \\(\\vec{v}\\), para cima: positivas em cima o atraem e negativas embaixo o repelem. Resposta: <b>(c)</b>.",
-      "cena": {
-        "mostrar": [
-          "forca"
-        ],
-        "destacar": [
-          "forca"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que se procura",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O elétron tem carga negativa: é <b>atraído</b> pelas esferas positivas e <b>repelido</b> pelas negativas."
+            },
+            {
+              "t": "texto",
+              "html": "Para a trajetória ser retilínea na direção de \\(\\vec{v}\\), a força resultante não pode ter componente lateral. Para a velocidade crescer, a resultante deve apontar no sentido de \\(\\vec{v}\\), para cima."
+            },
+            {
+              "t": "texto",
+              "html": "Em cada alternativa, a figura mostra a resultante no ponto de entrada."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa a",
+          "cena": {
+            "mostrar": [
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "a",
+              "html": "+<i>Q</i>, −<i>Q</i>, −<i>Q</i>, +<i>Q</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "III (−) repele o elétron para a direita e IV (+) o atrai para a direita: a resultante tem componente lateral e o elétron é desviado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa b",
+          "cena": {
+            "mostrar": [
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "b",
+              "html": "+2<i>Q</i>, −<i>Q</i>, +<i>Q</i>, −2<i>Q</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "III (+) atrai o elétron para a esquerda e IV (−2Q) o repele para a esquerda: ele é desviado para a esquerda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa c",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "c",
+              "html": "+<i>Q</i>, +<i>Q</i>, −<i>Q</i>, −<i>Q</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "I e II (positivas, iguais) atraem o elétron para cima; III e IV (negativas, iguais) o repelem, uma para cada lado, e por baixo o empurram para cima. As componentes laterais se cancelam e a resultante aponta para cima: trajetória reta e velocidade crescente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa d",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "d",
+              "html": "−<i>Q</i>, −<i>Q</i>, +<i>Q</i>, +<i>Q</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As forças laterais se cancelam, mas a resultante aponta para baixo, contra \\(\\vec{v}\\): o elétron é freado."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa e",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "e",
+              "html": "+<i>Q</i>, +2<i>Q</i>, −2<i>Q</i>, −<i>Q</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As cargas da esquerda e da direita são diferentes (I ≠ II e III ≠ IV): a resultante tem componente lateral e o elétron é desviado."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa c produz trajetória retilínea com velocidade crescente."
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q26",
+  "formato": "aula",
   "titulo": "Meio período de cada pêndulo",
   "conceitos": [
     "Pêndulo simples"
@@ -13,16 +14,41 @@
             "t": "linha",
             "pontos": [
               [
-                240,
+                220,
                 50
               ],
               [
-                400,
+                420,
                 50
               ]
             ],
-            "cor": "tinta",
+            "cor": "#111111",
             "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 50,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 200.0,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 336,
+            "y": 192.0,
+            "txt": "haste",
+            "mudo": true,
+            "ancora": "start"
           },
           {
             "t": "linha",
@@ -33,36 +59,20 @@
               ],
               [
                 320,
-                330
+                350
               ]
             ],
-            "cor": "mudo",
+            "cor": "#111111",
             "larg": 2
           },
           {
             "t": "circ",
             "x": 320,
-            "y": 340,
+            "y": 350,
             "r": 12,
-            "cor": "#3a86c8",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 190,
-            "r": 6,
-            "cor": "perigo",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 332,
-            "y": 190,
-            "txt": "haste",
-            "negrito": true,
-            "cor": "perigo",
-            "ancora": "start"
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
           },
           {
             "t": "linha",
@@ -72,94 +82,144 @@
                 50
               ],
               [
-                210,
-                320
+                193.2,
+                321.9
               ]
             ],
-            "cor": "mudo",
-            "larg": 1.5,
+            "cor": "normal",
+            "larg": 2,
             "tracejado": true
           },
           {
-            "t": "texto",
-            "x": 240,
-            "y": 220,
-            "txt": "L",
-            "negrito": true,
-            "mudo": true
+            "t": "circ",
+            "x": 193.2,
+            "y": 321.9,
+            "r": 12,
+            "cor": null,
+            "borda": "normal",
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "linha",
             "pontos": [
               [
                 320,
-                190
+                200.0
               ],
               [
-                390,
-                322
+                406.0,
+                322.9
               ]
             ],
-            "cor": "mudo",
-            "larg": 1.5,
+            "cor": "perigo",
+            "larg": 2,
             "tracejado": true
           },
           {
-            "t": "texto",
-            "x": 370,
-            "y": 260,
-            "txt": "L/2",
-            "negrito": true,
-            "mudo": true,
-            "ancora": "start"
+            "t": "circ",
+            "x": 406.0,
+            "y": 322.9,
+            "r": 12,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2,
+            "tracejado": true
           }
         ],
         "meios": [
           {
-            "t": "rotulo",
-            "x": 160,
-            "y": 390,
-            "txt": "lado com L: π√(L/g)",
-            "cor": "var(--accent)"
+            "t": "caminho",
+            "d": "M193.2,321.9 A300,300 0 0,0 320,350",
+            "cor": "normal",
+            "larg": 3.5
+          },
+          {
+            "t": "caminho",
+            "d": "M320,350 A150.0,150.0 0 0,0 406.0,322.9",
+            "cor": "perigo",
+            "larg": 3.5
           },
           {
             "t": "rotulo",
-            "x": 480,
-            "y": 390,
-            "txt": "lado com L/2: π√(L/2g)",
-            "cor": "var(--danger)"
+            "x": 150,
+            "y": 260,
+            "txt": "comprimento L",
+            "cor": "normal"
+          },
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 260,
+            "txt": "comprimento L/2",
+            "cor": "perigo"
           }
         ]
-      },
-      "altura": 440
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Dois pêndulos em um",
-      "conceito": "Pêndulo simples",
-      "texto": "De um lado da vertical, o fio oscila inteiro (L); do outro, a haste o faz pivotar no meio (L/2).",
-      "cena": {
-        "mostrar": [
-          "pendulo"
-        ]
-      }
-    },
-    {
-      "titulo": "O período",
-      "conceito": "Pêndulo simples",
-      "texto": "Cada lado é meio período do pêndulo correspondente. Resposta: <b>(e)</b>.",
-      "equacoes": [
-        "T = \\pi\\left(\\sqrt{\\dfrac{L}{g}} + \\sqrt{\\dfrac{L}{2g}}\\right)"
-      ],
-      "cena": {
-        "mostrar": [
-          "meios"
-        ],
-        "destacar": [
-          "meios"
-        ]
-      }
+      "nome": "Dois meios períodos",
+      "telas": [
+        {
+          "titulo": "Dois pêndulos em um",
+          "cena": {
+            "mostrar": [
+              "pendulo",
+              "meios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "De um lado da vertical, o fio oscila inteiro (comprimento L). Do outro, a haste faz o fio girar em torno do seu ponto médio: só a metade de baixo oscila (comprimento L/2)."
+            },
+            {
+              "t": "texto",
+              "html": "Em cada lado, a esfera faz meio período do pêndulo correspondente: vai do ponto mais baixo ao extremo e volta."
+            }
+          ]
+        },
+        {
+          "titulo": "O período",
+          "cena": {
+            "mostrar": [
+              "pendulo",
+              "meios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "T = 2\\pi\\sqrt{\\dfrac{\\ell}{g}}"
+            },
+            {
+              "t": "texto",
+              "html": "Meio período com ℓ = L e meio período com ℓ = L/2:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{T_{1}}{2} = \\pi\\sqrt{\\dfrac{L}{g}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{T_{2}}{2} = \\pi\\sqrt{\\dfrac{L/2}{g}} = \\pi\\sqrt{\\dfrac{L}{2g}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\pi\\left(\\sqrt{\\dfrac{L}{g}} + \\sqrt{\\dfrac{L}{2g}}\\right)"
+            },
+            {
+              "t": "gabarito",
+              "letra": "e"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

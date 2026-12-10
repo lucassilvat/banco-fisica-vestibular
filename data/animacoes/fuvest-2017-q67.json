@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q67",
+  "formato": "aula",
   "titulo": "A faísca leva toda a carga de X",
   "conceitos": [
     "Corrente elétrica",
@@ -9,162 +10,295 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "antes": [
           {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "circ",
+            "x": 160,
+            "y": 150,
+            "r": 50,
+            "cor": "#dfe6ee",
+            "borda": "#111111",
+            "larg": 2.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "carga transportada (i · Δt)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "10^{−11} · 0,5 = 5,0 × 10^{−12} C",
+            "x": 160,
+            "y": 226,
+            "txt": "X (isolado)",
             "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
+            "tam": 16
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
+            "x": 188.0,
+            "y": 155.0,
+            "txt": "−",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "normal",
+            "tam": 18
           },
           {
-            "t": "ret",
-            "x": 30,
+            "t": "texto",
+            "x": 174.0,
+            "y": 179.2,
+            "txt": "−",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 146.0,
+            "y": 179.2,
+            "txt": "−",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 132.0,
+            "y": 155.0,
+            "txt": "−",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 146.0,
+            "y": 130.8,
+            "txt": "−",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 174.0,
+            "y": 130.8,
+            "txt": "−",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 18
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 150,
+            "r": 50,
+            "cor": "#eeeeee",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 440,
             "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "X",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "perde todo o excesso: neutro",
+            "txt": "Y (aterrado)",
             "negrito": true,
-            "ancora": "end"
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                200
+              ],
+              [
+                440,
+                260
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                418,
+                260
+              ],
+              [
+                462,
+                260
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                426,
+                268
+              ],
+              [
+                454,
+                268
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                434,
+                276
+              ],
+              [
+                446,
+                276
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
           }
         ],
-        "etapa-3": [
+        "faisca": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                215,
+                150
+              ],
+              [
+                250,
+                135
+              ],
+              [
+                275,
+                165
+              ],
+              [
+                310,
+                140
+              ],
+              [
+                340,
+                160
+              ],
+              [
+                385,
+                150
+              ]
+            ],
+            "cor": "luz",
+            "larg": 4
+          },
+          {
+            "t": "rotulo",
+            "x": 300,
+            "y": 112,
+            "txt": "faísca: elétrons de X para Y",
+            "cor": "luz"
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              440,
+              210
             ],
             "para": [
-              250.0,
-              145
+              440,
+              255
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
+            "x": 452,
+            "y": 240,
+            "txt": "para a Terra",
+            "cor": "normal",
             "ancora": "start"
+          }
+        ],
+        "depois": [
+          {
+            "t": "rotulo",
+            "x": 160,
+            "y": 340,
+            "txt": "X: neutro",
+            "cor": "atrito"
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "Y ligado à Terra",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "os elétrons escoam: neutro",
-            "negrito": true,
-            "ancora": "end"
+            "t": "rotulo",
+            "x": 440,
+            "y": 340,
+            "txt": "Y: neutro",
+            "cor": "atrito"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A carga da faísca",
-      "conceito": "Corrente elétrica",
-      "texto": "Corrente vezes tempo dá exatamente a carga de X.",
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "O destino das cargas",
-      "conceito": "Eletrização",
-      "texto": "Todo o excesso de elétrons de X passa para Y, que está aterrado: os elétrons seguem para o solo. Resposta: <b>(a) zero e zero</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
+      "nome": "Corrente e carga",
+      "telas": [
+        {
+          "titulo": "A carga da faísca",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "faisca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Carga que passou na faísca:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = i\\, \\Delta t = 10^{-11} \\cdot 0,5 = 5,0 \\cdot 10^{-12}\\ \\text{C}"
+            },
+            {
+              "t": "texto",
+              "html": "É exatamente a carga de X: todo o excesso de elétrons de X passa para Y, e X fica <b>neutro</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "O destino dos elétrons",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "faisca",
+              "depois"
+            ],
+            "destacar": [
+              "depois"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Y está ligado à Terra: os elétrons que ele recebe escoam para o solo, e Y continua <b>neutro</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "a"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
