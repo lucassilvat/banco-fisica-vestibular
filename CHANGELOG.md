@@ -24,7 +24,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   2020 Q11 com o diagrama de fases e o caminho, 2020 Q08 com todas as alternativas desenhadas e 2020 Q02
   com n = m/M.
 - Segunda rodada: as 23 refeitas foram aprovadas; 2021 Q49 refeita com a lei de Taylor, v = √(T/μ), e
-  volta para a revisão do Lucas (fica fora do site até ser aprovada).
+  a divisão das raízes passo a passo; aprovada. As 48 questões do lote estão aprovadas.
 - Player: novo tipo de animação `rodar` (rotação em torno de um ponto, com fases).
 
 ## v2.26.0 — 2026-12-07
