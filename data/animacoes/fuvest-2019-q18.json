@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q18",
+  "formato": "aula",
   "titulo": "Três atrações sobre a carga negativa",
   "conceitos": [
     "Lei de Coulomb",
@@ -15,249 +16,508 @@
             "pontos": [
               [
                 320,
-                70
+                90
               ],
               [
-                210,
-                290
+                200,
+                330
               ],
               [
-                430,
-                290
+                440,
+                330
+              ],
+              [
+                320,
+                90
               ]
             ],
-            "cor": "mudo",
-            "larg": 1.5,
-            "fechada": true
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                330
+              ],
+              [
+                320,
+                210
+              ],
+              [
+                440,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.6
           },
           {
             "t": "linha",
             "pontos": [
               [
                 320,
-                70
+                90
               ],
               [
                 320,
-                290
+                330
               ]
             ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                180
-              ],
-              [
-                210,
-                290
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                180
-              ],
-              [
-                430,
-                290
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
+            "cor": "#111111",
+            "larg": 1.6
           },
           {
             "t": "circ",
             "x": 320,
-            "y": 70,
-            "r": 9,
+            "y": 90,
+            "r": 11,
             "cor": "perigo",
-            "borda": "tinta"
+            "borda": "#111111"
           },
           {
             "t": "circ",
-            "x": 210,
-            "y": 290,
-            "r": 9,
+            "x": 200,
+            "y": 330,
+            "r": 11,
             "cor": "perigo",
-            "borda": "tinta"
+            "borda": "#111111"
           },
           {
             "t": "circ",
-            "x": 430,
-            "y": 290,
-            "r": 9,
+            "x": 440,
+            "y": 330,
+            "r": 11,
             "cor": "perigo",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 336,
-            "y": 70,
-            "txt": "Q",
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 194,
-            "y": 290,
-            "txt": "Q",
-            "negrito": true,
-            "ancora": "end"
-          },
-          {
-            "t": "texto",
-            "x": 446,
-            "y": 290,
-            "txt": "Q",
-            "negrito": true,
-            "ancora": "start"
+            "borda": "#111111"
           },
           {
             "t": "circ",
             "x": 320,
-            "y": 180,
+            "y": 210,
             "r": 8,
             "cor": "normal",
-            "borda": "tinta"
+            "borda": "#111111"
           },
           {
             "t": "texto",
-            "x": 334,
-            "y": 182,
+            "x": 320,
+            "y": 68,
+            "txt": "Q",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 178,
+            "y": 334,
+            "txt": "Q",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 462,
+            "y": 334,
+            "txt": "Q",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 340,
+            "y": 206,
             "txt": "q",
             "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 150,
+            "txt": "d",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 275,
+            "txt": "d",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 350,
+            "txt": "d",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 350,
+            "txt": "d",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              70,
+              130
+            ],
+            "para": [
+              70,
+              80
+            ],
+            "cor": "tinta",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              70,
+              130
+            ],
+            "para": [
+              120,
+              130
+            ],
+            "cor": "tinta",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 70,
+            "y": 70,
+            "txt": "y",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 130,
+            "y": 134,
+            "txt": "x",
+            "negrito": true,
             "ancora": "start"
           }
         ],
-        "forcas": [
+        "dist": [
           {
-            "t": "seta",
+            "t": "cota",
             "de": [
-              320,
-              180
+              470,
+              210
             ],
             "para": [
-              320,
-              90
+              470,
+              330
             ],
-            "cor": "atrito",
-            "larg": 3.5
+            "cor": "normal",
+            "rot_em": [
+              480,
+              270
+            ],
+            "ancora": "start",
+            "txt": "d"
           },
           {
-            "t": "texto",
-            "x": 310,
-            "y": 110,
-            "txt": "1,0 N",
-            "negrito": true,
-            "cor": "atrito",
-            "ancora": "end"
+            "t": "rotulo",
+            "x": 240,
+            "y": 250,
+            "txt": "d√2",
+            "cor": "normal"
           },
           {
-            "t": "seta",
-            "de": [
-              320,
-              180
-            ],
-            "para": [
-              275,
-              225
-            ],
-            "cor": "peso",
-            "larg": 3
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              180
-            ],
-            "para": [
-              365,
-              225
-            ],
-            "cor": "peso",
-            "larg": 3
-          },
-          {
-            "t": "texto",
-            "x": 270,
-            "y": 246,
-            "txt": "0,5 N",
-            "negrito": true,
-            "cor": "peso",
-            "ancora": "end"
-          },
-          {
-            "t": "texto",
-            "x": 370,
-            "y": 246,
-            "txt": "0,5 N",
-            "negrito": true,
-            "cor": "peso",
-            "ancora": "start"
+            "t": "rotulo",
+            "x": 400,
+            "y": 250,
+            "txt": "d√2",
+            "cor": "normal"
           }
         ],
-        "resultante": [
+        "f1": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              210
+            ],
+            "para": [
+              320,
+              120
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              345,
+              140
+            ],
+            "ancora": "start",
+            "sub": "1"
+          }
+        ],
+        "f2": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              210
+            ],
+            "para": [
+              288.2,
+              241.8
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              270,
+              248
+            ],
+            "ancora": "end",
+            "sub": "2"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              210
+            ],
+            "para": [
+              351.8,
+              241.8
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              370,
+              248
+            ],
+            "ancora": "start",
+            "sub": "2"
+          }
+        ],
+        "comp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                288.2,
+                241.8
+              ],
+              [
+                320,
+                241.8
+              ]
+            ],
+            "cor": "peso",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                351.8,
+                241.8
+              ],
+              [
+                320,
+                241.8
+              ]
+            ],
+            "cor": "peso",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              332,
+              210
+            ],
+            "para": [
+              332,
+              273.6
+            ],
+            "cor": "peso",
+            "larg": 2.5,
+            "tracejado": true,
+            "vetor": false
+          },
           {
             "t": "rotulo",
-            "x": 520,
-            "y": 120,
-            "txt": "embaixo: 2 · 0,5 · cos 45º ≈ 0,71 N ↓",
-            "cor": "var(--danger)"
+            "x": 530,
+            "y": 270,
+            "txt": "2 · F₂ cos 45° ≈ 0,71 N",
+            "cor": "peso"
+          }
+        ],
+        "res": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              210
+            ],
+            "para": [
+              320,
+              183.6
+            ],
+            "cor": "normal",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              296,
+              186
+            ],
+            "ancora": "end",
+            "sub": "R"
           },
           {
             "t": "rotulo",
             "x": 520,
-            "y": 170,
-            "txt": "resultante: 1,0 − 0,71 ≈ 0,3 N ↑",
-            "cor": "var(--accent)"
+            "y": 160,
+            "txt": "resultante ≈ 0,3 N, para cima",
+            "cor": "normal"
           }
         ]
-      },
-      "largura": 700
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "As forças",
-      "conceito": "Lei de Coulomb",
-      "texto": "As cargas se atraem: cada força aponta de q para uma carga Q. A de cima está a d; as de baixo, a d√2.",
-      "equacoes": [
-        "F_{1} = \\dfrac{9 \\times 10^{9} \\cdot 2 \\times 10^{-4} \\cdot 2 \\times 10^{-5}}{36} = 1,0\\ \\text{N}, \\quad F_{2} = 0,5\\ \\text{N}"
-      ],
-      "cena": {
-        "mostrar": [
-          "cargas",
-          "forcas"
-        ]
-      }
-    },
-    {
-      "titulo": "A resultante",
-      "conceito": "Soma vetorial",
-      "texto": "As componentes horizontais das forças de baixo se anulam; as verticais somam cerca de 0,71 N para baixo. Resposta: <b>(E)</b>.",
-      "cena": {
-        "mostrar": [
-          "resultante"
-        ],
-        "destacar": [
-          "resultante"
-        ]
-      }
+      "nome": "Lei de Coulomb",
+      "telas": [
+        {
+          "titulo": "As distâncias",
+          "cena": {
+            "mostrar": [
+              "cargas",
+              "dist"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Distância de q à carga de cima: d = 6 m."
+            },
+            {
+              "t": "texto",
+              "html": "Até cada carga de baixo, os catetos são d (na horizontal) e d (na vertical). Pelo teorema de Pitágoras:"
+            },
+            {
+              "t": "eq",
+              "tex": "r^{2} = d^{2} + d^{2} = 2d^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "r^{2} = 2 \\cdot 36 = 72\\ \\text{m}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A carga de cima",
+          "cena": {
+            "mostrar": [
+              "cargas",
+              "f1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "q é negativa e as cargas Q são positivas: as três forças são de <b>atração</b>, apontando de q para cada Q."
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{k\\, |Q|\\, |q|}{r^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{1} = \\dfrac{9 \\cdot 10^{9} \\cdot 2 \\cdot 10^{-4} \\cdot 2 \\cdot 10^{-5}}{36}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{1} = \\dfrac{36 \\cdot 10^{0}}{36} = 1,0\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "para cima."
+            }
+          ]
+        },
+        {
+          "titulo": "As cargas de baixo",
+          "cena": {
+            "mostrar": [
+              "cargas",
+              "f1",
+              "f2",
+              "comp"
+            ],
+            "destacar": [
+              "comp"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "F_{2} = \\dfrac{36}{72} = 0,5\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada \\(\\vec{F}_{2}\\) faz 45º com a vertical. Por simetria, as componentes horizontais se anulam; as verticais, para baixo, se somam:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{2y} = F_{2} \\cos 45^{\\circ} = 0,5 \\cdot \\dfrac{\\sqrt{2}}{2} \\approx 0,35\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "2 \\cdot F_{2y} \\approx 0,71\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "A resultante",
+          "cena": {
+            "mostrar": [
+              "cargas",
+              "res"
+            ],
+            "destacar": [
+              "res"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "F_{R} = 1,0 - 0,71"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} \\approx 0,3\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Na direção do eixo y, para cima."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -243,6 +243,8 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     alternativa por alternativa (blocos `alternativa`, `veredito`, `citacao`; `docs/ANIMACOES.md`, seção 6).
 50. v2.27.0: Fuvest 2023, 2022, 2021 e 2020 (48 questões) no formato aula, com afirmativas analisadas
     uma a uma. Revisão do Lucas: as 48 aprovadas (2021 Q49 refeita com a lei de Taylor).
+51. v2.28.0: Fuvest 2019, 2018, 2017 e 2016 (56 questões) no formato aula. Publicadas no app de
+    revisão, aguardando o Lucas.
 
 ## Pendências
 

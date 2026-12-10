@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q07",
+  "formato": "aula",
   "titulo": "A tração no ponto mais baixo do balanço",
   "conceitos": [
     "Resultante centrípeta",
@@ -9,55 +10,42 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "balanco": [
+        "suporte": [
           {
             "t": "linha",
             "pontos": [
               [
-                200,
+                90,
                 40
               ],
               [
-                440,
+                260,
                 40
               ]
             ],
-            "cor": "tinta",
+            "cor": "#111111",
             "larg": 4
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                50
-              ],
-              [
-                320,
-                290
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 2
-          },
-          {
             "t": "circ",
-            "x": 320,
-            "y": 300,
-            "r": 12,
-            "cor": "#3a86c8",
+            "x": 170,
+            "y": 40,
+            "r": 4,
+            "cor": "#111111",
             "borda": "tinta"
-          },
+          }
+        ],
+        "inicio": [
           {
             "t": "linha",
             "pontos": [
               [
-                320,
-                50
+                170,
+                40
               ],
               [
-                190,
-                240
+                344.1,
+                116.0
               ]
             ],
             "cor": "mudo",
@@ -66,153 +54,509 @@
           },
           {
             "t": "circ",
-            "x": 190,
-            "y": 240,
-            "r": 10,
-            "cor": "#9fc6e8",
-            "borda": "tinta"
+            "x": 344.1,
+            "y": 116.0,
+            "r": 13,
+            "cor": null,
+            "borda": "mudo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M344.1,116.0 A190,190 0 0,1 170,230",
+            "cor": "mudo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                344.1,
+                116.0
+              ],
+              [
+                440,
+                116.0
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                230
+              ],
+              [
+                440,
+                230
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
           },
           {
             "t": "cota",
             "de": [
-              140,
-              240
+              430,
+              116.0
             ],
             "para": [
-              140,
-              300
+              430,
+              230
             ],
             "cor": "normal",
             "rot_em": [
-              132,
-              270
+              440,
+              173.0
             ],
-            "ancora": "end",
+            "ancora": "start",
             "txt": "1,2 m"
           },
           {
-            "t": "cota",
-            "de": [
-              400,
-              50
+            "t": "texto",
+            "x": 150,
+            "y": 140,
+            "txt": "L = 2,0 m",
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "pessoa": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                40
+              ],
+              [
+                170,
+                217
+              ]
             ],
-            "para": [
-              400,
-              300
-            ],
-            "cor": "normal",
-            "rot_em": [
-              408,
-              175
-            ],
-            "ancora": "start",
-            "txt": "L = 2 m"
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "circ",
+            "x": 170,
+            "y": 230,
+            "r": 13,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
           }
         ],
         "forcas": [
           {
+            "t": "circ",
+            "x": 170,
+            "y": 230,
+            "r": 3.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
             "t": "seta",
             "de": [
-              320,
-              288
+              170,
+              230
             ],
             "para": [
-              320,
-              180
+              170,
+              130
             ],
             "cor": "normal",
-            "larg": 3,
+            "larg": 3.5,
+            "rotulo": "T",
             "rot_em": [
-              334,
-              190
+              184,
+              150
             ],
-            "ancora": "start",
-            "rotulo": "T"
+            "ancora": "start"
           },
           {
             "t": "seta",
             "de": [
-              320,
-              312
+              170,
+              230
             ],
             "para": [
-              320,
-              380
+              170,
+              276
             ],
             "cor": "peso",
-            "larg": 3,
+            "larg": 3.5,
+            "rotulo": "P",
             "rot_em": [
-              334,
-              372
+              184,
+              270
             ],
-            "ancora": "start",
-            "rotulo": "P"
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 330,
+            "y": 250,
+            "txt": "resultante centrípeta: para cima",
+            "cor": "acel"
           }
         ],
-        "contas": [
+        "tabela": [
           {
-            "t": "rotulo",
-            "x": 570,
-            "y": 150,
-            "txt": "v² = 2gh = 24",
-            "cor": "var(--accent)"
+            "t": "ret",
+            "x": 40,
+            "y": 330,
+            "w": 130,
+            "h": 34,
+            "cor": "#f2f2f2",
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 105.0,
+            "y": 347,
+            "txt": "Corda",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 364,
+            "w": 130,
+            "h": 34,
+            "cor": "#f2f2f2",
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 105.0,
+            "y": 381,
+            "txt": "Ruptura (N)",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 170,
+            "y": 330,
+            "w": 80,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 210.0,
+            "y": 347,
+            "txt": "I",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 170,
+            "y": 364,
+            "w": 80,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 210.0,
+            "y": 381,
+            "txt": "4.200",
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 330,
+            "w": 80,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 290.0,
+            "y": 347,
+            "txt": "II",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 364,
+            "w": 80,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 290.0,
+            "y": 381,
+            "txt": "7.500",
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 330,
+            "y": 330,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 375.0,
+            "y": 347,
+            "txt": "III",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 330,
+            "y": 364,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 375.0,
+            "y": 381,
+            "txt": "12.400",
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 420,
+            "y": 330,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 465.0,
+            "y": 347,
+            "txt": "IV",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 420,
+            "y": 364,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 465.0,
+            "y": 381,
+            "txt": "20.000",
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 510,
+            "y": 330,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 555.0,
+            "y": 347,
+            "txt": "V",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 510,
+            "y": 364,
+            "w": 90,
+            "h": 34,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "texto",
+            "x": 555.0,
+            "y": 381,
+            "txt": "29.000",
+            "negrito": false
+          }
+        ],
+        "servem": [
+          {
+            "t": "ret",
+            "x": 330,
+            "y": 330,
+            "w": 270,
+            "h": 68,
+            "cor": "rgba(58,154,106,0.22)",
+            "borda": "atrito",
+            "larg": 3
           },
           {
             "t": "rotulo",
-            "x": 570,
-            "y": 200,
-            "txt": "T = 600 + 60·24/2 = 1 320 N",
-            "cor": "var(--danger)"
-          },
-          {
-            "t": "rotulo",
-            "x": 570,
-            "y": 250,
-            "txt": "× 7 = 9 240 N",
-            "cor": "var(--danger)"
+            "x": 465.0,
+            "y": 418,
+            "txt": "rompem acima de 9.240 N",
+            "cor": "atrito"
           }
         ]
       },
-      "largura": 700
+      "animacoes": {
+        "balanco": {
+          "alvo": "pessoa",
+          "tipo": "oscilar",
+          "graus": 66.4,
+          "periodo": 2.8,
+          "centro": [
+            170,
+            40
+          ]
+        }
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A velocidade embaixo",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "A pessoa parte do repouso 1,2 m acima do ponto mais baixo.",
-      "equacoes": [
-        "v^{2} = 2gh = 24\\ \\text{m}^{2}/\\text{s}^{2}"
-      ],
-      "cena": {
-        "mostrar": [
-          "balanco"
-        ]
-      }
-    },
-    {
-      "titulo": "A tração",
-      "conceito": "Resultante centrípeta",
-      "texto": "No ponto mais baixo, a tração \\(\\vec{T}\\) supera o peso \\(\\vec{P}\\): a diferença é a resultante centrípeta.",
-      "equacoes": [
-        "T - mg = \\dfrac{m v^{2}}{L}"
-      ],
-      "cena": {
-        "mostrar": [
-          "forcas",
-          "contas"
-        ]
-      }
-    },
-    {
-      "titulo": "As cordas",
-      "conceito": "Resultante centrípeta",
-      "texto": "Com fator de segurança 7, servem as cordas que rompem acima de 9 240 N: III, IV e V. Resposta: <b>(C)</b>.",
-      "cena": {
-        "destacar": [
-          "contas"
-        ]
-      }
+      "nome": "Energia e resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "A velocidade embaixo",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "inicio",
+              "pessoa"
+            ],
+            "animar": [
+              "balanco"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A pessoa parte do repouso 1,2 m acima do ponto mais baixo. Sem perdas, a energia mecânica se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, g\\, h = \\dfrac{\\marca{b}{m}\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 2\\, g\\, h",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 2 \\cdot 10 \\cdot 1,2 = 24\\ \\text{m}^{2}/\\text{s}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A tração",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "pessoa",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No ponto mais baixo, a trajetória é circular: a resultante de \\(\\vec{T}\\) (para cima) e \\(\\vec{P}\\) (para baixo) é centrípeta, apontando para o centro."
+            },
+            {
+              "t": "eq",
+              "tex": "T - P = \\dfrac{m\\, v^{2}}{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = m\\, g + \\dfrac{m\\, v^{2}}{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 60 \\cdot 10 + \\dfrac{60 \\cdot 24}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 600 + 720 = 1\\,320\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "As cordas",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "pessoa",
+              "forcas",
+              "tabela",
+              "servem"
+            ],
+            "destacar": [
+              "servem"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com o fator de segurança 7:"
+            },
+            {
+              "t": "eq",
+              "tex": "7 \\cdot 1\\,320 = 9\\,240\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Servem as cordas que rompem acima de 9.240 N: III, IV e V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

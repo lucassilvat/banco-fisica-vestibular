@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q32",
+  "formato": "aula",
   "titulo": "O laser que ilumina a moeda",
   "conceitos": [
     "Lei de Snell-Descartes"
@@ -13,190 +14,272 @@
             "t": "linha",
             "pontos": [
               [
-                160,
-                80
+                120,
+                110
               ],
               [
-                160,
-                320
+                120,
+                371.0
               ],
               [
-                480,
-                320
+                420,
+                371.0
               ],
               [
-                480,
-                80
+                420,
+                110
               ]
             ],
-            "cor": "tinta",
+            "cor": "#111111",
             "larg": 3
           },
           {
             "t": "ret",
-            "x": 163,
-            "y": 100,
-            "w": 314,
-            "h": 217,
-            "cor": "#cfe8f6",
+            "x": 122,
+            "y": 110,
+            "w": 296,
+            "h": 259.0,
+            "cor": "#cfe6f5",
             "borda": null
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                100
-              ],
-              [
-                480,
-                100
-              ]
-            ],
-            "cor": "normal",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 314,
-            "r": 10,
-            "cor": "luz",
-            "borda": "tinta"
+            "t": "ret",
+            "x": 254.0,
+            "y": 363.0,
+            "w": 32,
+            "h": 8,
+            "cor": "#111111",
+            "borda": "#111111"
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 344,
+            "x": 270.0,
+            "y": 393.0,
             "txt": "moeda",
             "mudo": true
-          }
-        ],
-        "laser": [
-          {
-            "t": "seta",
-            "de": [
-              60,
-              -0.0
-            ],
-            "para": [
-              160,
-              100
-            ],
-            "cor": "perigo",
-            "larg": 3
           },
           {
-            "t": "seta",
+            "t": "cota",
             "de": [
-              160,
-              100
+              120,
+              401.0
             ],
             "para": [
-              320,
-              310
+              420,
+              401.0
             ],
-            "cor": "perigo",
-            "larg": 3
+            "cor": "normal",
+            "rot_em": [
+              340.0,
+              405.0
+            ],
+            "ancora": "start",
+            "txt": "1,0 m"
+          },
+          {
+            "t": "cota",
+            "de": [
+              90,
+              110
+            ],
+            "para": [
+              90,
+              371.0
+            ],
+            "cor": "normal",
+            "rot_em": [
+              80,
+              240.5
+            ],
+            "ancora": "end",
+            "txt": "0,87 m"
           },
           {
             "t": "linha",
             "pontos": [
               [
-                160,
-                40
+                420,
+                0
               ],
               [
-                160,
-                100
+                420,
+                371.0
               ]
             ],
             "cor": "mudo",
-            "larg": 1.5,
+            "larg": 1.4,
+            "tracejado": true
+          }
+        ],
+        "refr": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                110
+              ],
+              [
+                270.0,
+                371.0
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                270.0,
+                371.0
+              ],
+              [
+                420,
+                371.0
+              ]
+            ],
+            "cor": "acel",
+            "larg": 2,
             "tracejado": true
           },
           {
-            "t": "angulo",
-            "centro": [
-              160,
-              100
-            ],
-            "de": -90,
-            "ate": -135,
-            "r": 40,
-            "cor": "acel"
-          },
-          {
             "t": "texto",
-            "x": 130,
-            "y": 56,
-            "txt": "θ",
+            "x": 345.0,
+            "y": 359.0,
+            "txt": "0,5 m",
             "negrito": true,
             "cor": "acel"
           },
           {
-            "t": "cota",
-            "de": [
-              500,
-              100
+            "t": "angulo",
+            "centro": [
+              420,
+              110
             ],
-            "para": [
-              500,
-              320
+            "de": 90,
+            "ate": 120,
+            "r": 70,
+            "cor": "acel",
+            "rotulo": "r"
+          }
+        ],
+        "laser": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                0
+              ],
+              [
+                420,
+                110
+              ]
             ],
-            "cor": "normal",
-            "rot_em": [
-              508,
-              210
-            ],
-            "ancora": "start",
-            "txt": "0,87 m"
+            "cor": "perigo",
+            "larg": 3
           },
           {
-            "t": "cota",
-            "de": [
-              160,
-              360
+            "t": "ret",
+            "x": 524,
+            "y": -18,
+            "w": 14,
+            "h": 34,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              420,
+              110
             ],
-            "para": [
-              320,
-              360
-            ],
-            "cor": "normal",
-            "rot_em": [
-              240,
-              376
-            ],
-            "txt": "0,5 m"
+            "de": -90,
+            "ate": -45,
+            "r": 60,
+            "cor": "peso",
+            "rotulo": "θ"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O raio dentro da água",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "O raio refratado vai da borda ao centro do fundo: 0,5 m na horizontal em 0,87 m de profundidade. Isso dá 30º com a vertical (sen 30º = 0,5; cos 30º = 0,87).",
-      "cena": {
-        "mostrar": [
-          "caixa",
-          "laser"
-        ]
-      }
-    },
-    {
-      "titulo": "O ângulo no ar",
-      "conceito": "Lei de Snell-Descartes",
-      "texto": "Resposta: <b>(c) θ = 45º</b>.",
-      "equacoes": [
-        "1,0\\,\\sen\\theta = 1,4\\,\\sen 30º = 0,70 \\quad \\Rightarrow \\quad \\theta = 45º"
-      ],
-      "cena": {
-        "destacar": [
-          "laser"
-        ]
-      }
+      "nome": "Lei de Snell",
+      "telas": [
+        {
+          "titulo": "O raio dentro da água",
+          "cena": {
+            "mostrar": [
+              "caixa",
+              "refr"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para iluminar a moeda, o raio refratado vai da borda da caixa até o centro do fundo: 0,5 m na horizontal e 0,87 m na vertical. A hipotenusa desse triângulo é:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sqrt{0,5^{2} + 0,87^{2}} = \\sqrt{0,25 + 0,76} \\approx 1,0\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Com a vertical (a normal), o raio na água faz o ângulo r:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen r = \\dfrac{0,5}{1,0} = 0,5"
+            },
+            {
+              "t": "eq",
+              "tex": "r = 30^{\\circ}"
+            }
+          ]
+        },
+        {
+          "titulo": "O ângulo no ar",
+          "cena": {
+            "mostrar": [
+              "caixa",
+              "refr",
+              "laser"
+            ],
+            "destacar": [
+              "laser"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "n_{1} \\sen \\theta_{1} = n_{2} \\sen \\theta_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "1,0 \\cdot \\sen\\theta = 1,4 \\cdot \\sen 30^{\\circ}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen\\theta = 1,4 \\cdot 0,50 = 0,70"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta = 45^{\\circ}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "c"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

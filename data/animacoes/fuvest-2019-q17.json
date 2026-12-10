@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q17",
+  "formato": "aula",
   "titulo": "O rapaz que pula no skate",
   "conceitos": [
     "Colisões",
@@ -9,164 +10,334 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
+        "antes": [
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "subida na rampa",
-            "mudo": true,
-            "ancora": "start"
+            "x": 320,
+            "y": 26,
+            "txt": "imediatamente antes da colisão",
+            "negrito": true
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "V = √(2gh)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                150
+              ],
+              [
+                620,
+                150
+              ]
             ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "quantidade de movimento",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "cor": "#111111",
+            "larg": 2.5
           },
           {
             "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 80,
+            "y": 66,
+            "w": 46,
+            "h": 62,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "colisão grudando",
-            "mudo": true,
-            "ancora": "start"
+            "x": 103,
+            "y": 97,
+            "txt": "m₁",
+            "negrito": true
           },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "m₁v = (m₁ + m₂)V",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              132,
+              97
             ],
             "para": [
-              250.0,
-              145
+              200,
+              97
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "normal",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              166,
+              84
+            ]
+          },
+          {
+            "t": "ret",
+            "x": 260,
+            "y": 127,
+            "w": 80,
+            "h": 9,
+            "cor": "#8a6a4a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 274,
+            "y": 141,
+            "r": 6,
+            "cor": "#cccccc",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 326,
+            "y": 141,
+            "r": 6,
+            "cor": "#cccccc",
+            "borda": "#111111"
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
+            "x": 300,
+            "y": 112,
+            "txt": "m₂ (parado)",
+            "mudo": true
+          }
+        ],
+        "depois": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 200,
+            "txt": "imediatamente depois da colisão: juntos",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                370
+              ],
+              [
+                330,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M330,370 Q470,370 560,250 L600,250",
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 80,
+            "y": 347,
+            "w": 80,
+            "h": 9,
+            "cor": "#8a6a4a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 94,
+            "y": 361,
+            "r": 6,
+            "cor": "#cccccc",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 146,
+            "y": 361,
+            "r": 6,
+            "cor": "#cccccc",
+            "borda": "#111111"
+          },
+          {
+            "t": "ret",
+            "x": 97,
+            "y": 285,
+            "w": 46,
+            "h": 62,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 6
+          },
+          {
+            "t": "texto",
+            "x": 120,
+            "y": 316,
             "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "negrito": true
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "velocidade do rapaz",
-            "mudo": true,
-            "ancora": "start"
+            "x": 120,
+            "y": 272,
+            "txt": "m₁ + m₂",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              180,
+              316
+            ],
+            "para": [
+              250,
+              316
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "rotulo": "V",
+            "rot_em": [
+              215,
+              303
+            ]
+          }
+        ],
+        "topo": [
+          {
+            "t": "circ",
+            "x": 560,
+            "y": 238,
+            "r": 9,
+            "cor": null,
+            "borda": "perigo",
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "v = (m₁ + m₂)√(2gh)/m₁",
-            "negrito": true,
-            "ancora": "end"
+            "x": 560,
+            "y": 222,
+            "txt": "para (v = 0)",
+            "cor": "perigo",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                250
+              ],
+              [
+                560,
+                250
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              340,
+              370
+            ],
+            "para": [
+              340,
+              250
+            ],
+            "cor": "normal",
+            "rot_em": [
+              352,
+              314
+            ],
+            "ancora": "start",
+            "txt": "h"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Depois da colisão",
-      "conceito": "Conservação da energia mecânica",
-      "texto": "Sem perdas, o conjunto sobe a rampa até a altura h.",
-      "cena": {
-        "mostrar": [
-          "etapa-1"
-        ]
-      }
-    },
-    {
-      "titulo": "A colisão",
-      "conceito": "Colisões",
-      "texto": "Rapaz e skate seguem juntos: conserva-se a quantidade de movimento. Resposta: <b>(D)</b>.",
-      "equacoes": [
-        "v = \\dfrac{m_{1} + m_{2}}{m_{1}}\\sqrt{2gh}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-2",
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Energia e quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "A subida",
+          "cena": {
+            "mostrar": [
+              "depois",
+              "topo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Depois da colisão, rapaz e skate seguem juntos com velocidade V e sobem a rampa sem perdas, até parar na altura h:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\marca{a}{(m_{1} + m_{2})}\\, V^{2}}{2} = \\marca{b}{(m_{1} + m_{2})}\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "V^{2} = 2\\, g\\, h",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\sqrt{2gh}"
+            }
+          ]
+        },
+        {
+          "titulo": "A colisão",
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois",
+              "topo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na colisão, a quantidade de movimento se conserva:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{antes} = Q_{depois}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{1}\\, v = (m_{1} + m_{2})\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{(m_{1} + m_{2})}{m_{1}}\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{(m_{1} + m_{2})}{m_{1}}\\sqrt{2gh}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

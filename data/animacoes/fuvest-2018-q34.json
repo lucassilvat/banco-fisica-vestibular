@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q34",
+  "formato": "aula",
   "titulo": "Dois corredores, dois encontros",
   "conceitos": [
     "Movimento uniforme"
@@ -13,132 +14,388 @@
             "t": "linha",
             "pontos": [
               [
-                80,
+                70,
+                215
+              ],
+              [
+                570,
+                215
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
                 200
               ],
               [
-                560,
-                200
+                70,
+                230
               ]
             ],
-            "cor": "tinta",
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                570,
+                200
+              ],
+              [
+                570,
+                230
+              ]
+            ],
+            "cor": "#111111",
             "larg": 3
           },
           {
             "t": "texto",
-            "x": 80,
-            "y": 226,
+            "x": 70,
+            "y": 260,
             "txt": "A",
-            "negrito": true
+            "negrito": true,
+            "tam": 18
           },
           {
             "t": "texto",
-            "x": 560,
-            "y": 226,
+            "x": 570,
+            "y": 260,
             "txt": "B",
-            "negrito": true
-          }
-        ],
-        "encontro-1": [
-          {
-            "t": "circ",
-            "x": 282.1,
-            "y": 200,
-            "r": 8,
-            "cor": "perigo",
-            "borda": "tinta"
+            "negrito": true,
+            "tam": 18
           },
           {
             "t": "cota",
             "de": [
-              80,
-              160
+              70,
+              100
             ],
             "para": [
-              282.1,
-              160
+              570,
+              100
             ],
             "cor": "normal",
             "rot_em": [
-              181.05263157894737,
-              144
+              320.0,
+              88
+            ],
+            "txt": "L"
+          }
+        ],
+        "encontro-1": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                280.5,
+                130
+              ],
+              [
+                280.5,
+                300
+              ]
+            ],
+            "cor": "acel",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              70,
+              320
+            ],
+            "para": [
+              280.5,
+              320
+            ],
+            "cor": "acel",
+            "rot_em": [
+              175.26315789473682,
+              340
             ],
             "txt": "800 m"
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 100,
-            "txt": "1º encontro: juntos percorreram L",
+            "x": 280.5,
+            "y": 122,
+            "txt": "1º encontro",
             "negrito": true,
-            "cor": "perigo"
+            "cor": "acel"
           }
         ],
         "encontro-2": [
           {
-            "t": "circ",
-            "x": 433.7,
-            "y": 200,
-            "r": 8,
-            "cor": "normal",
-            "borda": "tinta"
+            "t": "linha",
+            "pontos": [
+              [
+                438.4,
+                130
+              ],
+              [
+                438.4,
+                300
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "cota",
             "de": [
-              433.7,
-              250
+              438.4,
+              370
             ],
             "para": [
-              560,
-              250
+              570,
+              370
             ],
-            "cor": "normal",
+            "cor": "perigo",
             "rot_em": [
-              496.8421052631579,
-              266
+              504.2105263157895,
+              390
             ],
             "txt": "500 m"
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 320,
-            "txt": "2º encontro: juntos percorreram 3L",
+            "x": 438.4,
+            "y": 122,
+            "txt": "2º encontro",
             "negrito": true,
-            "cor": "normal"
+            "cor": "perigo"
+          }
+        ],
+        "corredor-a": [
+          {
+            "t": "circ",
+            "x": 70,
+            "y": 192,
+            "r": 10,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
+        "corredor-b": [
+          {
+            "t": "circ",
+            "x": 570,
+            "y": 238,
+            "r": 10,
+            "cor": "#3aa6d0",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
+        "legenda": [
+          {
+            "t": "circ",
+            "x": 90,
+            "y": 40,
+            "r": 8,
+            "cor": "#e8a33a",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 44,
+            "txt": "saiu de A",
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 220,
+            "y": 40,
+            "r": 8,
+            "cor": "#3aa6d0",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 234,
+            "y": 44,
+            "txt": "saiu de B",
+            "ancora": "start"
           }
         ]
+      },
+      "animacoes": {
+        "corre-a": {
+          "alvo": "corredor-a",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  500,
+                  0
+                ]
+              ],
+              "duracao": 4.75
+            },
+            {
+              "pontos": [
+                [
+                  500,
+                  0
+                ],
+                [
+                  368.4210526315789,
+                  0
+                ]
+              ],
+              "duracao": 1.25
+            }
+          ],
+          "pausa": 2
+        },
+        "corre-b": {
+          "alvo": "corredor-b",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  -500,
+                  0
+                ]
+              ],
+              "duracao": 3.4545454545454546
+            },
+            {
+              "pontos": [
+                [
+                  -500,
+                  0
+                ],
+                [
+                  -131.5789473684211,
+                  0
+                ]
+              ],
+              "duracao": 2.5454545454545454
+            }
+          ],
+          "pausa": 2
+        }
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O primeiro encontro",
-      "conceito": "Movimento uniforme",
-      "texto": "Até o primeiro encontro, os dois juntos percorrem a pista uma vez (L); o que saiu de A andou 800 m.",
-      "cena": {
-        "mostrar": [
-          "pista",
-          "encontro-1"
-        ]
-      }
-    },
-    {
-      "titulo": "O segundo encontro",
-      "conceito": "Movimento uniforme",
-      "texto": "Até o segundo, juntos percorrem 3L: o corredor de A andou 3 · 800 = 2 400 m, isto é, foi até B e voltou 500 m. Resposta: <b>(D) 1.900</b>.",
-      "equacoes": [
-        "L + 500 = 2\\,400 \\quad \\Rightarrow \\quad L = 1\\,900\\ \\text{m}"
-      ],
-      "cena": {
-        "mostrar": [
-          "encontro-2"
-        ],
-        "destacar": [
-          "encontro-2"
-        ]
-      }
+      "nome": "Distâncias proporcionais ao tempo",
+      "telas": [
+        {
+          "titulo": "O primeiro encontro",
+          "cena": {
+            "mostrar": [
+              "pista",
+              "corredor-a",
+              "corredor-b",
+              "legenda",
+              "encontro-1"
+            ],
+            "animar": [
+              "corre-a",
+              "corre-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Até o 1º encontro, os dois juntos percorreram <b>uma</b> vez o comprimento da pista, L. O corredor que saiu de A percorreu 800 m."
+            }
+          ]
+        },
+        {
+          "titulo": "O segundo encontro",
+          "cena": {
+            "mostrar": [
+              "pista",
+              "corredor-a",
+              "corredor-b",
+              "legenda",
+              "encontro-1",
+              "encontro-2"
+            ],
+            "animar": [
+              "corre-a",
+              "corre-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Até o 2º encontro, cada um foi até a outra ponta e voltou um pouco. Juntos, percorreram L + L + L:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{juntos} = 3L"
+            },
+            {
+              "t": "texto",
+              "html": "Com velocidades constantes, a distância percorrida é proporcional ao tempo: se juntos andaram o triplo, cada um também andou o triplo do que tinha andado até o 1º encontro."
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{corredor de A} = 3 \\cdot 800 = 2\\,400\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "O comprimento da pista",
+          "cena": {
+            "mostrar": [
+              "pista",
+              "corredor-a",
+              "corredor-b",
+              "legenda",
+              "encontro-1",
+              "encontro-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O corredor de A foi até B (L) e voltou 500 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "L + 500 = 2\\,400"
+            },
+            {
+              "t": "eq",
+              "tex": "L = 1\\,900\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q30",
+  "formato": "aula",
   "titulo": "A densidade do óleo pela parte submersa",
   "conceitos": [
     "Empuxo (princípio de Arquimedes)",
@@ -9,161 +10,239 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "agua": [
           {
             "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 60,
+            "y": 120,
+            "w": 220,
+            "h": 240,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 2.5
           },
           {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "flutuando: empuxo = peso",
-            "mudo": true,
-            "ancora": "start"
+            "t": "ret",
+            "x": 62,
+            "y": 200,
+            "w": 216,
+            "h": 158,
+            "cor": "#bfe3f7",
+            "borda": null
           },
           {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "d_{líq} V_{sub} = d_{obj} V",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+            "t": "ret",
+            "x": 130,
+            "y": 132.0,
+            "w": 80,
+            "h": 100,
+            "cor": "#c49a52",
+            "borda": "#111111",
+            "larg": 2
+          },
           {
-            "t": "seta",
+            "t": "linha",
+            "pontos": [
+              [
+                62,
+                200
+              ],
+              [
+                278,
+                200
+              ]
+            ],
+            "cor": "normal",
+            "larg": 2
+          },
+          {
+            "t": "cota",
             "de": [
-              250.0,
-              59
+              220,
+              200
             ],
             "para": [
-              250.0,
-              79
+              220,
+              232.0
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "rot_em": [
+              230,
+              216.0
+            ],
+            "ancora": "start",
+            "txt": "32%"
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
+            "x": 170.0,
+            "y": 390,
+            "txt": "água",
             "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "na água (32 %)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "d_{obj} = 0,32 g/cm³",
-            "negrito": true,
-            "ancora": "end"
+            "tam": 15
           }
         ],
-        "etapa-3": [
+        "oleo": [
           {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "t": "ret",
+            "x": 360,
+            "y": 120,
+            "w": 220,
+            "h": 240,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 2.5
           },
           {
             "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 362,
+            "y": 200,
+            "w": 216,
+            "h": 158,
+            "cor": "#f5e3a6",
+            "borda": null
+          },
+          {
+            "t": "ret",
+            "x": 430,
+            "y": 140.0,
+            "w": 80,
+            "h": 100,
+            "cor": "#c49a52",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                362,
+                200
+              ],
+              [
+                578,
+                200
+              ]
+            ],
+            "cor": "normal",
+            "larg": 2
+          },
+          {
+            "t": "cota",
+            "de": [
+              520,
+              200
+            ],
+            "para": [
+              520,
+              240.0
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              530,
+              220.0
+            ],
+            "ancora": "start",
+            "txt": "40%"
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "no óleo (40 %)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "d_{óleo} = 0,32 ÷ 0,40 = 0,80 g/cm³",
+            "x": 470.0,
+            "y": 390,
+            "txt": "óleo",
             "negrito": true,
-            "ancora": "end"
+            "tam": 15
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Flutuação",
-      "conceito": "Empuxo (princípio de Arquimedes)",
-      "texto": "Na água, 32 % submerso: a densidade do objeto é 0,32 da da água.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "O óleo",
-      "conceito": "Densidade",
-      "texto": "Resposta: <b>(d) 0,80</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Empuxo",
+      "telas": [
+        {
+          "titulo": "A densidade do objeto",
+          "cena": {
+            "mostrar": [
+              "agua",
+              "oleo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O objeto flutua em equilíbrio: o empuxo equilibra o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{líq}\\, V_{sub}\\, \\marca{a}{g} = d_{obj}\\, V\\, \\marca{b}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{líq}\\, V_{sub} = d_{obj}\\, V",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Na água, V<sub>sub</sub> = 0,32 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "1 \\cdot 0,32\\, \\marca{c}{V} = d_{obj}\\, \\marca{d}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{obj} = 0,32\\ \\text{g/cm}^{3}",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A densidade do óleo",
+          "cena": {
+            "mostrar": [
+              "agua",
+              "oleo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No óleo, V<sub>sub</sub> = 0,40 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{óleo} \\cdot 0,40\\, \\marca{a}{V} = 0,32\\, \\marca{b}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{óleo} = \\dfrac{0,32}{0,40} = 0,80\\ \\text{g/cm}^{3}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

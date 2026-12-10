@@ -1,219 +1,123 @@
 {
   "id": "fuvest-2019-q27",
+  "formato": "aula",
   "titulo": "Efeito estufa: entra luz curta, sai infravermelho",
   "conceitos": [
     "Radiação térmica"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "Sol, muito quente",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 36.0,
-            "txt": "emite λ curtos (visível, UV)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              59
-            ],
-            "para": [
-              270.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "superfície, mais fria",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 102.0,
-            "txt": "reemite infravermelho (λ maiores)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              125
-            ],
-            "para": [
-              270.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "gases de efeito estufa",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 168.0,
-            "txt": "absorvem o infravermelho",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              270.0,
-              191
-            ],
-            "para": [
-              270.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 282.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 480,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "causa do aumento dos gases",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 498,
-            "y": 234.0,
-            "txt": "destruição de florestas",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Comprimentos de onda",
-      "conceito": "Radiação térmica",
-      "texto": "Pela lei de Wien, o Sol, muito quente, emite em comprimentos de onda curtos, que atravessam a atmosfera; a Terra, mais fria, reemite em infravermelho, absorvido por CO<sub>2</sub>, vapor d'água e metano.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "A causa",
-      "conceito": "Radiação térmica",
-      "texto": "Queimadas e desmatamento aumentam diretamente o CO<sub>2</sub> na atmosfera. Resposta: <b>(A)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Item I: a física",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Todo corpo emite radiação, e o comprimento de onda em que mais emite diminui com a temperatura (lei de Wien):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda_{máx} \\cdot T = \\text{constante}"
+            },
+            {
+              "t": "texto",
+              "html": "O Sol, muito quente, emite principalmente em comprimentos de onda <b>menores</b> (luz visível), que atravessam a atmosfera. A Terra, bem mais fria, reemite a energia em comprimentos de onda <b>maiores</b> (infravermelho), absorvidos pelos gases de efeito estufa."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "I A energia solar incide na atmosfera em comprimentos de onda menores e é refletida em comprimentos de onda maiores. II Destruição de florestas nativas."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "I: entra em comprimentos de onda menores e sai em maiores, correto. II: a destruição de florestas nativas (queimadas e menos fotossíntese) aumenta diretamente o CO<sub>2</sub> na atmosfera."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "I A energia solar incide na atmosfera em comprimentos de onda maiores e é refletida em comprimentos de onda menores. II Represamento dos rios para abastecimento de hidrelétricas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "I está invertido: a energia chega em comprimentos de onda menores e é reemitida em maiores."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "I A energia solar incide na atmosfera e é refletida em ondas de mesmo comprimento. II Plantio de árvores exóticas no lugar de árvores nativas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "I: se os comprimentos de onda fossem os mesmos, os gases que deixam a luz do Sol passar também deixariam a radiação da Terra sair."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "I A energia solar incide na atmosfera em comprimentos de onda maiores e é refletida em comprimentos de onda menores. II Uso de combustível fóssil."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O uso de combustível fóssil aumenta os gases de efeito estufa, mas I está invertido."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "I A energia solar incide na atmosfera em comprimentos de onda menores e é refletida em comprimentos de onda maiores. II Uso da água dos rios para o abastecimento domiciliar."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "I está correto, mas o uso da água dos rios para o abastecimento domiciliar não aumenta a concentração de gases de efeito estufa."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A tem os dois itens corretos."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q58",
+  "formato": "aula",
   "titulo": "A quantidade de movimento que falta",
   "conceitos": [
     "Conservação da quantidade de movimento"
@@ -11,58 +12,58 @@
         "particulas": [
           {
             "t": "circ",
-            "x": 300,
-            "y": 120,
-            "r": 10,
-            "cor": "#c9c9c9",
+            "x": 320,
+            "y": 220,
+            "r": 5,
+            "cor": "#111111",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 284,
-            "y": 110,
-            "txt": "He (repouso)",
+            "x": 310,
+            "y": 208,
+            "txt": "⁶He (repouso)",
             "mudo": true,
             "ancora": "end"
           },
           {
             "t": "seta",
             "de": [
-              300,
-              120
+              320,
+              220
             ],
             "para": [
-              230,
-              210
+              267.2,
+              279.2
             ],
-            "cor": "normal",
-            "larg": 3,
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "Q",
             "rot_em": [
-              218,
-              216
+              257.2,
+              287.2
             ],
             "ancora": "end",
-            "rotulo": "Q",
             "sub": "Li"
           },
           {
             "t": "seta",
             "de": [
-              300,
-              120
+              320,
+              220
             ],
             "para": [
-              430,
-              230
+              441.6,
+              335.2
             ],
-            "cor": "atrito",
-            "larg": 3,
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "Q",
             "rot_em": [
-              436,
-              238
+              453.6,
+              335.2
             ],
             "ancora": "start",
-            "rotulo": "Q",
             "sub": "e"
           }
         ],
@@ -70,79 +71,151 @@
           {
             "t": "seta",
             "de": [
-              300,
-              120
+              267.2,
+              279.2
             ],
             "para": [
-              360,
-              320
+              388.8,
+              394.4
             ],
-            "cor": "mudo",
-            "larg": 2.5,
-            "tracejado": true
+            "cor": "normal",
+            "larg": 2,
+            "tracejado": true,
+            "vetor": false
           },
           {
-            "t": "texto",
-            "x": 370,
-            "y": 320,
-            "txt": "soma",
-            "mudo": true,
-            "ancora": "start"
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              388.8,
+              394.4
+            ],
+            "cor": "peso",
+            "larg": 3,
+            "tracejado": true,
+            "rotulo": "Q",
+            "rot_em": [
+              400.8,
+              384.4
+            ],
+            "ancora": "start",
+            "sub": "Li + e"
           }
         ],
         "antineutrino": [
           {
             "t": "seta",
             "de": [
-              300,
-              120
+              320,
+              220
             ],
             "para": [
-              240,
-              20
+              251.2,
+              45.6
             ],
             "cor": "perigo",
             "larg": 4,
+            "rotulo": "Q",
             "rot_em": [
-              230,
-              16
+              239.2,
+              55.60000000000002
             ],
             "ancora": "end",
-            "rotulo": "Q",
             "sub": "ν̄"
+          },
+          {
+            "t": "rotulo",
+            "x": 371.2,
+            "y": 65.6,
+            "txt": "para cima e um pouco à esquerda",
+            "cor": "perigo"
           }
         ]
-      },
-      "altura": 440
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Total nulo",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "O hélio estava em repouso: a soma das quantidades de movimento continua nula depois do decaimento. As do lítio e do elétron somadas apontam para baixo e um pouco para a direita.",
-      "equacoes": [
-        "\\vec{Q}_{Li} + \\vec{Q}_{e} + \\vec{Q}_{\\text{antineutrino}} = \\vec{0}"
-      ],
-      "cena": {
-        "mostrar": [
-          "particulas",
-          "soma"
-        ]
-      }
-    },
-    {
-      "titulo": "O antineutrino",
-      "conceito": "Conservação da quantidade de movimento",
-      "texto": "Sua quantidade de movimento é o oposto dessa soma: para cima e um pouco para a esquerda. Resposta: <b>(d)</b>.",
-      "cena": {
-        "mostrar": [
-          "antineutrino"
-        ],
-        "destacar": [
-          "antineutrino"
-        ]
-      }
+      "nome": "Conservação da quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "Total nulo",
+          "cena": {
+            "mostrar": [
+              "particulas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O hélio estava em repouso: a quantidade de movimento total era zero e continua zero depois do decaimento."
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{Q}_{antes} = \\vec{Q}_{depois}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{0} = \\vec{Q}_{Li} + \\vec{Q}_{e} + \\vec{Q}_{\\nu}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{Q}_{\\nu} = -(\\vec{Q}_{Li} + \\vec{Q}_{e})"
+            },
+            {
+              "t": "texto",
+              "html": "(ν: o antineutrino)"
+            }
+          ]
+        },
+        {
+          "titulo": "A soma",
+          "cena": {
+            "mostrar": [
+              "particulas",
+              "soma"
+            ],
+            "destacar": [
+              "soma"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Somando as setas da figura (regra do paralelogramo): a do lítio aponta para baixo e para a esquerda; a do elétron, mais longa, para baixo e para a direita. A soma aponta para baixo e um pouco para a direita."
+            }
+          ]
+        },
+        {
+          "titulo": "O antineutrino",
+          "cena": {
+            "mostrar": [
+              "particulas",
+              "soma",
+              "antineutrino"
+            ],
+            "destacar": [
+              "antineutrino"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A quantidade de movimento do antineutrino é o <b>oposto</b> dessa soma: para cima e um pouco para a esquerda."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

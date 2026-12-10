@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q19",
+  "formato": "aula",
   "titulo": "A vela vista pela lupa",
   "conceitos": [
     "Lentes esféricas"
@@ -8,12 +9,12 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "lente": [
+        "cena": [
           {
             "t": "linha",
             "pontos": [
               [
-                40,
+                20,
                 230
               ],
               [
@@ -22,95 +23,112 @@
               ]
             ],
             "cor": "mudo",
-            "larg": 1.2
+            "larg": 1.2,
+            "tracejado": true
           },
           {
-            "t": "seta",
-            "de": [
-              380,
-              230
-            ],
-            "para": [
-              380,
-              80
-            ],
+            "t": "caminho",
+            "d": "M300,115 Q336,230 300,345 Q264,230 300,115 Z",
             "cor": "normal",
-            "larg": 2.5
-          },
-          {
-            "t": "seta",
-            "de": [
-              380,
-              230
-            ],
-            "para": [
-              380,
-              380
-            ],
-            "cor": "normal",
-            "larg": 2.5
+            "larg": 2.5,
+            "preench": "#e6f0ff"
           },
           {
             "t": "texto",
-            "x": 390,
-            "y": 76,
-            "txt": "lente biconvexa (convergente)",
+            "x": 300,
+            "y": 100,
+            "txt": "lente biconvexa",
             "negrito": true,
-            "cor": "normal",
-            "ancora": "start"
+            "cor": "normal"
+          },
+          {
+            "t": "caminho",
+            "d": "M28,230 Q55,205 82,230 Q55,255 28,230 Z",
+            "cor": "#111111",
+            "larg": 2
           },
           {
             "t": "circ",
-            "x": 260,
+            "x": 64,
             "y": 230,
-            "r": 4,
-            "cor": "tinta",
+            "r": 7,
+            "cor": "#111111",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 260,
-            "y": 250,
+            "x": 55,
+            "y": 270,
+            "txt": "olho",
+            "mudo": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                480,
+                222
+              ],
+              [
+                480,
+                238
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 256,
             "txt": "F",
             "negrito": true
           },
           {
-            "t": "circ",
-            "x": 500,
-            "y": 230,
-            "r": 4,
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                222
+              ],
+              [
+                120,
+                238
+              ]
+            ],
             "cor": "tinta",
-            "borda": "tinta"
+            "larg": 2
           },
           {
             "t": "texto",
-            "x": 500,
-            "y": 250,
-            "txt": "F'",
+            "x": 120,
+            "y": 256,
+            "txt": "F",
             "negrito": true
-          }
-        ],
-        "objeto": [
+          },
           {
-            "t": "seta",
-            "de": [
-              320,
-              230
-            ],
-            "para": [
-              320,
-              180
-            ],
-            "cor": "perigo",
-            "larg": 3.5
+            "t": "ret",
+            "x": 395.0,
+            "y": 185,
+            "w": 10.0,
+            "h": 45,
+            "cor": "#f3e6c8",
+            "borda": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "caminho",
+            "d": "M400,181 Q406.0,171.0 400,163.0 Q394.0,171.0 400,181 Z",
+            "cor": "#e8a33a",
+            "larg": 1.5,
+            "preench": "#ffd27a"
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 250,
+            "x": 400,
+            "y": 256,
             "txt": "vela",
-            "negrito": true,
-            "cor": "perigo"
+            "mudo": true
           }
         ],
         "raios": [
@@ -118,131 +136,227 @@
             "t": "linha",
             "pontos": [
               [
-                320,
-                180
+                400,
+                185
               ],
               [
-                380,
-                180
+                300,
+                185
+              ],
+              [
+                120,
+                230
+              ],
+              [
+                60,
+                245
               ]
             ],
             "cor": "luz",
-            "larg": 2.5
+            "larg": 2.2
           },
           {
             "t": "linha",
             "pontos": [
               [
-                380,
-                180
+                400,
+                185
               ],
               [
-                600,
-                272
+                60,
+                338
               ]
             ],
             "cor": "luz",
-            "larg": 2.5
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                180
-              ],
-              [
-                560,
-                380
-              ]
-            ],
-            "cor": "luz",
-            "larg": 2.5
-          }
-        ],
-        "imagem": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                380,
-                180
-              ],
-              [
-                260,
-                130
-              ]
-            ],
-            "cor": "luz",
-            "larg": 1.6,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                180
-              ],
-              [
-                260,
-                130
-              ]
-            ],
-            "cor": "luz",
-            "larg": 1.6,
-            "tracejado": true
+            "larg": 2.2
           },
           {
             "t": "seta",
             "de": [
-              260,
-              230
+              250,
+              197.5
             ],
             "para": [
-              260,
-              130
+              240,
+              200
             ],
-            "cor": "acel",
-            "larg": 3.5,
+            "cor": "luz",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              220,
+              284
+            ],
+            "para": [
+              210,
+              288.5
+            ],
+            "cor": "luz",
+            "larg": 2.2,
+            "vetor": false
+          }
+        ],
+        "prolong": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                185
+              ],
+              [
+                525,
+                128.8
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.6,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                185
+              ],
+              [
+                525,
+                128.8
+              ]
+            ],
+            "cor": "luz",
+            "larg": 1.6,
+            "tracejado": true
+          }
+        ],
+        "imagem": [
+          {
+            "t": "ret",
+            "x": 513.8,
+            "y": 129,
+            "w": 22.4,
+            "h": 101,
+            "cor": "#f7efd9",
+            "borda": "acel",
+            "larg": 1.8,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M525,125 Q538.4666666666667,97.57777777777778 525,79.62222222222222 Q511.53333333333336,97.57777777777778 525,125 Z",
+            "cor": "#e8a33a",
+            "larg": 1.5,
+            "preench": "#ffd27a",
             "tracejado": true
           },
           {
             "t": "rotulo",
-            "x": 170,
-            "y": 110,
-            "txt": "virtual, direita e maior",
-            "cor": "var(--anim-acel)"
+            "x": 590,
+            "y": 190,
+            "txt": "imagem",
+            "cor": "acel"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Lente convergente",
-      "conceito": "Lentes esféricas",
-      "texto": "A lente biconvexa de vidro no ar é convergente; a vela está entre a lente e o foco.",
-      "cena": {
-        "mostrar": [
-          "lente",
-          "objeto"
-        ]
-      }
-    },
-    {
-      "titulo": "A imagem",
-      "conceito": "Lentes esféricas",
-      "texto": "Os raios saem divergentes; seus prolongamentos se cruzam do mesmo lado da vela. Resposta: <b>(E) virtual, direita e maior</b>.",
-      "cena": {
-        "mostrar": [
-          "raios",
-          "imagem"
-        ],
-        "destacar": [
-          "imagem"
-        ]
-      }
+      "nome": "Raios notáveis",
+      "telas": [
+        {
+          "titulo": "A lente",
+          "cena": {
+            "mostrar": [
+              "cena"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A lente é biconvexa, de vidro, no ar: é <b>convergente</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A vela está entre a lente e o foco F. A luz vai da vela para a lente e chega ao olho."
+            }
+          ]
+        },
+        {
+          "titulo": "Os raios",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "raios"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Dois raios saindo da chama:"
+            },
+            {
+              "t": "texto",
+              "html": "• o paralelo ao eixo, depois da lente, passa pelo foco do outro lado;"
+            },
+            {
+              "t": "texto",
+              "html": "• o que passa pelo centro óptico segue sem desvio."
+            },
+            {
+              "t": "texto",
+              "html": "Depois da lente, os raios <b>divergem</b>: não se cruzam do lado do olho."
+            }
+          ]
+        },
+        {
+          "titulo": "A imagem",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "raios",
+              "prolong",
+              "imagem"
+            ],
+            "destacar": [
+              "imagem"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O olho vê os raios como se viessem do ponto onde os seus <b>prolongamentos</b> se cruzam, do mesmo lado da vela:"
+            },
+            {
+              "t": "texto",
+              "html": "• formada pelos prolongamentos: <b>virtual</b>;"
+            },
+            {
+              "t": "texto",
+              "html": "• mesma orientação da vela: <b>direita</b>;"
+            },
+            {
+              "t": "texto",
+              "html": "• maior que a vela: <b>maior</b>."
+            },
+            {
+              "t": "texto",
+              "html": "É a lente funcionando como lupa."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

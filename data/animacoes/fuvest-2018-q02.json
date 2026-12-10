@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2018-q02",
+  "formato": "aula",
   "titulo": "A imagem se forma praticamente no foco",
   "conceitos": [
     "Lentes esféricas"
@@ -8,164 +9,231 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
+        "camera": [
           {
             "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 60,
+            "y": 150,
+            "w": 110,
+            "h": 110,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 14
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "f = 20 mm; p = 2 000 mm",
-            "mudo": true,
-            "ancora": "start"
+            "x": 115,
+            "y": 136,
+            "txt": "câmera",
+            "mudo": true
+          },
+          {
+            "t": "ret",
+            "x": 72,
+            "y": 175,
+            "w": 12,
+            "h": 60,
+            "cor": "#cfd8e3",
+            "borda": "#111111",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "objeto muito distante",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
+            "x": 78,
+            "y": 285,
+            "txt": "sensor",
+            "mudo": true
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              59
+              170,
+              205
             ],
             "para": [
-              250.0,
-              79
+              170,
+              140
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "#111111",
+            "larg": 3,
+            "vetor": false
           },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "Gauss: 1/p' = 1/20 − 1/2 000",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "p' ≈ 20,2 mm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              170,
+              205
             ],
             "para": [
-              250.0,
-              145
+              170,
+              270
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "#111111",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "x": 170,
+            "y": 125,
+            "txt": "lente",
+            "mudo": true
           },
           {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                205
+              ],
+              [
+                600,
+                205
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 560,
+            "y": 205,
+            "r": 16,
+            "cor": "#fff3c4",
+            "borda": "#111111",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "distância lente–sensor",
+            "x": 560,
+            "y": 245,
+            "txt": "objeto",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 196,
+            "txt": "≈ ≈",
+            "cor": "mudo",
+            "tam": 18
+          }
+        ],
+        "cotas": [
+          {
+            "t": "cota",
+            "de": [
+              170,
+              320
+            ],
+            "para": [
+              560,
+              320
+            ],
+            "cor": "normal",
+            "rot_em": [
+              365,
+              340
+            ],
+            "txt": "p = 2 m = 2.000 mm"
+          },
+          {
+            "t": "cota",
+            "de": [
+              78,
+              360
+            ],
+            "para": [
+              170,
+              360
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              124,
+              380
+            ],
+            "txt": "p'"
+          },
+          {
+            "t": "texto",
+            "x": 365,
+            "y": 410,
+            "txt": "(fora de escala)",
             "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "≈ 20 mm",
-            "negrito": true,
-            "ancora": "end"
+            "tam": 11
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A equação de Gauss",
-      "conceito": "Lentes esféricas",
-      "texto": "A imagem deve cair sobre o sensor: a distância lente–sensor é p'.",
-      "equacoes": [
-        "\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{2\\,000} = \\dfrac{99}{2\\,000}"
-      ],
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "Praticamente no foco",
-      "conceito": "Lentes esféricas",
-      "texto": "O objeto está muito longe comparado com f. Resposta: <b>(E) 20</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3"
-        ],
-        "destacar": [
-          "etapa-3"
-        ]
-      }
+      "nome": "Equação de Gauss",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "camera",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A imagem precisa se formar sobre o sensor: a distância entre a lente e o sensor é a distância da imagem, p'."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "texto",
+              "html": "Em milímetros: f = 20 mm e p = 2 m = 2.000 mm."
+            }
+          ]
+        },
+        {
+          "titulo": "A distância lente–sensor",
+          "cena": {
+            "mostrar": [
+              "camera",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{20} = \\dfrac{1}{2\\,000} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{2\\,000}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{100 - 1}{2\\,000} = \\dfrac{99}{2\\,000}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = \\dfrac{2\\,000}{99} \\approx 20,2\\ \\text{mm}"
+            },
+            {
+              "t": "texto",
+              "html": "O objeto está muito longe em comparação com f: a imagem fica praticamente no foco."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

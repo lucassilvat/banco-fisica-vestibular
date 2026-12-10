@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2016-q12",
+  "formato": "aula",
   "titulo": "Aristarco e a distância ao Sol",
   "conceitos": [
     "Movimento circular uniforme",
@@ -12,191 +13,291 @@
         "geometria": [
           {
             "t": "circ",
-            "x": 160,
-            "y": 220,
-            "r": 18,
-            "cor": "#3a86c8",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 160,
-            "y": 252,
-            "txt": "Terra",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 300,
-            "y": 220,
-            "r": 10,
-            "cor": "#ccc",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 300,
-            "y": 246,
-            "txt": "Lua",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 640,
-            "y": 220,
-            "r": 30,
-            "cor": "luz",
-            "borda": "tinta"
-          },
-          {
-            "t": "texto",
-            "x": 600,
-            "y": 270,
-            "txt": "Sol (bem mais longe)",
-            "mudo": true,
-            "ancora": "end"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                220
-              ],
-              [
-                640,
-                220
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
+            "x": 170,
+            "y": 215,
+            "r": 120,
+            "cor": null,
+            "borda": "mudo",
+            "larg": 1.5,
             "tracejado": true
           },
           {
             "t": "circ",
             "x": 170,
-            "y": 100,
-            "r": 10,
-            "cor": "#ccc",
-            "borda": "tinta"
+            "y": 215,
+            "r": 16,
+            "cor": "#5b8fd9",
+            "borda": "#111111"
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                220
-              ],
-              [
-                170,
-                100
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1.5
+            "t": "texto",
+            "x": 148,
+            "y": 219,
+            "txt": "Terra",
+            "negrito": true,
+            "ancora": "end"
           },
           {
             "t": "circ",
-            "x": 170,
-            "y": 340,
-            "r": 10,
-            "cor": "#ccc",
-            "borda": "tinta"
+            "x": 600,
+            "y": 215,
+            "r": 22,
+            "cor": "#ffd27a",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 257,
+            "txt": "Sol",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 207.1,
+            "y": 100.9,
+            "r": 11,
+            "cor": "#dddddd",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 207.1,
+            "y": 80.9,
+            "txt": "Crescente",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 207.1,
+            "y": 329.1,
+            "r": 11,
+            "cor": "#dddddd",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 207.1,
+            "y": 359.1,
+            "txt": "Minguante",
+            "negrito": true
           },
           {
             "t": "linha",
             "pontos": [
               [
-                160,
-                220
+                170,
+                215
               ],
               [
-                170,
-                340
+                600,
+                215
               ]
             ],
-            "cor": "mudo",
-            "larg": 1.5
+            "cor": "#111111",
+            "larg": 2
           },
           {
-            "t": "texto",
-            "x": 186,
-            "y": 92,
-            "txt": "quarto",
-            "mudo": true,
-            "ancora": "start"
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                215
+              ],
+              [
+                207.1,
+                100.9
+              ],
+              [
+                600,
+                215
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
           },
           {
-            "t": "texto",
-            "x": 186,
-            "y": 352,
-            "txt": "quarto",
-            "mudo": true,
-            "ancora": "start"
-          }
-        ],
-        "angulo": [
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                215
+              ],
+              [
+                207.1,
+                329.1
+              ],
+              [
+                600,
+                215
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
           {
             "t": "angulo",
             "centro": [
-              160,
-              220
+              170,
+              215
             ],
-            "de": -85,
-            "ate": 85,
-            "r": 50,
-            "cor": "acel"
+            "de": 0,
+            "ate": -72,
+            "r": 40,
+            "cor": "acel",
+            "rotulo": "α"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              170,
+              215
+            ],
+            "de": 0,
+            "ate": 72,
+            "r": 40,
+            "cor": "acel",
+            "rotulo": "α"
           },
           {
             "t": "texto",
-            "x": 226,
-            "y": 220,
-            "txt": "2α",
+            "x": 310,
+            "y": 410,
+            "txt": "(fora de escala: na realidade α fica muito perto de 90°)",
+            "mudo": true,
+            "tam": 11
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 204,
+            "txt": "dₛ",
             "negrito": true,
-            "cor": "acel",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 204,
+            "y": 149,
+            "txt": "dʟ",
+            "negrito": true,
+            "tam": 16
+          }
+        ],
+        "reto": [
+          {
+            "t": "rotulo",
+            "x": 317.1,
+            "y": 76.9,
+            "txt": "ângulo reto na Lua",
+            "cor": "perigo"
+          }
+        ],
+        "arcos": [
+          {
+            "t": "caminho",
+            "d": "M207.1,329.1 A120,120 0 0,0 207.1,100.9",
+            "cor": "perigo",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 275,
+            "txt": "t₂: 2α",
+            "negrito": true,
+            "cor": "perigo",
             "ancora": "start"
           },
           {
-            "t": "rotulo",
-            "x": 470,
-            "y": 60,
-            "txt": "2α/360º = t₂/(t₁ + t₂) ⇒ α ≈ 89,7º",
-            "cor": "var(--danger)"
+            "t": "caminho",
+            "d": "M207.1,100.9 A120,120 0 1,0 207.1,329.1",
+            "cor": "normal",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 38,
+            "y": 265,
+            "txt": "t₁",
+            "negrito": true,
+            "cor": "normal",
+            "ancora": "end"
           }
         ]
       },
-      "largura": 700
+      "largura": 660
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O triângulo",
-      "conceito": "Astronomia",
-      "texto": "No quarto de lua, o ângulo na Lua entre Terra e Sol é reto: d<sub>L</sub>/d<sub>S</sub> = cos α, sendo α o ângulo na Terra.",
-      "equacoes": [
-        "\\dfrac{d_{L}}{d_{S}} = \\cos\\alpha"
-      ],
-      "cena": {
-        "mostrar": [
-          "geometria"
-        ]
-      }
-    },
-    {
-      "titulo": "O ângulo pelo tempo",
-      "conceito": "Movimento circular uniforme",
-      "texto": "Em MCU, o ângulo varrido é proporcional ao tempo. De minguante a crescente (do lado do Sol), a Lua varre 2α em 14,8 dias, de um ciclo de 29,7 dias. Resposta: <b>(e) cos 89,7º</b>.",
-      "equacoes": [
-        "\\alpha = 180º \\cdot \\dfrac{14,8}{29,7} \\approx 89,7º"
-      ],
-      "cena": {
-        "mostrar": [
-          "angulo"
-        ],
-        "destacar": [
-          "angulo"
-        ]
-      }
+      "nome": "Geometria e MCU",
+      "telas": [
+        {
+          "titulo": "O triângulo",
+          "cena": {
+            "mostrar": [
+              "geometria",
+              "reto"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No quarto de lua, o triângulo Terra–Lua–Sol tem ângulo reto na Lua. A distância Terra–Lua, d<sub>L</sub>, é o cateto adjacente ao ângulo α; a distância Terra–Sol, d<sub>S</sub>, é a hipotenusa:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\cos\\alpha = \\dfrac{\\text{cateto adjacente}}{\\text{hipotenusa}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{d_{L}}{d_{S}} = \\cos\\alpha"
+            }
+          ]
+        },
+        {
+          "titulo": "O ângulo pelo tempo",
+          "cena": {
+            "mostrar": [
+              "geometria",
+              "arcos"
+            ],
+            "destacar": [
+              "arcos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em MCU, o ângulo varrido é proporcional ao tempo. De minguante a crescente, pelo lado do Sol, a Lua varre 2α em t<sub>2</sub> = 14,8 dias; a volta completa (360º) leva t<sub>1</sub> + t<sub>2</sub> = 29,7 dias:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{2\\alpha}{360^{\\circ}} = \\dfrac{14,8}{29,7}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\alpha = 180^{\\circ} \\cdot \\dfrac{14,8}{29,7}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\alpha \\approx 89,7^{\\circ}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{d_{L}}{d_{S}} \\approx \\cos 89,7^{\\circ}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "e"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

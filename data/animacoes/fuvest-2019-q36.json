@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2019-q36",
+  "formato": "aula",
   "titulo": "Densidade pela água deslocada",
   "conceitos": [
     "Densidade"
@@ -8,212 +9,239 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
+        "pesagens": [
           {
             "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "sem nada sair: 350,0 + 44,0",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "394,0 g",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
+            "x": 90,
+            "y": 130,
+            "txt": "Amostra",
+            "negrito": true
           },
           {
             "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
+            "x": 78,
+            "y": 250,
+            "w": 24,
+            "h": 70,
+            "cor": "#8a8a8a",
+            "borda": "#111111",
+            "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "medido",
-            "mudo": true,
-            "ancora": "start"
+            "x": 90,
+            "y": 350,
+            "txt": "44,0 g",
+            "negrito": true,
+            "tam": 15
           },
           {
             "t": "texto",
-            "x": 458,
-            "y": 102.0,
+            "x": 270,
+            "y": 110,
+            "txt": "Recipiente + Água",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 210,
+            "y": 190,
+            "w": 120,
+            "h": 130,
+            "cor": "#dcebf5",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 270,
+            "y": 240,
+            "txt": "água",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 270,
+            "y": 350,
+            "txt": "350,0 g",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 100,
+            "txt": "Recipiente + Água",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 118,
+            "txt": "+ Amostra",
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 410,
+            "y": 190,
+            "w": 120,
+            "h": 130,
+            "cor": "#dcebf5",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 462,
+            "y": 250,
+            "w": 24,
+            "h": 70,
+            "cor": "#8a8a8a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 230,
+            "txt": "água",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 350,
             "txt": "389,0 g",
             "negrito": true,
-            "ancora": "end"
+            "tam": 15
           }
         ],
-        "etapa-3": [
+        "deslocada": [
+          {
+            "t": "ret",
+            "x": 262,
+            "y": 250,
+            "w": 24,
+            "h": 70,
+            "cor": "rgba(215,90,90,0.25)",
+            "borda": "perigo",
+            "larg": 2,
+            "tracejado": true
+          },
           {
             "t": "seta",
             "de": [
-              250.0,
-              125
+              330,
+              290
             ],
             "para": [
-              250.0,
-              145
+              450,
+              290
             ],
-            "cor": "tinta",
-            "larg": 1.8
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true,
+            "vetor": false
           },
           {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "volume da amostra",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "água deslocada",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "5,0 g = 5,0 cm³",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
-            ],
-            "para": [
-              250.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "densidade",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "44,0/5,0 = 8,8 g/cm³: bronze",
-            "negrito": true,
-            "ancora": "end"
+            "t": "rotulo",
+            "x": 270,
+            "y": 395,
+            "txt": "esta água sai: 5,0 g",
+            "cor": "perigo"
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "O volume da amostra",
-      "conceito": "Densidade",
-      "texto": "A amostra ocupa o lugar de um pouco de água: a massa que falta é a da água deslocada, cujo volume é o da amostra.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2",
-          "etapa-3"
-        ]
-      }
-    },
-    {
-      "titulo": "A densidade",
-      "conceito": "Densidade",
-      "texto": "Resposta: <b>(B) bronze</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Densidade",
+      "telas": [
+        {
+          "titulo": "A água deslocada",
+          "cena": {
+            "mostrar": [
+              "pesagens",
+              "deslocada"
+            ],
+            "destacar": [
+              "deslocada"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Se a amostra entrasse no recipiente sem tirar água, a massa seria:"
+            },
+            {
+              "t": "eq",
+              "tex": "350,0 + 44,0 = 394,0\\ \\text{g}"
+            },
+            {
+              "t": "texto",
+              "html": "A balança marcou 389,0 g. A diferença é a água que teve de sair para a amostra caber:"
+            },
+            {
+              "t": "eq",
+              "tex": "394,0 - 389,0 = 5,0\\ \\text{g}"
+            }
+          ]
+        },
+        {
+          "titulo": "O volume da amostra",
+          "cena": {
+            "mostrar": [
+              "pesagens",
+              "deslocada"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O volume da amostra é o volume dessa água:"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{m}{d}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{5,0}{1,0} = 5,0\\ \\text{cm}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "A densidade",
+          "cena": {
+            "mostrar": [
+              "pesagens"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "d_{amostra} = \\dfrac{44,0}{5,0} = 8,8\\ \\text{g/cm}^{3}"
+            },
+            {
+              "t": "texto",
+              "html": "É a densidade do <b>bronze</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

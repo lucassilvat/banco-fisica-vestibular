@@ -4,6 +4,20 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.28.0 — 2026-12-10
+
+- **Fuvest 2019, 2018, 2017 e 2016 no formato aula** (56 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`: afirmativas uma a uma (2019 Q16, 2018 Q09, 2016 Q44), alternativas uma a uma
+  quando é preciso julgá-las (2019 Q27, 2018 Q23, 2016 Q25, com a resultante desenhada em cada
+  alternativa) e direto ao gabarito nas questões de cálculo.
+- Desenhos novos, no lugar das caixas de etapas: gráficos da prova com as leituras usadas (2019 Q13,
+  2018 Q01 e Q05, 2017 Q59, Q63 e Q68, 2016 Q34 e Q35), circuitos (2019 Q20, 2018 Q10, 2016 Q27),
+  óptica (2019 Q19 e Q23, 2018 Q02, 2017 Q65, 2016 Q32), colisões em duas fotografias (2019 Q17,
+  2018 Q06) e os quatro arranjos de fios com os campos no centro (2017 Q61).
+- Simulações: corrida das bolinhas nas duas pistas (2019 Q16), os dois corredores até o 2º encontro
+  (2018 Q34), o balanço (2018 Q07) e o parafuso caindo dentro do elevador (2017 Q57).
+- Publicadas no app de revisão; aguardam a revisão do Lucas.
+
 ## v2.27.0 — 2026-12-09
 
 - **Fuvest 2023, 2022, 2021 e 2020 no formato aula** (48 questões), seguindo as diretrizes de

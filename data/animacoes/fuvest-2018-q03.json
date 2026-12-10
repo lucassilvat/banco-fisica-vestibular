@@ -1,220 +1,94 @@
 {
   "id": "fuvest-2018-q03",
+  "formato": "aula",
   "titulo": "A potência da condensação num furacão",
   "conceitos": [
     "Calor latente",
     "Potência e energia"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "área (πr²)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "≈ 1,31 × 10^{12} m²",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "0,015 m · A · 10^{3}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "chuva por dia",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "≈ 1,96 × 10^{13} kg",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "× 2 × 10^{6}",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "calor liberado (mL)",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "≈ 3,9 × 10^{19} J",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
-            ],
-            "para": [
-              250.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "÷ 8,6 × 10^{4} s",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "potência",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "≈ 4,6 × 10^{14} W",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A massa de chuva",
-      "conceito": "Calor latente",
-      "texto": "1,5 cm de chuva por dia sobre um círculo de 660 km de raio.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A potência",
-      "conceito": "Potência e energia",
-      "texto": "A condensação libera o calor latente de vaporização. Resposta: <b>(B)</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Calor latente",
+      "telas": [
+        {
+          "titulo": "O volume de chuva",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Área da região (círculo de raio 660 km = 6,6 · 10<sup>5</sup> m):"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\pi\\, r^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 3 \\cdot (6,6 \\cdot 10^{5})^{2} = 3 \\cdot 43,56 \\cdot 10^{10}"
+            },
+            {
+              "t": "eq",
+              "tex": "A \\approx 1,31 \\cdot 10^{12}\\ \\text{m}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Volume de chuva em um dia (1,5 cm = 1,5 · 10<sup>−2</sup> m de altura):"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 1,5 \\cdot 10^{-2} \\cdot 1,31 \\cdot 10^{12} \\approx 1,96 \\cdot 10^{10}\\ \\text{m}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia em um dia",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d\\, V = 10^{3} \\cdot 1,96 \\cdot 10^{10} = 1,96 \\cdot 10^{13}\\ \\text{kg}"
+            },
+            {
+              "t": "texto",
+              "html": "Na condensação, cada quilograma de vapor libera o calor latente:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, L"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 1,96 \\cdot 10^{13} \\cdot 2 \\cdot 10^{6} \\approx 3,9 \\cdot 10^{19}\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{3,9 \\cdot 10^{19}}{8,6 \\cdot 10^{4}}"
+            },
+            {
+              "t": "eq",
+              "tex": "P \\approx 0,46 \\cdot 10^{15} = 4,6 \\cdot 10^{14}\\ \\text{W}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",

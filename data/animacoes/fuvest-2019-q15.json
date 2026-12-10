@@ -1,219 +1,80 @@
 {
   "id": "fuvest-2019-q15",
+  "formato": "aula",
   "titulo": "A polia que parece parada sob o estroboscópio",
   "conceitos": [
     "Movimento circular uniforme"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "etapa-1": [
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 16,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 36.0,
-            "txt": "parece parada",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 36.0,
-            "txt": "f_{polia} = k · f_{flash}",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-2": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              59
-            ],
-            "para": [
-              250.0,
-              79
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 69.0,
-            "txt": "uma volta a menos",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 82,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 102.0,
-            "txt": "próximo valor",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 102.0,
-            "txt": "9k = 12(k − 1)",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-3": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              125
-            ],
-            "para": [
-              250.0,
-              145
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 135.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 148,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 168.0,
-            "txt": "k = 4",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 168.0,
-            "txt": "f = 36 Hz",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ],
-        "etapa-4": [
-          {
-            "t": "seta",
-            "de": [
-              250.0,
-              191
-            ],
-            "para": [
-              250.0,
-              211
-            ],
-            "cor": "tinta",
-            "larg": 1.8
-          },
-          {
-            "t": "texto",
-            "x": 262.0,
-            "y": 201.0,
-            "txt": "",
-            "negrito": true,
-            "cor": "acel",
-            "ancora": "start"
-          },
-          {
-            "t": "ret",
-            "x": 30,
-            "y": 214,
-            "w": 440,
-            "h": 40,
-            "cor": "suave",
-            "borda": "normal",
-            "rx": 7
-          },
-          {
-            "t": "texto",
-            "x": 42,
-            "y": 234.0,
-            "txt": "em rpm",
-            "mudo": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 458,
-            "y": 234.0,
-            "txt": "36 · 60 = 2 160 rpm",
-            "negrito": true,
-            "ancora": "end"
-          }
-        ]
-      }
-    }
-  },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "A condição",
-      "conceito": "Movimento circular uniforme",
-      "texto": "A mancha parece parada quando, entre dois flashes, a polia dá um número inteiro de voltas. Aumentando a frequência dos flashes, o próximo caso tem uma volta a menos entre flashes.",
-      "cena": {
-        "mostrar": [
-          "etapa-1",
-          "etapa-2"
-        ]
-      }
-    },
-    {
-      "titulo": "A velocidade angular",
-      "conceito": "Movimento circular uniforme",
-      "texto": "Resposta: <b>(A) 2.160</b>.",
-      "cena": {
-        "mostrar": [
-          "etapa-3",
-          "etapa-4"
-        ],
-        "destacar": [
-          "etapa-4"
-        ]
-      }
+      "nome": "Voltas entre os flashes",
+      "telas": [
+        {
+          "titulo": "A condição",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A mancha parece parada quando, entre dois flashes, a polia dá um <b>número inteiro de voltas</b>. Com flashes de 9 Hz:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{polia} = k \\cdot 9"
+            },
+            {
+              "t": "texto",
+              "html": "(k inteiro: o número de voltas entre dois flashes)"
+            },
+            {
+              "t": "texto",
+              "html": "Aumentando a frequência dos flashes, o intervalo entre eles diminui. A próxima vez em que a mancha parece parada é quando a polia dá <b>uma volta a menos</b> entre dois flashes:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{polia} = (k - 1) \\cdot 12"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência da polia",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "9k = 12(k - 1)"
+            },
+            {
+              "t": "eq",
+              "tex": "9k = 12k - 12"
+            },
+            {
+              "t": "eq",
+              "tex": "12 = 3k"
+            },
+            {
+              "t": "eq",
+              "tex": "k = 4"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{polia} = 4 \\cdot 9 = 36\\ \\text{Hz}"
+            },
+            {
+              "t": "texto",
+              "html": "São 36 voltas por segundo. Em um minuto (60 s):"
+            },
+            {
+              "t": "eq",
+              "tex": "36 \\cdot 60 = 2\\,160\\ \\text{rpm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
