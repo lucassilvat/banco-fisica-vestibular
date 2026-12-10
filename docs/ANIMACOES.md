@@ -197,7 +197,9 @@ cada item antes de publicar no app para revisão.
   coeficiente de atrito, a trajetória de um lançamento): concluir e indicar a alternativa, sem iterar
   (Fuvest 2020 Q77 e Q78; 2022 Q51; 2023 Q54, Q71 e Q73).
 - Ondas em cordas: usar a lei de Taylor, v = √(T/μ), escrita para as duas situações e dividida uma pela
-  outra (não só “v ∝ √T”) (Fuvest 2021 Q49).
+  outra (não só “v ∝ √T”) (Fuvest 2021 Q49). Na divisão, um passo por vez: raiz sobre raiz, depois a
+  raiz da divisão, depois conservar a primeira fração e multiplicar pelo inverso da segunda, e só então
+  cancelar.
 - Pesos e forças saem do centro de massa do corpo (bloco, esfera); força exercida por um palito ou fio
   tem a direção dele. Cargas desenhadas em quantidades iguais quando os módulos são iguais. Em situações
   3D, traçar os eixos, com ⊙ (saindo do papel) ou ⊗ (entrando).

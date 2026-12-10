@@ -856,14 +856,32 @@
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{2\\, \\marca{a}{v_{0}}}{\\marca{b}{v_{0}}} = \\sqrt{\\dfrac{M\\, \\marca{c}{g}}{\\marca{d}{\\mu}} \\cdot \\dfrac{\\marca{e}{\\mu}}{m_{0}\\, \\marca{f}{g}}}"
+              "tex": "\\dfrac{2\\, \\marca{a}{v_{0}}}{\\marca{b}{v_{0}}} = \\dfrac{\\sqrt{\\dfrac{M\\, g}{\\mu}}}{\\sqrt{\\dfrac{m_{0}\\, g}{\\mu}}}"
+            },
+            {
+              "t": "texto",
+              "html": "A divisão de duas raízes é a raiz da divisão:"
+            },
+            {
+              "t": "eq",
+              "tex": "2 = \\sqrt{\\dfrac{\\dfrac{M\\, g}{\\mu}}{\\dfrac{m_{0}\\, g}{\\mu}}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Divisão de frações: conserva a primeira e multiplica pelo inverso da segunda:"
+            },
+            {
+              "t": "eq",
+              "tex": "2 = \\sqrt{\\dfrac{M\\, \\marca{c}{g}}{\\marca{d}{\\mu}} \\cdot \\dfrac{\\marca{e}{\\mu}}{m_{0}\\, \\marca{f}{g}}}"
             },
             {
               "t": "eq",
               "tex": "2 = \\sqrt{\\dfrac{M}{m_{0}}}",
               "cancelar": [
-                "a",
-                "b",
                 "c",
                 "d",
                 "e",
@@ -895,7 +913,7 @@
   "atualizadoEm": "2026-11-15T09:00:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "Não use a proporcionalidade da velocidade com a raiz quadrada da tensão. Use a lei de Taylor.",
+    "comentario": "Faça a divisão das raízes primeiro. Raiz/raiz. Depois vc arruma as frações. Os alunos não conseguem fazer esse passo de uma vez só.",
     "atualizadoEm": "2026-12-10"
   }
 }
