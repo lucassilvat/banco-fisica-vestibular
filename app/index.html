@@ -1884,11 +1884,13 @@ CENAS["diagrama"] = (svg, P) => {
       for (const g of a.fases) { if (t <= g.duracao) { f = g; k = t / g.duracao; break; } t -= g.duracao; }
       const kk = avanco(f, k);
       if (a.tipo === "esticar") esticar(f, kk);
+      else if (a.tipo === "rodar") alvo.setAttribute("transform", `rotate(${f.de + (f.ate - f.de) * kk} ${a.centro[0]} ${a.centro[1]})`);
       else { const [x, y] = noCaminho(f.pontos, kk); alvo.setAttribute("transform", `translate(${x},${y})`); }
       return;
     }
     const dur = a.duracao || 3, ciclo = dur + (a.pausa == null ? 1 : a.pausa), k = Math.min((s % ciclo) / dur, 1);
     if (a.tipo === "trajeto") { const [x, y] = noCaminho(a.pontos, avanco(a, k)); alvo.setAttribute("transform", `translate(${x},${y})`); }
+    else if (a.tipo === "rodar") alvo.setAttribute("transform", `rotate(${a.de + (a.ate - a.de) * avanco(a, k)} ${a.centro[0]} ${a.centro[1]})`);
     else if (a.tipo === "esticar") esticar({ de: 1, ate: a.fator || 1.5 }, avanco(a, k)); else if (a.tipo === "girar") alvo.setAttribute("transform", `rotate(${(s * (a.graus_por_s || 90)) % 360} ${a.centro[0]} ${a.centro[1]})`);
     else if (a.tipo === "oscilar") { const v = Math.sin(2 * Math.PI * s / (a.periodo || 2)); alvo.setAttribute("transform", a.graus ? `rotate(${a.graus * v} ${a.centro[0]} ${a.centro[1]})` : `translate(${(a.dx || 0) * v},${(a.dy || 0) * v})`); }
     else if (a.tipo === "aparecer") alvo.style.opacity = k;

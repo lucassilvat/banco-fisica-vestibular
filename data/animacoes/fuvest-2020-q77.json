@@ -920,7 +920,7 @@
   },
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Regras da mão direita",
       "telas": [
         {
           "titulo": "Os campos",
@@ -960,129 +960,7 @@
             },
             {
               "t": "texto",
-              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula",
-              "forcas"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo, como encontrado."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "\\(\\vec{F}_{B}\\) aparece para cima: o sentido está invertido."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "\\(\\vec{F}_{E}\\) aparece para a esquerda, contra \\(\\vec{E}\\), e \\(\\vec{F}_{B}\\) para a direita, paralela a \\(\\vec{B}\\): a força magnética é sempre perpendicular ao campo."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "\\(\\vec{F}_{B}\\) aparece entrando no papel, paralela a \\(\\vec{v}\\): a força magnética é perpendicular à velocidade."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "\\(\\vec{F}_{E}\\) aparece para a esquerda e \\(\\vec{F}_{B}\\) saindo do papel, paralela a \\(\\vec{v}\\): os dois sentidos estão errados."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "cena": {
-            "mostrar": [
-              "solenoide",
-              "particula",
-              "forcas"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "Só a alternativa A é verdadeira."
+              "html": "\\(\\vec{F}_{E}\\) para a direita e \\(\\vec{F}_{B}\\) para baixo: é o diagrama da alternativa A."
             },
             {
               "t": "gabarito",
@@ -1098,5 +976,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa ir alternativa por alternativa nesse caso. Como já definiu as orientações do Fb e do Fe, basta indicar qual a alternativa correta.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

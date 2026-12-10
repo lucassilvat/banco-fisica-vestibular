@@ -124,14 +124,14 @@
               150
             ],
             "para": [
-              133.5,
-              50.3
+              102.2,
+              58.7
             ],
             "cor": "normal",
             "larg": 3,
             "rot_em": [
-              118,
-              50
+              94.2,
+              54.7
             ],
             "ancora": "end",
             "rotulo": "F"
@@ -177,15 +177,15 @@
               180,
               150
             ],
-            "de": -115,
+            "de": -130.4,
             "ate": -90,
-            "r": 48,
+            "r": 50,
             "cor": "acel"
           },
           {
             "t": "texto",
-            "x": 162,
-            "y": 84,
+            "x": 166,
+            "y": 88,
             "txt": "θ",
             "negrito": true,
             "cor": "acel"
@@ -200,7 +200,7 @@
             ],
             "para": [
               180,
-              50.3
+              58.7
             ],
             "cor": "normal",
             "larg": 2.5,
@@ -209,11 +209,27 @@
           {
             "t": "texto",
             "x": 190,
-            "y": 118,
+            "y": 112,
             "txt": "F cos θ",
             "negrito": true,
             "cor": "normal",
             "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                102.2,
+                58.7
+              ],
+              [
+                180,
+                58.7
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
           }
         ]
       }
@@ -232,6 +248,10 @@
             ]
           },
           "blocos": [
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}\\) é a força que o palito 2 faz no palito 1: tem a direção do palito 2, a um ângulo θ da vertical."
+            },
             {
               "t": "texto",
               "html": "Na iminência de rotacionar, o palito 1 está prestes a girar em torno do ponto A, na borda da mesa. A soma dos momentos em relação a A é nula."
@@ -269,7 +289,7 @@
             },
             {
               "t": "texto",
-              "html": "De \\(\\vec{F}\\), só a componente vertical, |F⃗| cos θ, gera momento; a horizontal tem a linha de ação ao longo do palito:"
+              "html": "De \\(\\vec{F}\\), só a componente vertical, F cos θ, gera momento; a horizontal tem a linha de ação ao longo do palito 1:"
             },
             {
               "t": "eq",
@@ -309,5 +329,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "A força F deveria acompanhar a direção do palito.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

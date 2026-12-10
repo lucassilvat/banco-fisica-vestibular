@@ -206,11 +206,28 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "A quantidade de movimento se conserva. Com massas iguais:"
+              "html": "Na colisão, a quantidade de movimento do sistema se conserva:"
             },
             {
               "t": "eq",
-              "tex": "\\vec{v}_{0} = \\vec{v}_{verm} + \\vec{v}_{branca}"
+              "tex": "\\vec{Q}_{antes} = \\vec{Q}_{depois}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{Q} = m\\, \\vec{v}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, \\vec{v}_{0} = \\marca{b}{m}\\, \\vec{v}_{verm} + \\marca{c}{m}\\, \\vec{v}_{branca}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{v}_{0} = \\vec{v}_{verm} + \\vec{v}_{branca}",
+              "cancelar": [
+                "a",
+                "b",
+                "c"
+              ]
             },
             {
               "t": "texto",
@@ -257,5 +274,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Antes de apresentar que a velocidade antes é a soma vetorial das velocidades finais, indique que a quantidade de movimento é conservada (Qantes = Qdepois), depois aplique as fórmulas, aí cancele as massas.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

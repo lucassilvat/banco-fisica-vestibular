@@ -54,6 +54,8 @@ A resolução é dada como um professor faria na lousa:
   a v uniformemente (`acelerado: true` é o caso que parte do repouso). Para sequências no mesmo
   ciclo (cai, depois desce junto com o prato), `fases: [{pontos, duracao, ...}, ...]`; o tipo
   `esticar` (mola) usa `fases` com `de`/`ate` (fator vertical) e `centro`.
+  `rodar` (v2.27.0) gira o elemento em torno de `centro` do ângulo `de` ao `ate` (graus; pêndulo que desce
+  e sobe), sozinho ou em `fases`; duas animações com as mesmas durações ficam sincronizadas.
 - **Resolução aprovada não se altera direto**: sugerir ao Lucas e esperar o aval; depois da mudança,
   ela volta à revisão.
 - Exemplo completo: `data/animacoes/unesp-2026-q81.json` (dois métodos, cancelamento e mover).
@@ -190,7 +192,16 @@ cada item antes de publicar no app para revisão.
   (Fuvest 2026 Q73, das colheres): nesse caso, apagar `data/animacoes/<id>.json` e tirar a questão do
   gerador.
 - Questão direta (de cálculo): pode ir direto à alternativa correta. **Na dúvida, alternativa por
-  alternativa.**
+  alternativa.** Vale também quando o raciocínio já identifica a resposta (uma conta, uma relação como
+  n₁ > n₂ > n₃, as orientações de F⃗<sub>E</sub> e F⃗<sub>B</sub>, a partícula e o sinal de ΔH, o menor
+  coeficiente de atrito, a trajetória de um lançamento): concluir e indicar a alternativa, sem iterar
+  (Fuvest 2020 Q77 e Q78; 2022 Q51; 2023 Q54, Q71 e Q73).
+- Pesos e forças saem do centro de massa do corpo (bloco, esfera); força exercida por um palito ou fio
+  tem a direção dele. Cargas desenhadas em quantidades iguais quando os módulos são iguais. Em situações
+  3D, traçar os eixos, com ⊙ (saindo do papel) ou ⊗ (entrando).
+- Quando a lousa usa uma figura (gráfico, lente, diagrama de fases, esquema de alternativa), a cena
+  desenha a figura parecida com a da prova e mostra a leitura feita (ciclos contados, arco s = θD, caminho
+  no diagrama); nas alternativas que são figuras, desenhar todas, inclusive as erradas.
 - Comparação que não exige conta não leva conta (Fuvest 2026 Q71: comparar as temperaturas basta).
 - Quando o enunciado dá uma relação, usá-la como dada, sem “conferir com a fórmula” à parte.
 - Ao substituir na fórmula deduzida, indicar o valor lido e substituir explicitamente (Fuvest 2026

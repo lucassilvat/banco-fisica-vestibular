@@ -6,9 +6,106 @@
     "Lei da gravitação universal",
     "Resultante centrípeta"
   ],
+  "abertura": [
+    {
+      "titulo": "Resolução",
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "Há dois caminhos:"
+        },
+        {
+          "t": "texto",
+          "html": "1) calcular a velocidade linear na órbita e depois usar v = 2πr/T;"
+        },
+        {
+          "t": "texto",
+          "html": "2) isolar o período direto, com a velocidade angular."
+        },
+        {
+          "t": "texto",
+          "html": "Escolha um método nas abas acima, ou avance para ver os dois."
+        }
+      ]
+    }
+  ],
   "metodos": [
     {
-      "nome": "Gravitação e período",
+      "nome": "Velocidade linear",
+      "telas": [
+        {
+          "titulo": "A velocidade na órbita",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "r = 1\\,740 + 260 = 2\\,000\\ \\text{km}"
+            },
+            {
+              "t": "texto",
+              "html": "A atração gravitacional é a resultante centrípeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{G\\, M\\, \\marca{a}{m}}{r^{2}} = \\dfrac{\\marca{b}{m}\\, v^{2}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\dfrac{G\\, M}{r}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "G\\, M = 9 \\cdot 10^{-13} \\cdot 8 \\cdot 10^{22} = 72 \\cdot 10^{9}\\ \\text{km}^{3}/\\text{h}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\dfrac{72 \\cdot 10^{9}}{2 \\cdot 10^{3}} = 36 \\cdot 10^{6}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 6 \\cdot 10^{3}\\ \\text{km/h}"
+            }
+          ]
+        },
+        {
+          "titulo": "O período",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Numa volta, o Columbia percorre 2πr em um período T:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{2\\pi\\, r}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2\\pi\\, r}{v}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{2 \\cdot 3 \\cdot 2\\,000}{6\\,000} = 2\\ \\text{h}"
+            },
+            {
+              "t": "texto",
+              "html": "A Lua gira muito devagar em torno do próprio eixo: o tempo entre duas passagens sobre o mesmo ponto é praticamente o período orbital."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Período direto",
       "telas": [
         {
           "titulo": "A equação",
@@ -76,5 +173,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Adicione um primeiro método - Primeiro calcule a velocidade linear (é assim que geralmente os alunos pensam). Depois faça v = 2piR/T. Depois use o método que você usou já.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

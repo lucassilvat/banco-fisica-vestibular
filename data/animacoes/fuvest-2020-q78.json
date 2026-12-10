@@ -548,37 +548,6 @@
             ],
             "cor": "perigo",
             "larg": 3.5
-          },
-          {
-            "t": "circ",
-            "x": 272.0,
-            "y": 132.5,
-            "r": 6,
-            "cor": "perigo",
-            "borda": "tinta"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                272.0,
-                60.0
-              ],
-              [
-                272.0,
-                132.5
-              ]
-            ],
-            "cor": "perigo",
-            "larg": 1.5,
-            "tracejado": true
-          },
-          {
-            "t": "rotulo",
-            "x": 382.0,
-            "y": 112.2,
-            "txt": "na metade do alcance, caiu 1/4 da altura",
-            "cor": "var(--danger)"
           }
         ]
       }
@@ -586,10 +555,10 @@
   },
   "metodos": [
     {
-      "nome": "Trajetória por trajetória",
+      "nome": "Lançamento horizontal",
       "telas": [
         {
-          "titulo": "O lançamento horizontal",
+          "titulo": "A trajetória",
           "cena": {
             "mostrar": [
               "cena",
@@ -599,127 +568,11 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Ao ser solto, o pacote tem a mesma velocidade horizontal do drone (inércia). Para o observador no solo, é um lançamento horizontal: movimento uniforme para a frente e queda livre na vertical, partindo de velocidade vertical nula."
+              "html": "Ao ser solto, o pacote tem a mesma velocidade horizontal do drone (inércia). Para o observador no solo, é um lançamento horizontal: movimento uniforme para a frente e queda livre na vertical."
             },
             {
               "t": "texto",
-              "html": "A trajetória é um arco de parábola que começa tangente à horizontal e vai se curvando para baixo. Na metade do alcance horizontal, o pacote caiu só 1/4 da altura."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "cena": {
-            "mostrar": [
-              "cena"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "trajetória 1."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Vai para trás: o pacote mantém a velocidade horizontal do drone e segue para a frente."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "cena": {
-            "mostrar": [
-              "cena"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "trajetória 2."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Queda vertical: é o que vê quem está no drone, não o observador no solo."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "cena": {
-            "mostrar": [
-              "cena"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "trajetória 3."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Uma reta inclinada exigiria velocidade vertical constante; na queda livre, a velocidade vertical aumenta."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "cena": {
-            "mostrar": [
-              "cena",
-              "trajetoria"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "trajetória 4."
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Arco de parábola tangente à horizontal no início, que se curva cada vez mais para baixo."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "cena": {
-            "mostrar": [
-              "cena"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "trajetória 5."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Quase não cai na primeira parte e despenca no final: não respeita a queda de 1/4 da altura na metade do alcance."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "cena": {
-            "mostrar": [
-              "cena",
-              "trajetoria"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "A trajetória correta é a 4."
+              "html": "A trajetória é um arco de parábola que começa tangente à horizontal e vai se curvando para baixo: a trajetória 4."
             },
             {
               "t": "gabarito",
@@ -735,5 +588,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa indicar que ele cai 1/4 da altura nem iterar alternativa por alternativa nesse caso. Essa questão é bem direta. Basta indicar qual a melhor trajetória.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

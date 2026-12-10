@@ -7,7 +7,7 @@
   ],
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Atrito cinético",
       "telas": [
         {
           "titulo": "O critério",
@@ -22,95 +22,20 @@
             },
             {
               "t": "texto",
-              "html": "Na areia horizontal, a normal é o peso do trenó com a carga, que não depende da água. O transporte é mais fácil quando a força de atrito é <b>menor</b>, isto é, com o <b>menor</b> μ<sub>c</sub>."
-            },
-            {
-              "t": "texto",
-              "html": "Tabela: 0% → 0,57; 1,5% → 0,54; 3,2% → 0,50; 7,4% → 0,61."
+              "html": "Na areia horizontal, a normal é o peso do trenó com a carga, que não depende da água. O transporte é mais fácil quando a força de atrito é <b>menor</b>, isto é, com o <b>menor</b> coeficiente de atrito."
             }
           ]
         },
         {
-          "titulo": "Alternativa A",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "0% (areia seca)"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Com a areia seca, μ<sub>c</sub> = 0,57: maior que 0,54 e 0,50. Não é o caso mais fácil."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "1,5%"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Com 1,5% de água, μ<sub>c</sub> = 0,54: melhor que a areia seca, mas ainda maior que 0,50."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "3,2%"
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Com 3,2% de água, μ<sub>c</sub> = 0,50, o menor valor da tabela: a força de atrito é a menor, e o transporte, o mais fácil."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "7,4%"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Com 7,4% de água, μ<sub>c</sub> = 0,61, o maior da tabela: o transporte fica ainda mais difícil que na areia seca."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "O conteúdo de água não afeta o transporte."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Os coeficientes mudam com o conteúdo de água (de 0,50 a 0,61): a água afeta, sim, a força de atrito."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
+          "titulo": "Na tabela",
           "blocos": [
             {
               "t": "texto",
-              "html": "Só a alternativa C é verdadeira."
+              "html": "Na tabela: 0% → 0,57; 1,5% → 0,54; 3,2% → 0,50; 7,4% → 0,61."
+            },
+            {
+              "t": "texto",
+              "html": "O menor coeficiente, 0,50, corresponde a <b>3,2%</b> de água."
             },
             {
               "t": "gabarito",
@@ -126,5 +51,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Nesse caso, não precisa iterar pelas alternativas. Basta indicar que o melhor é o coeficiente de atrito ser baixo e indicar a alternativa correta.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

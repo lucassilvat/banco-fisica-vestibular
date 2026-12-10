@@ -14,7 +14,16 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   raios de cada alternativa; 2022 Q75 com a fissura só na alternativa B.
 - 2022 Q54 (anulada pela Fuvest) avisa a anulação logo no início e usa as regras da mão direita.
 - Alternativas que são figuras aparecem como “(esquema da figura desta alternativa)”, sem inventar texto.
-- Publicadas no app de revisão; aguardam a revisão do Lucas.
+- Revisão do Lucas: 25 aprovadas; as 23 comentadas foram refeitas — sem iterar onde a conclusão já dá a
+  resposta (2023 Q54, Q71, Q73; 2022 Q51; 2020 Q77, Q78), 2023 Q76 sem desenho, 2023 Q77 animada (as
+  bolinhas descem, grudam e sobem até h/4), 2022 Q52 com Q⃗<sub>antes</sub> = Q⃗<sub>depois</sub> e
+  cancelamento das massas, 2022 Q54 com eixos e carga no meio, pesos no centro (2022 Q53, 2021 Q54),
+  2021 Q46 com F⃗ na direção do palito, 2021 Q47 com os 6 ciclos no gráfico, 2021 Q49 com os desenhos
+  (T = P, fuso), 2021 Q51 com a lente desenhada em cada alternativa, 2021 Q52 com cargas iguais, 2020 Q76
+  com o arco s = θD, 2020 Q71 com dois pontos do gráfico, 2020 Q69 com o método da velocidade linear,
+  2020 Q11 com o diagrama de fases e o caminho, 2020 Q08 com todas as alternativas desenhadas e 2020 Q02
+  com n = m/M.
+- Player: novo tipo de animação `rodar` (rotação em torno de um ponto, com fases).
 
 ## v2.26.0 — 2026-12-07
 

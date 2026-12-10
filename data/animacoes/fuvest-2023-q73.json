@@ -175,7 +175,7 @@
   },
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Lei de Snell",
       "telas": [
         {
           "titulo": "A lei de Snell",
@@ -218,131 +218,11 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Na figura, a cor 1 é a mais desviada (sai mais baixa), depois a 2 e por último a 3:"
+              "html": "Na figura, a cor 1 é a mais desviada, depois a 2 e por último a 3:"
             },
             {
               "t": "eq",
               "tex": "n_{1} > n_{2} > n_{3} > 1"
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "<i>n</i><sub>1</sub> = <i>n</i><sub>2</sub> = <i>n</i><sub>3</sub> > 1"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Se os índices fossem iguais, as três cores teriam o mesmo desvio e não haveria dispersão."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "<i>n</i><sub>1</sub> > <i>n</i><sub>2</sub> > <i>n</i><sub>3</sub> > 1"
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "A cor 1, mais desviada, tem o maior índice; a 3, menos desviada, o menor. Todas maiores que 1."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "1 < <i>n</i><sub>1</sub> < <i>n</i><sub>2</sub> < <i>n</i><sub>3</sub>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "A ordem está invertida: a cor 1 é a mais desviada, então n<sub>1</sub> é o <b>maior</b>."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "<i>n</i><sub>1</sub> < <i>n</i><sub>2</sub> < <i>n</i><sub>3</sub> < 1"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Com n < 1, os raios se afastariam da normal ao entrar no vidro; na figura eles se aproximam."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "1 > <i>n</i><sub>1</sub> > <i>n</i><sub>2</sub> > <i>n</i><sub>3</sub>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Índices menores que 1 não descrevem o vidro: os raios se aproximam da normal ao entrar nele."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "cena": {
-            "mostrar": [
-              "prisma",
-              "cores"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "Só a alternativa B é verdadeira."
             },
             {
               "t": "gabarito",
@@ -358,5 +238,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa iterar pelas alternativas. Basta indicar a alternativa correta após a conclusão de que n1 > N2 > n3 > 1.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

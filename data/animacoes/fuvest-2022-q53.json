@@ -90,10 +90,11 @@
           },
           {
             "t": "texto",
-            "x": 290,
+            "x": 240,
             "y": 290,
             "txt": "12 kg",
-            "negrito": true
+            "negrito": true,
+            "ancora": "end"
           },
           {
             "t": "ret",
@@ -135,20 +136,20 @@
           {
             "t": "seta",
             "de": [
-              270,
-              320
+              290,
+              290
             ],
             "para": [
-              270,
-              380
+              290,
+              360
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              258,
-              374
+              302,
+              354
             ],
-            "ancora": "end",
+            "ancora": "start",
             "rotulo": "P"
           },
           {
@@ -169,6 +170,14 @@
             ],
             "ancora": "end",
             "rotulo": "T"
+          },
+          {
+            "t": "circ",
+            "x": 290,
+            "y": 290,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ]
       }
@@ -239,5 +248,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Aplique o peso no centro do bloco.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

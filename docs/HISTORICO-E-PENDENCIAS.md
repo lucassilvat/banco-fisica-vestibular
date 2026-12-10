@@ -242,7 +242,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     site público); 2026 Q73 sem resolução animada (decisão do Lucas). Nova regra: afirmativas analisadas
     alternativa por alternativa (blocos `alternativa`, `veredito`, `citacao`; `docs/ANIMACOES.md`, seção 6).
 50. v2.27.0: Fuvest 2023, 2022, 2021 e 2020 (48 questões) no formato aula, com afirmativas analisadas
-    uma a uma. Publicadas no app de revisão, aguardando o Lucas.
+    uma a uma. Revisão do Lucas: 25 aprovadas; 23 comentadas refeitas e republicadas, aguardando o Lucas.
 
 ## Pendências
 

@@ -8,36 +8,65 @@
   ],
   "metodos": [
     {
-      "nome": "Do gráfico à frequência",
+      "nome": "Dois pontos do gráfico",
       "telas": [
         {
-          "titulo": "O comprimento de onda",
+          "titulo": "Ponto 1",
           "blocos": [
             {
               "t": "texto",
-              "html": "Um ponto fácil do gráfico: d = 10 m e L = 60 dB."
+              "html": "Primeiro ponto: d = 10 m e L = 60 dB."
             },
             {
               "t": "eq",
-              "tex": "60 = 20 \\log_{10}\\left(\\dfrac{4\\pi\\, d}{\\lambda}\\right)"
+              "tex": "60 = 20 \\log_{10}\\left(\\dfrac{4\\pi \\cdot 10}{\\lambda}\\right)"
             },
             {
               "t": "eq",
-              "tex": "3 = \\log_{10}\\left(\\dfrac{4\\pi\\, d}{\\lambda}\\right)"
+              "tex": "3 = \\log_{10}\\left(\\dfrac{4\\pi \\cdot 10}{\\lambda}\\right)"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{4\\pi\\, d}{\\lambda} = 10^{3}"
+              "tex": "\\dfrac{4\\pi \\cdot 10}{\\lambda} = 10^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = \\dfrac{4 \\cdot 3 \\cdot 10}{1\\,000} = 0,12\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "Ponto 2",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Conferindo com o segundo ponto: d = 3 m e L = 50 dB."
+            },
+            {
+              "t": "eq",
+              "tex": "50 = 20 \\log_{10}\\left(\\dfrac{4\\pi \\cdot 3}{\\lambda}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "2,5 = \\log_{10}\\left(\\dfrac{4\\pi \\cdot 3}{\\lambda}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{4\\pi \\cdot 3}{\\lambda} = 10^{2,5} \\approx 316"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda \\approx \\dfrac{36}{316} \\approx 0,11\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Os dois pontos dão λ ≈ 0,12 m, dentro da precisão da leitura do gráfico."
             }
           ]
         },
         {
           "titulo": "A frequência",
           "blocos": [
-            {
-              "t": "eq",
-              "tex": "\\lambda = \\dfrac{4 \\cdot 3 \\cdot 10}{1\\,000} = 0,12\\ \\text{m}"
-            },
             {
               "t": "eq",
               "tex": "c = \\lambda\\, f"
@@ -60,5 +89,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faça utilizando dois pontos para conferência. d = 3 m e L = 50 dB e d = 10 m e L = 60 dB.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

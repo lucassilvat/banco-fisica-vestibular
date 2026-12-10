@@ -179,10 +179,11 @@
           },
           {
             "t": "texto",
-            "x": 320,
+            "x": 296,
             "y": 300,
             "txt": "+q",
-            "negrito": true
+            "negrito": true,
+            "ancora": "end"
           },
           {
             "t": "seta",
@@ -212,18 +213,18 @@
           {
             "t": "seta",
             "de": [
-              300,
+              320,
               300
             ],
             "para": [
-              300,
-              370
+              320,
+              380
             ],
             "cor": "peso",
             "larg": 3,
             "rot_em": [
-              288,
-              362
+              308,
+              372
             ],
             "ancora": "end",
             "rotulo": "P"
@@ -231,7 +232,7 @@
           {
             "t": "seta",
             "de": [
-              340,
+              320,
               300
             ],
             "para": [
@@ -247,6 +248,14 @@
             "ancora": "start",
             "rotulo": "F",
             "sub": "e"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 300,
+            "r": 3.5,
+            "cor": "tinta",
+            "borda": null
           }
         ]
       },
@@ -324,5 +333,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Ok. Trace o peso no centro da esfera, por favor.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

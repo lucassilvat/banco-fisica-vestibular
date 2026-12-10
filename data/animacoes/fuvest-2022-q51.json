@@ -7,7 +7,7 @@
   ],
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Conservação da energia",
       "telas": [
         {
           "titulo": "A energia cinética",
@@ -26,91 +26,15 @@
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{E_{c,pesada}}{E_{c,leve}} = \\dfrac{2m\\, \\marca{a}{g\\, h}}{m\\, \\marca{b}{g\\, h}} = 2"
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "A maçã mais pesada possui tanta energia cinética quanto a maçã mais leve."
+              "tex": "\\dfrac{E_{c,pesada}}{E_{c,leve}} = \\dfrac{2m\\, \\marca{a}{g\\, h}}{m\\, \\marca{b}{g\\, h}}"
             },
             {
-              "t": "veredito",
-              "ok": false,
-              "html": "As duas chegam com a mesma <b>velocidade</b> (v = √(2gh)), mas não com a mesma energia: E<sub>c</sub> = m v²/2 depende da massa."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "A maçã mais pesada possui o dobro da energia cinética da maçã mais leve."
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Com o dobro da massa e a mesma velocidade, a energia cinética dobra."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "A maçã mais pesada possui a metade da energia cinética da maçã mais leve."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "É o contrário: a mais pesada tem o <b>dobro</b>, e não a metade."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "A maçã mais pesada possui o quádruplo da energia cinética da maçã mais leve."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O quádruplo apareceria se a velocidade dobrasse; aqui a velocidade é a mesma e só a massa dobra."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "A maçã mais pesada possui um quarto da energia cinética da maçã mais leve."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "A mais pesada tem mais energia cinética, e não menos."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "Só a alternativa B é verdadeira."
+              "t": "eq",
+              "tex": "\\dfrac{E_{c,pesada}}{E_{c,leve}} = 2",
+              "cancelar": [
+                "a",
+                "b"
+              ]
             },
             {
               "t": "gabarito",
@@ -126,5 +50,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Após o cálculo, pode indicar qual a alternativa correta. Nesse caso, não há necessidade de iterar pelas alternativas.",
+    "atualizadoEm": "2026-12-10"
+  }
 }

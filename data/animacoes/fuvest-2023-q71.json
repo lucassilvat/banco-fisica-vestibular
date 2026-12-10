@@ -7,7 +7,7 @@
   ],
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Conservação e energia",
       "telas": [
         {
           "titulo": "O subproduto",
@@ -52,90 +52,10 @@
             {
               "t": "eq",
               "tex": "\\Delta H < 0"
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "Próton; ΔH<0"
             },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O próton tem Z = 1; a partícula formada tem Z = 0."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "Próton; ΔH>0"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Nem próton (Z = 1) nem ΔH > 0: a fusão libera energia."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "Nêutron; ΔH<0"
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Nêutron (A = 1, Z = 0) e ΔH < 0, porque a reação libera energia."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "Nêutron; ΔH>0"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O subproduto é o nêutron, mas a reação libera energia: ΔH < 0, e não ΔH > 0."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "Elétron; ΔH<0"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O elétron tem carga −1 e massa desprezível; não fecha a conservação de A e de Z."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "blocos": [
             {
               "t": "texto",
-              "html": "Só a alternativa C é verdadeira."
+              "html": "Nêutron e ΔH < 0: alternativa C."
             },
             {
               "t": "gabarito",
@@ -151,5 +71,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa iterar nesse caso. Basta identificar a alternativa após indicar que a partícula é um nêutron e que o delta H é negativo.",
+    "atualizadoEm": "2026-12-10"
+  }
 }
