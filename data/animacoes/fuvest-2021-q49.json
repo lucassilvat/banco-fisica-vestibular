@@ -799,6 +799,45 @@
           ]
         },
         {
+          "titulo": "A lei de Taylor",
+          "cena": {
+            "mostrar": [
+              "base",
+              "onda1",
+              "M"
+            ],
+            "destacar": [
+              "M"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela lei de Taylor, a velocidade da onda numa corda depende da tração T e da densidade linear μ da corda:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\sqrt{\\dfrac{T}{\\mu}}"
+            },
+            {
+              "t": "texto",
+              "html": "Antes, com m<sub>0</sub> pendurado (T = m<sub>0</sub>g):"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{0} = \\sqrt{\\dfrac{m_{0}\\, g}{\\mu}}"
+            },
+            {
+              "t": "texto",
+              "html": "Depois, com M pendurado, a velocidade é o dobro:"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, v_{0} = \\sqrt{\\dfrac{M\\, g}{\\mu}}"
+            }
+          ]
+        },
+        {
           "titulo": "A nova massa",
           "cena": {
             "mostrar": [
@@ -813,19 +852,27 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "A velocidade é proporcional à raiz da tração:"
+              "html": "Dividindo a segunda equação pela primeira:"
             },
             {
               "t": "eq",
-              "tex": "v \\propto \\sqrt{T}"
+              "tex": "\\dfrac{2\\, \\marca{a}{v_{0}}}{\\marca{b}{v_{0}}} = \\sqrt{\\dfrac{M\\, \\marca{c}{g}}{\\marca{d}{\\mu}} \\cdot \\dfrac{\\marca{e}{\\mu}}{m_{0}\\, \\marca{f}{g}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "2 = \\sqrt{\\dfrac{M}{m_{0}}}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d",
+                "e",
+                "f"
+              ]
             },
             {
               "t": "texto",
-              "html": "Para dobrar v, a tração (o peso pendurado) deve ficar 4 vezes maior:"
-            },
-            {
-              "t": "eq",
-              "tex": "M\\, g = 4\\, m_{0}\\, g"
+              "html": "Elevando ao quadrado:"
             },
             {
               "t": "eq",
@@ -848,7 +895,7 @@
   "atualizadoEm": "2026-11-15T09:00:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "Faça desenhos para ajudar a visualização, indicando a força de tensão como sendo o Peso, etc.",
+    "comentario": "Não use a proporcionalidade da velocidade com a raiz quadrada da tensão. Use a lei de Taylor.",
     "atualizadoEm": "2026-12-10"
   }
 }

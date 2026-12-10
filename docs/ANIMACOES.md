@@ -196,6 +196,8 @@ cada item antes de publicar no app para revisão.
   n₁ > n₂ > n₃, as orientações de F⃗<sub>E</sub> e F⃗<sub>B</sub>, a partícula e o sinal de ΔH, o menor
   coeficiente de atrito, a trajetória de um lançamento): concluir e indicar a alternativa, sem iterar
   (Fuvest 2020 Q77 e Q78; 2022 Q51; 2023 Q54, Q71 e Q73).
+- Ondas em cordas: usar a lei de Taylor, v = √(T/μ), escrita para as duas situações e dividida uma pela
+  outra (não só “v ∝ √T”) (Fuvest 2021 Q49).
 - Pesos e forças saem do centro de massa do corpo (bloco, esfera); força exercida por um palito ou fio
   tem a direção dele. Cargas desenhadas em quantidades iguais quando os módulos são iguais. Em situações
   3D, traçar os eixos, com ⊙ (saindo do papel) ou ⊗ (entrando).
