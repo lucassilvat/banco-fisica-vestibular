@@ -1,0 +1,334 @@
+{
+  "id": "enem-2025-q128",
+  "formato": "aula",
+  "titulo": "Corrigindo o vento, eixo por eixo",
+  "conceitos": [
+    "Composição de movimentos",
+    "Vetores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "eixos": [
+          {
+            "t": "seta",
+            "de": [
+              70,
+              260
+            ],
+            "para": [
+              550,
+              260
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              260
+            ],
+            "para": [
+              70,
+              260
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 558,
+            "y": 264,
+            "txt": "Leste (+)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 62,
+            "y": 264,
+            "txt": "Oeste (−)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              180,
+              380
+            ],
+            "para": [
+              450,
+              110
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              260
+            ],
+            "para": [
+              170,
+              390
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 456,
+            "y": 104,
+            "txt": "Norte (+)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 162,
+            "y": 406,
+            "txt": "Sul (−)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              380
+            ],
+            "para": [
+              300,
+              40
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 32,
+            "txt": "para cima (+)",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 260,
+            "r": 7,
+            "cor": "#2e8b57",
+            "borda": "#111111"
+          }
+        ],
+        "alvo": [
+          {
+            "t": "circ",
+            "x": 550,
+            "y": 90,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 420,
+            "y": 60,
+            "txt": "alvo: 20 km L, 20 km N, 1 km acima",
+            "cor": "tinta"
+          }
+        ],
+        "vento": [
+          {
+            "t": "seta",
+            "de": [
+              300,
+              260
+            ],
+            "para": [
+              360,
+              260
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 278,
+            "txt": "+30",
+            "cor": "perigo",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              260
+            ],
+            "para": [
+              270,
+              290
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 256,
+            "y": 300,
+            "txt": "−20 (Sul)",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              260
+            ],
+            "para": [
+              300,
+              286
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 304,
+            "txt": "−1 (para baixo)",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 150,
+            "y": 140,
+            "txt": "vento (km/h)",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Componente por componente",
+      "telas": [
+        {
+          "titulo": "A velocidade em relação ao solo",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "alvo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada eixo, adota-se um sentido positivo: <b>Leste +</b>, <b>Norte +</b> e <b>para cima +</b> (Oeste, Sul e para baixo são negativos)."
+            },
+            {
+              "t": "texto",
+              "html": "Tempo: 6 min = 0,1 h. A velocidade em relação ao solo deve ser, em cada direção:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{Leste:}\\ \\dfrac{20}{0,1} = 200\\ \\text{km/h}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{Norte:}\\ \\dfrac{20}{0,1} = 200\\ \\text{km/h}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{para cima:}\\ \\dfrac{1}{0,1} = 10\\ \\text{km/h}"
+            }
+          ]
+        },
+        {
+          "titulo": "Descontando o vento",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "alvo",
+              "vento"
+            ],
+            "destacar": [
+              "vento"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A velocidade em relação ao solo é a do avião em relação ao ar somada à do vento:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{v}_{solo} = \\vec{v}_{ar} + \\vec{v}_{vento}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{v}_{ar} = \\vec{v}_{solo} - \\vec{v}_{vento}"
+            },
+            {
+              "t": "texto",
+              "html": "Pela independência dos movimentos, componente por componente. O vento tem +30 km/h (Leste), −20 km/h (Sul) e −1 km/h (para baixo):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{Leste:}\\ 200 - 30 = +170\\ \\text{km/h}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{Norte:}\\ 200 - (-20) = +220\\ \\text{km/h}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{vertical:}\\ 10 - (-1) = +11\\ \\text{km/h (para cima)}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-12"
+  }
+}

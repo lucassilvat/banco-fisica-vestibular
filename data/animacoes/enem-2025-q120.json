@@ -1,0 +1,529 @@
+{
+  "id": "enem-2025-q120",
+  "formato": "aula",
+  "titulo": "Como o fogão de indução aquece a panela",
+  "conceitos": [
+    "Indução eletromagnética",
+    "Efeito Joule"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "fogao": [
+          {
+            "t": "ret",
+            "x": 170,
+            "y": 70,
+            "w": 300,
+            "h": 120,
+            "cor": "#dfe8f0",
+            "borda": "#111111",
+            "larg": 3,
+            "rx": 8
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 60,
+            "txt": "panela",
+            "mudo": true
+          },
+          {
+            "t": "ret",
+            "x": 140,
+            "y": 210,
+            "w": 360,
+            "h": 10,
+            "cor": "#9aa5b1",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 220,
+            "txt": "vidro cerâmico",
+            "mudo": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 210,
+            "y": 260,
+            "w": 220,
+            "h": 60,
+            "cor": "#f2c9a8",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                222,
+                262
+              ],
+              [
+                222,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                236,
+                262
+              ],
+              [
+                236,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                262
+              ],
+              [
+                250,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                264,
+                262
+              ],
+              [
+                264,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                278,
+                262
+              ],
+              [
+                278,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                292,
+                262
+              ],
+              [
+                292,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                306,
+                262
+              ],
+              [
+                306,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                262
+              ],
+              [
+                320,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                334,
+                262
+              ],
+              [
+                334,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                348,
+                262
+              ],
+              [
+                348,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                362,
+                262
+              ],
+              [
+                362,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                376,
+                262
+              ],
+              [
+                376,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                262
+              ],
+              [
+                390,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                404,
+                262
+              ],
+              [
+                404,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                418,
+                262
+              ],
+              [
+                418,
+                318
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 346,
+            "txt": "bobina (corrente alternada)",
+            "mudo": true
+          }
+        ],
+        "campo": [
+          {
+            "t": "caminho",
+            "d": "M230,250 Q200,215 230,190",
+            "cor": "perigo",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M280,250 Q250,215 280,190",
+            "cor": "perigo",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M360,250 Q390,215 360,190",
+            "cor": "perigo",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M410,250 Q440,215 410,190",
+            "cor": "perigo",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 250,
+            "txt": "campo magnético variável",
+            "cor": "perigo",
+            "negrito": true,
+            "tam": 12,
+            "ancora": "start"
+          }
+        ],
+        "correntes": [
+          {
+            "t": "caminho",
+            "d": "M220,178 Q320,200 420,178 Q320,160 220,178 Z",
+            "cor": "normal",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              330,
+              199
+            ],
+            "para": [
+              300,
+              198
+            ],
+            "cor": "normal",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 140,
+            "txt": "corrente induzida: efeito Joule",
+            "cor": "normal"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A bobina é percorrida por corrente alternada e cria um campo magnético <b>variável</b>, que atravessa o vidro e chega ao fundo metálico da panela."
+            },
+            {
+              "t": "texto",
+              "html": "Pela lei de Faraday, a variação do fluxo magnético induz correntes elétricas no metal. Essas correntes dissipam energia na resistência do metal (efeito Joule): o fundo da panela esquenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "imantar o material da panela por indução."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O campo variável não serve para imantar a panela; o aquecimento vem das correntes induzidas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "movimentar os átomos de ferro concentrados no fundo da panela."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O campo não “empurra” átomos de ferro: ele induz correntes de elétrons no metal."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "emitir radiação eletromagnética, aquecendo a panela através do vidro cerâmico."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O vidro não é aquecido pela bobina; o calor é gerado na própria panela, pelas correntes induzidas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo",
+              "correntes"
+            ],
+            "destacar": [
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "induzir corrente elétrica na parte inferior da panela, aquecendo-a por efeito Joule."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O campo variável induz corrente no fundo da panela, que esquenta por efeito Joule."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "gerar um fluxo de corrente de convecção no ar contido entre a região da bobina e o vidro cerâmico."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Não há aquecimento do ar entre a bobina e o vidro; o calor é gerado no metal da panela."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "fogao",
+              "campo",
+              "correntes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa D é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-12"
+  }
+}

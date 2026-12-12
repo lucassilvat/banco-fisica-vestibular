@@ -1,5 +1,6 @@
 {
   "id": "fuvest-2017-q61",
+  "formato": "aula",
   "titulo": "Quando os campos dos quatro fios se anulam",
   "conceitos": [
     "Campo magnético de um fio retilíneo"
@@ -8,405 +9,2695 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "cancela": [
+        "base-I": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                80,
-                80
-              ],
-              [
-                240,
-                80
-              ],
-              [
-                240,
-                240
-              ],
-              [
-                80,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "fechada": true,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                80,
-                80
-              ],
-              [
-                240,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                240,
-                80
-              ],
-              [
-                80,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
           },
           {
             "t": "texto",
-            "x": 160,
+            "x": 320,
             "y": 50,
-            "txt": "II: diagonais com mesmo sentido",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                232,
-                72
-              ],
-              [
-                248,
-                88
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                248,
-                72
-              ],
-              [
-                232,
-                88
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 240,
-            "y": 240,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 80,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                72,
-                232
-              ],
-              [
-                88,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                88,
-                232
-              ],
-              [
-                72,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "texto",
-            "x": 160,
-            "y": 290,
-            "txt": "campos se cancelam: B = 0",
+            "txt": "I",
             "negrito": true,
-            "cor": "normal"
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
           }
         ],
-        "soma": [
+        "mao-I-0": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                80
-              ],
-              [
-                560,
-                80
-              ],
-              [
-                560,
-                240
-              ],
-              [
-                400,
-                240
-              ]
-            ],
-            "cor": "mudo",
-            "larg": 1,
-            "fechada": true,
-            "tracejado": true
+            "t": "caminho",
+            "d": "M208.0,53.8 A36,36 0 1,1 162.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                80
-              ],
-              [
-                560,
-                240
-              ]
+            "t": "seta",
+            "de": [
+              155.1,
+              76.3
             ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                560,
-                80
-              ],
-              [
-                400,
-                240
-              ]
+            "para": [
+              162.4,
+              61.9
             ],
-            "cor": "mudo",
-            "larg": 1,
-            "tracejado": true
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
           },
           {
             "t": "texto",
-            "x": 480,
-            "y": 50,
-            "txt": "I: diagonais com sentidos opostos",
-            "negrito": true
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 80,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 80,
-            "r": 3,
-            "cor": "tinta",
-            "borda": "tinta"
-          },
-          {
-            "t": "circ",
-            "x": 560,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                552,
-                232
-              ],
-              [
-                568,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                568,
-                232
-              ],
-              [
-                552,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 400,
-            "y": 240,
-            "r": 13,
-            "cor": "papel",
-            "borda": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                392,
-                232
-              ],
-              [
-                408,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                408,
-                232
-              ],
-              [
-                392,
-                248
-              ]
-            ],
-            "cor": "tinta",
-            "larg": 2
-          },
-          {
-            "t": "texto",
-            "x": 480,
-            "y": 290,
-            "txt": "campos se somam: B ≠ 0",
+            "x": 190,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
             "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-I-0": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              270.2
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-I-1": [
+          {
+            "t": "caminho",
+            "d": "M432.0,53.8 A36,36 0 1,0 477.6,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              484.9,
+              76.3
+            ],
+            "para": [
+              477.6,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 35,
+            "txt": "anti-horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "b-I-1": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              270.2
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-I-2": [
+          {
+            "t": "caminho",
+            "d": "M432.0,313.8 A36,36 0 1,0 477.6,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              484.9,
+              336.3
+            ],
+            "para": [
+              477.6,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 405,
+            "txt": "anti-horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "b-I-2": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              246.5,
+              288.5
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-I-3": [
+          {
+            "t": "caminho",
+            "d": "M208.0,313.8 A36,36 0 1,1 162.4,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              336.3
+            ],
+            "para": [
+              162.4,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 405,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-I-3": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              393.5,
+              288.5
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "res-I": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              320.0,
+              370.6
+            ],
+            "cor": "perigo",
+            "larg": 5.5,
+            "rotulo": "B",
+            "rot_em": [
+              332.0,
+              374.56349186104046
+            ],
+            "ancora": "start",
+            "sub": "total"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 392,
+            "txt": "campo total não nulo",
             "cor": "perigo"
+          }
+        ],
+        "base-II": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 50,
+            "txt": "II",
+            "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "mao-II-0": [
+          {
+            "t": "caminho",
+            "d": "M172.0,53.8 A36,36 0 1,0 217.6,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              224.9,
+              76.3
+            ],
+            "para": [
+              217.6,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 35,
+            "txt": "anti-horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "b-II-0": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              159.8
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-II-1": [
+          {
+            "t": "caminho",
+            "d": "M468.0,53.8 A36,36 0 1,1 422.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              415.1,
+              76.3
+            ],
+            "para": [
+              422.4,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-II-1": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              159.8
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-II-2": [
+          {
+            "t": "caminho",
+            "d": "M432.0,313.8 A36,36 0 1,0 477.6,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              484.9,
+              336.3
+            ],
+            "para": [
+              477.6,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 405,
+            "txt": "anti-horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "b-II-2": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              270.2
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-II-3": [
+          {
+            "t": "caminho",
+            "d": "M208.0,313.8 A36,36 0 1,1 162.4,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              336.3
+            ],
+            "para": [
+              162.4,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 405,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-II-3": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              270.2
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "res-II": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 7,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 392,
+            "txt": "campo total nulo",
+            "cor": "atrito"
+          }
+        ],
+        "base-III": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 50,
+            "txt": "III",
+            "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                336
+              ],
+              [
+                459,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                354
+              ],
+              [
+                459,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "mao-III-0": [
+          {
+            "t": "caminho",
+            "d": "M208.0,53.8 A36,36 0 1,1 162.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              76.3
+            ],
+            "para": [
+              162.4,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-III-0": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              270.2
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-III-1": [
+          {
+            "t": "caminho",
+            "d": "M468.0,53.8 A36,36 0 1,1 422.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              415.1,
+              76.3
+            ],
+            "para": [
+              422.4,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-III-1": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              159.8
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-III-2": [
+          {
+            "t": "caminho",
+            "d": "M468.0,313.8 A36,36 0 1,1 422.4,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              415.1,
+              336.3
+            ],
+            "para": [
+              422.4,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 405,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                336
+              ],
+              [
+                459,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                354
+              ],
+              [
+                459,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-III-2": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              159.8
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-III-3": [
+          {
+            "t": "caminho",
+            "d": "M208.0,313.8 A36,36 0 1,1 162.4,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              336.3
+            ],
+            "para": [
+              162.4,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 405,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-III-3": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              270.2
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "res-III": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 7,
+            "cor": "atrito",
+            "borda": "tinta"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 392,
+            "txt": "campo total nulo",
+            "cor": "atrito"
+          }
+        ],
+        "base-IV": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 85,
+            "w": 260,
+            "h": 260,
+            "cor": "#ececec",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 50,
+            "txt": "IV",
+            "negrito": true,
+            "tam": 20
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                450,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                85
+              ],
+              [
+                190,
+                345
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "mao-IV-0": [
+          {
+            "t": "caminho",
+            "d": "M208.0,53.8 A36,36 0 1,1 162.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              76.3
+            ],
+            "para": [
+              162.4,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                76
+              ],
+              [
+                199,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                94
+              ],
+              [
+                199,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-IV-0": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              270.2
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-IV-1": [
+          {
+            "t": "caminho",
+            "d": "M468.0,53.8 A36,36 0 1,1 422.4,61.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              415.1,
+              76.3
+            ],
+            "para": [
+              422.4,
+              61.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 35,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 85,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                76
+              ],
+              [
+                459,
+                94
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                441,
+                94
+              ],
+              [
+                459,
+                76
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-IV-1": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              264.8,
+              159.8
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-IV-2": [
+          {
+            "t": "caminho",
+            "d": "M432.0,313.8 A36,36 0 1,0 477.6,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              484.9,
+              336.3
+            ],
+            "para": [
+              477.6,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 405,
+            "txt": "anti-horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 450,
+            "y": 345,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          }
+        ],
+        "b-IV-2": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              246.5,
+              288.5
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "mao-IV-3": [
+          {
+            "t": "caminho",
+            "d": "M208.0,313.8 A36,36 0 1,1 162.4,321.9",
+            "cor": "atrito",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              155.1,
+              336.3
+            ],
+            "para": [
+              162.4,
+              321.9
+            ],
+            "cor": "atrito",
+            "larg": 6,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 405,
+            "txt": "horário",
+            "cor": "atrito",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 345,
+            "r": 15,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                336
+              ],
+              [
+                199,
+                354
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                181,
+                354
+              ],
+              [
+                199,
+                336
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "b-IV-3": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              375.2,
+              270.2
+            ],
+            "cor": "acel",
+            "larg": 3.5,
+            "vetor": false
+          }
+        ],
+        "res-IV": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              215
+            ],
+            "para": [
+              242.2,
+              292.8
+            ],
+            "cor": "perigo",
+            "larg": 5.5,
+            "rotulo": "B",
+            "rot_em": [
+              254.21825406947977,
+              296.78174593052023
+            ],
+            "ancora": "start",
+            "sub": "total"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 392,
+            "txt": "campo total não nulo",
+            "cor": "perigo"
+          }
+        ],
+        "circulo": [
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 85,
+            "r": 183.8,
+            "cor": null,
+            "borda": "atrito",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                85
+              ],
+              [
+                320,
+                215
+              ]
+            ],
+            "cor": "atrito",
+            "larg": 2.5
+          },
+          {
+            "t": "rotulo",
+            "x": 230,
+            "y": 157,
+            "txt": "raio",
+            "cor": "atrito"
+          },
+          {
+            "t": "caminho",
+            "d": "M310.1,205.1 L320.0,195.2 L329.9,205.1",
+            "cor": "atrito",
+            "larg": 2
           }
         ]
       }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Fios em vértices opostos",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Cada fio gera no centro um campo de mesmo módulo, perpendicular à diagonal. Dois fios opostos com correntes de mesmo sentido geram campos opostos, que se cancelam; com sentidos opostos, os campos se somam.",
-      "cena": {
-        "mostrar": [
-          "cancela",
-          "soma"
-        ]
-      }
-    },
-    {
-      "titulo": "Os arranjos",
-      "conceito": "Campo magnético de um fio retilíneo",
-      "texto": "Em II e III, as duas diagonais têm correntes de mesmo sentido: campo nulo. Em I e IV, ao menos uma diagonal soma. Resposta: <b>(d) II e III</b>.",
-      "cena": {
-        "destacar": [
-          "cancela"
-        ]
-      }
+      "nome": "Fio por fio",
+      "telas": [
+        {
+          "titulo": "A ideia",
+          "cena": {
+            "mostrar": [
+              "base-I"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada fio gera no centro do quadrado um campo de mesmo módulo: mesma corrente, mesma distância. Vamos achar o sentido de cada um, fio por fio, com a regra da mão direita envolvente."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I: fio 1",
+          "cena": {
+            "mostrar": [
+              "base-I",
+              "b-I-0",
+              "mao-I-0",
+              "circulo"
+            ],
+            "destacar": [
+              "b-I-0"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à esquerda: a corrente entra no papel (⊗)."
+            },
+            {
+              "t": "texto",
+              "html": "Regra da mão direita envolvente: com o polegar no sentido da corrente, os dedos se dobram no sentido do campo, aqui <b>horário</b>."
+            },
+            {
+              "t": "texto",
+              "html": "As linhas de campo são circunferências centradas no fio. A que passa pelo centro do quadrado tem como raio a meia diagonal. No centro, o campo é <b>tangente</b> a ela, isto é, perpendicular ao raio: fica na direção da <b>outra diagonal</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I: fio 2",
+          "cena": {
+            "mostrar": [
+              "base-I",
+              "b-I-0",
+              "b-I-1",
+              "mao-I-1"
+            ],
+            "destacar": [
+              "b-I-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I: fio 3",
+          "cena": {
+            "mostrar": [
+              "base-I",
+              "b-I-0",
+              "b-I-1",
+              "b-I-2",
+              "mao-I-2"
+            ],
+            "destacar": [
+              "b-I-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I: fio 4",
+          "cena": {
+            "mostrar": [
+              "base-I",
+              "b-I-0",
+              "b-I-1",
+              "b-I-2",
+              "b-I-3",
+              "mao-I-3"
+            ],
+            "destacar": [
+              "b-I-3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo I: resultado",
+          "cena": {
+            "mostrar": [
+              "base-I",
+              "b-I-0",
+              "b-I-1",
+              "b-I-2",
+              "b-I-3",
+              "res-I"
+            ],
+            "destacar": [
+              "res-I"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nas duas diagonais, as correntes têm sentidos opostos: os campos de cada diagonal apontam no mesmo sentido e se somam. Os dois resultados são perpendiculares: o campo total <b>não é nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II: fio 1",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "b-II-0",
+              "mao-II-0"
+            ],
+            "destacar": [
+              "b-II-0"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à esquerda: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II: fio 2",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "b-II-0",
+              "b-II-1",
+              "mao-II-1"
+            ],
+            "destacar": [
+              "b-II-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II: fio 3",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "b-II-0",
+              "b-II-1",
+              "b-II-2",
+              "mao-II-2"
+            ],
+            "destacar": [
+              "b-II-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II: fio 4",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "b-II-0",
+              "b-II-1",
+              "b-II-2",
+              "b-II-3",
+              "mao-II-3"
+            ],
+            "destacar": [
+              "b-II-3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo II: resultado",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "b-II-0",
+              "b-II-1",
+              "b-II-2",
+              "b-II-3",
+              "res-II"
+            ],
+            "destacar": [
+              "res-II"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada diagonal, as correntes têm o mesmo sentido: os campos são opostos e se cancelam. Campo total <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III: fio 1",
+          "cena": {
+            "mostrar": [
+              "base-III",
+              "b-III-0",
+              "mao-III-0"
+            ],
+            "destacar": [
+              "b-III-0"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III: fio 2",
+          "cena": {
+            "mostrar": [
+              "base-III",
+              "b-III-0",
+              "b-III-1",
+              "mao-III-1"
+            ],
+            "destacar": [
+              "b-III-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III: fio 3",
+          "cena": {
+            "mostrar": [
+              "base-III",
+              "b-III-0",
+              "b-III-1",
+              "b-III-2",
+              "mao-III-2"
+            ],
+            "destacar": [
+              "b-III-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III: fio 4",
+          "cena": {
+            "mostrar": [
+              "base-III",
+              "b-III-0",
+              "b-III-1",
+              "b-III-2",
+              "b-III-3",
+              "mao-III-3"
+            ],
+            "destacar": [
+              "b-III-3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo III: resultado",
+          "cena": {
+            "mostrar": [
+              "base-III",
+              "b-III-0",
+              "b-III-1",
+              "b-III-2",
+              "b-III-3",
+              "res-III"
+            ],
+            "destacar": [
+              "res-III"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As quatro correntes entram no papel: em cada diagonal, os campos são opostos e se cancelam. Campo total <b>nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV: fio 1",
+          "cena": {
+            "mostrar": [
+              "base-IV",
+              "b-IV-0",
+              "mao-IV-0"
+            ],
+            "destacar": [
+              "b-IV-0"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV: fio 2",
+          "cena": {
+            "mostrar": [
+              "base-IV",
+              "b-IV-0",
+              "b-IV-1",
+              "mao-IV-1"
+            ],
+            "destacar": [
+              "b-IV-1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV: fio 3",
+          "cena": {
+            "mostrar": [
+              "base-IV",
+              "b-IV-0",
+              "b-IV-1",
+              "b-IV-2",
+              "mao-IV-2"
+            ],
+            "destacar": [
+              "b-IV-2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV: fio 4",
+          "cena": {
+            "mostrar": [
+              "base-IV",
+              "b-IV-0",
+              "b-IV-1",
+              "b-IV-2",
+              "b-IV-3",
+              "mao-IV-3"
+            ],
+            "destacar": [
+              "b-IV-3"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário."
+            },
+            {
+              "t": "texto",
+              "html": "No centro, o campo é perpendicular à diagonal desse fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Arranjo IV: resultado",
+          "cena": {
+            "mostrar": [
+              "base-IV",
+              "b-IV-0",
+              "b-IV-1",
+              "b-IV-2",
+              "b-IV-3",
+              "res-IV"
+            ],
+            "destacar": [
+              "res-IV"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Numa diagonal, as correntes têm o mesmo sentido e os campos se cancelam; na outra, sentidos opostos e os campos se somam. O campo total <b>não é nulo</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "base-II",
+              "res-II"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O campo total é nulo apenas em II e III."
+            },
+            {
+              "t": "gabarito",
+              "letra": "d"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-12"
+  }
 }

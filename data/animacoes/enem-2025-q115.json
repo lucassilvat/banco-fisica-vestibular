@@ -1,0 +1,89 @@
+{
+  "id": "enem-2025-q115",
+  "formato": "aula",
+  "titulo": "Dez mil gritos de gol",
+  "conceitos": [
+    "Nível sonoro (decibéis)",
+    "Logaritmo"
+  ],
+  "metodos": [
+    {
+      "nome": "Somar intensidades",
+      "telas": [
+        {
+          "titulo": "Uma pessoa",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Atenção:</b> esta questão foi <b>anulada</b> pelo INEP. A resposta pretendida é a da alternativa C."
+            },
+            {
+              "t": "texto",
+              "html": "Para uma pessoa (n = 100 dB):"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 10 \\log_{10}\\left(\\dfrac{I}{I_{0}}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "100 = 10 \\log_{10}\\left(\\dfrac{I_{1}}{I_{0}}\\right)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\log_{10}\\left(\\dfrac{I_{1}}{I_{0}}\\right) = 10"
+            },
+            {
+              "t": "texto",
+              "html": "Pela definição de logaritmo, 10 é o expoente de 10:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I_{1}}{I_{0}} = 10^{10}"
+            }
+          ]
+        },
+        {
+          "titulo": "Dez mil pessoas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Fontes de som independentes somam as <b>intensidades</b>, e não os decibéis:"
+            },
+            {
+              "t": "eq",
+              "tex": "I = 10\\,000 \\cdot I_{1} = 10^{4} \\cdot 10^{10}\\, I_{0} = 10^{14}\\, I_{0}"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 10 \\log_{10}(10^{14})"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 10 \\cdot 14 = 140\\ \\text{dB}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "texto",
+              "html": "(gabarito pretendido; questão anulada)"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-12"
+  }
+}

@@ -4,6 +4,48 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.29.0 — 2026-12-12
+
+- **ENEM 2025: primeiras resoluções animadas do ENEM no formato aula** (14 questões).
+  Alternativa por alternativa nas questões conceituais (Q91, Q97, Q105, Q120); direto ao gabarito nas
+  de cálculo. Desenhos: plano inclinado com as forças e o gráfico do atrito (Q103), feixe de elétrons
+  desviado até o ponto 2 da tela (Q104, com simulação), resistor de proteção em série (Q113), corpo
+  atravessando o feixe do alarme (Q118, com simulação), fogão de indução com a corrente induzida
+  (Q120), pilha sobre a laje (Q124), placa e gerador equivalente (Q125), eixos e vento (Q128), gráfico
+  dos sensores com as variações de resistência (Q130) e quadro de potências da régua (Q135).
+- Q115 (anulada pelo INEP) com o aviso e o gabarito pretendido, como na Fuvest 2022 Q54.
+- Revisão do Lucas: 10 aprovadas; 4 refeitas — Q104 com o elétron dentro do campo e a força aplicada
+  nele, a reta até o ponto 5 (sem campo) e a trajetória curva só dentro da região B; Q115 sem o
+  comentário final; Q124 passo a passo (força, massa, volume e altura máximos); Q128 sem o tracejado e
+  com a convenção de sinais (Leste +, Norte +, para cima +).
+- Fuvest 2016–2019: as 56 aprovadas (revisões importadas).
+- As 14 aprovadas pelo Lucas (revisões importadas).
+
+## v2.28.0 — 2026-12-10
+
+- **Fuvest 2019, 2018, 2017 e 2016 no formato aula** (56 questões), seguindo as diretrizes de
+  `docs/ANIMACOES.md`: afirmativas uma a uma (2019 Q16, 2018 Q09, 2016 Q44), alternativas uma a uma
+  quando é preciso julgá-las (2019 Q27, 2018 Q23, 2016 Q25, com a resultante desenhada em cada
+  alternativa) e direto ao gabarito nas questões de cálculo.
+- Desenhos novos, no lugar das caixas de etapas: gráficos da prova com as leituras usadas (2019 Q13,
+  2018 Q01 e Q05, 2017 Q59, Q63 e Q68, 2016 Q34 e Q35), circuitos (2019 Q20, 2018 Q10, 2016 Q27),
+  óptica (2019 Q19 e Q23, 2018 Q02, 2017 Q65, 2016 Q32), colisões em duas fotografias (2019 Q17,
+  2018 Q06) e os quatro arranjos de fios com os campos no centro (2017 Q61).
+- Simulações: corrida das bolinhas nas duas pistas (2019 Q16), os dois corredores até o 2º encontro
+  (2018 Q34), o balanço (2018 Q07) e o parafuso caindo dentro do elevador (2017 Q57).
+- Revisão do Lucas (parcial): 29 aprovadas; 7 comentadas refeitas — 2016 Q26 com o pêndulo animado e
+  os arcos de meio período de cada lado, 2016 Q28 com a fração sobre fração e a inversão, 2016 Q30 com
+  P = d·V·g demonstrado, 2017 Q61 fio por fio com a mão direita em cada vértice (e a circunferência de
+  campo no primeiro), 2017 Q62 com 1 h = 3.600 s antes da conta, 2017 Q68 com a seta fora da curva e
+  2018 Q06 com as forças depois da batida, a = μg e V<sub>antes</sub>/V<sub>depois</sub>.
+- Segunda rodada: 51 aprovadas; 5 refeitas — 2017 Q61 sem a mão, só com o sentido de giro (ponta de
+  seta maior) e todos os vetores saindo do centro; 2018 Q23 com o selo Verdadeira/Falsa em todas as
+  alternativas; 2019 Q16 com a pista A em cima da B, mesma largura, e A chegando antes; 2019 Q18 com as
+  cargas numeradas (r₁, r₂ = r₃) e a soma de F⃗₂ e F⃗₃ por Pitágoras (90°), saindo de q; 2019 Q24 só com
+  a proporção entre potência e resistência.
+- Player: na animação `rodar`, cada fase pode ter o seu próprio `centro`.
+- Publicadas no app de revisão; aguardam a revisão do Lucas.
+
 ## v2.27.0 — 2026-12-09
 
 - **Fuvest 2023, 2022, 2021 e 2020 no formato aula** (48 questões), seguindo as diretrizes de
