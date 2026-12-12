@@ -19,7 +19,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   comentário final; Q124 passo a passo (força, massa, volume e altura máximos); Q128 sem o tracejado e
   com a convenção de sinais (Leste +, Norte +, para cima +).
 - Fuvest 2016–2019: as 56 aprovadas (revisões importadas).
-- Publicadas no app de revisão; aguardam a revisão do Lucas.
+- As 14 aprovadas pelo Lucas (revisões importadas).
 
 ## v2.28.0 — 2026-12-10
 
