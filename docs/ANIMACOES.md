@@ -201,6 +201,14 @@ cada item antes de publicar no app para revisão.
   outra (não só “v ∝ √T”) (Fuvest 2021 Q49). Na divisão, um passo por vez: raiz sobre raiz, depois a
   raiz da divisão, depois conservar a primeira fração e multiplicar pelo inverso da segunda, e só então
   cancelar.
+- Vetores somados saem do mesmo ponto de aplicação (o centro, a carga): nunca deslocados. Grandezas
+  numeradas quando há mais de uma do mesmo tipo (cargas 1, 2, 3; r₁, r₂, r₃) e a conta repetida é feita
+  uma vez só ("r₂ = r₃"). Soma de dois vetores perpendiculares: dizer o ângulo (90°) e usar Pitágoras
+  (Fuvest 2019 Q18).
+- Regra da mão direita envolvente: em vez de desenhar a mão, mostrar o sentido de giro em volta do fio,
+  com ponta de seta grande (Fuvest 2017 Q61).
+- Na análise de alternativas, toda alternativa leva o selo Verdadeira/Falsa (o primeiro bloco da
+  justificativa é texto; citações vêm depois).
 - Pesos e forças saem do centro de massa do corpo (bloco, esfera); força exercida por um palito ou fio
   tem a direção dele. Cargas desenhadas em quantidades iguais quando os módulos são iguais. Em situações
   3D, traçar os eixos, com ⊙ (saindo do papel) ou ⊗ (entrando).

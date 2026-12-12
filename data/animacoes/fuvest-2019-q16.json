@@ -16,58 +16,27 @@
             "pontos": [
               [
                 20,
-                100
+                70
               ],
               [
                 60,
-                100
+                70
               ],
               [
                 85,
-                210
+                170
               ],
               [
-                265,
-                210
-              ],
-              [
-                290,
-                150
-              ],
-              [
-                350,
-                150
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 3
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                370,
-                100
+                385,
+                170
               ],
               [
                 410,
-                100
+                120
               ],
               [
-                435,
-                210
-              ],
-              [
-                495,
-                210
-              ],
-              [
-                520,
-                150
-              ],
-              [
-                600,
-                150
+                530,
+                120
               ]
             ],
             "cor": "#111111",
@@ -75,30 +44,22 @@
           },
           {
             "t": "texto",
-            "x": 185,
-            "y": 50,
+            "x": 585,
+            "y": 76,
             "txt": "(A)",
             "negrito": true,
-            "tam": 16
-          },
-          {
-            "t": "texto",
-            "x": 485,
-            "y": 50,
-            "txt": "(B)",
-            "negrito": true,
-            "tam": 16
+            "tam": 18
           },
           {
             "t": "linha",
             "pontos": [
               [
                 20,
-                210
+                170
               ],
               [
-                620,
-                210
+                540,
+                170
               ]
             ],
             "cor": "linha",
@@ -110,11 +71,11 @@
             "pontos": [
               [
                 10,
-                100
+                70
               ],
               [
-                620,
-                100
+                540,
+                70
               ]
             ],
             "cor": "linha",
@@ -125,16 +86,16 @@
             "t": "cota",
             "de": [
               12,
-              100
+              70
             ],
             "para": [
               12,
-              210
+              170
             ],
             "cor": "normal",
             "rot_em": [
               22,
-              160
+              125
             ],
             "ancora": "start",
             "txt": "h₁"
@@ -142,46 +103,153 @@
           {
             "t": "cota",
             "de": [
-              625,
-              150
+              545,
+              120
             ],
             "para": [
-              625,
-              210
+              545,
+              170
             ],
             "cor": "normal",
             "rot_em": [
-              632,
-              185
+              552,
+              149.0
             ],
             "ancora": "start",
             "txt": "h₂"
           },
           {
             "t": "texto",
-            "x": 175,
-            "y": 230,
+            "x": 235.0,
+            "y": 190,
             "txt": "x₁",
             "negrito": true
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 168,
+            "x": 470.0,
+            "y": 140,
+            "txt": "x₂",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                270
+              ],
+              [
+                60,
+                270
+              ],
+              [
+                85,
+                370
+              ],
+              [
+                205,
+                370
+              ],
+              [
+                230,
+                320
+              ],
+              [
+                530,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 585,
+            "y": 276,
+            "txt": "(B)",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                370
+              ],
+              [
+                540,
+                370
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                10,
+                270
+              ],
+              [
+                540,
+                270
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              12,
+              270
+            ],
+            "para": [
+              12,
+              370
+            ],
+            "cor": "normal",
+            "rot_em": [
+              22,
+              325
+            ],
+            "ancora": "start",
+            "txt": "h₁"
+          },
+          {
+            "t": "cota",
+            "de": [
+              545,
+              320
+            ],
+            "para": [
+              545,
+              370
+            ],
+            "cor": "normal",
+            "rot_em": [
+              552,
+              349.0
+            ],
+            "ancora": "start",
+            "txt": "h₂"
+          },
+          {
+            "t": "texto",
+            "x": 145.0,
+            "y": 390,
             "txt": "x₂",
             "negrito": true
           },
           {
             "t": "texto",
-            "x": 465,
-            "y": 230,
-            "txt": "x₂",
-            "negrito": true
-          },
-          {
-            "t": "texto",
-            "x": 560,
-            "y": 168,
+            "x": 380.0,
+            "y": 340,
             "txt": "x₁",
             "negrito": true
           }
@@ -190,17 +258,17 @@
           {
             "t": "cota",
             "de": [
-              355,
-              100
+              500,
+              70
             ],
             "para": [
-              355,
-              150
+              500,
+              120
             ],
             "cor": "perigo",
             "rot_em": [
-              349,
-              128
+              494,
+              99.0
             ],
             "ancora": "end",
             "txt": "h₁ − h₂"
@@ -208,17 +276,17 @@
           {
             "t": "cota",
             "de": [
-              612,
-              100
+              500,
+              270
             ],
             "para": [
-              612,
-              150
+              500,
+              320
             ],
             "cor": "perigo",
             "rot_em": [
-              606,
-              128
+              494,
+              299.0
             ],
             "ancora": "end",
             "txt": "h₁ − h₂"
@@ -227,12 +295,28 @@
             "t": "linha",
             "pontos": [
               [
-                290,
-                150
+                410,
+                120
               ],
               [
-                630,
-                150
+                540,
+                120
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                320
+              ],
+              [
+                540,
+                320
               ]
             ],
             "cor": "perigo",
@@ -243,32 +327,32 @@
         "antes-rampa": [
           {
             "t": "circ",
-            "x": 265,
-            "y": 210,
+            "x": 385,
+            "y": 170,
             "r": 6,
             "cor": "acel",
             "borda": "tinta"
           },
           {
             "t": "circ",
-            "x": 495,
-            "y": 210,
+            "x": 205,
+            "y": 370,
             "r": 6,
             "cor": "acel",
             "borda": "tinta"
           },
           {
             "t": "texto",
-            "x": 255,
-            "y": 250,
+            "x": 330,
+            "y": 194,
             "txt": "logo antes da rampa",
             "cor": "acel",
             "negrito": true
           },
           {
             "t": "texto",
-            "x": 495,
-            "y": 250,
+            "x": 150,
+            "y": 394,
             "txt": "logo antes da rampa",
             "cor": "acel",
             "negrito": true
@@ -277,29 +361,29 @@
         "rapido": [
           {
             "t": "rotulo",
-            "x": 175,
-            "y": 270,
+            "x": 235,
+            "y": 140,
             "txt": "x₁ embaixo: v maior",
             "cor": "normal"
           },
           {
             "t": "rotulo",
-            "x": 320,
-            "y": 110,
+            "x": 470,
+            "y": 92,
             "txt": "x₂ em cima: v menor",
             "cor": "perigo"
           },
           {
             "t": "rotulo",
-            "x": 465,
-            "y": 270,
+            "x": 145,
+            "y": 412,
             "txt": "x₂ embaixo: v maior",
             "cor": "normal"
           },
           {
             "t": "rotulo",
-            "x": 560,
-            "y": 110,
+            "x": 380,
+            "y": 292,
             "txt": "x₁ em cima: v menor",
             "cor": "perigo"
           }
@@ -308,7 +392,7 @@
           {
             "t": "circ",
             "x": 60,
-            "y": 90,
+            "y": 60,
             "r": 10,
             "cor": "#e8a33a",
             "borda": "#111111",
@@ -318,8 +402,8 @@
         "bola-b": [
           {
             "t": "circ",
-            "x": 410,
-            "y": 90,
+            "x": 60,
+            "y": 260,
             "r": 10,
             "cor": "#3aa6d0",
             "borda": "#111111",
@@ -340,60 +424,60 @@
                 ],
                 [
                   25,
-                  110
+                  100
                 ]
               ],
-              "duracao": 1.242,
+              "duracao": 1.19,
               "velocidades": [
                 0.0,
-                181.66
+                173.21
               ]
             },
             {
               "pontos": [
                 [
                   25,
-                  110
+                  100
                 ],
                 [
-                  205,
-                  110
+                  325,
+                  100
                 ]
               ],
-              "duracao": 0.991
+              "duracao": 1.732
             },
             {
               "pontos": [
                 [
-                  205,
-                  110
+                  325,
+                  100
                 ],
                 [
-                  230,
+                  350,
                   50
                 ]
               ],
-              "duracao": 0.427,
+              "duracao": 0.378,
               "velocidades": [
-                181.66,
+                173.21,
                 122.47
               ]
             },
             {
               "pontos": [
                 [
-                  230,
+                  350,
                   50
                 ],
                 [
-                  290,
+                  470,
                   50
                 ]
               ],
-              "duracao": 0.49
+              "duracao": 0.98
             }
           ],
-          "pausa": 1.002
+          "pausa": 1.93
         },
         "corrida-b": {
           "alvo": "bola-b",
@@ -407,63 +491,62 @@
                 ],
                 [
                   25,
-                  110
+                  100
                 ]
               ],
-              "duracao": 1.242,
+              "duracao": 1.19,
               "velocidades": [
                 0.0,
-                181.66
+                173.21
               ]
             },
             {
               "pontos": [
                 [
                   25,
-                  110
+                  100
                 ],
                 [
-                  85,
-                  110
+                  145,
+                  100
                 ]
               ],
-              "duracao": 0.33
+              "duracao": 0.693
             },
             {
               "pontos": [
                 [
-                  85,
-                  110
+                  145,
+                  100
                 ],
                 [
-                  110,
+                  170,
                   50
                 ]
               ],
-              "duracao": 0.427,
+              "duracao": 0.378,
               "velocidades": [
-                181.66,
+                173.21,
                 122.47
               ]
             },
             {
               "pontos": [
                 [
-                  110,
+                  170,
                   50
                 ],
                 [
-                  190,
+                  470,
                   50
                 ]
               ],
-              "duracao": 0.653
+              "duracao": 2.449
             }
           ],
           "pausa": 1.5
         }
-      },
-      "largura": 660
+      }
     }
   },
   "metodos": [
@@ -674,5 +757,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Desenhe o A em cima do B, com a mesma largura. Além disso, reveja as velocidades. A deveria terminar antes.",
+    "atualizadoEm": "2026-12-12"
+  }
 }

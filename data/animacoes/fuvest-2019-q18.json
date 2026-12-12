@@ -104,25 +104,27 @@
             "t": "texto",
             "x": 320,
             "y": 68,
-            "txt": "Q",
+            "txt": "Q (1)",
             "negrito": true,
             "tam": 16
           },
           {
             "t": "texto",
-            "x": 178,
+            "x": 172,
             "y": 334,
-            "txt": "Q",
+            "txt": "Q (2)",
             "negrito": true,
-            "tam": 16
+            "tam": 16,
+            "ancora": "end"
           },
           {
             "t": "texto",
-            "x": 462,
+            "x": 468,
             "y": 334,
-            "txt": "Q",
+            "txt": "Q (3)",
             "negrito": true,
-            "tam": 16
+            "tam": 16,
+            "ancora": "start"
           },
           {
             "t": "texto",
@@ -135,14 +137,14 @@
           {
             "t": "texto",
             "x": 308,
-            "y": 150,
+            "y": 160,
             "txt": "d",
             "negrito": true
           },
           {
             "t": "texto",
             "x": 308,
-            "y": 275,
+            "y": 285,
             "txt": "d",
             "negrito": true
           },
@@ -206,35 +208,24 @@
         ],
         "dist": [
           {
-            "t": "cota",
-            "de": [
-              470,
-              210
-            ],
-            "para": [
-              470,
-              330
-            ],
-            "cor": "normal",
-            "rot_em": [
-              480,
-              270
-            ],
-            "ancora": "start",
-            "txt": "d"
-          },
-          {
             "t": "rotulo",
-            "x": 240,
-            "y": 250,
-            "txt": "d√2",
+            "x": 352,
+            "y": 140,
+            "txt": "r₁ = d",
             "cor": "normal"
           },
           {
             "t": "rotulo",
-            "x": 400,
+            "x": 220,
             "y": 250,
-            "txt": "d√2",
+            "txt": "r₂",
+            "cor": "normal"
+          },
+          {
+            "t": "rotulo",
+            "x": 420,
+            "y": 250,
+            "txt": "r₃",
             "cor": "normal"
           }
         ],
@@ -247,20 +238,20 @@
             ],
             "para": [
               320,
-              120
+              95
             ],
             "cor": "acel",
             "larg": 3.5,
             "rotulo": "F",
             "rot_em": [
-              345,
-              140
+              334,
+              132
             ],
             "ancora": "start",
             "sub": "1"
           }
         ],
-        "f2": [
+        "f23": [
           {
             "t": "seta",
             "de": [
@@ -268,15 +259,15 @@
               210
             ],
             "para": [
-              288.2,
-              241.8
+              279.3,
+              250.7
             ],
             "cor": "peso",
             "larg": 3.5,
             "rotulo": "F",
             "rot_em": [
-              270,
-              248
+              272,
+              262
             ],
             "ancora": "end",
             "sub": "2"
@@ -288,31 +279,52 @@
               210
             ],
             "para": [
-              351.8,
-              241.8
+              360.7,
+              250.7
             ],
             "cor": "peso",
             "larg": 3.5,
             "rotulo": "F",
             "rot_em": [
-              370,
-              248
+              368,
+              262
             ],
             "ancora": "start",
-            "sub": "2"
+            "sub": "3"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              210
+            ],
+            "de": 45,
+            "ate": 135,
+            "r": 16,
+            "cor": "peso"
+          },
+          {
+            "t": "texto",
+            "x": 304,
+            "y": 248,
+            "txt": "90°",
+            "negrito": true,
+            "cor": "peso",
+            "tam": 11,
+            "ancora": "end"
           }
         ],
-        "comp": [
+        "soma23": [
           {
             "t": "linha",
             "pontos": [
               [
-                288.2,
-                241.8
+                279.3,
+                250.7
               ],
               [
                 320,
-                241.8
+                291.3
               ]
             ],
             "cor": "peso",
@@ -323,12 +335,12 @@
             "t": "linha",
             "pontos": [
               [
-                351.8,
-                241.8
+                360.7,
+                250.7
               ],
               [
                 320,
-                241.8
+                291.3
               ]
             ],
             "cor": "peso",
@@ -338,24 +350,22 @@
           {
             "t": "seta",
             "de": [
-              332,
+              320,
               210
             ],
             "para": [
-              332,
-              273.6
+              320,
+              291.3
             ],
-            "cor": "peso",
-            "larg": 2.5,
-            "tracejado": true,
-            "vetor": false
-          },
-          {
-            "t": "rotulo",
-            "x": 530,
-            "y": 270,
-            "txt": "2 · F₂ cos 45° ≈ 0,71 N",
-            "cor": "peso"
+            "cor": "perigo",
+            "larg": 4,
+            "rotulo": "F",
+            "rot_em": [
+              330,
+              295.31727983645294
+            ],
+            "ancora": "start",
+            "sub": "23"
           }
         ],
         "res": [
@@ -367,14 +377,14 @@
             ],
             "para": [
               320,
-              183.6
+              176.3
             ],
             "cor": "normal",
-            "larg": 4.5,
+            "larg": 5,
             "rotulo": "F",
             "rot_em": [
-              296,
-              186
+              306,
+              184
             ],
             "ancora": "end",
             "sub": "R"
@@ -405,28 +415,37 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Distância de q à carga de cima: d = 6 m."
+              "html": "Numerando as cargas Q: 1 em cima, 2 embaixo à esquerda e 3 embaixo à direita."
             },
             {
               "t": "texto",
-              "html": "Até cada carga de baixo, os catetos são d (na horizontal) e d (na vertical). Pelo teorema de Pitágoras:"
+              "html": "Distância de q à carga 1:"
             },
             {
               "t": "eq",
-              "tex": "r^{2} = d^{2} + d^{2} = 2d^{2}"
+              "tex": "r_{1} = d = 6\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Até as cargas 2 e 3, os catetos são d e d. Pelo teorema de Pitágoras:"
             },
             {
               "t": "eq",
-              "tex": "r^{2} = 2 \\cdot 36 = 72\\ \\text{m}^{2}"
+              "tex": "r_{2}^{2} = d^{2} + d^{2} = 2d^{2} = 72\\ \\text{m}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Por simetria, r<sub>3</sub> = r<sub>2</sub>."
             }
           ]
         },
         {
-          "titulo": "A carga de cima",
+          "titulo": "As três forças",
           "cena": {
             "mostrar": [
               "cargas",
-              "f1"
+              "f1",
+              "f23"
             ]
           },
           "blocos": [
@@ -440,47 +459,47 @@
             },
             {
               "t": "eq",
-              "tex": "F_{1} = \\dfrac{9 \\cdot 10^{9} \\cdot 2 \\cdot 10^{-4} \\cdot 2 \\cdot 10^{-5}}{36}"
-            },
-            {
-              "t": "eq",
-              "tex": "F_{1} = \\dfrac{36 \\cdot 10^{0}}{36} = 1,0\\ \\text{N}"
+              "tex": "F_{1} = \\dfrac{9 \\cdot 10^{9} \\cdot 2 \\cdot 10^{-4} \\cdot 2 \\cdot 10^{-5}}{36} = \\dfrac{36}{36} = 1,0\\ \\text{N}"
             },
             {
               "t": "texto",
-              "html": "para cima."
+              "html": "para cima. Para as cargas 2 e 3 (r<sub>2</sub> = r<sub>3</sub>, a conta é a mesma):"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{2} = F_{3} = \\dfrac{36}{72} = 0,5\\ \\text{N}"
             }
           ]
         },
         {
-          "titulo": "As cargas de baixo",
+          "titulo": "A soma das forças de baixo",
           "cena": {
             "mostrar": [
               "cargas",
               "f1",
-              "f2",
-              "comp"
+              "f23",
+              "soma23"
             ],
             "destacar": [
-              "comp"
+              "soma23"
             ]
           },
           "blocos": [
             {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{2}\\) e \\(\\vec{F}_{3}\\) fazem 45º com a vertical, cada uma de um lado: o ângulo entre elas é 45º + 45º = <b>90º</b>. A soma é a diagonal do quadrado que elas formam; pelo teorema de Pitágoras:"
+            },
+            {
               "t": "eq",
-              "tex": "F_{2} = \\dfrac{36}{72} = 0,5\\ \\text{N}"
+              "tex": "F_{23}^{2} = F_{2}^{2} + F_{3}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{23} = \\sqrt{0,5^{2} + 0,5^{2}} = 0,5\\sqrt{2} \\approx 0,71\\ \\text{N}"
             },
             {
               "t": "texto",
-              "html": "Cada \\(\\vec{F}_{2}\\) faz 45º com a vertical. Por simetria, as componentes horizontais se anulam; as verticais, para baixo, se somam:"
-            },
-            {
-              "t": "eq",
-              "tex": "F_{2y} = F_{2} \\cos 45^{\\circ} = 0,5 \\cdot \\dfrac{\\sqrt{2}}{2} \\approx 0,35\\ \\text{N}"
-            },
-            {
-              "t": "eq",
-              "tex": "2 \\cdot F_{2y} \\approx 0,71\\ \\text{N}"
+              "html": "Por simetria, \\(\\vec{F}_{23}\\) aponta para baixo."
             }
           ]
         },
@@ -498,11 +517,11 @@
           "blocos": [
             {
               "t": "eq",
-              "tex": "F_{R} = 1,0 - 0,71"
+              "tex": "F_{R} = F_{1} - F_{23}"
             },
             {
               "t": "eq",
-              "tex": "F_{R} \\approx 0,3\\ \\text{N}"
+              "tex": "F_{R} = 1,0 - 0,71 \\approx 0,3\\ \\text{N}"
             },
             {
               "t": "texto",
@@ -522,5 +541,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "1) Você chama de r a distância entre a carga central e as cargas de baixo. Porém, usa r depois como a distância entre a carga de cima e a carga de baixo. Sugiro que numere as cargas (1, 2 e 3) e use r1, r2 e r3. Como r2 = r3, indique isso na resolução e faça apenas uma vez. 2) Quando for fazer a soma dos vetores de baixo, indique que o ângulo entre eles é de 90º (45º + 45º) e faça por pitágoras. 3) O vetor resultante das forças de baixo está deslocado no seu desenho.",
+    "atualizadoEm": "2026-12-12"
+  }
 }

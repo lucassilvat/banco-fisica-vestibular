@@ -21,6 +21,11 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   P = d·V·g demonstrado, 2017 Q61 fio por fio com a mão direita em cada vértice (e a circunferência de
   campo no primeiro), 2017 Q62 com 1 h = 3.600 s antes da conta, 2017 Q68 com a seta fora da curva e
   2018 Q06 com as forças depois da batida, a = μg e V<sub>antes</sub>/V<sub>depois</sub>.
+- Segunda rodada: 51 aprovadas; 5 refeitas — 2017 Q61 sem a mão, só com o sentido de giro (ponta de
+  seta maior) e todos os vetores saindo do centro; 2018 Q23 com o selo Verdadeira/Falsa em todas as
+  alternativas; 2019 Q16 com a pista A em cima da B, mesma largura, e A chegando antes; 2019 Q18 com as
+  cargas numeradas (r₁, r₂ = r₃) e a soma de F⃗₂ e F⃗₃ por Pitágoras (90°), saindo de q; 2019 Q24 só com
+  a proporção entre potência e resistência.
 - Player: na animação `rodar`, cada fase pode ter o seu próprio `centro`.
 - Publicadas no app de revisão; aguardam a revisão do Lucas.
 

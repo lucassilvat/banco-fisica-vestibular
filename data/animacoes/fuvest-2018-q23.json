@@ -28,12 +28,17 @@
               "html": "o trecho “eles próprios fixos, invariáveis e eternos” (L. 3) remete à dificuldade para a quebra de ligações químicas, que são muito estáveis."
             },
             {
+              "t": "veredito",
+              "ok": false,
+              "html": "O trecho fala dos <b>elementos</b>, que não mudam nas reações químicas, e não das ligações:"
+            },
+            {
               "t": "citacao",
               "html": "dúzias de elementos, eles próprios fixos, invariáveis e eternos"
             },
             {
               "t": "texto",
-              "html": "O trecho fala dos <b>elementos</b>, que não mudam nas reações químicas, e não das ligações: estas se quebram e se refazem nas transformações químicas."
+              "html": "As ligações químicas se quebram e se refazem nas transformações químicas."
             }
           ]
         },
@@ -46,20 +51,21 @@
               "html": "“esfera relativamente superficial” (L. 12) e “esfera mais profunda” (L. 14) dizem respeito, respectivamente, à eletrosfera e ao núcleo dos átomos."
             },
             {
+              "t": "veredito",
+              "ok": true,
+              "html": "O texto descreve as duas regiões do átomo. A eletrosfera:"
+            },
+            {
               "t": "citacao",
               "html": "uma esfera relativamente superficial e acessível, que governava a reatividade e a combinação química"
             },
             {
               "t": "texto",
-              "html": "É a eletrosfera."
+              "html": "E o núcleo, onde mudar o número de prótons muda o elemento:"
             },
             {
               "t": "citacao",
               "html": "uma esfera mais profunda (...) onde qualquer mudança produzia uma alteração fundamental de identidade"
-            },
-            {
-              "t": "texto",
-              "html": "É o núcleo: mudar o número de prótons muda o elemento."
             }
           ]
         },
@@ -87,12 +93,17 @@
               "html": "as energias envolvidas nos processos de transformação de um átomo em outro, como ocorre com materiais radioativos, são “relativamente pequenas” (L. 15-16)."
             },
             {
+              "t": "veredito",
+              "ok": false,
+              "html": "As energias “relativamente pequenas” são as dos agentes usuais, não as das transformações nucleares:"
+            },
+            {
               "t": "citacao",
               "html": "inacessível a todos os agentes químicos e físicos usuais e suas energias relativamente pequenas"
             },
             {
               "t": "texto",
-              "html": "As energias “relativamente pequenas” são as dos agentes usuais. As transformações nucleares envolvem energias muito maiores."
+              "html": "As transformações nucleares envolvem energias muito maiores."
             }
           ]
         },
@@ -132,5 +143,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faltou indicar a flag de verdadeira e falsa em algumas afirmações.",
+    "atualizadoEm": "2026-12-12"
+  }
 }
