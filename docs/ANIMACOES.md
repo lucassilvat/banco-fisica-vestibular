@@ -55,7 +55,8 @@ A resolução é dada como um professor faria na lousa:
   ciclo (cai, depois desce junto com o prato), `fases: [{pontos, duracao, ...}, ...]`; o tipo
   `esticar` (mola) usa `fases` com `de`/`ate` (fator vertical) e `centro`.
   `rodar` (v2.27.0) gira o elemento em torno de `centro` do ângulo `de` ao `ate` (graus; pêndulo que desce
-  e sobe), sozinho ou em `fases`; duas animações com as mesmas durações ficam sincronizadas.
+  e sobe), sozinho ou em `fases`; duas animações com as mesmas durações ficam sincronizadas. Cada fase pode
+  ter o seu próprio `centro` (v2.28.0: pêndulo que passa a girar em torno de uma haste).
 - **Resolução aprovada não se altera direto**: sugerir ao Lucas e esperar o aval; depois da mudança,
   ela volta à revisão.
 - Exemplo completo: `data/animacoes/unesp-2026-q81.json` (dois métodos, cancelamento e mover).

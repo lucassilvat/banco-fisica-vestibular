@@ -16,6 +16,12 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   2018 Q06) e os quatro arranjos de fios com os campos no centro (2017 Q61).
 - Simulações: corrida das bolinhas nas duas pistas (2019 Q16), os dois corredores até o 2º encontro
   (2018 Q34), o balanço (2018 Q07) e o parafuso caindo dentro do elevador (2017 Q57).
+- Revisão do Lucas (parcial): 29 aprovadas; 7 comentadas refeitas — 2016 Q26 com o pêndulo animado e
+  os arcos de meio período de cada lado, 2016 Q28 com a fração sobre fração e a inversão, 2016 Q30 com
+  P = d·V·g demonstrado, 2017 Q61 fio por fio com a mão direita em cada vértice (e a circunferência de
+  campo no primeiro), 2017 Q62 com 1 h = 3.600 s antes da conta, 2017 Q68 com a seta fora da curva e
+  2018 Q06 com as forças depois da batida, a = μg e V<sub>antes</sub>/V<sub>depois</sub>.
+- Player: na animação `rodar`, cada fase pode ter o seu próprio `centro`.
 - Publicadas no app de revisão; aguardam a revisão do Lucas.
 
 ## v2.27.0 — 2026-12-09

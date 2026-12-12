@@ -162,7 +162,7 @@
       "nome": "Empuxo",
       "telas": [
         {
-          "titulo": "A densidade do objeto",
+          "titulo": "O peso",
           "cena": {
             "mostrar": [
               "agua",
@@ -170,6 +170,53 @@
             ]
           },
           "blocos": [
+            {
+              "t": "texto",
+              "html": "O peso do objeto:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "texto",
+              "html": "Pela definição de densidade:"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{obj} = \\dfrac{m}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d_{obj}\\, V"
+            },
+            {
+              "t": "texto",
+              "html": "Substituindo no peso:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = d_{obj}\\, V\\, g"
+            }
+          ]
+        },
+        {
+          "titulo": "O equilíbrio",
+          "cena": {
+            "mostrar": [
+              "agua",
+              "oleo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O empuxo é o peso do líquido deslocado, de volume V<sub>sub</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = d_{líq}\\, V_{sub}\\, g"
+            },
             {
               "t": "texto",
               "html": "O objeto flutua em equilíbrio: o empuxo equilibra o peso."
@@ -189,27 +236,11 @@
                 "a",
                 "b"
               ]
-            },
-            {
-              "t": "texto",
-              "html": "Na água, V<sub>sub</sub> = 0,32 V:"
-            },
-            {
-              "t": "eq",
-              "tex": "1 \\cdot 0,32\\, \\marca{c}{V} = d_{obj}\\, \\marca{d}{V}"
-            },
-            {
-              "t": "eq",
-              "tex": "d_{obj} = 0,32\\ \\text{g/cm}^{3}",
-              "cancelar": [
-                "c",
-                "d"
-              ]
             }
           ]
         },
         {
-          "titulo": "A densidade do óleo",
+          "titulo": "As densidades",
           "cena": {
             "mostrar": [
               "agua",
@@ -219,18 +250,34 @@
           "blocos": [
             {
               "t": "texto",
+              "html": "Na água, V<sub>sub</sub> = 0,32 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "1 \\cdot 0,32\\, \\marca{a}{V} = d_{obj}\\, \\marca{b}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{obj} = 0,32\\ \\text{g/cm}^{3}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
               "html": "No óleo, V<sub>sub</sub> = 0,40 V:"
             },
             {
               "t": "eq",
-              "tex": "d_{óleo} \\cdot 0,40\\, \\marca{a}{V} = 0,32\\, \\marca{b}{V}"
+              "tex": "d_{óleo} \\cdot 0,40\\, \\marca{c}{V} = 0,32\\, \\marca{d}{V}"
             },
             {
               "t": "eq",
               "tex": "d_{óleo} = \\dfrac{0,32}{0,40} = 0,80\\ \\text{g/cm}^{3}",
               "cancelar": [
-                "a",
-                "b"
+                "c",
+                "d"
               ]
             },
             {
@@ -247,5 +294,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Demonstre que, a partir de P = mg e dobj = m/V o peso pode ser escrito como P = dobj x V x g. Depois você termina a questão.",
+    "atualizadoEm": "2026-12-11"
+  }
 }

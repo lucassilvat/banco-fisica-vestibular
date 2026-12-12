@@ -9,7 +9,7 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "pendulo": [
+        "suporte": [
           {
             "t": "linha",
             "pontos": [
@@ -62,18 +62,12 @@
                 350
               ]
             ],
-            "cor": "#111111",
-            "larg": 2
-          },
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 350,
-            "r": 12,
-            "cor": "#e8a33a",
-            "borda": "#111111",
-            "larg": 2
-          },
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "extremos": [
           {
             "t": "linha",
             "pontos": [
@@ -82,18 +76,18 @@
                 50
               ],
               [
-                193.2,
-                321.9
+                217.4,
+                331.9
               ]
             ],
             "cor": "normal",
-            "larg": 2,
+            "larg": 1.5,
             "tracejado": true
           },
           {
             "t": "circ",
-            "x": 193.2,
-            "y": 321.9,
+            "x": 217.4,
+            "y": 331.9,
             "r": 12,
             "cor": null,
             "borda": "normal",
@@ -108,18 +102,18 @@
                 200.0
               ],
               [
-                406.0,
-                322.9
+                391.4,
+                331.9
               ]
             ],
             "cor": "perigo",
-            "larg": 2,
+            "larg": 1.5,
             "tracejado": true
           },
           {
             "t": "circ",
-            "x": 406.0,
-            "y": 322.9,
+            "x": 391.4,
+            "y": 331.9,
             "r": 12,
             "cor": null,
             "borda": "perigo",
@@ -127,34 +121,237 @@
             "tracejado": true
           }
         ],
+        "fio-cima": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                50
+              ],
+              [
+                320,
+                200.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          }
+        ],
+        "fio-baixo": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                200.0
+              ],
+              [
+                320,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 350,
+            "r": 12,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
         "meios": [
           {
             "t": "caminho",
-            "d": "M193.2,321.9 A300,300 0 0,0 320,350",
+            "d": "M320.0,376.0 A326,326 0 0,0 208.5,356.3",
             "cor": "normal",
             "larg": 3.5
           },
           {
-            "t": "caminho",
-            "d": "M320,350 A150.0,150.0 0 0,0 406.0,322.9",
-            "cor": "perigo",
-            "larg": 3.5
+            "t": "seta",
+            "de": [
+              224.7,
+              361.8
+            ],
+            "para": [
+              208.5,
+              356.3
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              302.9,
+              375.6
+            ],
+            "para": [
+              320.0,
+              376.0
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "vetor": false
           },
           {
             "t": "rotulo",
             "x": 150,
-            "y": 260,
-            "txt": "comprimento L",
+            "y": 300,
+            "txt": "½ período do pêndulo L",
             "cor": "normal"
           },
           {
+            "t": "caminho",
+            "d": "M320.0,376.0 A176.0,176.0 0 0,1 403.8,354.8",
+            "cor": "perigo",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              392.1,
+              360.6
+            ],
+            "para": [
+              403.8,
+              354.8
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              333.1,
+              375.5
+            ],
+            "para": [
+              320.0,
+              376.0
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
             "t": "rotulo",
-            "x": 500,
-            "y": 260,
-            "txt": "comprimento L/2",
+            "x": 520,
+            "y": 300,
+            "txt": "½ período do pêndulo L/2",
             "cor": "perigo"
           }
         ]
+      },
+      "animacoes": {
+        "cima": {
+          "alvo": "fio-cima",
+          "tipo": "rodar",
+          "centro": [
+            320,
+            50
+          ],
+          "fases": [
+            {
+              "de": 0,
+              "ate": 20.0,
+              "duracao": 0.425,
+              "velocidades": [
+                1,
+                0
+              ]
+            },
+            {
+              "de": 20.0,
+              "ate": 0,
+              "duracao": 0.425,
+              "velocidades": [
+                0,
+                1
+              ]
+            },
+            {
+              "de": 0,
+              "ate": 0,
+              "duracao": 0.30052038200428266
+            },
+            {
+              "de": 0,
+              "ate": 0,
+              "duracao": 0.30052038200428266
+            }
+          ],
+          "pausa": 0
+        },
+        "baixo": {
+          "alvo": "fio-baixo",
+          "tipo": "rodar",
+          "centro": [
+            320,
+            50
+          ],
+          "fases": [
+            {
+              "de": 0,
+              "ate": 20.0,
+              "duracao": 0.425,
+              "velocidades": [
+                1,
+                0
+              ],
+              "centro": [
+                320,
+                50
+              ]
+            },
+            {
+              "de": 20.0,
+              "ate": 0,
+              "duracao": 0.425,
+              "velocidades": [
+                0,
+                1
+              ],
+              "centro": [
+                320,
+                50
+              ]
+            },
+            {
+              "de": 0,
+              "ate": -28.431705820552292,
+              "duracao": 0.30052038200428266,
+              "velocidades": [
+                1,
+                0
+              ],
+              "centro": [
+                320,
+                200.0
+              ]
+            },
+            {
+              "de": -28.431705820552292,
+              "ate": 0,
+              "duracao": 0.30052038200428266,
+              "velocidades": [
+                0,
+                1
+              ],
+              "centro": [
+                320,
+                200.0
+              ]
+            }
+          ],
+          "pausa": 0
+        }
       }
     }
   },
@@ -166,18 +363,45 @@
           "titulo": "Dois pêndulos em um",
           "cena": {
             "mostrar": [
-              "pendulo",
+              "suporte",
+              "extremos",
+              "fio-cima",
+              "fio-baixo"
+            ],
+            "animar": [
+              "cima",
+              "baixo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "De um lado da vertical, o fio oscila inteiro (comprimento L), girando em torno do ponto de suspensão. Do outro, o fio encosta na haste e só a metade de baixo oscila (comprimento L/2), girando em torno da haste."
+            }
+          ]
+        },
+        {
+          "titulo": "Meio período de cada lado",
+          "cena": {
+            "mostrar": [
+              "suporte",
+              "extremos",
+              "fio-cima",
+              "fio-baixo",
+              "meios"
+            ],
+            "animar": [
+              "cima",
+              "baixo"
+            ],
+            "destacar": [
               "meios"
             ]
           },
           "blocos": [
             {
               "t": "texto",
-              "html": "De um lado da vertical, o fio oscila inteiro (comprimento L). Do outro, a haste faz o fio girar em torno do seu ponto médio: só a metade de baixo oscila (comprimento L/2)."
-            },
-            {
-              "t": "texto",
-              "html": "Em cada lado, a esfera faz meio período do pêndulo correspondente: vai do ponto mais baixo ao extremo e volta."
+              "html": "Em cada lado, a esfera vai do ponto mais baixo ao extremo e volta: é <b>meio período</b> do pêndulo correspondente. Do lado da haste, o pêndulo é mais curto e o meio período é menor."
             }
           ]
         },
@@ -185,8 +409,15 @@
           "titulo": "O período",
           "cena": {
             "mostrar": [
-              "pendulo",
+              "suporte",
+              "extremos",
+              "fio-cima",
+              "fio-baixo",
               "meios"
+            ],
+            "animar": [
+              "cima",
+              "baixo"
             ]
           },
           "blocos": [
@@ -224,5 +455,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Anime, por favor, o pêndulo, para que o aluno consiga ver o movimento. Além disso, marque com um arco meio período do pêndulo maior e meio período do pêndulo menor.",
+    "atualizadoEm": "2026-12-11"
+  }
 }

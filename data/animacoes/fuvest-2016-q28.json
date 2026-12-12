@@ -35,11 +35,19 @@
           ]
         },
         {
-          "titulo": "Na estação",
+          "titulo": "A razão",
           "blocos": [
             {
               "t": "texto",
-              "html": "Dividindo a segunda pela primeira:"
+              "html": "Dividindo a segunda pela primeira (fração sobre fração):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{g}{g_{T}} = \\dfrac{\\dfrac{G\\, M}{(R_{T} + h)^{2}}}{\\dfrac{G\\, M}{R_{T}^{2}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Conserva a primeira fração e multiplica pelo inverso da segunda:"
             },
             {
               "t": "eq",
@@ -47,15 +55,24 @@
             },
             {
               "t": "eq",
-              "tex": "g = g_{T} \\left(\\dfrac{R_{T}}{R_{T} + h}\\right)^{2}",
+              "tex": "\\dfrac{g}{g_{T}} = \\dfrac{R_{T}^{2}}{(R_{T} + h)^{2}}",
               "cancelar": [
                 "a",
                 "b"
               ]
             },
             {
+              "t": "eq",
+              "tex": "g = g_{T} \\left(\\dfrac{R_{T}}{R_{T} + h}\\right)^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "Na estação",
+          "blocos": [
+            {
               "t": "texto",
-              "html": "Não é nula: os astronautas “flutuam” porque estão em queda livre em torno da Terra, junto com a estação."
+              "html": "Não é nula: os astronautas “flutuam” porque estão em queda livre em torno da Terra, junto com a estação, e não por falta de gravidade."
             },
             {
               "t": "gabarito",
@@ -71,5 +88,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Fração sobre fração primeiro, depois inverta a segunda fração.",
+    "atualizadoEm": "2026-12-11"
+  }
 }

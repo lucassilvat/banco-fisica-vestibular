@@ -1884,7 +1884,7 @@ CENAS["diagrama"] = (svg, P) => {
       for (const g of a.fases) { if (t <= g.duracao) { f = g; k = t / g.duracao; break; } t -= g.duracao; }
       const kk = avanco(f, k);
       if (a.tipo === "esticar") esticar(f, kk);
-      else if (a.tipo === "rodar") alvo.setAttribute("transform", `rotate(${f.de + (f.ate - f.de) * kk} ${a.centro[0]} ${a.centro[1]})`);
+      else if (a.tipo === "rodar") { const c = f.centro || a.centro; alvo.setAttribute("transform", `rotate(${f.de + (f.ate - f.de) * kk} ${c[0]} ${c[1]})`); }
       else { const [x, y] = noCaminho(f.pontos, kk); alvo.setAttribute("transform", `translate(${x},${y})`); }
       return;
     }

@@ -91,11 +91,12 @@
             ],
             "cor": "normal",
             "larg": 3,
-            "rotulo": "v",
+            "rotulo": "V",
             "rot_em": [
               218,
-              76
-            ]
+              74
+            ],
+            "sub": "antes"
           },
           {
             "t": "ret",
@@ -154,9 +155,9 @@
         "depois": [
           {
             "t": "texto",
-            "x": 320,
+            "x": 390,
             "y": 196,
-            "txt": "depois: juntos, deslizando até parar",
+            "txt": "depois: juntos (3.000 kg), deslizando até parar",
             "negrito": true
           },
           {
@@ -270,53 +271,35 @@
             "t": "seta",
             "de": [
               258,
-              270
+              262
             ],
             "para": [
               320,
-              270
+              262
             ],
             "cor": "perigo",
             "larg": 3,
             "rotulo": "V",
             "rot_em": [
-              290,
-              256
-            ]
-          },
-          {
-            "t": "seta",
-            "de": [
-              150,
-              340
+              292,
+              246
             ],
-            "para": [
-              90,
-              340
-            ],
-            "cor": "atrito",
-            "larg": 3,
-            "rotulo": "F",
-            "rot_em": [
-              120,
-              362
-            ],
-            "sub": "at"
+            "sub": "depois"
           },
           {
             "t": "cota",
             "de": [
               252,
-              390
+              395
             ],
             "para": [
               590,
-              390
+              395
             ],
             "cor": "normal",
             "rot_em": [
               421,
-              410
+              414
             ],
             "txt": "10 m"
           },
@@ -338,6 +321,73 @@
             "txt": "para",
             "mudo": true
           }
+        ],
+        "forcas": [
+          {
+            "t": "circ",
+            "x": 146,
+            "y": 282,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              146,
+              282
+            ],
+            "para": [
+              146,
+              340
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              158,
+              338
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              146,
+              282
+            ],
+            "para": [
+              146,
+              224
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              158,
+              234
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              100,
+              322
+            ],
+            "para": [
+              30,
+              322
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              65,
+              346
+            ],
+            "sub": "at"
+          }
         ]
       }
     }
@@ -347,36 +397,72 @@
       "nome": "Atrito, Torricelli e colisão",
       "telas": [
         {
-          "titulo": "A desaceleração",
+          "titulo": "As forças depois da batida",
           "cena": {
             "mostrar": [
-              "depois"
+              "depois",
+              "forcas"
             ]
           },
           "blocos": [
             {
               "t": "texto",
-              "html": "Depois da batida, o conjunto (3.000 kg) desliza freado só pelo atrito. Na horizontal, N = P = m g:"
+              "html": "Depois da batida, sobre o conjunto (3.000 kg) atuam o peso \\(\\vec{P}\\), a normal \\(\\vec{N}\\) e a força de atrito \\(\\vec{F}_{at}\\), contrária ao movimento."
             },
+            {
+              "t": "texto",
+              "html": "Na vertical, não há movimento: N e P se equilibram."
+            },
+            {
+              "t": "eq",
+              "tex": "N = P = m\\, g"
+            },
+            {
+              "t": "texto",
+              "html": "Na horizontal, a resultante é a força de atrito:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = F_{at}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at} = \\mu\\, N = \\mu\\, m\\, g"
+            }
+          ]
+        },
+        {
+          "titulo": "A aceleração",
+          "cena": {
+            "mostrar": [
+              "depois",
+              "forcas"
+            ]
+          },
+          "blocos": [
             {
               "t": "eq",
               "tex": "F_{R} = m\\, a"
             },
             {
               "t": "eq",
-              "tex": "\\mu\\, \\marca{a}{m}\\, g = \\marca{b}{m}\\, |a|"
+              "tex": "\\marca{a}{m}\\, a = \\mu\\, \\marca{b}{m}\\, g"
             },
             {
               "t": "eq",
-              "tex": "|a| = \\mu\\, g = 0,5 \\cdot 10 = 5\\ \\text{m/s}^{2}",
+              "tex": "a = \\mu\\, g",
               "cancelar": [
                 "a",
                 "b"
               ]
             },
             {
+              "t": "eq",
+              "tex": "a = 0,5 \\cdot 10 = 5\\ \\text{m/s}^{2}"
+            },
+            {
               "t": "texto",
-              "html": "A aceleração é contrária ao movimento: a = −5 m/s²."
+              "html": "É uma desaceleração: com o sentido do movimento positivo, a = −5 m/s²."
             }
           ]
         },
@@ -390,27 +476,23 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "O conjunto para depois de 10 m. Pela equação de Torricelli:"
+              "html": "O conjunto parte com V<sub>depois</sub> (logo depois da colisão) e para depois de 10 m. Pela equação de Torricelli:"
             },
             {
               "t": "eq",
-              "tex": "v_{f}^{2} = V^{2} + 2\\, a\\, \\Delta s"
+              "tex": "V^{2} = V_{0}^{2} + 2\\, a\\, \\Delta s"
             },
             {
               "t": "eq",
-              "tex": "0 = V^{2} + 2 \\cdot (-5) \\cdot 10"
+              "tex": "0 = V_{depois}^{2} + 2 \\cdot (-5) \\cdot 10"
             },
             {
               "t": "eq",
-              "tex": "V^{2} = 100"
+              "tex": "V_{depois}^{2} = 100"
             },
             {
               "t": "eq",
-              "tex": "V = 10\\ \\text{m/s}"
-            },
-            {
-              "t": "texto",
-              "html": "(velocidade logo depois da colisão)"
+              "tex": "V_{depois} = 10\\ \\text{m/s}"
             }
           ]
         },
@@ -433,15 +515,23 @@
             },
             {
               "t": "eq",
-              "tex": "2\\,000\\, v = 3\\,000 \\cdot 10"
+              "tex": "Q = m\\, V"
             },
             {
               "t": "eq",
-              "tex": "v = 15\\ \\text{m/s}"
+              "tex": "2\\,000 \\cdot V_{antes} = 3\\,000 \\cdot V_{depois}"
             },
             {
               "t": "eq",
-              "tex": "v = 15 \\cdot 3,6 = 54\\ \\text{km/h}"
+              "tex": "2\\,000 \\cdot V_{antes} = 3\\,000 \\cdot 10"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{antes} = 15\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{antes} = 15 \\cdot 3,6 = 54\\ \\text{km/h}"
             },
             {
               "t": "texto",
@@ -461,5 +551,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faça esse exercício com mais calma. 1) Desenhe as forças que atuam nos dois carros após a batida (peso, normal e fat). Indique que a resultante = fat. Indique que fat = mi x N. Indique que N = P e substitua. Ache que a aceleração é igual a mi x g. Calcule a aceleração. Depois, Torricelli. Cuidado com as nomenclaturas. Você usou v minúsculo para a velocidade final, mas V maiúsculo para a velocidade inicial (após o contato). Sugiro que use maiúsculo, e deixe V(antes) e V(depois) da colisão.",
+    "atualizadoEm": "2026-12-11"
+  }
 }
