@@ -1,0 +1,365 @@
+{
+  "id": "enem-2024-q104",
+  "formato": "aula",
+  "titulo": "Nadando contra e a favor da corrente",
+  "conceitos": [
+    "Composição de velocidades",
+    "Vetores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                330
+              ],
+              [
+                520,
+                330
+              ],
+              [
+                520,
+                130
+              ],
+              [
+                120,
+                130
+              ],
+              [
+                120,
+                330
+              ]
+            ],
+            "cor": "#2aa79b",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 120,
+            "y": 330,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 352,
+            "txt": "1",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "circ",
+            "x": 520,
+            "y": 330,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 536,
+            "y": 352,
+            "txt": "2",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "circ",
+            "x": 520,
+            "y": 130,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 536,
+            "y": 118,
+            "txt": "3",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "circ",
+            "x": 120,
+            "y": 130,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 118,
+            "txt": "4",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 240,
+            "y": 152,
+            "txt": "800 m",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 234,
+            "txt": "400 m",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              585,
+              150
+            ],
+            "para": [
+              585,
+              220
+            ],
+            "cor": "#111111",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              598,
+              186
+            ],
+            "ancora": "start",
+            "sub": "c"
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 250,
+            "txt": "30 m/min",
+            "mudo": true,
+            "tam": 11
+          }
+        ],
+        "longos": [
+          {
+            "t": "seta",
+            "de": [
+              260,
+              330
+            ],
+            "para": [
+              340.0,
+              270.0
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              300,
+              270
+            ],
+            "sub": "n"
+          },
+          {
+            "t": "seta",
+            "de": [
+              340.0,
+              270.0
+            ],
+            "para": [
+              340.0,
+              330
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              352,
+              300
+            ],
+            "ancora": "start",
+            "sub": "c"
+          },
+          {
+            "t": "seta",
+            "de": [
+              260,
+              330
+            ],
+            "para": [
+              340.0,
+              330
+            ],
+            "cor": "atrito",
+            "larg": 4,
+            "rotulo": "v",
+            "rot_em": [
+              300,
+              352
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              380,
+              130
+            ],
+            "para": [
+              300.0,
+              70.0
+            ],
+            "cor": "normal",
+            "larg": 3.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              300.0,
+              70.0
+            ],
+            "para": [
+              300.0,
+              130
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              380,
+              130
+            ],
+            "para": [
+              300.0,
+              130
+            ],
+            "cor": "atrito",
+            "larg": 4
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 230,
+            "txt": "50² = v² + 30²  →  v = 40 m/min",
+            "cor": "atrito"
+          }
+        ],
+        "curtos": [
+          {
+            "t": "rotulo",
+            "x": 440,
+            "y": 180,
+            "txt": "2 → 3: contra a corrente",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 200,
+            "y": 280,
+            "txt": "4 → 1: a favor da corrente",
+            "cor": "atrito"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Composição de velocidades",
+      "telas": [
+        {
+          "titulo": "Os lados longos",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "longos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A velocidade do nadador em relação à margem é a soma vetorial da sua velocidade em relação à água (50 m/min) com a da corrente (30 m/min)."
+            },
+            {
+              "t": "texto",
+              "html": "Nos lados longos (800 m), a corrente é perpendicular ao trajeto: o nadador nada inclinado para anulá-la. A soma é um triângulo retângulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{n}^{2} = v^{2} + v_{c}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\sqrt{50^{2} - 30^{2}} = \\sqrt{1\\,600} = 40\\ \\text{m/min}"
+            },
+            {
+              "t": "eq",
+              "tex": "t = \\dfrac{800}{40} = 20\\ \\text{min}"
+            },
+            {
+              "t": "texto",
+              "html": "Nos dois lados longos: 40 min."
+            }
+          ]
+        },
+        {
+          "titulo": "Os lados curtos",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "curtos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nos lados curtos (400 m), a corrente tem a direção do trajeto:"
+            },
+            {
+              "t": "eq",
+              "tex": "2 \\rightarrow 3:\\ v = 50 - 30 = 20\\ \\text{m/min} \\Rightarrow t = \\dfrac{400}{20} = 20\\ \\text{min}"
+            },
+            {
+              "t": "eq",
+              "tex": "4 \\rightarrow 1:\\ v = 50 + 30 = 80\\ \\text{m/min} \\Rightarrow t = \\dfrac{400}{80} = 5\\ \\text{min}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo total",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "longos",
+              "curtos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "t_{total} = 40 + 20 + 5 = 65\\ \\text{min}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

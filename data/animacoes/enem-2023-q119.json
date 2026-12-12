@@ -1,0 +1,1010 @@
+{
+  "id": "enem-2023-q119",
+  "formato": "aula",
+  "titulo": "A pressão do pneu esfriando",
+  "conceitos": [
+    "Transformações gasosas",
+    "Gás ideal"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "alt-a": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              580,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              110,
+              50
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 46,
+            "txt": "P (Pa)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 394,
+            "txt": "T (K)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 394,
+            "txt": "T",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 394,
+            "txt": "T₀",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                370
+              ],
+              [
+                260,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                370
+              ],
+              [
+                460,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                150
+              ],
+              [
+                460,
+                150
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 155,
+            "txt": "P₀",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                150
+              ],
+              [
+                260,
+                150
+              ],
+              [
+                260,
+                300
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              372.0,
+              150.0
+            ],
+            "para": [
+              348.0,
+              150.0
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              260.0,
+              216.0
+            ],
+            "para": [
+              260.0,
+              234.0
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 150,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 300,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          }
+        ],
+        "alt-b": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              580,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              110,
+              50
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 46,
+            "txt": "P (Pa)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 394,
+            "txt": "T (K)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 394,
+            "txt": "T",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 394,
+            "txt": "T₀",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                370
+              ],
+              [
+                260,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                370
+              ],
+              [
+                460,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                150
+              ],
+              [
+                460,
+                150
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 155,
+            "txt": "P₀",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                150
+              ],
+              [
+                260,
+                150
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              372.0,
+              150.0
+            ],
+            "para": [
+              348.0,
+              150.0
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 150,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 150,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              580,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              110,
+              50
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 46,
+            "txt": "P (Pa)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 394,
+            "txt": "T (K)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 394,
+            "txt": "T",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 394,
+            "txt": "T₀",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                370
+              ],
+              [
+                260,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                370
+              ],
+              [
+                460,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                300
+              ],
+              [
+                460,
+                300
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 305,
+            "txt": "P₀",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "caminho",
+            "d": "M460,300 Q290,290 260,120",
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              340,
+              265
+            ],
+            "para": [
+              325,
+              255
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 300,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 120,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              580,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              110,
+              50
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 46,
+            "txt": "P (Pa)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 394,
+            "txt": "T (K)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 394,
+            "txt": "T",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 394,
+            "txt": "T₀",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                370
+              ],
+              [
+                260,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                370
+              ],
+              [
+                460,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                230
+              ],
+              [
+                460,
+                230
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 235,
+            "txt": "P₀",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                230
+              ],
+              [
+                260,
+                170
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              372.0,
+              203.6
+            ],
+            "para": [
+              348.0,
+              196.4
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 230,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 170,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              580,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              370
+            ],
+            "para": [
+              110,
+              50
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 104,
+            "y": 46,
+            "txt": "P (Pa)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 394,
+            "txt": "T (K)",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 394,
+            "txt": "T",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 394,
+            "txt": "T₀",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                370
+              ],
+              [
+                260,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                370
+              ],
+              [
+                460,
+                60
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                150
+              ],
+              [
+                460,
+                150
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 155,
+            "txt": "P₀",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                150
+              ],
+              [
+                260,
+                275.7
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "seta",
+            "de": [
+              372.0,
+              205.3
+            ],
+            "para": [
+              348.0,
+              220.4
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 150,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 275.7,
+            "r": 5,
+            "cor": "perigo",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                275.7
+              ],
+              [
+                110,
+                370
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "rotulo",
+            "x": 220,
+            "y": 330,
+            "txt": "prolongamento passa pela origem",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A isocórica",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Volume e quantidade de ar constantes: a transformação é <b>isocórica</b>."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P}{T} = \\text{constante}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = k\\, T"
+            },
+            {
+              "t": "texto",
+              "html": "Com T em kelvin, a pressão é diretamente proporcional à temperatura: no gráfico P × T, uma reta cujo prolongamento passa pela origem. Ao esfriar de T<sub>0</sub> para T, a pressão cai junto, a partir de P<sub>0</sub>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Primeiro a temperatura cai com a pressão constante, depois a pressão cai com a temperatura constante: não é P proporcional a T."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A pressão fica constante enquanto a temperatura cai: seria isobárica, não isocórica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A pressão aumenta enquanto a temperatura cai: o contrário da isocórica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A pressão aumenta enquanto a temperatura cai."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Reta que, prolongada, passa pela origem: P proporcional a T. Ao esfriar, a pressão cai a partir de P<sub>0</sub>."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só o gráfico E representa o resfriamento a volume constante."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

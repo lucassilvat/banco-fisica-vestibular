@@ -1,0 +1,482 @@
+{
+  "id": "enem-2024-q106",
+  "formato": "aula",
+  "titulo": "A força do chão sobre Calvin",
+  "conceitos": [
+    "Força normal",
+    "Força de atrito"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "cena": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                330
+              ],
+              [
+                580,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                332
+              ],
+              [
+                68,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                332
+              ],
+              [
+                98,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                332
+              ],
+              [
+                128,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                332
+              ],
+              [
+                158,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                200,
+                332
+              ],
+              [
+                188,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                332
+              ],
+              [
+                218,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                332
+              ],
+              [
+                248,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                290,
+                332
+              ],
+              [
+                278,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                332
+              ],
+              [
+                308,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                332
+              ],
+              [
+                338,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                332
+              ],
+              [
+                368,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                332
+              ],
+              [
+                398,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                440,
+                332
+              ],
+              [
+                428,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                332
+              ],
+              [
+                458,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                332
+              ],
+              [
+                488,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                332
+              ],
+              [
+                518,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                332
+              ],
+              [
+                548,
+                346
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 300,
+            "r": 30,
+            "cor": "#f6cfb0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 305,
+            "txt": "Calvin",
+            "negrito": true,
+            "tam": 11
+          },
+          {
+            "t": "seta",
+            "de": [
+              340,
+              250
+            ],
+            "para": [
+              270,
+              300
+            ],
+            "cor": "mudo",
+            "larg": 2.5,
+            "tracejado": true,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 250,
+            "txt": "chega indo para a esquerda",
+            "mudo": true,
+            "tam": 11,
+            "ancora": "start"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 330,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              330
+            ],
+            "para": [
+              300,
+              200
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              286,
+              214
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              330
+            ],
+            "para": [
+              390,
+              330
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              380,
+              352
+            ],
+            "sub": "at"
+          }
+        ],
+        "resultante": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                200
+              ],
+              [
+                390,
+                200
+              ],
+              [
+                390,
+                330
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 1.4,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              330
+            ],
+            "para": [
+              390,
+              200
+            ],
+            "cor": "perigo",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              400,
+              196
+            ],
+            "ancora": "start",
+            "sub": "chão"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Normal e atrito",
+      "telas": [
+        {
+          "titulo": "As forças do chão",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O chão exerce duas forças de contato sobre Calvin:"
+            },
+            {
+              "t": "texto",
+              "html": "• a <b>normal</b>, perpendicular ao chão, para cima;"
+            },
+            {
+              "t": "texto",
+              "html": "• o <b>atrito</b>, paralelo ao chão, contrário ao deslizamento."
+            },
+            {
+              "t": "texto",
+              "html": "Pelos quadrinhos, Calvin é lançado para a esquerda: ao tocar o chão, tende a deslizar para a esquerda, e o atrito aponta para a <b>direita</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A resultante",
+          "cena": {
+            "mostrar": [
+              "cena",
+              "forcas",
+              "resultante"
+            ],
+            "destacar": [
+              "resultante"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A força resultante do chão é a soma vetorial da normal com o atrito: inclinada para cima e para a direita."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

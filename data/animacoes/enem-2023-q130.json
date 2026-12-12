@@ -1,0 +1,364 @@
+{
+  "id": "enem-2023-q130",
+  "formato": "aula",
+  "titulo": "As cordas que seguram a carga",
+  "conceitos": [
+    "Leis de Newton",
+    "Força de atrito"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "caminhao": [
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 230,
+            "w": 380,
+            "h": 22,
+            "cor": "#c9b79a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 70,
+            "y": 110,
+            "w": 330,
+            "h": 120,
+            "cor": null,
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M405,230 L405,140 L455,140 L485,180 L485,230 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#a0784a"
+          },
+          {
+            "t": "circ",
+            "x": 120,
+            "y": 262,
+            "r": 22,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 180,
+            "y": 262,
+            "r": 22,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 262,
+            "r": 22,
+            "cor": "#444444",
+            "borda": "#111111"
+          },
+          {
+            "t": "ret",
+            "x": 170,
+            "y": 140,
+            "w": 90,
+            "h": 90,
+            "cor": "#9a9a9a",
+            "borda": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 215,
+            "y": 192,
+            "txt": "M",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                170
+              ],
+              [
+                170,
+                170
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                170
+              ],
+              [
+                400,
+                170
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 110,
+            "y": 160,
+            "txt": "1",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 160,
+            "txt": "2",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "seta",
+            "de": [
+              510,
+              90
+            ],
+            "para": [
+              560,
+              90
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "rotulo": "v",
+            "rot_em": [
+              535,
+              76
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 60,
+            "txt": "sentido do movimento",
+            "mudo": true,
+            "tam": 11
+          }
+        ],
+        "acel": [
+          {
+            "t": "seta",
+            "de": [
+              215,
+              226
+            ],
+            "para": [
+              295,
+              226
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              300,
+              216
+            ],
+            "ancora": "start",
+            "sub": "at"
+          },
+          {
+            "t": "seta",
+            "de": [
+              260,
+              185
+            ],
+            "para": [
+              300,
+              185
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "T",
+            "rot_em": [
+              306,
+              180
+            ],
+            "ancora": "start",
+            "sub": "2"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 360,
+            "txt": "aceleração: 3 m/s² para a frente",
+            "cor": "normal"
+          }
+        ],
+        "fren": [
+          {
+            "t": "seta",
+            "de": [
+              215,
+              226
+            ],
+            "para": [
+              135,
+              226
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              130,
+              216
+            ],
+            "ancora": "end",
+            "sub": "at"
+          },
+          {
+            "t": "seta",
+            "de": [
+              170,
+              185
+            ],
+            "para": [
+              90,
+              185
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "T",
+            "rot_em": [
+              84,
+              180
+            ],
+            "ancora": "end",
+            "sub": "1"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 360,
+            "txt": "frenagem: 5 m/s² para trás",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Segunda lei de Newton",
+      "telas": [
+        {
+          "titulo": "O atrito máximo",
+          "cena": {
+            "mostrar": [
+              "caminhao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A carga deve ter a mesma aceleração do caminhão. O atrito estático máximo (iminência de movimento):"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at} = \\mu\\, N = \\mu\\, M\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at} = 0,2 \\cdot 200 \\cdot 10 = 400\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = M\\, a"
+            }
+          ]
+        },
+        {
+          "titulo": "Aceleração",
+          "cena": {
+            "mostrar": [
+              "caminhao",
+              "acel"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na aceleração (3 m/s² para a frente), a carga tende a escorregar para trás: o atrito aponta para a frente."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = 200 \\cdot 3 = 600\\ \\text{N}\\ \\text{(para a frente)}"
+            },
+            {
+              "t": "eq",
+              "tex": "400 + T_{2} = 600"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{2} = 200\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Quem puxa para a frente é a corda 2, do lado da cabine. A corda 1 fica frouxa: T<sub>1</sub> = 0."
+            }
+          ]
+        },
+        {
+          "titulo": "Frenagem",
+          "cena": {
+            "mostrar": [
+              "caminhao",
+              "fren"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na frenagem (5 m/s² para trás), a carga tende a escorregar para a frente: o atrito aponta para trás."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = 200 \\cdot 5 = 1\\,000\\ \\text{N}\\ \\text{(para trás)}"
+            },
+            {
+              "t": "eq",
+              "tex": "400 + T_{1} = 1\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} = 600\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Agora quem puxa é a corda 1, e T<sub>2</sub> = 0."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

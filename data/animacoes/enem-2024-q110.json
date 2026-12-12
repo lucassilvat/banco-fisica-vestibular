@@ -1,0 +1,473 @@
+{
+  "id": "enem-2024-q110",
+  "formato": "aula",
+  "titulo": "Onde ligar o amperímetro",
+  "conceitos": [
+    "Associação de resistores",
+    "Segunda lei de Ohm",
+    "Ponte de Wheatstone"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                210
+              ],
+              [
+                60,
+                70
+              ],
+              [
+                540,
+                70
+              ],
+              [
+                540,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 70,
+            "r": 18,
+            "cor": "#ffd84d",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 75,
+            "txt": "L₁",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 70,
+            "r": 18,
+            "cor": "#ffd84d",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 430,
+            "y": 75,
+            "txt": "L₂",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 70,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 56,
+            "txt": "P",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                210
+              ],
+              [
+                540,
+                210
+              ]
+            ],
+            "cor": "#c0582a",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 50,
+            "y": 215,
+            "txt": "Q",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 550,
+            "y": 215,
+            "txt": "R",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 140.0,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 140.0,
+            "y": 198,
+            "txt": "A",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 220.0,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 220.0,
+            "y": 198,
+            "txt": "B",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 300.0,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 198,
+            "txt": "C",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 380.0,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 380.0,
+            "y": 198,
+            "txt": "D",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 460.0,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 460.0,
+            "y": 198,
+            "txt": "E",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                210
+              ],
+              [
+                60,
+                320
+              ],
+              [
+                280,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                320
+              ],
+              [
+                540,
+                320
+              ],
+              [
+                540,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                285,
+                304
+              ],
+              [
+                285,
+                336
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                295,
+                312
+              ],
+              [
+                295,
+                328
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "cota",
+            "de": [
+              60,
+              380
+            ],
+            "para": [
+              540,
+              380
+            ],
+            "cor": "normal",
+            "rot_em": [
+              300,
+              400
+            ],
+            "txt": "48 cm"
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 300,
+            "txt": "V(QR)",
+            "mudo": true
+          }
+        ],
+        "amp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                70
+              ],
+              [
+                260,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 138,
+            "r": 18,
+            "cor": "#f6b0b0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 143,
+            "txt": "A",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                156
+              ],
+              [
+                220.0,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "tracejado": true
+          }
+        ],
+        "tensoes": [
+          {
+            "t": "rotulo",
+            "x": 160,
+            "y": 30,
+            "txt": "6 V",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 430,
+            "y": 30,
+            "txt": "12 V",
+            "cor": "perigo"
+          },
+          {
+            "t": "cota",
+            "de": [
+              60,
+              250
+            ],
+            "para": [
+              220.0,
+              250
+            ],
+            "cor": "atrito",
+            "rot_em": [
+              140.0,
+              270
+            ],
+            "txt": "16 cm: 6 V"
+          },
+          {
+            "t": "cota",
+            "de": [
+              220.0,
+              250
+            ],
+            "para": [
+              540,
+              250
+            ],
+            "cor": "atrito",
+            "rot_em": [
+              380.0,
+              270
+            ],
+            "txt": "32 cm: 12 V"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Potenciais iguais",
+      "telas": [
+        {
+          "titulo": "As lâmpadas",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Correntes nominais das lâmpadas:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = U\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} = \\dfrac{9}{6} = 1,5\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{2} = \\dfrac{18}{12} = 1,5\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "Em série, as duas funcionam juntas com 1,5 A, e a bateria precisa fornecer 6 + 12 = 18 V."
+            }
+          ]
+        },
+        {
+          "titulo": "O ponto do fio",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "amp",
+              "tensoes"
+            ],
+            "destacar": [
+              "tensoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O amperímetro liga P a um ponto do fio. Para as lâmpadas ficarem exatamente nas tensões nominais, esse ponto deve ter o <b>mesmo potencial</b> que P: assim, nenhuma corrente passa pelo amperímetro (é a ponte de Wheatstone equilibrada)."
+            },
+            {
+              "t": "texto",
+              "html": "No fio homogêneo, a tensão se divide em proporção ao comprimento (segunda lei de Ohm). Do lado de Q, o trecho deve ter os mesmos 6 V de L₁:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{6}{18} = \\dfrac{1}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{3} \\cdot 48 = 16\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada segmento mede 48/6 = 8 cm: 16 cm a partir de Q é o ponto <b>B</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

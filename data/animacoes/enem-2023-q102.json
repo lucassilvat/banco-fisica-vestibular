@@ -1,0 +1,598 @@
+{
+  "id": "enem-2023-q102",
+  "formato": "aula",
+  "titulo": "Polia fixa e polia móvel",
+  "conceitos": [
+    "Polias",
+    "Equilíbrio"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "aparelhos": [
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 30,
+            "txt": "Aparelho do tipo 1",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 30,
+            "txt": "Aparelho do tipo 2",
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                60
+              ],
+              [
+                250,
+                60
+              ]
+            ],
+            "cor": "#9a6a3a",
+            "larg": 8
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 72,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 72,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 72,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 72,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 243,
+            "y": 360,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 243,
+            "y": 360,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                59
+              ],
+              [
+                230,
+                59
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                243,
+                72
+              ],
+              [
+                230,
+                72
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 0.1
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                243,
+                72
+              ],
+              [
+                243,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                256,
+                360
+              ],
+              [
+                256,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                97,
+                72
+              ],
+              [
+                97,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "caminho",
+            "d": "M71,330 L79,290 L115,290 L123,330 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#f3c97a"
+          },
+          {
+            "t": "texto",
+            "x": 97,
+            "y": 317,
+            "txt": "M₁",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              256,
+              300
+            ],
+            "para": [
+              256,
+              240
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              268,
+              254
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                60
+              ],
+              [
+                570,
+                60
+              ]
+            ],
+            "cor": "#9a6a3a",
+            "larg": 8
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 72,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 72,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 550,
+            "y": 72,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 550,
+            "y": 72,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 563,
+            "y": 360,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 563,
+            "y": 360,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430,
+                59
+              ],
+              [
+                550,
+                59
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                563,
+                72
+              ],
+              [
+                550,
+                72
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 0.1
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                563,
+                72
+              ],
+              [
+                563,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                576,
+                360
+              ],
+              [
+                576,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                417,
+                60
+              ],
+              [
+                417,
+                280
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                443,
+                72
+              ],
+              [
+                443,
+                280
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 280,
+            "r": 13,
+            "cor": "#d0d0d0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 280,
+            "r": 3,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "caminho",
+            "d": "M404,336 L412,296 L448,296 L456,336 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#f3c97a"
+          },
+          {
+            "t": "texto",
+            "x": 430,
+            "y": 323,
+            "txt": "M₂",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              576,
+              300
+            ],
+            "para": [
+              576,
+              240
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              588,
+              254
+            ],
+            "ancora": "start"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "seta",
+            "de": [
+              97,
+              290
+            ],
+            "para": [
+              97,
+              225
+            ],
+            "cor": "normal",
+            "larg": 4,
+            "rotulo": "T",
+            "rot_em": [
+              84,
+              236
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 84,
+            "y": 256,
+            "txt": "T = F",
+            "cor": "normal",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              97,
+              312
+            ],
+            "para": [
+              97,
+              372
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              84,
+              366
+            ],
+            "ancora": "end",
+            "sub": "1"
+          },
+          {
+            "t": "seta",
+            "de": [
+              417,
+              296
+            ],
+            "para": [
+              417,
+              236
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              404,
+              246
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              443,
+              296
+            ],
+            "para": [
+              443,
+              236
+            ],
+            "cor": "normal",
+            "larg": 3.5
+          },
+          {
+            "t": "texto",
+            "x": 404,
+            "y": 270,
+            "txt": "2F",
+            "cor": "normal",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              430,
+              320
+            ],
+            "para": [
+              430,
+              390
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              444,
+              384
+            ],
+            "ancora": "start",
+            "sub": "2"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Equilíbrio das cargas",
+      "telas": [
+        {
+          "titulo": "Aparelho 1",
+          "cena": {
+            "mostrar": [
+              "aparelhos",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com velocidade constante, as forças sobre a carga se equilibram. As polias fixas só mudam a direção: a tração na corda é igual à força F do usuário."
+            },
+            {
+              "t": "texto",
+              "html": "Aparelho 1: a carga pende de um único trecho de corda:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = M_{1}\\, g"
+            }
+          ]
+        },
+        {
+          "titulo": "Aparelho 2",
+          "cena": {
+            "mostrar": [
+              "aparelhos",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Aparelho 2: a carga pende de uma polia móvel sustentada por <b>dois</b> trechos da mesma corda, cada um com tração F:"
+            },
+            {
+              "t": "eq",
+              "tex": "2F = M_{2}\\, g"
+            },
+            {
+              "t": "texto",
+              "html": "Com a mesma força F nos dois aparelhos:"
+            },
+            {
+              "t": "eq",
+              "tex": "M_{1}\\, \\marca{a}{g} = \\dfrac{M_{2}\\, \\marca{b}{g}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{M_{2}}{M_{1}} = 2",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

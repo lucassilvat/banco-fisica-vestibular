@@ -1,0 +1,317 @@
+{
+  "id": "enem-2024-q103",
+  "formato": "aula",
+  "titulo": "Onde o motor realiza trabalho",
+  "conceitos": [
+    "Máquinas térmicas",
+    "Transformações gasosas"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "diagrama": [
+          {
+            "t": "seta",
+            "de": [
+              110,
+              390
+            ],
+            "para": [
+              600,
+              390
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              110,
+              390
+            ],
+            "para": [
+              110,
+              40
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 46,
+            "txt": "P",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 414,
+            "txt": "V",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "caminho",
+            "d": "M160,80 C200,220 320,290 480,305 L480,340 C360,338 220,320 160,270 Z",
+            "cor": null,
+            "larg": 0,
+            "preench": "#fff3b0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                160,
+                270
+              ],
+              [
+                160,
+                80
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M160,80 C200,220 320,290 480,305",
+            "cor": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                480,
+                305
+              ],
+              [
+                480,
+                340
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M480,340 C360,338 220,320 160,270",
+            "cor": "perigo",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                160,
+                340
+              ],
+              [
+                480,
+                340
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 250,
+            "txt": "W",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 340,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 146,
+            "y": 345,
+            "txt": "0",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 480,
+            "y": 340,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 494,
+            "y": 345,
+            "txt": "1",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 270,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 146,
+            "y": 275,
+            "txt": "2",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 80,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 146,
+            "y": 85,
+            "txt": "3",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 480,
+            "y": 305,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 494,
+            "y": 310,
+            "txt": "4",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          }
+        ],
+        "expansao": [
+          {
+            "t": "caminho",
+            "d": "M160,80 C200,220 320,290 480,305",
+            "cor": "normal",
+            "larg": 6
+          },
+          {
+            "t": "rotulo",
+            "x": 380,
+            "y": 200,
+            "txt": "IV (3 → 4): expansão adiabática",
+            "cor": "normal"
+          }
+        ],
+        "outras": [
+          {
+            "t": "rotulo",
+            "x": 260,
+            "y": 360,
+            "txt": "II (1 → 2): compressão",
+            "cor": "peso"
+          },
+          {
+            "t": "rotulo",
+            "x": 240,
+            "y": 170,
+            "txt": "III (2 → 3): combustão, V constante",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Trabalho na expansão",
+      "telas": [
+        {
+          "titulo": "As etapas",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "outras"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Num motor, a energia útil é o <b>trabalho realizado pelo gás</b> sobre o pistão. Isso acontece quando o gás se <b>expande</b>: o trabalho é a área sob a curva, com o volume aumentando."
+            },
+            {
+              "t": "texto",
+              "html": "II (1 → 2): compressão, o gás recebe trabalho. III (2 → 3): combustão a volume constante, o gás recebe calor sem realizar trabalho."
+            }
+          ]
+        },
+        {
+          "titulo": "A etapa útil",
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "expansao"
+            ],
+            "destacar": [
+              "expansao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "IV (3 → 4): expansão adiabática. O gás, quente depois da combustão, empurra o pistão. Sem troca de calor (Q = 0), o trabalho sai da energia interna do gás:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U = Q - W"
+            },
+            {
+              "t": "eq",
+              "tex": "W = -\\Delta U"
+            },
+            {
+              "t": "texto",
+              "html": "É aí que a energia térmica obtida na combustão vira energia mecânica útil. V e VI são liberação de calor e dos gases."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

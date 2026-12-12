@@ -1,112 +1,802 @@
 {
   "id": "enem-2023-q98",
-  "titulo": "O que muda no circuito quando uma lâmpada queima?",
+  "formato": "aula",
+  "titulo": "O que muda quando uma lâmpada queima",
   "conceitos": [
     "Associação mista de resistores",
-    "Resistência equivalente em paralelo",
     "Primeira lei de Ohm",
     "Potência elétrica"
   ],
   "cena": {
-    "modelo": "circuito-conjuntos-serie",
+    "modelo": "diagrama",
     "parametros": {
-      "conjuntos": [
-        "L1",
-        "L2",
-        "L3"
-      ],
-      "rSobreR": 1
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                210
+              ],
+              [
+                96,
+                210
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                220
+              ],
+              [
+                88,
+                220
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 56,
+            "y": 200,
+            "txt": "+",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                210
+              ],
+              [
+                80,
+                90
+              ],
+              [
+                220,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                90
+              ],
+              [
+                500,
+                90
+              ],
+              [
+                500,
+                150
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                340
+              ],
+              [
+                380,
+                340
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                340
+              ],
+              [
+                80,
+                340
+              ],
+              [
+                80,
+                220
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                90
+              ],
+              [
+                220,
+                60
+              ],
+              [
+                285.0,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                315.0,
+                60
+              ],
+              [
+                380,
+                60
+              ],
+              [
+                380,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                90
+              ],
+              [
+                220,
+                120
+              ],
+              [
+                265.0,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                265.0,
+                120
+              ],
+              [
+                270.8,
+                128.0
+              ],
+              [
+                276.7,
+                112.0
+              ],
+              [
+                282.5,
+                128.0
+              ],
+              [
+                288.3,
+                112.0
+              ],
+              [
+                294.2,
+                128.0
+              ],
+              [
+                300.0,
+                112.0
+              ],
+              [
+                305.8,
+                128.0
+              ],
+              [
+                311.7,
+                112.0
+              ],
+              [
+                317.5,
+                128.0
+              ],
+              [
+                323.3,
+                112.0
+              ],
+              [
+                329.2,
+                128.0
+              ],
+              [
+                335.0,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                335.0,
+                120
+              ],
+              [
+                380,
+                120
+              ],
+              [
+                380,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 148,
+            "txt": "R",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 300.0,
+            "y": 60,
+            "r": 15,
+            "cor": "#ffd84d",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 65,
+            "txt": "L₁",
+            "negrito": true,
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                150
+              ],
+              [
+                470,
+                150
+              ],
+              [
+                470,
+                180.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                180.0
+              ],
+              [
+                462.0,
+                185.8
+              ],
+              [
+                478.0,
+                191.7
+              ],
+              [
+                462.0,
+                197.5
+              ],
+              [
+                478.0,
+                203.3
+              ],
+              [
+                462.0,
+                209.2
+              ],
+              [
+                478.0,
+                215.0
+              ],
+              [
+                462.0,
+                220.8
+              ],
+              [
+                478.0,
+                226.7
+              ],
+              [
+                462.0,
+                232.5
+              ],
+              [
+                478.0,
+                238.3
+              ],
+              [
+                462.0,
+                244.2
+              ],
+              [
+                470,
+                250.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                250.0
+              ],
+              [
+                470,
+                280
+              ],
+              [
+                500,
+                280
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                150
+              ],
+              [
+                530,
+                150
+              ],
+              [
+                530,
+                200.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                230.0
+              ],
+              [
+                530,
+                280
+              ],
+              [
+                500,
+                280
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "texto",
+            "x": 448,
+            "y": 220.0,
+            "txt": "R",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 530,
+            "y": 215.0,
+            "r": 15,
+            "cor": "#ffd84d",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 220.0,
+            "txt": "L₂",
+            "negrito": true,
+            "tam": 11
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                340
+              ],
+              [
+                220,
+                310
+              ],
+              [
+                285.0,
+                310
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                315.0,
+                310
+              ],
+              [
+                380,
+                310
+              ],
+              [
+                380,
+                340
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                340
+              ],
+              [
+                220,
+                370
+              ],
+              [
+                265.0,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                265.0,
+                370
+              ],
+              [
+                270.8,
+                378.0
+              ],
+              [
+                276.7,
+                362.0
+              ],
+              [
+                282.5,
+                378.0
+              ],
+              [
+                288.3,
+                362.0
+              ],
+              [
+                294.2,
+                378.0
+              ],
+              [
+                300.0,
+                362.0
+              ],
+              [
+                305.8,
+                378.0
+              ],
+              [
+                311.7,
+                362.0
+              ],
+              [
+                317.5,
+                378.0
+              ],
+              [
+                323.3,
+                362.0
+              ],
+              [
+                329.2,
+                378.0
+              ],
+              [
+                335.0,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                335.0,
+                370
+              ],
+              [
+                380,
+                370
+              ],
+              [
+                380,
+                340
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 398,
+            "txt": "R",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 300.0,
+            "y": 310,
+            "r": 15,
+            "cor": "#ffd84d",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 300.0,
+            "y": 315,
+            "txt": "L₃",
+            "negrito": true,
+            "tam": 11
+          }
+        ],
+        "queimada": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520,
+                200
+              ],
+              [
+                540,
+                230
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                200
+              ],
+              [
+                520,
+                230
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 4
+          },
+          {
+            "t": "rotulo",
+            "x": 590,
+            "y": 215,
+            "txt": "L₂ queimou",
+            "cor": "perigo"
+          }
+        ],
+        "corrente": [
+          {
+            "t": "seta",
+            "de": [
+              120,
+              90
+            ],
+            "para": [
+              180,
+              90
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 76,
+            "txt": "i",
+            "negrito": true,
+            "cor": "normal",
+            "tam": 16
+          }
+        ],
+        "brilho": [
+          {
+            "t": "rotulo",
+            "x": 300,
+            "y": 30,
+            "txt": "L₁: menos brilho",
+            "cor": "peso"
+          },
+          {
+            "t": "rotulo",
+            "x": 300,
+            "y": 405,
+            "txt": "L₃: menos brilho",
+            "cor": "peso"
+          }
+        ]
+      }
     }
   },
-  "passos": [
+  "metodos": [
     {
-      "titulo": "Como o circuito está montado",
-      "conceito": "Associação mista de resistores",
-      "texto": "Cada lâmpada está em <b>paralelo</b> com um resistor <i>R</i>, formando um conjunto. Os três conjuntos estão em <b>série</b> com a fonte. Chamamos de <i>r</i> a resistência de cada lâmpada (são idênticas).",
-      "cena": {
-        "mostrar": [
-          "circuito"
-        ],
-        "destacar": [
-          "conjuntos"
-        ]
-      }
-    },
-    {
-      "titulo": "O caminho da corrente",
-      "conceito": "Corrente em série e em paralelo",
-      "texto": "Em série, a mesma corrente <i>I</i> atravessa os três conjuntos. Dentro de cada conjunto ela se divide entre a lâmpada e o resistor e volta a se juntar na saída.",
-      "cena": {
-        "mostrar": [
-          "corrente"
-        ]
-      }
-    },
-    {
-      "titulo": "Resistência de cada conjunto",
-      "conceito": "Resistência equivalente em paralelo",
-      "texto": "Dois resistores em paralelo equivalem a uma resistência <b>menor</b> que a menor delas: abrir um segundo caminho facilita a passagem da corrente.",
-      "equacoes": [
-        "R_{\\text{conj}} = \\dfrac{rR}{r + R} < R",
-        "R_{\\text{total}} = 3R_{\\text{conj}}"
-      ],
-      "cena": {
-        "mostrar": [
-          "equivalentes"
-        ],
-        "destacar": [
-          "equivalentes"
-        ]
-      }
-    },
-    {
-      "titulo": "L₂ queima",
-      "conceito": "Circuito aberto em um ramo",
-      "texto": "O filamento de L<sub>2</sub> se rompe e o ramo dessa lâmpada fica aberto. O conjunto 2 passa a ser só o resistor <i>R</i>, que é <b>maior</b> que \\(R_{\\text{conj}}\\). Logo, a resistência total aumenta. O circuito não se interrompe: a corrente continua passando pelo resistor <i>R</i> do conjunto 2, e por isso L<sub>1</sub> e L<sub>3</sub> seguem acesas.",
-      "equacoes": [
-        "R_{\\text{total}}' = 2R_{\\text{conj}} + R > R_{\\text{total}}"
-      ],
-      "cena": {
-        "estado": {
-          "queimada": "L2"
+      "nome": "Resistência equivalente",
+      "telas": [
+        {
+          "titulo": "O circuito",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada conjunto é uma lâmpada (resistência r) em paralelo com um resistor R. Dois resistores em paralelo equivalem a uma resistência <b>menor</b> que a menor delas:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{conj} = \\dfrac{r\\, R}{r + R} < R"
+            },
+            {
+              "t": "texto",
+              "html": "Os três conjuntos estão em série:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{total} = 3\\, R_{conj}"
+            }
+          ]
         },
-        "destacar": [
-          "equivalentes"
-        ]
-      }
-    },
-    {
-      "titulo": "A corrente total diminui",
-      "conceito": "Primeira lei de Ohm",
-      "texto": "A fonte mantém a mesma tensão <i>U</i>. Com resistência total maior, passa menos corrente pelo circuito. Os conjuntos de L<sub>1</sub> e L<sub>3</sub> não mudaram, mas agora recebem essa corrente menor.",
-      "equacoes": [
-        "I = \\dfrac{U}{R_{\\text{total}}} \\quad \\Rightarrow \\quad I' < I"
-      ],
-      "cena": {
-        "destacar": [
-          "corrente"
-        ]
-      }
-    },
-    {
-      "titulo": "Brilho de L₁ e L₃",
-      "conceito": "Potência elétrica",
-      "texto": "Menos corrente no mesmo conjunto significa menos tensão sobre a lâmpada, e o brilho acompanha a potência \\(P = \\dfrac{U^{2}}{r}\\). L<sub>1</sub> e L<sub>3</sub> ficam igualmente menos brilhantes. Resposta: <b>(C) menos intensos</b>.",
-      "equacoes": [
-        "U_{1} = I \\cdot R_{\\text{conj}} \\quad \\Rightarrow \\quad U_{1}' < U_{1}",
-        "P_{1} = \\dfrac{U_{1}^{2}}{r} \\quad \\Rightarrow \\quad P_{1}' < P_{1}"
-      ],
-      "cena": {
-        "mostrar": [
-          "brilho"
-        ],
-        "destacar": [
-          "brilho"
-        ]
-      }
+        {
+          "titulo": "L₂ queima",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente",
+              "queimada"
+            ],
+            "destacar": [
+              "queimada"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Quando L₂ queima, o seu conjunto passa a ser só o resistor R, que é maior que R<sub>conj</sub>. A resistência total aumenta:"
+            },
+            {
+              "t": "eq",
+              "tex": "R'_{total} = 2\\, R_{conj} + R > R_{total}"
+            },
+            {
+              "t": "texto",
+              "html": "A fonte mantém a mesma tensão U:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{U}{R_{total}}"
+            },
+            {
+              "t": "texto",
+              "html": "Com resistência maior, a corrente total <b>diminui</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "O brilho",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente",
+              "queimada",
+              "brilho"
+            ],
+            "destacar": [
+              "brilho"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os conjuntos de L₁ e L₃ não mudaram, mas recebem uma corrente menor: a tensão em cada um também diminui."
+            },
+            {
+              "t": "eq",
+              "tex": "U_{1} = i\\, R_{conj}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{U^{2}}{r}"
+            },
+            {
+              "t": "texto",
+              "html": "A potência de L₁ e de L₃ diminui: as duas ficam igualmente <b>menos brilhantes</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
     }
   ],
   "status": "revisado",
-  "criadoEm": "2026-11-14T21:00:00-03:00",
-  "atualizadoEm": "2026-11-14T22:30:00-03:00"
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
 }

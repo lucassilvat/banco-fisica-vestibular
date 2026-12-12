@@ -1,0 +1,64 @@
+{
+  "id": "enem-2023-q93",
+  "formato": "aula",
+  "titulo": "A intensidade mínima do sinal",
+  "conceitos": [
+    "Intensidade de onda",
+    "Ondas eletromagnéticas"
+  ],
+  "metodos": [
+    {
+      "nome": "Onda esférica",
+      "telas": [
+        {
+          "titulo": "A intensidade",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A antena emite em todas as direções: a potência se espalha pela superfície de uma esfera de raio r."
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{P}{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 4\\pi\\, r^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal mínimo detectável é o que chega à distância máxima de conexão, r = 10 m."
+            }
+          ]
+        },
+        {
+          "titulo": "A conta",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{2,4 \\cdot 10^{-3}}{4 \\cdot 3 \\cdot 10^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{2,4 \\cdot 10^{-3}}{1,2 \\cdot 10^{3}}"
+            },
+            {
+              "t": "eq",
+              "tex": "I = 2,0 \\cdot 10^{-6}\\ \\text{W/m}^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}
