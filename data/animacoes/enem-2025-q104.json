@@ -1,0 +1,427 @@
+{
+  "id": "enem-2025-q104",
+  "formato": "aula",
+  "titulo": "Para onde o campo desvia o feixe",
+  "conceitos": [
+    "Campo elétrico",
+    "Força elétrica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "placas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                70
+              ],
+              [
+                330,
+                70
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                300
+              ],
+              [
+                330,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 195,
+            "y": 50,
+            "txt": "região B",
+            "mudo": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              90,
+              298
+            ],
+            "para": [
+              90,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              122,
+              298
+            ],
+            "para": [
+              122,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              154,
+              298
+            ],
+            "para": [
+              154,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              186,
+              298
+            ],
+            "para": [
+              186,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              218,
+              298
+            ],
+            "para": [
+              218,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              250,
+              298
+            ],
+            "para": [
+              250,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              282,
+              298
+            ],
+            "para": [
+              282,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              314,
+              298
+            ],
+            "para": [
+              314,
+              74
+            ],
+            "cor": "#2aa7e0",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 340,
+            "y": 200,
+            "txt": "E",
+            "negrito": true,
+            "cor": "#2aa7e0",
+            "tam": 18,
+            "ancora": "start"
+          }
+        ],
+        "tela": [
+          {
+            "t": "caminho",
+            "d": "M520,40 Q560,185 520,330",
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 540,
+            "y": 30,
+            "txt": "Tela",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 70,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 556,
+            "y": 74,
+            "txt": "1",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 300,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 556,
+            "y": 304,
+            "txt": "2",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 548,
+            "y": 185,
+            "r": 4,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 564,
+            "y": 189,
+            "txt": "5",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 200,
+            "txt": "3 e 4: desvios para os lados",
+            "mudo": true,
+            "tam": 11,
+            "ancora": "end"
+          }
+        ],
+        "eletron": [
+          {
+            "t": "circ",
+            "x": 30,
+            "y": 185,
+            "r": 14,
+            "cor": "#ffec3d",
+            "borda": "#2aa7e0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 191,
+            "txt": "−",
+            "negrito": true,
+            "cor": "perigo",
+            "tam": 18
+          }
+        ],
+        "vel": [
+          {
+            "t": "seta",
+            "de": [
+              46,
+              185
+            ],
+            "para": [
+              110,
+              185
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "rotulo": "v",
+            "rot_em": [
+              78,
+              170
+            ]
+          }
+        ],
+        "forca": [
+          {
+            "t": "seta",
+            "de": [
+              200,
+              185
+            ],
+            "para": [
+              200,
+              250
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              212,
+              240
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 240,
+            "y": 130,
+            "txt": "elétron: força oposta a E",
+            "cor": "normal"
+          }
+        ],
+        "trajetoria": [
+          {
+            "t": "caminho",
+            "d": "M30,185 Q190,185 330,250 L540,300",
+            "cor": "perigo",
+            "larg": 2,
+            "tracejado": true
+          }
+        ]
+      },
+      "animacoes": {
+        "voa": {
+          "alvo": "eletron",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              80,
+              3
+            ],
+            [
+              160,
+              15
+            ],
+            [
+              230,
+              35
+            ],
+            [
+              300,
+              65
+            ],
+            [
+              400,
+              90
+            ],
+            [
+              510,
+              115
+            ]
+          ],
+          "duracao": 2.2,
+          "pausa": 1
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Força elétrica",
+      "telas": [
+        {
+          "titulo": "A força no feixe",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "eletron",
+              "vel",
+              "forca"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\vec{F} = q\\, \\vec{E}"
+            },
+            {
+              "t": "texto",
+              "html": "O elétron tem carga <b>negativa</b>: a força tem sentido <b>oposto</b> ao do campo."
+            },
+            {
+              "t": "texto",
+              "html": "Na região B, o campo aponta para cima: a força sobre os elétrons aponta para baixo, perpendicular à velocidade."
+            }
+          ]
+        },
+        {
+          "titulo": "O ponto atingido",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "tela",
+              "eletron",
+              "trajetoria",
+              "forca"
+            ],
+            "animar": [
+              "voa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sem o campo, o feixe iria reto até o centro da tela, o ponto 5. Com a força para baixo, ele se curva para baixo e atinge o ponto inferior da tela: o <b>ponto 2</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

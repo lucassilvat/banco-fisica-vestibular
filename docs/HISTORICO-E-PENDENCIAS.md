@@ -245,6 +245,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     uma a uma. Revisão do Lucas: as 48 aprovadas (2021 Q49 refeita com a lei de Taylor).
 51. v2.28.0: Fuvest 2019, 2018, 2017 e 2016 (56 questões) no formato aula. Publicadas no app de
     revisão, aguardando o Lucas.
+52. v2.29.0: ENEM 2025 (14 questões) no formato aula, as primeiras do ENEM. Publicadas no app de revisão,
+    aguardando o Lucas. ENEM 2026 ainda não está no banco: falta o caderno do 2º dia (Ciências da
+    Natureza) e o gabarito oficial.
 
 ## Pendências
 

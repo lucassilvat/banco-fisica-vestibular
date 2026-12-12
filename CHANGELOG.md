@@ -4,6 +4,18 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.29.0 — 2026-12-12
+
+- **ENEM 2025: primeiras resoluções animadas do ENEM no formato aula** (14 questões).
+  Alternativa por alternativa nas questões conceituais (Q91, Q97, Q105, Q120); direto ao gabarito nas
+  de cálculo. Desenhos: plano inclinado com as forças e o gráfico do atrito (Q103), feixe de elétrons
+  desviado até o ponto 2 da tela (Q104, com simulação), resistor de proteção em série (Q113), corpo
+  atravessando o feixe do alarme (Q118, com simulação), fogão de indução com a corrente induzida
+  (Q120), pilha sobre a laje (Q124), placa e gerador equivalente (Q125), eixos e vento (Q128), gráfico
+  dos sensores com as variações de resistência (Q130) e quadro de potências da régua (Q135).
+- Q115 (anulada pelo INEP) com o aviso e o gabarito pretendido, como na Fuvest 2022 Q54.
+- Publicadas no app de revisão; aguardam a revisão do Lucas.
+
 ## v2.28.0 — 2026-12-10
 
 - **Fuvest 2019, 2018, 2017 e 2016 no formato aula** (56 questões), seguindo as diretrizes de

@@ -1,0 +1,353 @@
+{
+  "id": "enem-2025-q103",
+  "formato": "aula",
+  "titulo": "O atrito não depende da força do trabalhador",
+  "conceitos": [
+    "Força de atrito",
+    "Plano inclinado"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "plano": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                110,
+                350
+              ],
+              [
+                409.1,
+                210.5
+              ],
+              [
+                529.1,
+                210.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                352
+              ],
+              [
+                409.1,
+                352
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                409.1,
+                210.5
+              ],
+              [
+                409.1,
+                352
+              ]
+            ],
+            "cor": "linha",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              110,
+              350
+            ],
+            "de": 0,
+            "ate": -25,
+            "r": 60,
+            "cor": "acel",
+            "rotulo": "θ"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                232.4,
+                292.9
+              ],
+              [
+                295.8,
+                263.4
+              ],
+              [
+                275.5,
+                219.9
+              ],
+              [
+                212.1,
+                249.4
+              ],
+              [
+                232.4,
+                292.9
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.2,
+            "preench": "#c49a52"
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 340,
+            "txt": "1º piso",
+            "mudo": true
+          },
+          {
+            "t": "texto",
+            "x": 469.1,
+            "y": 200.5,
+            "txt": "2º piso",
+            "mudo": true
+          }
+        ],
+        "forcas": [
+          {
+            "t": "circ",
+            "x": 253.9,
+            "y": 256.4,
+            "r": 3.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              253.9,
+              256.4
+            ],
+            "para": [
+              253.9,
+              346.4
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              265.9294855144537,
+              342.4035086152015
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              253.9,
+              256.4
+            ],
+            "para": [
+              219.3,
+              182.1
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              207.27478805171634,
+              182.08627007819618
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              253.9,
+              256.4
+            ],
+            "para": [
+              344.6,
+              214.1
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              354.5602642181187,
+              208.14168244113154
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              253.9,
+              256.4
+            ],
+            "para": [
+              190.5,
+              286.0
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              180.4879404218882,
+              299.98678693705045
+            ],
+            "ancora": "end",
+            "sub": "at"
+          }
+        ],
+        "grafico": [
+          {
+            "t": "seta",
+            "de": [
+              420,
+              400
+            ],
+            "para": [
+              620,
+              400
+            ],
+            "cor": "tinta",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              420,
+              400
+            ],
+            "para": [
+              420,
+              270
+            ],
+            "cor": "tinta",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 620,
+            "y": 420,
+            "txt": "Tempo",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 414,
+            "y": 276,
+            "txt": "Fat",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                335
+              ],
+              [
+                600,
+                335
+              ]
+            ],
+            "cor": "normal",
+            "larg": 3.5
+          },
+          {
+            "t": "rotulo",
+            "x": 520,
+            "y": 315,
+            "txt": "constante",
+            "cor": "normal"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Atrito cinético",
+      "telas": [
+        {
+          "titulo": "As forças na caixa",
+          "cena": {
+            "mostrar": [
+              "plano",
+              "forcas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A caixa está sempre em movimento sobre o plano: o atrito é <b>cinético</b>."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at} = \\mu_{c}\\, N"
+            },
+            {
+              "t": "texto",
+              "html": "A força do trabalhador é paralela ao plano: não empurra a caixa contra a rampa. Na direção perpendicular ao plano, a normal equilibra a componente do peso:"
+            },
+            {
+              "t": "eq",
+              "tex": "N = P \\cos\\theta = m\\, g \\cos\\theta"
+            }
+          ]
+        },
+        {
+          "titulo": "A força de atrito",
+          "cena": {
+            "mostrar": [
+              "plano",
+              "forcas",
+              "grafico"
+            ],
+            "destacar": [
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "F_{at} = \\mu_{c}\\, m\\, g \\cos\\theta"
+            },
+            {
+              "t": "texto",
+              "html": "A rugosidade (μ<sub>c</sub>) e a inclinação não mudam: a força de atrito é <b>constante</b> durante a subida, mesmo quando o trabalhador reduz a força. Reduzir a força só muda a aceleração da caixa."
+            },
+            {
+              "t": "texto",
+              "html": "O gráfico é uma reta horizontal."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

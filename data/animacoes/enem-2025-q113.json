@@ -1,0 +1,282 @@
+{
+  "id": "enem-2025-q113",
+  "formato": "aula",
+  "titulo": "O resistor que absorve o excesso de tensão",
+  "conceitos": [
+    "Associação de resistores",
+    "Primeira lei de Ohm"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                200
+              ],
+              [
+                150,
+                80
+              ],
+              [
+                360,
+                80
+              ],
+              [
+                360,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                360,
+                200
+              ],
+              [
+                360,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                360,
+                330
+              ],
+              [
+                360,
+                380
+              ],
+              [
+                150,
+                380
+              ],
+              [
+                150,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 346,
+            "y": 120,
+            "w": 28,
+            "h": 80,
+            "cor": "#e8e8e8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 346,
+            "y": 250,
+            "w": 28,
+            "h": 80,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 384,
+            "y": 164,
+            "txt": "Rₚ",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 384,
+            "y": 294,
+            "txt": "R꜀",
+            "negrito": true,
+            "tam": 18,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                134,
+                210
+              ],
+              [
+                166,
+                210
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                142,
+                220
+              ],
+              [
+                158,
+                220
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 116,
+            "y": 222,
+            "txt": "1,2 U",
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "tensoes": [
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 160,
+            "txt": "0,2 U (excesso)",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 290,
+            "txt": "U (recomendada)",
+            "cor": "atrito"
+          },
+          {
+            "t": "seta",
+            "de": [
+              250,
+              80
+            ],
+            "para": [
+              300,
+              80
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 275,
+            "y": 66,
+            "txt": "mesma corrente i",
+            "cor": "normal",
+            "negrito": true
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Resistor em série",
+      "telas": [
+        {
+          "titulo": "Em série",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "tensoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em paralelo, o equipamento ficaria ligado direto na fonte, com 20% de tensão a mais: o resistor de proteção não adiantaria."
+            },
+            {
+              "t": "texto",
+              "html": "O resistor precisa ficar em <b>série</b>, ficando com a tensão em excesso. Chamando de U a tensão recomendada:"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{fonte} = 1,2\\, U"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{P} = 1,2\\, U - U = 0,2\\, U"
+            }
+          ]
+        },
+        {
+          "titulo": "O valor de Rₚ",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "tensoes"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em série, a mesma corrente i passa pelos dois:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R_{C}\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "0,2\\, U = R_{P}\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "Dividindo a segunda pela primeira:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{0,2\\, \\marca{a}{U}}{\\marca{b}{U}} = \\dfrac{R_{P}\\, \\marca{c}{i}}{R_{C}\\, \\marca{d}{i}}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{P} = 0,2\\, R_{C}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

@@ -1,0 +1,244 @@
+{
+  "id": "enem-2025-q118",
+  "formato": "aula",
+  "titulo": "Quanto tempo o corpo leva para cruzar o feixe",
+  "conceitos": [
+    "Movimento retilíneo uniforme",
+    "Velocidade média"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "feixe": [
+          {
+            "t": "ret",
+            "x": 30,
+            "y": 140,
+            "w": 60,
+            "h": 130,
+            "cor": "#f0f0f0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 130,
+            "txt": "Transmissor",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "ret",
+            "x": 550,
+            "y": 140,
+            "w": 60,
+            "h": 130,
+            "cor": "#f0f0f0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 130,
+            "txt": "Receptor",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "ret",
+            "x": 90,
+            "y": 160,
+            "w": 460,
+            "h": 90,
+            "cor": "rgba(200,60,40,0.35)",
+            "borda": null
+          },
+          {
+            "t": "cota",
+            "de": [
+              520,
+              160
+            ],
+            "para": [
+              520,
+              250
+            ],
+            "cor": "normal",
+            "rot_em": [
+              512,
+              209.0
+            ],
+            "ancora": "end",
+            "txt": "d = 15 cm"
+          }
+        ],
+        "corpo": [
+          {
+            "t": "ret",
+            "x": 270,
+            "y": 40,
+            "w": 110,
+            "h": 120,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 325,
+            "y": 94,
+            "txt": "corpo",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 13
+          },
+          {
+            "t": "texto",
+            "x": 325,
+            "y": 116,
+            "txt": "20 cm",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 13
+          }
+        ],
+        "percurso": [
+          {
+            "t": "cota",
+            "de": [
+              420,
+              40
+            ],
+            "para": [
+              420,
+              250
+            ],
+            "cor": "perigo",
+            "rot_em": [
+              428,
+              150
+            ],
+            "ancora": "start",
+            "txt": "Δs = 20 + 15 = 35 cm"
+          },
+          {
+            "t": "seta",
+            "de": [
+              240,
+              60
+            ],
+            "para": [
+              240,
+              300
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "tracejado": true,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 310,
+            "txt": "sentido do movimento",
+            "cor": "perigo",
+            "tam": 11,
+            "ancora": "end"
+          }
+        ]
+      },
+      "animacoes": {
+        "atravessa": {
+          "alvo": "corpo",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              210
+            ]
+          ],
+          "duracao": 2.0,
+          "pausa": 1.2
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Movimento uniforme",
+      "telas": [
+        {
+          "titulo": "A distância",
+          "cena": {
+            "mostrar": [
+              "feixe",
+              "corpo",
+              "percurso"
+            ],
+            "animar": [
+              "atravessa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para atravessar <b>completamente</b> o feixe, o corpo anda o diâmetro do feixe mais a própria espessura: do instante em que a frente do corpo toca o feixe até a traseira sair dele."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = 15 + 20 = 35\\ \\text{cm} = 0,35\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo de resposta",
+          "cena": {
+            "mostrar": [
+              "feixe",
+              "corpo",
+              "percurso"
+            ],
+            "animar": [
+              "atravessa"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O tempo de resposta precisa ser curto o bastante para o movimento mais rápido da figura, 5,0 m/s; os mais lentos demoram mais para atravessar e também são detectados."
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{\\Delta s}{v} = \\dfrac{0,35}{5,0} = 0,07\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 70\\ \\text{ms}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}
