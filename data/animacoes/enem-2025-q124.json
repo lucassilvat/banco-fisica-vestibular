@@ -89,7 +89,7 @@
             "t": "rotulo",
             "x": 320,
             "y": 140,
-            "txt": "área da base: A",
+            "txt": "área da base: A = 50 m²",
             "cor": "normal"
           },
           {
@@ -117,10 +117,10 @@
   },
   "metodos": [
     {
-      "nome": "Pressão de uma coluna",
+      "nome": "Passo a passo",
       "telas": [
         {
-          "titulo": "O peso da pilha",
+          "titulo": "Força e massa máximas",
           "cena": {
             "mostrar": [
               "pilha"
@@ -128,20 +128,46 @@
           },
           "blocos": [
             {
+              "t": "texto",
+              "html": "1) A força máxima que a laje suporta:"
+            },
+            {
               "t": "eq",
               "tex": "p = \\dfrac{F}{A}"
             },
             {
-              "t": "texto",
-              "html": "A força sobre a laje é o peso da pilha:"
+              "t": "eq",
+              "tex": "F_{máx} = p_{máx}\\, A"
             },
             {
               "t": "eq",
-              "tex": "F = P = m\\, g"
+              "tex": "F_{máx} = 10^{4} \\cdot 50 = 5 \\cdot 10^{5}\\ \\text{N}"
             },
             {
               "t": "texto",
-              "html": "Pela definição de densidade, com o volume da pilha V = A h:"
+              "html": "2) Essa força é o peso da pilha. A massa máxima:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{máx} = \\dfrac{5 \\cdot 10^{5}}{10} = 5 \\cdot 10^{4}\\ \\text{kg}"
+            }
+          ]
+        },
+        {
+          "titulo": "Volume e altura máximos",
+          "cena": {
+            "mostrar": [
+              "pilha"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "3) O volume máximo:"
             },
             {
               "t": "eq",
@@ -149,41 +175,19 @@
             },
             {
               "t": "eq",
-              "tex": "m = d\\, V = d\\, A\\, h"
-            }
-          ]
-        },
-        {
-          "titulo": "A altura",
-          "cena": {
-            "mostrar": [
-              "pilha"
-            ]
-          },
-          "blocos": [
-            {
-              "t": "eq",
-              "tex": "p = \\dfrac{d\\, \\marca{a}{A}\\, h\\, g}{\\marca{b}{A}}"
-            },
-            {
-              "t": "eq",
-              "tex": "p = d\\, g\\, h",
-              "cancelar": [
-                "a",
-                "b"
-              ]
+              "tex": "V_{máx} = \\dfrac{m_{máx}}{d} = \\dfrac{5 \\cdot 10^{4}}{1\\,250} = 40\\ \\text{m}^{3}"
             },
             {
               "t": "texto",
-              "html": "A área cancela: os 50 m² não entram na conta. Com a pressão máxima:"
+              "html": "4) A pilha ocupa os 50 m² da laje. A altura máxima:"
             },
             {
               "t": "eq",
-              "tex": "10^{4} = 1\\,250 \\cdot 10 \\cdot h"
+              "tex": "V = A\\, h"
             },
             {
               "t": "eq",
-              "tex": "h = \\dfrac{10\\,000}{12\\,500} = 0,80\\ \\text{m}"
+              "tex": "h_{máx} = \\dfrac{V_{máx}}{A} = \\dfrac{40}{50} = 0,80\\ \\text{m}"
             },
             {
               "t": "gabarito",
@@ -199,5 +203,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não faça assim. 1) calcule a força máxima. 2) calcule a massa máxima. 3) calcule o volume máximo. 4) calcule a altura máxima.",
+    "atualizadoEm": "2026-12-12"
+  }
 }

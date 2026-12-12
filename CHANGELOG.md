@@ -14,6 +14,11 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   (Q120), pilha sobre a laje (Q124), placa e gerador equivalente (Q125), eixos e vento (Q128), gráfico
   dos sensores com as variações de resistência (Q130) e quadro de potências da régua (Q135).
 - Q115 (anulada pelo INEP) com o aviso e o gabarito pretendido, como na Fuvest 2022 Q54.
+- Revisão do Lucas: 10 aprovadas; 4 refeitas — Q104 com o elétron dentro do campo e a força aplicada
+  nele, a reta até o ponto 5 (sem campo) e a trajetória curva só dentro da região B; Q115 sem o
+  comentário final; Q124 passo a passo (força, massa, volume e altura máximos); Q128 sem o tracejado e
+  com a convenção de sinais (Leste +, Norte +, para cima +).
+- Fuvest 2016–2019: as 56 aprovadas (revisões importadas).
 - Publicadas no app de revisão; aguardam a revisão do Lucas.
 
 ## v2.28.0 — 2026-12-10

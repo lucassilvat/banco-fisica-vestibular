@@ -43,7 +43,7 @@
             "t": "texto",
             "x": 558,
             "y": 264,
-            "txt": "Leste",
+            "txt": "Leste (+)",
             "negrito": true,
             "tam": 13,
             "ancora": "start"
@@ -52,7 +52,7 @@
             "t": "texto",
             "x": 62,
             "y": 264,
-            "txt": "Oeste",
+            "txt": "Oeste (−)",
             "negrito": true,
             "tam": 13,
             "ancora": "end"
@@ -89,7 +89,7 @@
             "t": "texto",
             "x": 456,
             "y": 104,
-            "txt": "Norte",
+            "txt": "Norte (+)",
             "negrito": true,
             "tam": 13,
             "ancora": "start"
@@ -98,7 +98,7 @@
             "t": "texto",
             "x": 162,
             "y": 406,
-            "txt": "Sul",
+            "txt": "Sul (−)",
             "negrito": true,
             "tam": 13,
             "ancora": "end"
@@ -121,7 +121,7 @@
             "t": "texto",
             "x": 300,
             "y": 32,
-            "txt": "para cima",
+            "txt": "para cima (+)",
             "negrito": true,
             "tam": 13
           },
@@ -142,42 +142,6 @@
             "r": 5,
             "cor": "#111111",
             "borda": "tinta"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                450,
-                160
-              ],
-              [
-                550,
-                160
-              ],
-              [
-                550,
-                90
-              ]
-            ],
-            "cor": "#2aa7e0",
-            "larg": 1.5,
-            "tracejado": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                260
-              ],
-              [
-                450,
-                160
-              ]
-            ],
-            "cor": "#2aa7e0",
-            "larg": 1.5,
-            "tracejado": true
           },
           {
             "t": "rotulo",
@@ -206,7 +170,7 @@
             "t": "texto",
             "x": 330,
             "y": 278,
-            "txt": "30 L",
+            "txt": "+30",
             "cor": "perigo",
             "negrito": true
           },
@@ -228,7 +192,7 @@
             "t": "texto",
             "x": 256,
             "y": 300,
-            "txt": "20 S",
+            "txt": "−20 (Sul)",
             "cor": "perigo",
             "negrito": true,
             "ancora": "end"
@@ -251,7 +215,7 @@
             "t": "texto",
             "x": 308,
             "y": 304,
-            "txt": "1 para baixo",
+            "txt": "−1 (para baixo)",
             "cor": "perigo",
             "negrito": true,
             "ancora": "start"
@@ -280,6 +244,10 @@
             ]
           },
           "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada eixo, adota-se um sentido positivo: <b>Leste +</b>, <b>Norte +</b> e <b>para cima +</b> (Oeste, Sul e para baixo são negativos)."
+            },
             {
               "t": "texto",
               "html": "Tempo: 6 min = 0,1 h. A velocidade em relação ao solo deve ser, em cada direção:"
@@ -329,19 +297,19 @@
             },
             {
               "t": "texto",
-              "html": "Pela independência dos movimentos, componente por componente (Norte e para cima positivos; o vento sopra para o Sul e para baixo):"
+              "html": "Pela independência dos movimentos, componente por componente. O vento tem +30 km/h (Leste), −20 km/h (Sul) e −1 km/h (para baixo):"
             },
             {
               "t": "eq",
-              "tex": "\\text{Leste:}\\ 200 - 30 = 170\\ \\text{km/h}"
+              "tex": "\\text{Leste:}\\ 200 - 30 = +170\\ \\text{km/h}"
             },
             {
               "t": "eq",
-              "tex": "\\text{Norte:}\\ 200 - (-20) = 220\\ \\text{km/h}"
+              "tex": "\\text{Norte:}\\ 200 - (-20) = +220\\ \\text{km/h}"
             },
             {
               "t": "eq",
-              "tex": "\\text{vertical:}\\ 10 - (-1) = 11\\ \\text{km/h para cima}"
+              "tex": "\\text{vertical:}\\ 10 - (-1) = +11\\ \\text{km/h (para cima)}"
             },
             {
               "t": "gabarito",
@@ -357,5 +325,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa marcar o tracejado azul. Além disso, indique que, para cada eixo cartesiano, adota-se um padrão positivo e negativo. Leste +, Norte + e Para cima +.",
+    "atualizadoEm": "2026-12-12"
+  }
 }
