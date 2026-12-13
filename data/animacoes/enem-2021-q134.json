@@ -1,0 +1,67 @@
+{
+  "id": "enem-2021-q134",
+  "formato": "aula",
+  "titulo": "As barras do sino dos ventos",
+  "conceitos": [
+    "Ondas estacionárias",
+    "Velocidade do som"
+  ],
+  "metodos": [
+    {
+      "nome": "Frequência e velocidade",
+      "telas": [
+        {
+          "titulo": "A velocidade do som",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O som de todas as barras se propaga no <b>mesmo meio</b>, o ar: a velocidade de propagação é a mesma."
+            },
+            {
+              "t": "eq",
+              "tex": "v_{1} = v_{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência fundamental",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada barra vibra numa onda estacionária; no modo fundamental, o comprimento de onda é proporcional ao comprimento da barra. Mesmo material e espessura: a onda tem a mesma velocidade nas barras."
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\lambda\\, \\marca{f}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{f}{f} = \\dfrac{v}{\\lambda}",
+              "mover": [
+                "f"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Barra 1, a menor: λ menor e frequência maior (som mais agudo)."
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1} > f_{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

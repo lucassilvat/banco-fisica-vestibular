@@ -1,0 +1,91 @@
+{
+  "id": "enem-2022-q111",
+  "formato": "aula",
+  "titulo": "O disjuntor da ducha",
+  "conceitos": [
+    "Potência elétrica",
+    "Calor sensível"
+  ],
+  "metodos": [
+    {
+      "nome": "Potência e corrente",
+      "telas": [
+        {
+          "titulo": "A potência máxima",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A potência máxima é a do nível <b>superquente</b>: 3 L/min com ΔT = 30 °C. (6 L/min com 15 °C dá o mesmo: o dobro da vazão com metade do aquecimento.)"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{m\\, c\\, \\Delta T}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "Em 1 min = 60 s passam 3 L = 3 000 g de água:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{\\marca{a}{3\\,000} \\cdot 4,2 \\cdot 30}{\\marca{b}{60}}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 50 \\cdot 4,2 \\cdot 30",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "P = 6\\,300\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente máxima",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P = \\marca{u}{U}\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P}{\\marca{u}{U}} = i",
+              "mover": [
+                "u"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{6\\,300}{220} \\approx 28,6\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "O múltiplo de 5 A imediatamente superior a 28,6 A é <b>30 A</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

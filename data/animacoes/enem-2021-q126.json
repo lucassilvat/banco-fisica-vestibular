@@ -1,0 +1,92 @@
+{
+  "id": "enem-2021-q126",
+  "formato": "aula",
+  "titulo": "Qual panela é mais econômica",
+  "conceitos": [
+    "Condução térmica (lei de Fourier)"
+  ],
+  "metodos": [
+    {
+      "nome": "Lei de Fourier",
+      "telas": [
+        {
+          "titulo": "Panelas de um material",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta Q}{\\Delta t} = k\\, A\\, \\dfrac{\\Delta T}{d}"
+            },
+            {
+              "t": "texto",
+              "html": "Mesma área, mesma espessura total d e mesmo ΔT: a panela mais econômica é a de maior taxa de condução, isto é, a de maior condutividade."
+            },
+            {
+              "t": "texto",
+              "html": "Alumínio: k = 20 W/m K. Ferro: k = 8 W/m K."
+            }
+          ]
+        },
+        {
+          "titulo": "A panela de cobre e aço",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta Q}{\\Delta t} = A\\, \\dfrac{\\Delta T}{\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Com d₁ = d₂ = d/2 (cobre: 40; aço: 5), o denominador fica:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d/2}{40} + \\dfrac{d/2}{5}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d}{80} + \\dfrac{d}{10}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d + 8\\, d}{80} = \\dfrac{9\\, d}{80}"
+            }
+          ]
+        },
+        {
+          "titulo": "A comparação",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta Q}{\\Delta t} = A\\, \\dfrac{\\Delta T}{\\dfrac{9\\, d}{80}}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta Q}{\\Delta t} = \\dfrac{80}{9}\\, A\\, \\dfrac{\\Delta T}{d}"
+            },
+            {
+              "t": "texto",
+              "html": "É como uma panela de condutividade 80/9 ≈ 8,9 W/m K."
+            },
+            {
+              "t": "texto",
+              "html": "Da maior para a menor taxa (da mais para a menos econômica): alumínio (20), cobre-aço (≈ 8,9) e ferro (8)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

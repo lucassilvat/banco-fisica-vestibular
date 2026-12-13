@@ -247,6 +247,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 52. v2.29.0: ENEM 2025 (14 questões) no formato aula, as primeiras do ENEM. Todas aprovadas pelo Lucas. ENEM 2026 ainda não está no banco: falta o caderno do 2º dia (Ciências da
     Natureza) e o gabarito oficial.
 53. v2.30.0: ENEM 2024 e 2023 (32 questões) no formato aula. Todas aprovadas pelo Lucas.
+54. v2.31.0: ENEM 2022 e 2021 (30 questões) no formato aula, publicadas no app de revisão; aguardando a revisão do Lucas.
 
 ## Pendências
 

@@ -1,0 +1,79 @@
+{
+  "id": "enem-2022-q124",
+  "formato": "aula",
+  "titulo": "A área dos painéis do Parque Solar",
+  "conceitos": [
+    "Potência e rendimento"
+  ],
+  "metodos": [
+    {
+      "nome": "Rendimento",
+      "telas": [
+        {
+          "titulo": "As relações",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A irradiância é a potência que chega por metro quadrado:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = I \\cdot A"
+            },
+            {
+              "t": "texto",
+              "html": "A eficiência é a fração dessa potência que vira potência elétrica (útil):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\eta = \\dfrac{P_{\\text{útil}}}{P_{\\text{total}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{útil}} = \\eta\\, I\\, A"
+            }
+          ]
+        },
+        {
+          "titulo": "A área",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A potência instalada é a potência útil, 150 MW = 150 × 10<sup>6</sup> W:"
+            },
+            {
+              "t": "eq",
+              "tex": "150 \\times 10^{6} = 0,20 \\cdot 1\\,500 \\cdot A"
+            },
+            {
+              "t": "eq",
+              "tex": "150 \\times 10^{6} = 300\\, A"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{150 \\times 10^{6}}{300}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 0,5 \\times 10^{6}\\ \\text{m}^{2} = 500\\,000\\ \\text{m}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "(A energia anual de 300 GWh não é necessária para o cálculo.)"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

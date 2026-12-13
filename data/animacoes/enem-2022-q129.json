@@ -1,0 +1,103 @@
+{
+  "id": "enem-2022-q129",
+  "formato": "aula",
+  "titulo": "Concreto ou água: quem esquenta mais",
+  "conceitos": [
+    "Calor sensível",
+    "Densidade"
+  ],
+  "metodos": [
+    {
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "A variação de temperatura",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = d\\, V\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta T = \\dfrac{Q}{d\\, V\\, c}"
+            },
+            {
+              "t": "texto",
+              "html": "Nas duas situações, a mesma energia Q é absorvida pelo mesmo volume V."
+            }
+          ]
+        },
+        {
+          "titulo": "A razão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Concreto: índice “con”; água: índice “ág”."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{\\dfrac{Q}{d_{\\text{con}}\\, V\\, c_{\\text{con}}}}{\\dfrac{Q}{d_{\\text{ág}}\\, V\\, c_{\\text{ág}}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{\\marca{a}{Q}}{d_{\\text{con}}\\, \\marca{b}{V}\\, c_{\\text{con}}} \\cdot \\dfrac{d_{\\text{ág}}\\, \\marca{c}{V}\\, c_{\\text{ág}}}{\\marca{d}{Q}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{d_{\\text{ág}}\\, c_{\\text{ág}}}{d_{\\text{con}}\\, c_{\\text{con}}}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Os valores",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As unidades são as mesmas em cima e embaixo: não é preciso converter."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{1\\,000 \\cdot 4,2}{2\\,500 \\cdot 0,8}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{4\\,200}{2\\,000} = 2,1"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

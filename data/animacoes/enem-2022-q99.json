@@ -1,0 +1,70 @@
+{
+  "id": "enem-2022-q99",
+  "formato": "aula",
+  "titulo": "Rotas como resistores",
+  "conceitos": [
+    "Primeira lei de Ohm"
+  ],
+  "metodos": [
+    {
+      "nome": "Lei de Ohm",
+      "telas": [
+        {
+          "titulo": "A resistência de cada rota",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela analogia com a lei de Ohm:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{U}{\\marca{i}{i}} = R",
+              "mover": [
+                "i"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "A rota de maior resistência é a mais congestionada; o aplicativo ordena da menor para a maior."
+            }
+          ]
+        },
+        {
+          "titulo": "A ordem das rotas",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "R_{1} = \\dfrac{510}{4} = 127,5"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{2} = \\dfrac{608}{4} = 152"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{3} = \\dfrac{575}{3} \\approx 191,7"
+            },
+            {
+              "t": "texto",
+              "html": "Em ordem crescente: rota 1, rota 2, rota 3."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

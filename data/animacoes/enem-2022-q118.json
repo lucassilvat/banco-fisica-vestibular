@@ -1,0 +1,763 @@
+{
+  "id": "enem-2022-q118",
+  "formato": "aula",
+  "titulo": "As bússolas em volta do fio",
+  "conceitos": [
+    "Campo magnético de fio retilíneo",
+    "Bússola"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "base": [
+          {
+            "t": "caminho",
+            "d": "M110,175 L530,175 L630,382 L10,382 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#f4f4f4"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                10,
+                384
+              ],
+              [
+                630,
+                384
+              ]
+            ],
+            "cor": "#999999",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                25
+              ],
+              [
+                320,
+                262
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 7
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                386
+              ],
+              [
+                320,
+                435
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 7
+          },
+          {
+            "t": "seta",
+            "de": [
+              345,
+              110
+            ],
+            "para": [
+              345,
+              40
+            ],
+            "cor": "#111111",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 80,
+            "txt": "i",
+            "negrito": true,
+            "tam": 20,
+            "ancora": "start"
+          },
+          {
+            "t": "caminho",
+            "d": "M130,262 a190,66 0 1,0 380,0 a190,66 0 1,0 -380,0",
+            "cor": "#111111",
+            "larg": 2.2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 97.5,
+            "y": 235.0,
+            "txt": "A",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 161.3,
+            "y": 324.0,
+            "txt": "B",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 478.7,
+            "y": 324.0,
+            "txt": "C",
+            "negrito": true,
+            "tam": 18
+          }
+        ],
+        "alt-a": [
+          {
+            "t": "caminho",
+            "d": "M109.5,229.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M187.9,239.3 L158.2,220.4 L152.7,237.6 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M123.0,218.7 L158.2,220.4 L152.7,237.6 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M173.3,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M244.8,295.5 L213.4,311.2 L225.3,324.7 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M193.8,340.4 L213.4,311.2 L225.3,324.7 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M374.7,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M395.2,295.5 L414.7,324.7 L426.6,311.2 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M446.2,340.4 L414.7,324.7 L426.6,311.2 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          }
+        ],
+        "alt-b": [
+          {
+            "t": "caminho",
+            "d": "M109.5,229.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M123.0,218.7 L152.7,237.6 L158.2,220.4 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M187.9,239.3 L152.7,237.6 L158.2,220.4 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M173.3,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M193.8,340.4 L225.3,324.7 L213.4,311.2 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M244.8,295.5 L225.3,324.7 L213.4,311.2 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M374.7,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M446.2,340.4 L426.6,311.2 L414.7,324.7 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M395.2,295.5 L426.6,311.2 L414.7,324.7 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "caminho",
+            "d": "M109.5,229.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M125.7,245.4 L159.8,236.9 L151.1,221.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M185.2,212.6 L159.8,236.9 L151.1,221.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M173.3,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M189.5,334.4 L223.7,325.9 L215.0,310.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M249.1,301.6 L223.7,325.9 L215.0,310.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M374.7,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M390.9,334.4 L425.0,325.9 L416.3,310.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M450.5,301.6 L425.0,325.9 L416.3,310.1 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "caminho",
+            "d": "M109.5,229.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M180.1,205.5 L149.2,222.5 L161.7,235.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M130.8,252.5 L149.2,222.5 L161.7,235.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M173.3,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M187.2,306.9 L216.4,326.5 L222.2,309.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M251.5,329.0 L216.4,326.5 L222.2,309.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M374.7,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M388.5,329.0 L423.6,326.5 L417.8,309.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M452.8,306.9 L423.6,326.5 L417.8,309.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "caminho",
+            "d": "M109.5,229.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M130.8,252.5 L161.7,235.5 L149.2,222.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M180.1,205.5 L161.7,235.5 L149.2,222.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M173.3,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M251.5,329.0 L222.2,309.5 L216.4,326.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M187.2,306.9 L222.2,309.5 L216.4,326.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          },
+          {
+            "t": "caminho",
+            "d": "M374.7,318.0 a46,27 0 1,0 92,0 a46,27 0 1,0 -92,0",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M452.8,306.9 L417.8,309.5 L423.6,326.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "caminho",
+            "d": "M388.5,329.0 L417.8,309.5 L423.6,326.5 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#111111"
+          }
+        ],
+        "giro": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                254.2,
+                157.5
+              ],
+              [
+                259.4,
+                161.0
+              ],
+              [
+                266.4,
+                164.1
+              ],
+              [
+                275.0,
+                166.9
+              ],
+              [
+                285.0,
+                169.1
+              ],
+              [
+                296.1,
+                170.7
+              ],
+              [
+                307.8,
+                171.7
+              ],
+              [
+                320.0,
+                172.0
+              ],
+              [
+                332.2,
+                171.7
+              ],
+              [
+                343.9,
+                170.7
+              ],
+              [
+                355.0,
+                169.1
+              ],
+              [
+                365.0,
+                166.9
+              ],
+              [
+                373.6,
+                164.1
+              ],
+              [
+                380.6,
+                161.0
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "seta",
+            "de": [
+              365.0,
+              166.9
+            ],
+            "para": [
+              393.8,
+              153.5
+            ],
+            "cor": "#c8321e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 130,
+            "txt": "anti-horário (visto de cima)",
+            "cor": "#c8321e"
+          }
+        ],
+        "campo": [
+          {
+            "t": "seta",
+            "de": [
+              293.6,
+              327.4
+            ],
+            "para": [
+              346.4,
+              327.4
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              507.1,
+              250.5
+            ],
+            "para": [
+              490.8,
+              233.1
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              313.4,
+              196.0
+            ],
+            "para": [
+              261.3,
+              199.2
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              130.0,
+              262.0
+            ],
+            "para": [
+              137.4,
+              280.2
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 545,
+            "y": 140,
+            "txt": "campo tangente",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 440
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O campo do fio",
+          "cena": {
+            "mostrar": [
+              "base",
+              "giro",
+              "campo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As linhas de campo de um fio retilíneo são <b>circunferências</b> centradas no fio, no plano perpendicular a ele."
+            },
+            {
+              "t": "texto",
+              "html": "Regra da mão direita envolvente: polegar no sentido da corrente (para cima); os dedos curvam no sentido do campo. Visto de cima, o campo gira no sentido <b>anti-horário</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A agulha de cada bússola fica <b>tangente</b> à circunferência, com o polo norte (ponta escura) no sentido do campo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As agulhas apontam para fora, afastando-se do fio. O campo do fio é tangente às circunferências em volta dele, não na direção do fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As agulhas apontam para o fio. O campo do fio é tangente às circunferências em volta dele, não na direção do fio."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As três agulhas apontam no mesmo sentido, como no campo da Terra. O campo do fio muda de direção em volta dele, sempre tangente às circunferências."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "As agulhas são tangentes à circunferência, e o norte acompanha o giro anti-horário visto de cima: em A, para a frente e para a esquerda; em B, para a direita; em C, para trás e para a direita."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As agulhas são tangentes, mas o norte gira no sentido horário visto de cima: seria o campo de uma corrente para baixo."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "base",
+              "alt-d",
+              "giro"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a configuração D está correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

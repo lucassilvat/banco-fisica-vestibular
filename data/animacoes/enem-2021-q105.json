@@ -1,0 +1,1988 @@
+{
+  "id": "enem-2021-q105",
+  "formato": "aula",
+  "titulo": "Uma lâmpada de cada vez",
+  "conceitos": [
+    "Circuitos elétricos",
+    "Interruptores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "alt-a": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                125
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                115
+              ],
+              [
+                96,
+                115
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                125
+              ],
+              [
+                88,
+                125
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 46,
+            "cor": "#cfe8cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 165,
+            "txt": "VERDE",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                40
+              ],
+              [
+                370,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 160,
+            "r": 46,
+            "cor": "#f3c9c4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 165,
+            "txt": "VERMELHA",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                40
+              ],
+              [
+                490,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 160,
+            "r": 46,
+            "cor": "#c9daf3",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 165,
+            "txt": "AZUL",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                206
+              ],
+              [
+                250,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                206
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                370
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                330
+              ],
+              [
+                490,
+                330
+              ],
+              [
+                490,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "alt-b": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                125
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                115
+              ],
+              [
+                96,
+                115
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                125
+              ],
+              [
+                88,
+                125
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 46,
+            "cor": "#cfe8cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 165,
+            "txt": "VERDE",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                40
+              ],
+              [
+                370,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 160,
+            "r": 46,
+            "cor": "#f3c9c4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 165,
+            "txt": "VERMELHA",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                40
+              ],
+              [
+                490,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 160,
+            "r": 46,
+            "cor": "#c9daf3",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 165,
+            "txt": "AZUL",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                206
+              ],
+              [
+                250,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                206
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                330
+              ],
+              [
+                490,
+                330
+              ],
+              [
+                490,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                370
+              ],
+              [
+                250,
+                410
+              ],
+              [
+                370,
+                410
+              ],
+              [
+                370,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                125
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                115
+              ],
+              [
+                96,
+                115
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                125
+              ],
+              [
+                88,
+                125
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 46,
+            "cor": "#cfe8cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 165,
+            "txt": "VERDE",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                40
+              ],
+              [
+                370,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 160,
+            "r": 46,
+            "cor": "#f3c9c4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 165,
+            "txt": "VERMELHA",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                40
+              ],
+              [
+                490,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 160,
+            "r": 46,
+            "cor": "#c9daf3",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 165,
+            "txt": "AZUL",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                206
+              ],
+              [
+                250,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                206
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                330
+              ],
+              [
+                370,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                330
+              ],
+              [
+                490,
+                330
+              ],
+              [
+                490,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                125
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                115
+              ],
+              [
+                96,
+                115
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                125
+              ],
+              [
+                88,
+                125
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 46,
+            "cor": "#cfe8cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 165,
+            "txt": "VERDE",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                40
+              ],
+              [
+                370,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 160,
+            "r": 46,
+            "cor": "#f3c9c4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 165,
+            "txt": "VERMELHA",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                40
+              ],
+              [
+                490,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 160,
+            "r": 46,
+            "cor": "#c9daf3",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 165,
+            "txt": "AZUL",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                206
+              ],
+              [
+                250,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                206
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                370
+              ],
+              [
+                250,
+                410
+              ],
+              [
+                310,
+                410
+              ],
+              [
+                310,
+                330
+              ],
+              [
+                370,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                370
+              ],
+              [
+                370,
+                410
+              ],
+              [
+                490,
+                410
+              ],
+              [
+                490,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                40
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                125
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                115
+              ],
+              [
+                96,
+                115
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                125
+              ],
+              [
+                88,
+                125
+              ]
+            ],
+            "cor": "tinta",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 46,
+            "cor": "#cfe8cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 165,
+            "txt": "VERDE",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                40
+              ],
+              [
+                370,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 160,
+            "r": 46,
+            "cor": "#f3c9c4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 165,
+            "txt": "VERMELHA",
+            "negrito": true,
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                40
+              ],
+              [
+                490,
+                114
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 160,
+            "r": 46,
+            "cor": "#c9daf3",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 165,
+            "txt": "AZUL",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                206
+              ],
+              [
+                250,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                206
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 290,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 284,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 330,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "circ",
+            "x": 370,
+            "y": 370,
+            "r": 5.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 388,
+            "y": 364,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                290
+              ],
+              [
+                370,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                330
+              ],
+              [
+                490,
+                330
+              ],
+              [
+                490,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                370
+              ],
+              [
+                370,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          }
+        ],
+        "simbolo": [
+          {
+            "t": "circ",
+            "x": 220,
+            "y": 200,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 200,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 420,
+            "y": 200,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                200
+              ],
+              [
+                320,
+                270
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 220,
+            "y": 180,
+            "txt": "A",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 180,
+            "txt": "B",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 180,
+            "txt": "C",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                200
+              ],
+              [
+                227,
+                200
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 4
+          },
+          {
+            "t": "rotulo",
+            "x": 270,
+            "y": 230,
+            "txt": "AB fechado",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 400,
+            "y": 240,
+            "txt": "BC aberto",
+            "cor": "mudo"
+          }
+        ]
+      },
+      "altura": 440
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Como os interruptores funcionam",
+          "cena": {
+            "mostrar": [
+              "simbolo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada interruptor tem um ponto comum, <b>B</b>, que fica ligado ao <b>A</b> ou ao <b>C</b>: quando fecha AB, abre BC, e vice-versa."
+            },
+            {
+              "t": "texto",
+              "html": "Uma lâmpada acende quando o seu terminal de baixo fica ligado ao polo de baixo da bateria (pelo ponto B do 1º interruptor); o terminal de cima já está ligado ao fio de cima."
+            },
+            {
+              "t": "texto",
+              "html": "Com dois interruptores há 4 combinações de posições. O circuito certo acende <b>uma lâmpada de cada vez</b> e permite acender cada uma delas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o 1º interruptor em AB, acende só a verde. Em BC, a corrente chega ao ponto A do 2º, onde está a vermelha: com o 2º em BC, acende só a vermelha; com o 2º em AB, a azul também fica ligada à bateria e acende junto. A azul nunca acende sozinha."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o 1º interruptor em AB, acende a verde. Em BC, a corrente vai pelo fio de baixo até o ponto C do 2º: com o 2º em BC, acende a azul. A vermelha, ligada ao ponto A do 2º, nunca recebe corrente da bateria."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O fio que une os pontos B dos dois interruptores liga a azul direto à bateria: ela fica sempre acesa, junto com a verde ou com a vermelha."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "1º em AB: só a verde. 1º em BC: a corrente vai até o ponto B do 2º; com o 2º em AB, acende só a vermelha; com o 2º em BC, só a azul. Cada lâmpada acende sozinha."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os pontos A estão ligados entre si: com o 1º interruptor em AB, a verde e a vermelha acendem juntas (e a azul também, se o 2º estiver em AB)."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só o circuito D satisfaz a necessidade do garoto."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+}

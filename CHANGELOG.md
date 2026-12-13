@@ -4,6 +4,18 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.31.0 — 2026-12-13
+
+- **ENEM 2022 e 2021 no formato aula** (30 questões: 16 de 2022 e 14 de 2021), em revisão pelo Lucas.
+  Alternativa por alternativa nas conceituais e nas de figuras, todas desenhadas: forças na muleta (2022
+  Q108), bússolas em volta do fio com o sentido de giro (Q118), associações de baterias (Q119), circuitos com
+  dois interruptores (2021 Q105) e forças magnéticas no haltere (Q121). Direto ao gabarito nas de cálculo.
+- Desenhos: barreiras de pneus e de blocos antes e depois do choque (2022 Q92), barco, geleira e os dois
+  sinais (Q95), luz engarrafada (Q96), lançamento horizontal e jato vertical com simulação (Q105), balanço
+  com as forças no ponto mais baixo (Q126), gráfico de barras da placa solar (Q132), lanterna com a pilha
+  invertida (Q133); eletrocardiograma (2021 Q99), ilha de calor e brisa (Q111) e o disparo do canhão B,
+  com simulação (Q128).
+
 ## v2.30.0 — 2026-12-12
 
 - **ENEM 2024 e 2023 no formato aula** (32 questões; a 2023 Q98, piloto no formato antigo, foi refeita).
