@@ -301,26 +301,30 @@
           {
             "t": "seta",
             "de": [
-              340,
-              250
-            ],
-            "para": [
-              270,
+              300,
               300
             ],
+            "para": [
+              220,
+              255
+            ],
             "cor": "mudo",
-            "larg": 2.5,
-            "tracejado": true,
-            "vetor": false
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              214,
+              248
+            ],
+            "ancora": "end"
           },
           {
             "t": "texto",
-            "x": 420,
-            "y": 250,
-            "txt": "chega indo para a esquerda",
+            "x": 205,
+            "y": 268,
+            "txt": "velocidade de Calvin",
             "mudo": true,
             "tam": 11,
-            "ancora": "start"
+            "ancora": "end"
           }
         ],
         "forcas": [
@@ -478,5 +482,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Ajuste a seta cinza, indicando que aquela é a velocidade de calvin. Coloque-a no centro da bola.",
+    "atualizadoEm": "2026-12-13"
+  }
 }

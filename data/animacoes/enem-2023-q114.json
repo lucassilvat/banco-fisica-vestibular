@@ -66,9 +66,9 @@
           },
           {
             "t": "ret",
-            "x": 150,
+            "x": 140,
             "y": 54,
-            "w": 40,
+            "w": 120,
             "h": 16,
             "cor": "#999999",
             "borda": "#111111",
@@ -76,7 +76,7 @@
           },
           {
             "t": "texto",
-            "x": 170,
+            "x": 200,
             "y": 44,
             "txt": "emissor e detector",
             "mudo": true,
@@ -103,27 +103,36 @@
         ],
         "eco1": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                165,
-                72
-              ],
-              [
-                215,
-                200
-              ],
-              [
-                265,
-                72
-              ]
+            "t": "seta",
+            "de": [
+              158,
+              72
             ],
-            "cor": "#ffd400",
-            "larg": 3
+            "para": [
+              158,
+              198
+            ],
+            "cor": "#e0b000",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              168,
+              198
+            ],
+            "para": [
+              168,
+              74
+            ],
+            "cor": "#e0b000",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "rotulo",
-            "x": 250,
+            "x": 100,
             "y": 130,
             "txt": "1º eco: 0,5 s",
             "cor": "peso"
@@ -131,35 +140,36 @@
         ],
         "eco2": [
           {
-            "t": "linha",
-            "pontos": [
-              [
-                160,
-                72
-              ],
-              [
-                230,
-                200
-              ],
-              [
-                260,
-                280
-              ],
-              [
-                290,
-                200
-              ],
-              [
-                340,
-                72
-              ]
+            "t": "seta",
+            "de": [
+              236,
+              72
+            ],
+            "para": [
+              236,
+              278
             ],
             "cor": "perigo",
-            "larg": 3
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              246,
+              278
+            ],
+            "para": [
+              246,
+              74
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
           },
           {
             "t": "rotulo",
-            "x": 330,
+            "x": 310,
             "y": 300,
             "txt": "2º eco: 1,1 s",
             "cor": "perigo"
@@ -231,5 +241,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Considere uma incidência perpendicular. Faça dois raios com cores diferentes, como você fez, mas distantes lateralmente, saindo do mesmo emissor.",
+    "atualizadoEm": "2026-12-13"
+  }
 }

@@ -1955,7 +1955,19 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Um único resistor leva a corrente dos dois LEDs, 2,0 mA. Nele ficam 1,5 kΩ · 2,0 mA = 3,0 V, e sobram só 1,5 V para os LEDs: não acendem."
+              "html": "Os LEDs estão em paralelo, com a mesma tensão. Para acenderem, cada um fica com 3,0 V, e o resistor com o resto:"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{R} = 4,5 - 3,0 = 1,5\\ \\text{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{R} = \\dfrac{U_{R}}{R} = \\dfrac{1,5}{1,5 \\cdot 10^{3}} = 1,0 \\cdot 10^{-3}\\ \\text{A} = 1,0\\ \\text{mA}"
+            },
+            {
+              "t": "texto",
+              "html": "Essa corrente se divide entre os dois LEDs: 0,5 mA para cada um. Eles acendem, mas não operam com I<sub>máx</sub> = 1,0 mA, como a questão pede."
             }
           ]
         },
@@ -2035,7 +2047,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Os LEDs estão invertidos e o único resistor levaria a corrente dos dois."
+              "html": "Os LEDs estão invertidos: a corrente não passa e eles não acendem."
             }
           ]
         },
@@ -2065,5 +2077,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "O gabarito está correto. Porém, você assume que a corrente seria 2 mA (1 mA para cada LED) e chega à conclusão de que a tensão no LED não seria suficiente, portanto, ele não acenderia. Porém, há corrente passando por ele. Assuma que o LED recebe os 3 V e a partir daí calcule qual seria a corrente no resistor. Você vai perceber que a corrente no resistor seria de 1 mA e que, ao se dividir, teríamos 0,5 mA para cada LED. Dessa forma, o LED não opera na corrente máxima conforme a questão pede.",
+    "atualizadoEm": "2026-12-13"
+  }
 }

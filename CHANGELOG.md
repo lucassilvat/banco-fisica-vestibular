@@ -14,6 +14,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   (Q118), gráfico do nível sonoro (Q124); circuito das lâmpadas (2023 Q98), polias (Q102), lançamento
   vertical com simulação (Q106), ecos no subsolo (Q114) e forças na carga do caminhão (Q130).
 - 2024 Q102 (anulada) com a conta que mostra a incompatibilidade dos dados e o gabarito pretendido.
+- Revisão do Lucas: 29 aprovadas; 3 refeitas — 2023 Q114 com incidência perpendicular (dois raios de
+  cores diferentes, lado a lado, saindo do mesmo emissor); 2024 Q106 com a seta da velocidade de Calvin
+  saindo do centro dele; 2024 Q109, alternativa A, supondo os LEDs a 3,0 V: 1,0 mA no resistor, 0,5 mA em
+  cada LED, abaixo de I<sub>máx</sub>.
 - Publicadas no app de revisão; aguardam a revisão do Lucas.
 
 ## v2.29.0 — 2026-12-12
