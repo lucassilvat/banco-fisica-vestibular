@@ -305,23 +305,32 @@
               300
             ],
             "para": [
-              220,
-              255
+              225,
+              342
             ],
             "cor": "mudo",
             "larg": 3.5,
             "rotulo": "v",
             "rot_em": [
-              214,
-              248
+              218,
+              330
             ],
             "ancora": "end"
           },
           {
             "t": "texto",
-            "x": 205,
-            "y": 268,
-            "txt": "velocidade de Calvin",
+            "x": 210,
+            "y": 296,
+            "txt": "velocidade de Calvin imediatamente",
+            "mudo": true,
+            "tam": 11,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 310,
+            "txt": "antes de tocar o chão",
             "mudo": true,
             "tam": 11,
             "ancora": "end"
@@ -447,7 +456,7 @@
             },
             {
               "t": "texto",
-              "html": "Pelos quadrinhos, Calvin é lançado para a esquerda: ao tocar o chão, tende a deslizar para a esquerda, e o atrito aponta para a <b>direita</b>."
+              "html": "Pelos quadrinhos, Calvin é lançado para a esquerda: imediatamente antes de tocar o chão, sua velocidade aponta para a esquerda e para baixo. Ao tocar o chão, ele tende a deslizar para a esquerda, e o atrito aponta para a <b>direita</b>."
             }
           ]
         },
@@ -485,7 +494,7 @@
   "atualizadoEm": "2026-11-15T09:00:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "Ajuste a seta cinza, indicando que aquela é a velocidade de calvin. Coloque-a no centro da bola.",
+    "comentario": "Mostre a velocidade de Calvin 'imediatamente antes' de tocar o chão. A velocidade está apontando para a esquerda e para cima.",
     "atualizadoEm": "2026-12-13"
   }
 }
