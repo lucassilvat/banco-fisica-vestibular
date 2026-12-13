@@ -1,0 +1,65 @@
+{
+  "id": "enem-2023-q133",
+  "formato": "aula",
+  "titulo": "Quantas radiografias por ano de voo",
+  "conceitos": [
+    "Grandezas e unidades",
+    "Radiação"
+  ],
+  "metodos": [
+    {
+      "nome": "Dose anual",
+      "telas": [
+        {
+          "titulo": "A dose do ano",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Tempo de cruzeiro por ano: 80% das 1 000 h."
+            },
+            {
+              "t": "eq",
+              "tex": "0,8 \\cdot 1\\,000 = 800\\ \\text{h}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{dose} = 800\\ \\text{h} \\cdot 2\\ \\mu\\text{Sv/h} = 1\\,600\\ \\mu\\text{Sv}"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\,600\\ \\mu\\text{Sv} = 1,6\\ \\text{mSv}"
+            }
+          ]
+        },
+        {
+          "titulo": "Em radiografias",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Cada radiografia torácica corresponde a 0,2 mSv:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1,6}{0,2} = 8"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}

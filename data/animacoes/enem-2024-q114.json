@@ -1,0 +1,276 @@
+{
+  "id": "enem-2024-q114",
+  "formato": "aula",
+  "titulo": "Onde pôr o chumbo para balancear a roda",
+  "conceitos": [
+    "Centro de massa"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "roda": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 190,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 140,
+            "cor": "#dcdcdc",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                40
+              ],
+              [
+                320,
+                390
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                215
+              ],
+              [
+                500,
+                215
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.2,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 355.2,
+            "y": 47.0,
+            "r": 9,
+            "cor": "#ffd400",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 371.2,
+            "y": 52.0,
+            "txt": "1",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 152.0,
+            "y": 184.6,
+            "r": 9,
+            "cor": "#ffd400",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 136.0,
+            "y": 189.6,
+            "txt": "2",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 184.0,
+            "y": 314.2,
+            "r": 9,
+            "cor": "#ffd400",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 168.0,
+            "y": 319.2,
+            "txt": "3",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 353.6,
+            "y": 378.2,
+            "r": 9,
+            "cor": "#ffd400",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 369.6,
+            "y": 383.2,
+            "txt": "4",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 454.4,
+            "y": 109.4,
+            "r": 9,
+            "cor": "#ffd400",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 470.4,
+            "y": 114.4,
+            "txt": "5",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 353.6,
+            "y": 186.2,
+            "r": 9,
+            "cor": "#e07a3a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 367.6,
+            "y": 192.2,
+            "txt": "CM",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          }
+        ],
+        "correcao": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                353.6,
+                186.2
+              ],
+              [
+                184.0,
+                314.2
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              240.0,
+              274.2
+            ],
+            "para": [
+              192.0,
+              307.8
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 290,
+            "y": 420,
+            "txt": "chumbo do lado oposto ao CM: ponto 3",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Centro de massa",
+      "telas": [
+        {
+          "titulo": "O desbalanceamento",
+          "cena": {
+            "mostrar": [
+              "roda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na figura, o centro de massa (CM) está deslocado do centro geométrico (cruzamento das linhas tracejadas) para cima e para a direita."
+            },
+            {
+              "t": "texto",
+              "html": "Uma massa adicional puxa o centro de massa do conjunto na direção em que é colocada."
+            }
+          ]
+        },
+        {
+          "titulo": "O ponto",
+          "cena": {
+            "mostrar": [
+              "roda",
+              "correcao"
+            ],
+            "destacar": [
+              "correcao"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para trazer o CM de volta ao centro, a peça deve ficar do lado <b>oposto</b>, sobre a reta que passa pelo CM e pelo centro: embaixo e à esquerda, no ponto 3."
+            },
+            {
+              "t": "texto",
+              "html": "Os pontos 2 e 4 corrigiriam só uma parte do deslocamento; 1 e 5 piorariam o desbalanceamento."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}

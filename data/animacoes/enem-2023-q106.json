@@ -1,0 +1,283 @@
+{
+  "id": "enem-2023-q106",
+  "formato": "aula",
+  "titulo": "Velocidade e aceleração no ponto mais alto",
+  "conceitos": [
+    "Lançamento vertical",
+    "Aceleração"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "trajetoria": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240,
+                360
+              ],
+              [
+                240,
+                80
+              ]
+            ],
+            "cor": "mudo",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                160,
+                370
+              ],
+              [
+                320,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 240,
+            "y": 395,
+            "txt": "ponto de lançamento",
+            "mudo": true,
+            "tam": 11
+          },
+          {
+            "t": "circ",
+            "x": 240,
+            "y": 300,
+            "r": 9,
+            "cor": null,
+            "borda": "mudo",
+            "larg": 1.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              260,
+              300
+            ],
+            "para": [
+              260,
+              230
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 272,
+            "y": 270,
+            "txt": "v (subindo)",
+            "cor": "normal",
+            "ancora": "start",
+            "tam": 12
+          },
+          {
+            "t": "circ",
+            "x": 240,
+            "y": 200,
+            "r": 9,
+            "cor": null,
+            "borda": "mudo",
+            "larg": 1.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              260,
+              200
+            ],
+            "para": [
+              260,
+              165
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "vetor": false
+          }
+        ],
+        "topo": [
+          {
+            "t": "circ",
+            "x": 240,
+            "y": 90,
+            "r": 11,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "rotulo",
+            "x": 330,
+            "y": 80,
+            "txt": "altura máxima: v = 0",
+            "cor": "normal"
+          },
+          {
+            "t": "seta",
+            "de": [
+              240,
+              104
+            ],
+            "para": [
+              240,
+              170
+            ],
+            "cor": "perigo",
+            "larg": 4,
+            "rotulo": "a",
+            "rot_em": [
+              226,
+              150
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 226,
+            "y": 170,
+            "txt": "= g, para baixo",
+            "cor": "perigo",
+            "negrito": true,
+            "ancora": "end",
+            "tam": 12
+          }
+        ],
+        "bola": [
+          {
+            "t": "circ",
+            "x": 240,
+            "y": 355,
+            "r": 11,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ]
+      },
+      "animacoes": {
+        "sobe": {
+          "alvo": "bola",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -265
+                ]
+              ],
+              "duracao": 1.2,
+              "velocidades": [
+                1,
+                0
+              ]
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  -265
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 1.2,
+              "velocidades": [
+                0,
+                1
+              ]
+            }
+          ],
+          "pausa": 0.8
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Na altura máxima",
+      "telas": [
+        {
+          "titulo": "A velocidade",
+          "cena": {
+            "mostrar": [
+              "trajetoria",
+              "bola"
+            ],
+            "animar": [
+              "sobe"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na altura máxima, a esfera para de subir e começa a descer: nesse instante, a velocidade é <b>nula</b>."
+            },
+            {
+              "t": "eq",
+              "tex": "v = 0"
+            }
+          ]
+        },
+        {
+          "titulo": "A aceleração",
+          "cena": {
+            "mostrar": [
+              "trajetoria",
+              "topo"
+            ],
+            "destacar": [
+              "topo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Durante todo o voo, a única força é o peso: a aceleração é a da gravidade, constante e <b>para baixo</b>, inclusive no ponto mais alto."
+            },
+            {
+              "t": "eq",
+              "tex": "\\vec{a} = \\vec{g} \\neq 0"
+            },
+            {
+              "t": "texto",
+              "html": "Se a aceleração fosse nula ali, a esfera ficaria parada no ar."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}

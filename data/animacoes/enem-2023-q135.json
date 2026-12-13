@@ -1,0 +1,73 @@
+{
+  "id": "enem-2023-q135",
+  "formato": "aula",
+  "titulo": "Carro com cabines ou caminhão sem paradas",
+  "conceitos": [
+    "Movimento uniforme",
+    "Velocidade média"
+  ],
+  "metodos": [
+    {
+      "nome": "Tempos de viagem",
+      "telas": [
+        {
+          "titulo": "O carro",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{\\Delta s}{v}"
+            },
+            {
+              "t": "texto",
+              "html": "Carro: em movimento e nas 10 cabines (3 min cada):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{480}{100} = 4,8\\ \\text{h} = 288\\ \\text{min}"
+            },
+            {
+              "t": "eq",
+              "tex": "288 + 10 \\cdot 3 = 318\\ \\text{min}"
+            }
+          ]
+        },
+        {
+          "titulo": "O caminhão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Caminhão, com cobrança automática, sem paradas:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{480}{80} = 6\\ \\text{h} = 360\\ \\text{min}"
+            },
+            {
+              "t": "eq",
+              "tex": "360 - 318 = 42\\ \\text{min}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}

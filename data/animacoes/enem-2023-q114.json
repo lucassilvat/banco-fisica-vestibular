@@ -1,0 +1,250 @@
+{
+  "id": "enem-2023-q114",
+  "formato": "aula",
+  "titulo": "A velocidade do som na camada líquida",
+  "conceitos": [
+    "Reflexão de ondas",
+    "Movimento uniforme"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "camadas": [
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 70,
+            "w": 420,
+            "h": 130,
+            "cor": "#a87452",
+            "borda": null
+          },
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 200,
+            "w": 420,
+            "h": 80,
+            "cor": "#aedcf5",
+            "borda": null
+          },
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 280,
+            "w": 420,
+            "h": 120,
+            "cor": "#a87452",
+            "borda": null
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 140,
+            "txt": "Rocha",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 246,
+            "txt": "Líquido",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 350,
+            "txt": "Rocha",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 18
+          },
+          {
+            "t": "ret",
+            "x": 140,
+            "y": 54,
+            "w": 120,
+            "h": 16,
+            "cor": "#999999",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 44,
+            "txt": "emissor e detector",
+            "mudo": true,
+            "tam": 11
+          },
+          {
+            "t": "cota",
+            "de": [
+              510,
+              200
+            ],
+            "para": [
+              510,
+              280
+            ],
+            "cor": "normal",
+            "rot_em": [
+              520,
+              244
+            ],
+            "ancora": "start",
+            "txt": "450 m"
+          }
+        ],
+        "eco1": [
+          {
+            "t": "seta",
+            "de": [
+              158,
+              72
+            ],
+            "para": [
+              158,
+              198
+            ],
+            "cor": "#e0b000",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              168,
+              198
+            ],
+            "para": [
+              168,
+              74
+            ],
+            "cor": "#e0b000",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 100,
+            "y": 130,
+            "txt": "1º eco: 0,5 s",
+            "cor": "peso"
+          }
+        ],
+        "eco2": [
+          {
+            "t": "seta",
+            "de": [
+              236,
+              72
+            ],
+            "para": [
+              236,
+              278
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              246,
+              278
+            ],
+            "para": [
+              246,
+              74
+            ],
+            "cor": "perigo",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 310,
+            "y": 300,
+            "txt": "2º eco: 1,1 s",
+            "cor": "perigo"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "A diferença entre os ecos",
+      "telas": [
+        {
+          "titulo": "O trecho no líquido",
+          "cena": {
+            "mostrar": [
+              "camadas",
+              "eco1",
+              "eco2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os dois ecos percorrem o mesmo caminho na rocha de cima. O 2º eco, além disso, desce e sobe a camada líquida."
+            },
+            {
+              "t": "texto",
+              "html": "A diferença entre os tempos é o tempo para atravessar o líquido duas vezes:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 1,1 - 0,5 = 0,6\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = 2 \\cdot 450 = 900\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A velocidade",
+          "cena": {
+            "mostrar": [
+              "camadas",
+              "eco2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{900}{0,6} = 1\\,500\\ \\text{m/s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}

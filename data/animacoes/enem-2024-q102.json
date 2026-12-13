@@ -1,0 +1,81 @@
+{
+  "id": "enem-2024-q102",
+  "formato": "aula",
+  "titulo": "A eficiência impossível da cafeteira",
+  "conceitos": [
+    "Potência e rendimento",
+    "Calor sensível"
+  ],
+  "metodos": [
+    {
+      "nome": "A conta",
+      "telas": [
+        {
+          "titulo": "A energia útil",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>Atenção:</b> esta questão foi <b>anulada</b> pelo INEP: os dados são incompatíveis, como mostra a conta. O gabarito B é a resposta provavelmente pretendida."
+            },
+            {
+              "t": "texto",
+              "html": "Energia para aquecer a água de 20 ºC a 100 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 500 \\cdot 4,2 \\cdot (100 - 20) = 168\\,000\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A eficiência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Energia fornecida pela cafeteira em 3 min = 180 s:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P\\, \\Delta t = 700 \\cdot 180 = 126\\,000\\ \\text{J}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\eta = \\dfrac{E_{útil}}{E_{fornecida}} = \\dfrac{168\\,000}{126\\,000} \\approx 133\\%"
+            },
+            {
+              "t": "texto",
+              "html": "Eficiência maior que 100% é impossível: a cafeteira não poderia ferver a água em 3 min. Daí a anulação."
+            },
+            {
+              "t": "texto",
+              "html": "A alternativa B (75%) sai da razão invertida, 126 000/168 000, que não é uma eficiência."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "texto",
+              "html": "(gabarito pretendido; questão anulada)"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-13"
+  }
+}
