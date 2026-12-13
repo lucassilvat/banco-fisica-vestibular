@@ -246,8 +246,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 51. v2.28.0: Fuvest 2019, 2018, 2017 e 2016 (56 questões) no formato aula. Todas aprovadas pelo Lucas.
 52. v2.29.0: ENEM 2025 (14 questões) no formato aula, as primeiras do ENEM. Todas aprovadas pelo Lucas. ENEM 2026 ainda não está no banco: falta o caderno do 2º dia (Ciências da
     Natureza) e o gabarito oficial.
-53. v2.30.0: ENEM 2024 e 2023 (32 questões) no formato aula. Publicadas no app de revisão, aguardando
-    o Lucas.
+53. v2.30.0: ENEM 2024 e 2023 (32 questões) no formato aula. Todas aprovadas pelo Lucas.
 
 ## Pendências
 
