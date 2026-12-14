@@ -5,351 +5,12 @@
   "conceitos": [
     "Refração da luz"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "base": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                30,
-                170
-              ],
-              [
-                285,
-                170
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 6
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                355,
-                170
-              ],
-              [
-                610,
-                170
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 6
-          },
-          {
-            "t": "texto",
-            "x": 560,
-            "y": 158,
-            "txt": "telhado",
-            "mudo": true
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                30,
-                400
-              ],
-              [
-                610,
-                400
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 3
-          },
-          {
-            "t": "texto",
-            "x": 560,
-            "y": 420,
-            "txt": "chão",
-            "mudo": true
-          },
-          {
-            "t": "circ",
-            "x": 70,
-            "y": 50,
-            "r": 24,
-            "cor": "#f5c400",
-            "borda": "#e0a000",
-            "larg": 2
-          },
-          {
-            "t": "texto",
-            "x": 70,
-            "y": 92,
-            "txt": "Sol",
-            "negrito": true
-          }
-        ],
-        "garrafa": [
-          {
-            "t": "caminho",
-            "d": "M290,95 L350,95 L352,300 Q352,322 320,322 Q288,322 288,300 Z",
-            "cor": "#111111",
-            "larg": 2.5,
-            "preench": "rgba(120,180,230,0.35)"
-          },
-          {
-            "t": "ret",
-            "x": 305,
-            "y": 80,
-            "w": 30,
-            "h": 15,
-            "cor": "#2a6fb0",
-            "borda": "#111111",
-            "larg": 2
-          },
-          {
-            "t": "texto",
-            "x": 380,
-            "y": 250,
-            "txt": "água",
-            "cor": "#2a6fb0",
-            "ancora": "start",
-            "negrito": true
-          }
-        ],
-        "sem": [
-          {
-            "t": "caminho",
-            "d": "M290,170 L350,170 L475,400 L415,400 Z",
-            "cor": "#e0a000",
-            "larg": 1,
-            "preench": "rgba(245,196,0,0.35)"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                415,
-                400
-              ],
-              [
-                475,
-                400
-              ]
-            ],
-            "cor": "#e0a000",
-            "larg": 8
-          },
-          {
-            "t": "texto",
-            "x": 500,
-            "y": 375,
-            "txt": "só um ponto iluminado",
-            "cor": "#b07800",
-            "tam": 13,
-            "ancora": "start"
-          }
-        ],
-        "raios": [
-          {
-            "t": "seta",
-            "de": [
-              120,
-              40
-            ],
-            "para": [
-              289,
-              112
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              150,
-              54
-            ],
-            "para": [
-              289,
-              132
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              180,
-              68
-            ],
-            "para": [
-              289,
-              152
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                289,
-                112
-              ],
-              [
-                345,
-                230
-              ],
-              [
-                318,
-                318
-              ]
-            ],
-            "cor": "#e0a000",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                289,
-                132
-              ],
-              [
-                330,
-                300
-              ]
-            ],
-            "cor": "#e0a000",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                289,
-                152
-              ],
-              [
-                300,
-                260
-              ],
-              [
-                322,
-                318
-              ]
-            ],
-            "cor": "#e0a000",
-            "larg": 2
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              120,
-              390
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              200,
-              395
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              290,
-              395
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              360,
-              395
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              450,
-              392
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "seta",
-            "de": [
-              320,
-              322
-            ],
-            "para": [
-              540,
-              385
-            ],
-            "cor": "#e0a000",
-            "larg": 2.5,
-            "vetor": false
-          },
-          {
-            "t": "rotulo",
-            "x": 500,
-            "y": 330,
-            "txt": "luz espalhada pelo cômodo",
-            "cor": "#b07800"
-          }
-        ]
-      }
-    }
-  },
   "metodos": [
     {
       "nome": "Alternativa por alternativa",
       "telas": [
         {
           "titulo": "A ideia",
-          "cena": {
-            "mostrar": [
-              "base",
-              "sem"
-            ]
-          },
           "blocos": [
             {
               "t": "texto",
@@ -363,12 +24,6 @@
         },
         {
           "titulo": "Alternativa A",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa"
-            ]
-          },
           "blocos": [
             {
               "t": "alternativa",
@@ -388,12 +43,6 @@
         },
         {
           "titulo": "Alternativa B",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa"
-            ]
-          },
           "blocos": [
             {
               "t": "alternativa",
@@ -409,12 +58,6 @@
         },
         {
           "titulo": "Alternativa C",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa"
-            ]
-          },
           "blocos": [
             {
               "t": "alternativa",
@@ -430,12 +73,6 @@
         },
         {
           "titulo": "Alternativa D",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa"
-            ]
-          },
           "blocos": [
             {
               "t": "alternativa",
@@ -451,13 +88,6 @@
         },
         {
           "titulo": "Alternativa E",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa",
-              "raios"
-            ]
-          },
           "blocos": [
             {
               "t": "alternativa",
@@ -473,13 +103,6 @@
         },
         {
           "titulo": "Conclusão",
-          "cena": {
-            "mostrar": [
-              "base",
-              "garrafa",
-              "raios"
-            ]
-          },
           "blocos": [
             {
               "t": "texto",
@@ -499,5 +122,5 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-12-14T21:00:00-03:00"
 }

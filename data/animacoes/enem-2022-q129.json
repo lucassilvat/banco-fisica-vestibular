@@ -11,7 +11,7 @@
       "nome": "Calor sensível",
       "telas": [
         {
-          "titulo": "A variação de temperatura",
+          "titulo": "O calor sensível",
           "blocos": [
             {
               "t": "eq",
@@ -30,56 +30,41 @@
               "tex": "Q = d\\, V\\, c\\, \\Delta T"
             },
             {
-              "t": "eq",
-              "tex": "\\Delta T = \\dfrac{Q}{d\\, V\\, c}"
-            },
-            {
               "t": "texto",
-              "html": "Nas duas situações, a mesma energia Q é absorvida pelo mesmo volume V."
+              "html": "Concreto: índice “con”; água: índice “ág”. As duas áreas absorvem a mesma energia (toda a radiação) e têm o mesmo volume V."
             }
           ]
         },
         {
-          "titulo": "A razão",
+          "titulo": "Igualando as energias",
           "blocos": [
             {
-              "t": "texto",
-              "html": "Concreto: índice “con”; água: índice “ág”."
+              "t": "eq",
+              "tex": "Q_{\\text{con}} = Q_{\\text{ág}}"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{\\dfrac{Q}{d_{\\text{con}}\\, V\\, c_{\\text{con}}}}{\\dfrac{Q}{d_{\\text{ág}}\\, V\\, c_{\\text{ág}}}}"
-            },
-            {
-              "t": "texto",
-              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+              "tex": "d_{\\text{con}}\\, \\marca{a}{V}\\, c_{\\text{con}}\\, \\Delta T_{\\text{con}} = d_{\\text{ág}}\\, \\marca{b}{V}\\, c_{\\text{ág}}\\, \\Delta T_{\\text{ág}}"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{\\marca{a}{Q}}{d_{\\text{con}}\\, \\marca{b}{V}\\, c_{\\text{con}}} \\cdot \\dfrac{d_{\\text{ág}}\\, \\marca{c}{V}\\, c_{\\text{ág}}}{\\marca{d}{Q}}"
-            },
-            {
-              "t": "eq",
-              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{d_{\\text{ág}}\\, c_{\\text{ág}}}{d_{\\text{con}}\\, c_{\\text{con}}}",
+              "tex": "d_{\\text{con}}\\, c_{\\text{con}}\\, \\Delta T_{\\text{con}} = d_{\\text{ág}}\\, c_{\\text{ág}}\\, \\Delta T_{\\text{ág}}",
               "cancelar": [
                 "a",
-                "b",
-                "c",
-                "d"
+                "b"
               ]
-            }
-          ]
-        },
-        {
-          "titulo": "Os valores",
-          "blocos": [
+            },
             {
               "t": "texto",
-              "html": "As unidades são as mesmas em cima e embaixo: não é preciso converter."
+              "html": "As unidades são as mesmas dos dois lados: não é preciso converter."
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{1\\,000 \\cdot 4,2}{2\\,500 \\cdot 0,8}"
+              "tex": "2\\,500 \\cdot 0,8 \\cdot \\Delta T_{\\text{con}} = 1\\,000 \\cdot 4,2 \\cdot \\Delta T_{\\text{ág}}"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\,000\\, \\Delta T_{\\text{con}} = 4\\,200\\, \\Delta T_{\\text{ág}}"
             },
             {
               "t": "eq",
@@ -99,5 +84,5 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-12-14T21:00:00-03:00"
 }

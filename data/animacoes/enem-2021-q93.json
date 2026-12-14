@@ -15,13 +15,76 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "O alcoolômetro flutua na solução, como um densímetro: afunda mais quando a solução é menos densa. A escala foi aferida a 20 °C."
+              "html": "O alcoolômetro flutua na solução: o empuxo equilibra o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{\\text{líq}}\\, V_{\\text{sub}}\\, \\marca{g}{g} = m\\, \\marca{h}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{\\text{líq}}\\, V_{\\text{sub}} = m",
+              "cancelar": [
+                "g",
+                "h"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{d}{d_{\\text{líq}}}\\, V_{\\text{sub}} = m"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{\\text{sub}} = \\dfrac{m}{\\marca{d}{d_{\\text{líq}}}}",
+              "mover": [
+                "d"
+              ]
             },
             {
               "t": "texto",
-              "html": "Pela tabela, a mesma leitura do instrumento corresponde a teores diferentes conforme a temperatura: é preciso corrigir."
+              "html": "A massa m do instrumento não muda: quanto <b>menor</b> a densidade da solução, <b>maior</b> o volume submerso. A leitura é feita na escala da haste, no nível do líquido (traço vermelho); a escala foi aferida a 20 °C."
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "prov-l",
+              "alc-l",
+              "forcas"
+            ]
+          }
+        },
+        {
+          "titulo": "Ao aquecer a solução",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Aquecida, a mistura se dilata: o volume aumenta, a massa é a mesma, e a densidade diminui."
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "texto",
+              "html": "O alcoolômetro afunda mais e a leitura muda, sem que o teor de álcool tenha mudado. Por isso a tabela corrige a leitura conforme a temperatura."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "prov-l",
+              "alc-l",
+              "prov-r",
+              "alc-r",
+              "leit-r"
+            ],
+            "animar": [
+              "afunda"
+            ]
+          }
         },
         {
           "titulo": "Alternativa A",
@@ -66,7 +129,19 @@
               "ok": true,
               "html": "Com o aquecimento, a mistura (e o próprio instrumento) se dilata: o volume aumenta e a densidade diminui, sem mudar a composição. O alcoolômetro afunda mais e indica um teor diferente do real."
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "prov-l",
+              "alc-l",
+              "prov-r",
+              "alc-r",
+              "leit-r"
+            ],
+            "animar": [
+              "afunda"
+            ]
+          }
         },
         {
           "titulo": "Alternativa D",
@@ -112,12 +187,653 @@
             {
               "t": "fim"
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "prov-l",
+              "alc-l",
+              "prov-r",
+              "alc-r",
+              "leit-r"
+            ]
+          }
         }
       ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-12-14T21:00:00-03:00",
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "prov-l": [
+          {
+            "t": "ret",
+            "x": 112,
+            "y": 190,
+            "w": 116,
+            "h": 190,
+            "cor": "rgba(110,170,225,0.55)"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                110,
+                105
+              ],
+              [
+                110,
+                382
+              ],
+              [
+                230,
+                382
+              ],
+              [
+                230,
+                105
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                384
+              ],
+              [
+                250,
+                384
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 170,
+            "y": 410,
+            "txt": "a 20 °C",
+            "negrito": true
+          }
+        ],
+        "alc-l": [
+          {
+            "t": "ret",
+            "x": 164,
+            "y": 120,
+            "w": 12,
+            "h": 150,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M150,305 a20,38 0 1,0 40,0 a20,38 0 1,0 -40,0",
+            "cor": "#111111",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 170,
+            "y": 330,
+            "r": 10,
+            "cor": "#555555",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                130
+              ],
+              [
+                176,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                142
+              ],
+              [
+                172,
+                142
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                154
+              ],
+              [
+                176,
+                154
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                166
+              ],
+              [
+                172,
+                166
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                178
+              ],
+              [
+                176,
+                178
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                190
+              ],
+              [
+                172,
+                190
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                202
+              ],
+              [
+                176,
+                202
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                214
+              ],
+              [
+                172,
+                214
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                226
+              ],
+              [
+                176,
+                226
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                238
+              ],
+              [
+                172,
+                238
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                164,
+                250
+              ],
+              [
+                176,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                156,
+                190
+              ],
+              [
+                184,
+                190
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          }
+        ],
+        "prov-r": [
+          {
+            "t": "ret",
+            "x": 412,
+            "y": 176,
+            "w": 116,
+            "h": 204,
+            "cor": "rgba(110,170,225,0.35)"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                105
+              ],
+              [
+                410,
+                382
+              ],
+              [
+                530,
+                382
+              ],
+              [
+                530,
+                105
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                384
+              ],
+              [
+                550,
+                384
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 410,
+            "txt": "aquecida",
+            "negrito": true
+          },
+          {
+            "t": "rotulo",
+            "x": 588,
+            "y": 174,
+            "txt": "nível sobe",
+            "cor": "acel"
+          }
+        ],
+        "alc-r": [
+          {
+            "t": "ret",
+            "x": 464,
+            "y": 148,
+            "w": 12,
+            "h": 150,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M450,333 a20,38 0 1,0 40,0 a20,38 0 1,0 -40,0",
+            "cor": "#111111",
+            "larg": 2.2,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 358,
+            "r": 10,
+            "cor": "#555555",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                158
+              ],
+              [
+                476,
+                158
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                170
+              ],
+              [
+                472,
+                170
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                182
+              ],
+              [
+                476,
+                182
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                194
+              ],
+              [
+                472,
+                194
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                206
+              ],
+              [
+                476,
+                206
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                218
+              ],
+              [
+                472,
+                218
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                230
+              ],
+              [
+                476,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                242
+              ],
+              [
+                472,
+                242
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                254
+              ],
+              [
+                476,
+                254
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                266
+              ],
+              [
+                472,
+                266
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                464,
+                278
+              ],
+              [
+                476,
+                278
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          }
+        ],
+        "leit-r": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                456,
+                176
+              ],
+              [
+                484,
+                176
+              ]
+            ],
+            "cor": "perigo",
+            "larg": 3
+          },
+          {
+            "t": "rotulo",
+            "x": 335,
+            "y": 182,
+            "txt": "afunda mais",
+            "cor": "perigo"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "circ",
+            "x": 170,
+            "y": 325,
+            "r": 4.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              170,
+              325
+            ],
+            "para": [
+              170,
+              270
+            ],
+            "cor": "normal",
+            "larg": 4,
+            "rotulo": "E",
+            "rot_em": [
+              184,
+              280
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              170,
+              325
+            ],
+            "para": [
+              170,
+              380
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              184,
+              378
+            ],
+            "ancora": "start"
+          }
+        ]
+      },
+      "animacoes": {
+        "afunda": {
+          "alvo": "alc-r",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  -28
+                ],
+                [
+                  0,
+                  -28
+                ]
+              ],
+              "duracao": 0.8
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  -28
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 2.2
+            }
+          ],
+          "pausa": 1.2
+        }
+      },
+      "altura": 430
+    }
+  }
 }

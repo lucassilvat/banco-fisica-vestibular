@@ -15,6 +15,12 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   com as forças no ponto mais baixo (Q126), gráfico de barras da placa solar (Q132), lanterna com a pilha
   invertida (Q133); eletrocardiograma (2021 Q99), ilha de calor e brisa (Q111) e o disparo do canhão B,
   com simulação (Q128).
+- Revisão do Lucas: 23 aprovadas; 7 refeitas — 2021 Q93 com o alcoolômetro desenhado e animado (empuxo,
+  volume submerso e o instrumento afundando com o aquecimento); 2021 Q105 testando, alternativa por
+  alternativa, as quatro combinações dos interruptores, com o caminho da corrente e ✓/✗ em cada lâmpada;
+  2021 Q121 direto à alternativa depois das forças; 2022 Q96 só com a justificativa em texto; 2022 Q99 com a
+  unidade da resistência; 2022 Q124 na ordem potência útil, potência total e área; 2022 Q129 igualando
+  Q<sub>con</sub> e Q<sub>ág</sub>.
 - ENEM 2022 Q108: as seis figuras recortadas de novo do caderno amarelo (a seta do peso na alternativa A
   e a força F, com o rótulo, na alternativa E estavam cortadas; piso e hachuras inteiros no enunciado e na
   B). Atualizadas também no app de revisão.

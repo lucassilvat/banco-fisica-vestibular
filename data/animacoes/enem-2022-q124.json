@@ -10,27 +10,43 @@
       "nome": "Rendimento",
       "telas": [
         {
-          "titulo": "As relações",
+          "titulo": "A potência útil",
           "blocos": [
             {
               "t": "texto",
-              "html": "A irradiância é a potência que chega por metro quadrado:"
+              "html": "A potência instalada do parque é a potência elétrica que ele fornece, isto é, a potência útil:"
             },
             {
               "t": "eq",
-              "tex": "P_{\\text{total}} = I \\cdot A"
-            },
+              "tex": "P_{\\text{útil}} = 150\\ \\text{MW} = 150 \\times 10^{6}\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência total",
+          "blocos": [
             {
               "t": "texto",
-              "html": "A eficiência é a fração dessa potência que vira potência elétrica (útil):"
+              "html": "A eficiência (rendimento) é a fração da potência que chega aos painéis que vira potência útil:"
             },
             {
               "t": "eq",
-              "tex": "\\eta = \\dfrac{P_{\\text{útil}}}{P_{\\text{total}}}"
+              "tex": "\\eta = \\dfrac{P_{\\text{útil}}}{\\marca{t}{P_{\\text{total}}}}"
             },
             {
               "t": "eq",
-              "tex": "P_{\\text{útil}} = \\eta\\, I\\, A"
+              "tex": "\\marca{t}{P_{\\text{total}}} = \\dfrac{P_{\\text{útil}}}{\\eta}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = \\dfrac{150 \\times 10^{6}}{0,20}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = 750 \\times 10^{6}\\ \\text{W}"
             }
           ]
         },
@@ -39,19 +55,22 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "A potência instalada é a potência útil, 150 MW = 150 × 10<sup>6</sup> W:"
+              "html": "A irradiância é a potência que chega por metro quadrado de painel:"
             },
             {
               "t": "eq",
-              "tex": "150 \\times 10^{6} = 0,20 \\cdot 1\\,500 \\cdot A"
+              "tex": "I = \\dfrac{P_{\\text{total}}}{\\marca{a}{A}}"
             },
             {
               "t": "eq",
-              "tex": "150 \\times 10^{6} = 300\\, A"
+              "tex": "\\marca{a}{A} = \\dfrac{P_{\\text{total}}}{I}",
+              "mover": [
+                "a"
+              ]
             },
             {
               "t": "eq",
-              "tex": "A = \\dfrac{150 \\times 10^{6}}{300}"
+              "tex": "A = \\dfrac{750 \\times 10^{6}}{1\\,500}"
             },
             {
               "t": "eq",
@@ -75,5 +94,5 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-11-15T09:00:00-03:00"
+  "atualizadoEm": "2026-12-14T21:00:00-03:00"
 }
