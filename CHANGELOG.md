@@ -15,6 +15,9 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   com as forças no ponto mais baixo (Q126), gráfico de barras da placa solar (Q132), lanterna com a pilha
   invertida (Q133); eletrocardiograma (2021 Q99), ilha de calor e brisa (Q111) e o disparo do canhão B,
   com simulação (Q128).
+- ENEM 2022 Q108: as seis figuras recortadas de novo do caderno amarelo (a seta do peso na alternativa A
+  e a força F, com o rótulo, na alternativa E estavam cortadas; piso e hachuras inteiros no enunciado e na
+  B). Atualizadas também no app de revisão.
 
 ## v2.30.0 — 2026-12-12
 
