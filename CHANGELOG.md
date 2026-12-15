@@ -6,7 +6,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
 ## v2.31.0 — 2026-12-13
 
-- **ENEM 2022 e 2021 no formato aula** (30 questões: 16 de 2022 e 14 de 2021), em revisão pelo Lucas.
+- **ENEM 2022 e 2021 no formato aula** (30 questões: 16 de 2022 e 14 de 2021).
   Alternativa por alternativa nas conceituais e nas de figuras, todas desenhadas: forças na muleta (2022
   Q108), bússolas em volta do fio com o sentido de giro (Q118), associações de baterias (Q119), circuitos com
   dois interruptores (2021 Q105) e forças magnéticas no haltere (Q121). Direto ao gabarito nas de cálculo.
@@ -15,12 +15,13 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   com as forças no ponto mais baixo (Q126), gráfico de barras da placa solar (Q132), lanterna com a pilha
   invertida (Q133); eletrocardiograma (2021 Q99), ilha de calor e brisa (Q111) e o disparo do canhão B,
   com simulação (Q128).
-- Revisão do Lucas: 23 aprovadas; 7 refeitas — 2021 Q93 com o alcoolômetro desenhado e animado (empuxo,
+- Revisão do Lucas: 23 aprovadas de primeira; 7 refeitas — 2021 Q93 com o alcoolômetro desenhado e animado (empuxo,
   volume submerso e o instrumento afundando com o aquecimento); 2021 Q105 testando, alternativa por
   alternativa, as quatro combinações dos interruptores, com o caminho da corrente e ✓/✗ em cada lâmpada;
   2021 Q121 direto à alternativa depois das forças; 2022 Q96 só com a justificativa em texto; 2022 Q99 com a
   unidade da resistência; 2022 Q124 na ordem potência útil, potência total e área; 2022 Q129 igualando
   Q<sub>con</sub> e Q<sub>ág</sub>.
+- As 30 aprovadas pelo Lucas (revisões importadas).
 - ENEM 2022 Q108: as seis figuras recortadas de novo do caderno amarelo (a seta do peso na alternativa A
   e a força F, com o rótulo, na alternativa E estavam cortadas; piso e hachuras inteiros no enunciado e na
   B). Atualizadas também no app de revisão.
