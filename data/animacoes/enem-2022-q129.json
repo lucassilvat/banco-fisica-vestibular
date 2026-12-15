@@ -1,0 +1,93 @@
+{
+  "id": "enem-2022-q129",
+  "formato": "aula",
+  "titulo": "Concreto ou água: quem esquenta mais",
+  "conceitos": [
+    "Calor sensível",
+    "Densidade"
+  ],
+  "metodos": [
+    {
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "O calor sensível",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = d\\, V\\, c\\, \\Delta T"
+            },
+            {
+              "t": "texto",
+              "html": "Concreto: índice “con”; água: índice “ág”. As duas áreas absorvem a mesma energia (toda a radiação) e têm o mesmo volume V."
+            }
+          ]
+        },
+        {
+          "titulo": "Igualando as energias",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "Q_{\\text{con}} = Q_{\\text{ág}}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{\\text{con}}\\, \\marca{a}{V}\\, c_{\\text{con}}\\, \\Delta T_{\\text{con}} = d_{\\text{ág}}\\, \\marca{b}{V}\\, c_{\\text{ág}}\\, \\Delta T_{\\text{ág}}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{\\text{con}}\\, c_{\\text{con}}\\, \\Delta T_{\\text{con}} = d_{\\text{ág}}\\, c_{\\text{ág}}\\, \\Delta T_{\\text{ág}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "As unidades são as mesmas dos dois lados: não é preciso converter."
+            },
+            {
+              "t": "eq",
+              "tex": "2\\,500 \\cdot 0,8 \\cdot \\Delta T_{\\text{con}} = 1\\,000 \\cdot 4,2 \\cdot \\Delta T_{\\text{ág}}"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\,000\\, \\Delta T_{\\text{con}} = 4\\,200\\, \\Delta T_{\\text{ág}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\Delta T_{\\text{con}}}{\\Delta T_{\\text{ág}}} = \\dfrac{4\\,200}{2\\,000} = 2,1"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-12-14T21:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Iguale o Qcon com o Qág. Melhor do que fazer a razão.",
+    "atualizadoEm": "2026-12-15T00:08:08.170Z"
+  }
+}

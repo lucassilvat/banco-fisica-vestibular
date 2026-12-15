@@ -1,0 +1,131 @@
+{
+  "id": "enem-2022-q115",
+  "formato": "aula",
+  "titulo": "Se o Sol virasse um buraco negro",
+  "conceitos": [
+    "Gravitação universal"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A força gravitacional",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{G\\, M\\, m}{d^{2}}"
+            },
+            {
+              "t": "texto",
+              "html": "A força sobre um planeta depende só da massa M do corpo central e da distância d até o centro dele."
+            },
+            {
+              "t": "texto",
+              "html": "O buraco negro tem a <b>mesma massa</b> do Sol, e os planetas continuam às <b>mesmas distâncias</b>, muito maiores que os 3,0 km do horizonte de eventos (e que o raio do Sol): a força sobre eles não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Eles se moveriam em órbitas espirais, aproximando-se sucessivamente do Buraco Negro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Para espiralar em direção ao centro, o planeta teria de perder energia; a força é a mesma de antes, e nada freia o planeta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Eles oscilariam aleatoriamente em torno de suas órbitas elípticas originais."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A força continua a mesma, sempre dirigida ao centro: não há o que provoque oscilações aleatórias."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Eles se moveriam em direção ao centro do Buraco Negro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os planetas não caem: a força gravitacional é a mesma que já os mantinha em órbita em torno do Sol."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Eles passariam a precessionar mais rapidamente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Nada muda na força que o planeta sente (mesma massa central, mesmas distâncias): o movimento da órbita, inclusive a precessão, continua o mesmo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Eles manteriam suas órbitas inalteradas."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Mesma massa central e mesmas distâncias: mesma força gravitacional e, portanto, mesmas órbitas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa E é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

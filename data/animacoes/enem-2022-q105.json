@@ -1,0 +1,620 @@
+{
+  "id": "enem-2022-q105",
+  "formato": "aula",
+  "titulo": "Da mangueira na horizontal à altura do jato",
+  "conceitos": [
+    "Lançamento horizontal",
+    "Lançamento vertical"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "chao": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                390
+              ],
+              [
+                620,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          }
+        ],
+        "horiz": [
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 282,
+            "w": 40,
+            "h": 16,
+            "cor": "#2a8a3a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                298
+              ],
+              [
+                80,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100.0,
+                290.0
+              ],
+              [
+                125.0,
+                290.7
+              ],
+              [
+                150.0,
+                292.8
+              ],
+              [
+                175.0,
+                296.2
+              ],
+              [
+                200.0,
+                301.1
+              ],
+              [
+                225.0,
+                307.4
+              ],
+              [
+                250.0,
+                315.0
+              ],
+              [
+                275.0,
+                324.0
+              ],
+              [
+                300.0,
+                334.4
+              ],
+              [
+                325.0,
+                346.2
+              ],
+              [
+                350.0,
+                359.4
+              ],
+              [
+                375.0,
+                374.0
+              ],
+              [
+                400.0,
+                390.0
+              ]
+            ],
+            "cor": "#2a7fd0",
+            "larg": 3,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              40,
+              290
+            ],
+            "para": [
+              40,
+              390
+            ],
+            "cor": "normal",
+            "rot_em": [
+              34,
+              345
+            ],
+            "ancora": "end",
+            "txt": "1 m"
+          },
+          {
+            "t": "cota",
+            "de": [
+              100,
+              404
+            ],
+            "para": [
+              400,
+              404
+            ],
+            "cor": "normal",
+            "rot_em": [
+              250,
+              424
+            ],
+            "txt": "3 m"
+          },
+          {
+            "t": "seta",
+            "de": [
+              100,
+              290
+            ],
+            "para": [
+              170,
+              290
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              140,
+              276
+            ],
+            "sub": "0"
+          }
+        ],
+        "gota-h": [
+          {
+            "t": "circ",
+            "x": 100,
+            "y": 290,
+            "r": 7,
+            "cor": "#2a7fd0",
+            "borda": "#111111",
+            "larg": 1.5
+          }
+        ],
+        "vert": [
+          {
+            "t": "ret",
+            "x": 512,
+            "y": 360,
+            "w": 16,
+            "h": 30,
+            "cor": "#2a8a3a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520,
+                360
+              ],
+              [
+                520,
+                135
+              ]
+            ],
+            "cor": "#2a7fd0",
+            "larg": 3,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              540,
+              360
+            ],
+            "para": [
+              540,
+              290
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              552,
+              320
+            ],
+            "ancora": "start",
+            "sub": "0"
+          }
+        ],
+        "H": [
+          {
+            "t": "cota",
+            "de": [
+              590,
+              360
+            ],
+            "para": [
+              590,
+              135
+            ],
+            "cor": "normal",
+            "rot_em": [
+              584,
+              250
+            ],
+            "ancora": "end",
+            "txt": "H = 2,25 m"
+          }
+        ],
+        "gota-v": [
+          {
+            "t": "circ",
+            "x": 520,
+            "y": 360,
+            "r": 7,
+            "cor": "#2a7fd0",
+            "borda": "#111111",
+            "larg": 1.5
+          }
+        ],
+        "eixo": [
+          {
+            "t": "seta",
+            "de": [
+              440,
+              120
+            ],
+            "para": [
+              440,
+              70
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 452,
+            "y": 80,
+            "txt": "+",
+            "negrito": true,
+            "ancora": "start"
+          }
+        ]
+      },
+      "animacoes": {
+        "cai": {
+          "alvo": "gota-h",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  25.0,
+                  0.7
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  25.0,
+                  0.7
+                ],
+                [
+                  50.0,
+                  2.8
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  50.0,
+                  2.8
+                ],
+                [
+                  75.0,
+                  6.2
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  75.0,
+                  6.2
+                ],
+                [
+                  100.0,
+                  11.1
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  100.0,
+                  11.1
+                ],
+                [
+                  125.0,
+                  17.4
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  125.0,
+                  17.4
+                ],
+                [
+                  150.0,
+                  25.0
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  150.0,
+                  25.0
+                ],
+                [
+                  175.0,
+                  34.0
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  175.0,
+                  34.0
+                ],
+                [
+                  200.0,
+                  44.4
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  200.0,
+                  44.4
+                ],
+                [
+                  225.0,
+                  56.2
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  225.0,
+                  56.2
+                ],
+                [
+                  250.0,
+                  69.4
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  250.0,
+                  69.4
+                ],
+                [
+                  275.0,
+                  84.0
+                ]
+              ],
+              "duracao": 0.117
+            },
+            {
+              "pontos": [
+                [
+                  275.0,
+                  84.0
+                ],
+                [
+                  300.0,
+                  100.0
+                ]
+              ],
+              "duracao": 0.117
+            }
+          ],
+          "pausa": 1
+        },
+        "sobe": {
+          "alvo": "gota-v",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -225
+                ]
+              ],
+              "duracao": 1.2,
+              "velocidades": [
+                1,
+                0
+              ]
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  -225
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 1.2,
+              "acelerado": true
+            }
+          ],
+          "pausa": 0.8
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Lançamentos",
+      "telas": [
+        {
+          "titulo": "O tempo de queda",
+          "cena": {
+            "mostrar": [
+              "chao",
+              "horiz",
+              "gota-h"
+            ],
+            "animar": [
+              "cai"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com a mangueira na horizontal, a água sai com velocidade v<sub>0</sub> horizontal, a 1 m do chão."
+            },
+            {
+              "t": "texto",
+              "html": "Na vertical, a água cai a partir do repouso (para baixo positivo nesta etapa):"
+            },
+            {
+              "t": "eq",
+              "tex": "h = \\dfrac{g\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "1 = \\dfrac{10\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "t^{2} = 0,2\\ \\text{s}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A velocidade de saída",
+          "cena": {
+            "mostrar": [
+              "chao",
+              "horiz",
+              "gota-h"
+            ],
+            "animar": [
+              "cai"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na horizontal, a velocidade é constante:"
+            },
+            {
+              "t": "eq",
+              "tex": "x = v_{0}\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "3 = v_{0}\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{0}^{2} = \\dfrac{9}{t^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{0}^{2} = \\dfrac{9}{0,2} = 45\\ \\text{m}^{2}/\\text{s}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "A altura do jato",
+          "cena": {
+            "mostrar": [
+              "chao",
+              "vert",
+              "H",
+              "gota-v",
+              "eixo"
+            ],
+            "animar": [
+              "sobe"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com a mangueira na vertical, a água sai com a mesma v<sub>0</sub>, para cima (para cima positivo), e sobe até parar (v = 0). Equação de Torricelli:"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = v_{0}^{2} - 2\\, g\\, H"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 45 - 2 \\cdot 10 \\cdot H"
+            },
+            {
+              "t": "eq",
+              "tex": "20\\, H = 45"
+            },
+            {
+              "t": "eq",
+              "tex": "H = \\dfrac{45}{20} = 2,25\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

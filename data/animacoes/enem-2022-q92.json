@@ -1,0 +1,635 @@
+{
+  "id": "enem-2022-q92",
+  "formato": "aula",
+  "titulo": "Pneus ou blocos: força e energia na batida",
+  "conceitos": [
+    "Teorema do impulso",
+    "Energia dissipada"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "pneus": [
+          {
+            "t": "texto",
+            "x": 20,
+            "y": 30,
+            "txt": "Barreira de pneus",
+            "negrito": true,
+            "ancora": "start",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                180
+              ],
+              [
+                310,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                90
+              ],
+              [
+                310,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 165,
+            "y": 80,
+            "txt": "antes do choque",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "circ",
+            "x": 294,
+            "y": 168,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 294,
+            "y": 146,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 294,
+            "y": 124,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 294,
+            "y": 102,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 200,
+            "y": 150,
+            "w": 80,
+            "h": 26,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "ret",
+            "x": 218,
+            "y": 136,
+            "w": 40,
+            "h": 16,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "circ",
+            "x": 218,
+            "y": 176,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 262,
+            "y": 176,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              210,
+              120
+            ],
+            "para": [
+              280,
+              120
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              245,
+              108
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                180
+              ],
+              [
+                620,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                620,
+                90
+              ],
+              [
+                620,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 80,
+            "txt": "depois do choque",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "circ",
+            "x": 604,
+            "y": 168,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 604,
+            "y": 146,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 604,
+            "y": 124,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 604,
+            "y": 102,
+            "r": 11,
+            "cor": "#333333",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 498,
+            "y": 150,
+            "w": 80,
+            "h": 26,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "ret",
+            "x": 516,
+            "y": 136,
+            "w": 40,
+            "h": 16,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "circ",
+            "x": 516,
+            "y": 176,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 560,
+            "y": 176,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              558,
+              120
+            ],
+            "para": [
+              508,
+              120
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "v'",
+            "rot_em": [
+              533,
+              108
+            ]
+          }
+        ],
+        "blocos": [
+          {
+            "t": "texto",
+            "x": 20,
+            "y": 235,
+            "txt": "Barreira de blocos",
+            "negrito": true,
+            "ancora": "start",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                390
+              ],
+              [
+                310,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                300
+              ],
+              [
+                310,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 165,
+            "y": 290,
+            "txt": "antes do choque",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 274,
+            "y": 310,
+            "w": 36,
+            "h": 80,
+            "cor": "#c9a46a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 192,
+            "y": 360,
+            "w": 80,
+            "h": 26,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "ret",
+            "x": 210,
+            "y": 346,
+            "w": 40,
+            "h": 16,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 386,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 254,
+            "y": 386,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "seta",
+            "de": [
+              202,
+              330
+            ],
+            "para": [
+              272,
+              330
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              237,
+              318
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                390
+              ],
+              [
+                620,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                620,
+                300
+              ],
+              [
+                620,
+                390
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 290,
+            "txt": "depois do choque",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 598,
+            "y": 310,
+            "w": 22,
+            "h": 80,
+            "cor": "#c9a46a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 516,
+            "y": 360,
+            "w": 80,
+            "h": 26,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 5
+          },
+          {
+            "t": "ret",
+            "x": 534,
+            "y": 346,
+            "w": 40,
+            "h": 16,
+            "cor": "#3a6fb0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "circ",
+            "x": 534,
+            "y": 386,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 578,
+            "y": 386,
+            "r": 7,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 556,
+            "y": 326,
+            "txt": "v = 0",
+            "negrito": true,
+            "cor": "normal"
+          }
+        ],
+        "eixo": [
+          {
+            "t": "seta",
+            "de": [
+              560,
+              20
+            ],
+            "para": [
+              620,
+              20
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 590,
+            "y": 38,
+            "txt": "+",
+            "negrito": true
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Impulso e energia",
+      "telas": [
+        {
+          "titulo": "O impulso",
+          "cena": {
+            "mostrar": [
+              "pneus",
+              "blocos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Teorema do impulso: o impulso da força média é igual à variação da quantidade de movimento."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m}\\, \\Delta t = \\Delta Q"
+            },
+            {
+              "t": "texto",
+              "html": "As duas colisões duram o <b>mesmo</b> tempo Δt: a força média é maior onde a variação da quantidade de movimento é maior (em módulo)."
+            }
+          ]
+        },
+        {
+          "titulo": "A variação da quantidade de movimento",
+          "cena": {
+            "mostrar": [
+              "pneus",
+              "blocos",
+              "eixo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sentido positivo: para a direita, para a parede."
+            },
+            {
+              "t": "texto",
+              "html": "Nos <b>blocos</b>, o carro para:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta Q = m \\cdot 0 - m\\, v = -m\\, v"
+            },
+            {
+              "t": "texto",
+              "html": "Nos <b>pneus</b>, o carro para e volta com velocidade v′, para a esquerda:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta Q = m\\,(-v') - m\\, v = -m\\,(v + v')"
+            },
+            {
+              "t": "texto",
+              "html": "Em módulo, m(v + v′) é maior que m v: a força média é <b>maior na barreira de pneus</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "A energia dissipada",
+          "cena": {
+            "mostrar": [
+              "pneus",
+              "blocos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nos <b>blocos</b>, o carro perde toda a energia cinética:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{dis} = \\dfrac{m\\, v^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Nos <b>pneus</b>, parte da energia é devolvida: o carro volta com v′."
+            },
+            {
+              "t": "eq",
+              "tex": "E_{dis} = \\dfrac{m\\, v^{2}}{2} - \\dfrac{m\\, v'^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "A energia dissipada é <b>maior na barreira de blocos</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Força maior nos pneus; energia dissipada maior nos blocos."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

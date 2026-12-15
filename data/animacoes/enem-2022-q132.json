@@ -1,0 +1,299 @@
+{
+  "id": "enem-2022-q132",
+  "formato": "aula",
+  "titulo": "Onde fica a casa da placa solar",
+  "conceitos": [
+    "Estações do ano",
+    "Leitura de gráficos"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "grafico": [
+          {
+            "t": "seta",
+            "de": [
+              90,
+              370
+            ],
+            "para": [
+              600,
+              370
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              90,
+              370
+            ],
+            "para": [
+              90,
+              60
+            ],
+            "cor": "tinta",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 100,
+            "y": 62,
+            "txt": "Energia",
+            "mudo": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 590,
+            "y": 395,
+            "txt": "Dia",
+            "mudo": true,
+            "ancora": "end"
+          },
+          {
+            "t": "ret",
+            "x": 130,
+            "y": 94.5,
+            "w": 56,
+            "h": 275.5,
+            "cor": "#222222",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 158,
+            "y": 395,
+            "txt": "10/01",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 240,
+            "y": 143.8,
+            "w": 56,
+            "h": 226.2,
+            "cor": "#222222",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 268,
+            "y": 395,
+            "txt": "10/04",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 350,
+            "y": 225.0,
+            "w": 56,
+            "h": 145.0,
+            "cor": "#222222",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 378,
+            "y": 395,
+            "txt": "10/07",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 460,
+            "y": 152.5,
+            "w": 56,
+            "h": 217.5,
+            "cor": "#222222",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 488,
+            "y": 395,
+            "txt": "10/10",
+            "tam": 13
+          }
+        ],
+        "maxmin": [
+          {
+            "t": "rotulo",
+            "x": 158,
+            "y": 125,
+            "txt": "máxima: janeiro",
+            "cor": "perigo"
+          },
+          {
+            "t": "rotulo",
+            "x": 378,
+            "y": 205,
+            "txt": "mínima: julho",
+            "cor": "#2a6fb0"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que o gráfico mostra",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "maxmin"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em dias sem nuvens, a energia produzida depende de quanto tempo o Sol fica no céu e de quão alto ele chega ao meio-dia."
+            },
+            {
+              "t": "texto",
+              "html": "No gráfico, a produção é <b>máxima em janeiro</b>, <b>mínima em julho</b> e intermediária em abril e outubro: os dias são mais longos e o Sol mais alto em janeiro. É verão em janeiro."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "maxmin"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Trópico de Capricórnio."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "No Hemisfério Sul, é verão em janeiro e inverno em julho. No Trópico de Capricórnio, a incidência é direta ao meio-dia em 21 de dezembro (figura da prova); em julho os dias ficam mais curtos, mas o Sol continua nascendo: a produção diminui sem zerar, como no gráfico."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Trópico de Câncer."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No Hemisfério Norte, janeiro é inverno: a produção seria mínima em janeiro e máxima em julho, o contrário do gráfico."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Polo Norte."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em dezembro e janeiro, o Polo Norte fica na noite contínua (figura da prova): a produção seria nula em janeiro, e não máxima."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Polo Sul."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em julho, o Polo Sul fica na noite contínua: a produção seria nula em 10/07, mas o gráfico mostra produção nesse dia."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "grafico"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Equador."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No Equador, a duração do dia e a altura do Sol ao meio-dia variam pouco ao longo do ano: as quatro barras seriam quase iguais."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "grafico",
+              "maxmin"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

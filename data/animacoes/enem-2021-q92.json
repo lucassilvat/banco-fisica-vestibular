@@ -1,0 +1,69 @@
+{
+  "id": "enem-2021-q92",
+  "formato": "aula",
+  "titulo": "A bateria de lítio-iodo",
+  "conceitos": [
+    "Força eletromotriz",
+    "Associação de geradores"
+  ],
+  "metodos": [
+    {
+      "nome": "Força eletromotriz",
+      "telas": [
+        {
+          "titulo": "Uma pilha",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em cada pilha, o iodo (maior potencial de redução) se reduz e o lítio se oxida. A força eletromotriz é a diferença entre os potenciais de redução:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = E^{\\circ}_{\\text{maior}} - E^{\\circ}_{\\text{menor}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = 0,54 - (-3,05)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = 3,59\\ \\text{V}"
+            }
+          ]
+        },
+        {
+          "titulo": "A bateria",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em série, as forças eletromotrizes se somam:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon_{\\text{bateria}} = 3 \\cdot 3,59 = 10,77\\ \\text{V}"
+            },
+            {
+              "t": "texto",
+              "html": "No quadro, 10,77 V está na faixa de 10,5 V a 10,9 V: o carrinho de controle remoto, dispositivo IV."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "enem-2021-q104",
+  "formato": "aula",
+  "titulo": "Qual versão tem a maior potência",
+  "conceitos": [
+    "Potência",
+    "Energia cinética"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A potência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sem resistência do ar, o trabalho do motor vira energia cinética. A potência média é a rapidez com que essa energia é fornecida:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{\\Delta E_{c}}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "As duas versões são o mesmo carro (mesma massa) indo de 0 a 100 km/h: a variação de energia cinética é a mesma. A gasolina leva 13,4 s; o álcool, 12,9 s."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Como a versão a gasolina consegue a maior aceleração, esta é a que desenvolve a maior potência."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com a mesma variação de velocidade em menos tempo (12,9 s), é a versão a álcool que tem a maior aceleração."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Como a versão a gasolina atinge o maior valor de energia cinética, esta é a que desenvolve a maior potência."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A velocidade máxima (165 km/h contra 163 km/h) não mede a potência na arrancada de 0 a 100 km/h, que é o desempenho comparado; nela, a energia cinética final é a mesma nas duas versões."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Como a versão a álcool apresenta a maior taxa de variação de energia cinética, esta é a que desenvolve a maior potência."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A mesma variação de energia cinética em menos tempo (12,9 s): maior taxa de variação de energia cinética, isto é, maior potência."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Como ambas as versões apresentam a mesma variação de velocidade no cálculo da aceleração, a potência desenvolvida é a mesma."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A variação de velocidade é a mesma, mas o tempo não: a versão a álcool faz essa variação em menos tempo, com mais potência."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Como a versão a gasolina fica com o motor trabalhando por mais tempo para atingir os 100 km/h, esta é a que desenvolve a maior potência."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Mais tempo para fornecer a mesma energia significa menos potência, e não mais."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

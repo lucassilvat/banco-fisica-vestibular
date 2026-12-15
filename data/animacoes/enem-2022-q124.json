@@ -1,0 +1,103 @@
+{
+  "id": "enem-2022-q124",
+  "formato": "aula",
+  "titulo": "A área dos painéis do Parque Solar",
+  "conceitos": [
+    "Potência e rendimento"
+  ],
+  "metodos": [
+    {
+      "nome": "Rendimento",
+      "telas": [
+        {
+          "titulo": "A potência útil",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A potência instalada do parque é a potência elétrica que ele fornece, isto é, a potência útil:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{útil}} = 150\\ \\text{MW} = 150 \\times 10^{6}\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A eficiência (rendimento) é a fração da potência que chega aos painéis que vira potência útil:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\eta = \\dfrac{P_{\\text{útil}}}{\\marca{t}{P_{\\text{total}}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{P_{\\text{total}}} = \\dfrac{P_{\\text{útil}}}{\\eta}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = \\dfrac{150 \\times 10^{6}}{0,20}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = 750 \\times 10^{6}\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A área",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A irradiância é a potência que chega por metro quadrado de painel:"
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{P_{\\text{total}}}{\\marca{a}{A}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{A} = \\dfrac{P_{\\text{total}}}{I}",
+              "mover": [
+                "a"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{750 \\times 10^{6}}{1\\,500}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 0,5 \\times 10^{6}\\ \\text{m}^{2} = 500\\,000\\ \\text{m}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "(A energia anual de 300 GWh não é necessária para o cálculo.)"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-12-14T21:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Calcule primeiro a potencia útil, depois a potência total usando o rendimento, depois calcule a área.",
+    "atualizadoEm": "2026-12-15T00:07:42.380Z"
+  }
+}

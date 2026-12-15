@@ -1,0 +1,450 @@
+{
+  "id": "enem-2022-q133",
+  "formato": "aula",
+  "titulo": "A pilha invertida na lanterna",
+  "conceitos": [
+    "Geradores",
+    "Lei de Pouillet"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                110
+              ],
+              [
+                194,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                206,
+                110
+              ],
+              [
+                314,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                326,
+                110
+              ],
+              [
+                434,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                446,
+                110
+              ],
+              [
+                560,
+                110
+              ],
+              [
+                560,
+                330
+              ],
+              [
+                344,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                296,
+                330
+              ],
+              [
+                80,
+                330
+              ],
+              [
+                80,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 330,
+            "r": 24,
+            "cor": "#fff6c8",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                303,
+                313
+              ],
+              [
+                337,
+                347
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                337,
+                313
+              ],
+              [
+                303,
+                347
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 380,
+            "txt": "lâmpada: 4,5 W e 4,5 V",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                206,
+                92
+              ],
+              [
+                206,
+                128
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                194,
+                101
+              ],
+              [
+                194,
+                119
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 216,
+            "y": 88,
+            "txt": "+",
+            "negrito": true,
+            "cor": "#111111",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 184,
+            "y": 88,
+            "txt": "−",
+            "negrito": true,
+            "cor": "#111111",
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                326,
+                92
+              ],
+              [
+                326,
+                128
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                314,
+                101
+              ],
+              [
+                314,
+                119
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 336,
+            "y": 88,
+            "txt": "+",
+            "negrito": true,
+            "cor": "#111111",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 304,
+            "y": 88,
+            "txt": "−",
+            "negrito": true,
+            "cor": "#111111",
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                434,
+                92
+              ],
+              [
+                434,
+                128
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                446,
+                101
+              ],
+              [
+                446,
+                119
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 424,
+            "y": 88,
+            "txt": "+",
+            "negrito": true,
+            "cor": "#c8321e",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 456,
+            "y": 88,
+            "txt": "−",
+            "negrito": true,
+            "cor": "#c8321e",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 155,
+            "txt": "1,5 V; 0,5 Ω",
+            "mudo": true,
+            "tam": 12
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 155,
+            "txt": "1,5 V; 0,5 Ω",
+            "mudo": true,
+            "tam": 12
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 155,
+            "txt": "invertida",
+            "negrito": true,
+            "cor": "#c8321e",
+            "tam": 13
+          }
+        ],
+        "corrente": [
+          {
+            "t": "seta",
+            "de": [
+              580,
+              180
+            ],
+            "para": [
+              580,
+              260
+            ],
+            "cor": "normal",
+            "larg": 3,
+            "rotulo": "i",
+            "vetor": false,
+            "rot_em": [
+              592,
+              225
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Lei de Pouillet",
+      "telas": [
+        {
+          "titulo": "A lâmpada",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Resistência da lâmpada, a partir das especificações:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{U^{2}}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{U^{2}}{P}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{4,5 \\cdot \\marca{a}{4,5}}{\\marca{b}{4,5}}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = 4,5\\ \\Omega",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "As pilhas",
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ],
+            "destacar": [
+              "circuito"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com uma pilha invertida, a f.e.m. dela se opõe à das outras duas:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon_{\\text{eq}} = 1,5 + 1,5 - 1,5 = 1,5\\ \\text{V}"
+            },
+            {
+              "t": "texto",
+              "html": "As resistências internas continuam todas em série, qualquer que seja a posição das pilhas:"
+            },
+            {
+              "t": "eq",
+              "tex": "r_{\\text{eq}} = 0,5 + 0,5 + 0,5 = 1,5\\ \\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente",
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "corrente"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{\\varepsilon_{\\text{eq}}}{R + r_{\\text{eq}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{1,5}{4,5 + 1,5}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{1,5}{6} = 0,25\\ \\text{A}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

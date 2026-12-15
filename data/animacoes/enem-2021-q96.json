@@ -1,0 +1,72 @@
+{
+  "id": "enem-2021-q96",
+  "formato": "aula",
+  "titulo": "Quanto tempo para recarregar o carro elétrico",
+  "conceitos": [
+    "Potência elétrica",
+    "Energia elétrica"
+  ],
+  "metodos": [
+    {
+      "nome": "Energia e potência",
+      "telas": [
+        {
+          "titulo": "A energia gasta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O carro faz 5,0 km com cada kWh. Para 110 km:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{110}{5,0} = 22\\ \\text{kWh}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo de recarga",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P = U\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 220 \\cdot 20 = 4\\,400\\ \\text{W} = 4,4\\ \\text{kW}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P\\, \\marca{t}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{E}{P} = \\marca{t}{\\Delta t}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{22\\ \\text{kWh}}{4,4\\ \\text{kW}} = 5,0\\ \\text{h}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}

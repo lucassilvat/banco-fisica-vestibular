@@ -1,0 +1,1166 @@
+{
+  "id": "enem-2022-q108",
+  "formato": "aula",
+  "titulo": "As forças na muleta no ângulo crítico",
+  "conceitos": [
+    "Força de atrito estático",
+    "Peso e normal"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "alt-a": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              366.3,
+              32.4
+            ],
+            "para": [
+              366.3,
+              108.4
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              380.3371665418034,
+              62.44590715619239
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              200,
+              265
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              188,
+              290
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              200,
+              425
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              212,
+              410
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "f",
+            "rot_em": [
+              245,
+              336
+            ],
+            "sub": "e"
+          }
+        ],
+        "alt-b": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              366.3,
+              32.4
+            ],
+            "para": [
+              366.3,
+              108.4
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              380.3371665418034,
+              62.44590715619239
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              291.5,
+              219.3
+            ],
+            "para": [
+              291.5,
+              134.3
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              279.4854415979919,
+              159.3452489359058
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              291.5,
+              219.3
+            ],
+            "para": [
+              291.5,
+              294.3
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              303.4854415979919,
+              279.34524893590583
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              125,
+              350
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "f",
+            "rot_em": [
+              155,
+              336
+            ],
+            "sub": "e"
+          }
+        ],
+        "alt-c": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              412.2,
+              46.9
+            ],
+            "para": [
+              368.6,
+              109.2
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              413.01598835935573,
+              71.4883049417428
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              200,
+              265
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              188,
+              290
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              200,
+              425
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              212,
+              410
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "f",
+            "rot_em": [
+              245,
+              336
+            ],
+            "sub": "e"
+          }
+        ],
+        "alt-d": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              412.2,
+              46.9
+            ],
+            "para": [
+              368.6,
+              109.2
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              413.01598835935573,
+              71.4883049417428
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              291.5,
+              219.3
+            ],
+            "para": [
+              291.5,
+              134.3
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              279.4854415979919,
+              159.3452489359058
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              291.5,
+              219.3
+            ],
+            "para": [
+              291.5,
+              294.3
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              303.4854415979919,
+              279.34524893590583
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              125,
+              350
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "f",
+            "rot_em": [
+              155,
+              336
+            ],
+            "sub": "e"
+          }
+        ],
+        "alt-e": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              412.2,
+              46.9
+            ],
+            "para": [
+              368.6,
+              109.2
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              413.01598835935573,
+              71.4883049417428
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              200,
+              265
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              188,
+              290
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              291.5,
+              219.3
+            ],
+            "para": [
+              291.5,
+              294.3
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              303.4854415979919,
+              279.34524893590583
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              200,
+              350
+            ],
+            "para": [
+              275,
+              350
+            ],
+            "cor": "atrito",
+            "larg": 3.5,
+            "rotulo": "f",
+            "rot_em": [
+              245,
+              336
+            ],
+            "sub": "e"
+          }
+        ],
+        "base": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                350
+              ],
+              [
+                620,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                362
+              ],
+              [
+                572,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                574,
+                362
+              ],
+              [
+                586,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                588,
+                362
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M206.6,354.6 L372.9,117.0 L359.8,107.9 L193.4,345.4 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#ffffff"
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 347,
+            "r": 6,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "circ",
+            "x": 291.5,
+            "y": 219.3,
+            "r": 4.5,
+            "cor": "#111111",
+            "borda": "tinta"
+          },
+          {
+            "t": "texto",
+            "x": 273.5,
+            "y": 215.3,
+            "txt": "CM",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              412.2,
+              46.9
+            ],
+            "para": [
+              368.6,
+              109.2
+            ],
+            "cor": "perigo",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              413.01598835935573,
+              71.4883049417428
+            ],
+            "ancora": "start"
+          }
+        ],
+        "tende": [
+          {
+            "t": "seta",
+            "de": [
+              185,
+              380
+            ],
+            "para": [
+              115,
+              380
+            ],
+            "cor": "perigo",
+            "larg": 2.5,
+            "tracejado": true,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 402,
+            "txt": "tendência",
+            "cor": "perigo",
+            "tam": 12
+          }
+        ]
+      },
+      "altura": 440
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O que se espera",
+          "cena": {
+            "mostrar": [
+              "base",
+              "tende"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Três perguntas decidem o esquema:"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>Peso</b>: atua no centro de massa (CM), vertical para baixo."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>Normal</b> e <b>atrito</b>: são forças de contato; atuam no ponto em que a muleta toca o piso. A normal é perpendicular ao piso; o atrito, paralelo a ele."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>Sentido do atrito</b>: a força \\(\\vec{F}\\), ao longo da muleta inclinada, empurra a ponta para a esquerda. O atrito estático se opõe a essa tendência: aponta para a <b>direita</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Além disso, \\(\\vec{F}\\) é mantida paralela à muleta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "alt-a"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A força \\(\\vec{F}\\) está vertical, e não paralela à muleta, e o peso está no ponto de contato com o piso, e não no CM."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "alt-b"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}\\) está vertical, a normal está no CM (deveria estar no ponto de contato) e o atrito aponta para a esquerda, a favor da tendência de escorregamento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "alt-c"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "\\(\\vec{F}\\) está paralela à muleta e o atrito está certo, mas o peso está no ponto de contato, e não no CM."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "alt-d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A normal está no CM (deveria estar no ponto de contato) e o atrito aponta para a esquerda, a favor da tendência de escorregamento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "<i>(esquema da figura desta alternativa)</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "\\(\\vec{F}\\) paralela à muleta, peso no CM, normal e atrito no ponto de contato, com o atrito para a direita: todas as forças estão certas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "alt-e"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só o esquema E está correto."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-11-15T09:00:00-03:00",
+  "atualizadoEm": "2026-11-15T09:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-14T23:43:06.430Z"
+  }
+}
