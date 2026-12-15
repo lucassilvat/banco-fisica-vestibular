@@ -1,0 +1,100 @@
+{
+  "id": "enem-2019-q122",
+  "formato": "aula",
+  "titulo": "A razão entre as condutividades",
+  "conceitos": [
+    "Condução térmica",
+    "Calor latente"
+  ],
+  "metodos": [
+    {
+      "nome": "Igualando os calores",
+      "telas": [
+        {
+          "titulo": "O calor que entra",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pelo texto, o calor que entra em cada recipiente é proporcional a k e à área interna das faces; a espessura, a diferença de temperatura e o tempo são os mesmos. Com uma constante α igual para os dois:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = \\alpha\\, k\\, A"
+            },
+            {
+              "t": "texto",
+              "html": "Áreas internas:"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{A} = 6 \\cdot (40 \\cdot 40) = 9\\,600\\ \\text{cm}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{B} = 2 \\cdot (60 \\cdot 40) + 2 \\cdot (60 \\cdot 40) + 2 \\cdot (40 \\cdot 40)"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{B} = 4\\,800 + 4\\,800 + 3\\,200 = 12\\,800\\ \\text{cm}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "Igualando",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O calor recebido funde o gelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, L"
+            },
+            {
+              "t": "texto",
+              "html": "Em B fundiu o dobro da massa de gelo de A: Q<sub>B</sub> = 2 Q<sub>A</sub>."
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{\\alpha}\\, k_{B}\\, A_{B} = 2\\, \\marca{b}{\\alpha}\\, k_{A}\\, A_{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "k_{B}\\, A_{B} = 2\\, k_{A}\\, A_{A}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "12\\,800\\, k_{B} = 2 \\cdot 9\\,600\\, k_{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "12\\,800\\, k_{B} = 19\\,200\\, k_{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{k_{A}}{k_{B}} = \\dfrac{12\\,800}{19\\,200} \\approx 0,67"
+            },
+            {
+              "t": "texto",
+              "html": "A razão é adimensional: as áreas em cm² se cancelam, sem conversão."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

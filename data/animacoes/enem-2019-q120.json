@@ -1,0 +1,225 @@
+{
+  "id": "enem-2019-q120",
+  "formato": "aula",
+  "titulo": "A velocidade angular do foguete",
+  "conceitos": [
+    "Movimento relativo",
+    "Velocidade angular"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "terra": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 250,
+            "r": 170,
+            "cor": "#eef4fa",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M150,235 Q320,285 490,235",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": null
+          },
+          {
+            "t": "texto",
+            "x": 430,
+            "y": 255,
+            "txt": "Equador",
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                40
+              ],
+              [
+                320,
+                85
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M270,70 Q320,95 370,68",
+            "cor": "#111111",
+            "larg": 4,
+            "preench": null
+          },
+          {
+            "t": "seta",
+            "de": [
+              362,
+              72
+            ],
+            "para": [
+              382,
+              62
+            ],
+            "cor": "#111111",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 55,
+            "txt": "rotação da Terra",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 55,
+            "txt": "oeste",
+            "mudo": true,
+            "tam": 13
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 100,
+            "txt": "leste",
+            "mudo": true,
+            "tam": 13
+          },
+          {
+            "t": "circ",
+            "x": 290,
+            "y": 340,
+            "r": 6,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 365,
+            "txt": "Rio de Janeiro",
+            "tam": 13
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 315,
+            "txt": "Oceano Atlântico",
+            "tam": 13
+          }
+        ],
+        "desl": [
+          {
+            "t": "seta",
+            "de": [
+              290,
+              395
+            ],
+            "para": [
+              330,
+              395
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 290,
+            "y": 412,
+            "txt": "cidade (com a Terra)",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "seta",
+            "de": [
+              290,
+              300
+            ],
+            "para": [
+              400,
+              290
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 250,
+            "y": 285,
+            "txt": "fragmentos",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 430
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Velocidade angular",
+      "telas": [
+        {
+          "titulo": "Para onde os fragmentos foram",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A Terra gira de oeste para leste. Na figura, o Oceano Atlântico fica a leste do Rio de Janeiro."
+            },
+            {
+              "t": "texto",
+              "html": "Os fragmentos reentraram sobre o Rio, mas caíram no oceano, mais a leste: enquanto caíam, avançaram para leste <b>mais depressa</b> que a cidade, que também se desloca para leste com a rotação."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "terra",
+              "desl"
+            ]
+          }
+        },
+        {
+          "titulo": "A comparação com a Terra",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Logo, o foguete girava no <b>mesmo sentido</b> da Terra, com velocidade angular <b>maior</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Com velocidade angular igual à da Terra, os fragmentos cairiam sobre o próprio Rio; em sentido oposto, cairiam a oeste da cidade, e não no oceano."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "terra",
+              "desl"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

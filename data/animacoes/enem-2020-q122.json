@@ -1,0 +1,519 @@
+{
+  "id": "enem-2020-q122",
+  "formato": "aula",
+  "titulo": "Quando abrir cada semáforo",
+  "conceitos": [
+    "MRUV",
+    "MRU"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "via": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                30,
+                200
+              ],
+              [
+                620,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60.0,
+                200
+              ],
+              [
+                60.0,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 52.0,
+            "y": 130,
+            "w": 16,
+            "h": 36,
+            "cor": "#333333",
+            "rx": 3
+          },
+          {
+            "t": "circ",
+            "x": 60.0,
+            "y": 157,
+            "r": 5,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 60.0,
+            "y": 235,
+            "txt": "O",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240.0,
+                200
+              ],
+              [
+                240.0,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 232.0,
+            "y": 130,
+            "w": 16,
+            "h": 36,
+            "cor": "#333333",
+            "rx": 3
+          },
+          {
+            "t": "circ",
+            "x": 240.0,
+            "y": 157,
+            "r": 5,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 240.0,
+            "y": 235,
+            "txt": "A",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420.0,
+                200
+              ],
+              [
+                420.0,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 412.0,
+            "y": 130,
+            "w": 16,
+            "h": 36,
+            "cor": "#333333",
+            "rx": 3
+          },
+          {
+            "t": "circ",
+            "x": 420.0,
+            "y": 157,
+            "r": 5,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 420.0,
+            "y": 235,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                600.0,
+                200
+              ],
+              [
+                600.0,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 592.0,
+            "y": 130,
+            "w": 16,
+            "h": 36,
+            "cor": "#333333",
+            "rx": 3
+          },
+          {
+            "t": "circ",
+            "x": 600.0,
+            "y": 157,
+            "r": 5,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 600.0,
+            "y": 235,
+            "txt": "C",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "cota",
+            "de": [
+              60.0,
+              265
+            ],
+            "para": [
+              240.0,
+              265
+            ],
+            "cor": "#111111",
+            "txt": "500 m",
+            "rot_em": [
+              150.0,
+              285
+            ]
+          }
+        ],
+        "fase": [
+          {
+            "t": "cota",
+            "de": [
+              60.0,
+              320
+            ],
+            "para": [
+              132.0,
+              320
+            ],
+            "cor": "#e08a1e",
+            "txt": "200 m",
+            "rot_em": [
+              96.0,
+              340
+            ]
+          },
+          {
+            "t": "rotulo",
+            "x": 86.0,
+            "y": 365,
+            "txt": "acelerando",
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "cota",
+            "de": [
+              132.0,
+              320
+            ],
+            "para": [
+              204.0,
+              320
+            ],
+            "cor": "#2a6fb0",
+            "txt": "200 m",
+            "rot_em": [
+              168.0,
+              340
+            ]
+          },
+          {
+            "t": "rotulo",
+            "x": 198.0,
+            "y": 398,
+            "txt": "20 m/s",
+            "cor": "#2a6fb0"
+          }
+        ],
+        "verdes": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204.0,
+                185
+              ],
+              [
+                204.0,
+                215
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 204.0,
+            "y": 122,
+            "txt": "abre",
+            "negrito": true,
+            "cor": "#1f8a3a",
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                384.0,
+                185
+              ],
+              [
+                384.0,
+                215
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 384.0,
+            "y": 122,
+            "txt": "abre",
+            "negrito": true,
+            "cor": "#1f8a3a",
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                564.0,
+                185
+              ],
+              [
+                564.0,
+                215
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 564.0,
+            "y": 122,
+            "txt": "abre",
+            "negrito": true,
+            "cor": "#1f8a3a",
+            "tam": 13
+          },
+          {
+            "t": "cota",
+            "de": [
+              204.0,
+              95
+            ],
+            "para": [
+              240.0,
+              95
+            ],
+            "cor": "#1f8a3a",
+            "txt": "100 m",
+            "rot_em": [
+              222.0,
+              82
+            ]
+          }
+        ],
+        "carro": [
+          {
+            "t": "ret",
+            "x": 42.0,
+            "y": 182,
+            "w": 36,
+            "h": 14,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 1.5,
+            "rx": 4
+          }
+        ]
+      },
+      "animacoes": {
+        "anda": {
+          "alvo": "carro",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  72.0,
+                  0
+                ]
+              ],
+              "duracao": 2.0,
+              "acelerado": true
+            },
+            {
+              "pontos": [
+                [
+                  72.0,
+                  0
+                ],
+                [
+                  540.0,
+                  0
+                ]
+              ],
+              "duracao": 6.5
+            }
+          ],
+          "pausa": 1
+        }
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Fase acelerada e fase uniforme",
+      "telas": [
+        {
+          "titulo": "A fase acelerada",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "72\\ \\text{km/h} = \\dfrac{72}{3,6} = 20\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} + a\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "20 = 0 + 1 \\cdot t"
+            },
+            {
+              "t": "eq",
+              "tex": "t = 20\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = 0 + \\dfrac{1 \\cdot 20^{2}}{2} = 200\\ \\text{m}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "via",
+              "fase",
+              "carro"
+            ],
+            "animar": [
+              "anda"
+            ]
+          }
+        },
+        {
+          "titulo": "O semáforo A",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A fica a 500 m de O e deve abrir com o carro a 100 m dele, isto é, a 400 m de O. Depois dos 200 m da fase acelerada, faltam 200 m a 20 m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{\\marca{t}{\\Delta t}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{t}{\\Delta t} = \\dfrac{\\Delta s}{v}",
+              "mover": [
+                "t"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{200}{20} = 10\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{A} = 20 + 10 = 30\\ \\text{s}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "via",
+              "fase",
+              "verdes"
+            ]
+          }
+        },
+        {
+          "titulo": "Os semáforos B e C",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "De um ponto de abertura ao seguinte, o carro anda 500 m a 20 m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{500}{20} = 25\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{B} = 30 + 25 = 55\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{C} = 55 + 25 = 80\\ \\text{s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "via",
+              "verdes",
+              "carro"
+            ],
+            "animar": [
+              "anda"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

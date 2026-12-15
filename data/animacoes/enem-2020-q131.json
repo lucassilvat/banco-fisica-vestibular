@@ -1,0 +1,389 @@
+{
+  "id": "enem-2020-q131",
+  "formato": "aula",
+  "titulo": "O recipiente que mais esquenta",
+  "conceitos": [
+    "Espectro eletromagnético",
+    "Dispersão da luz"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "caixa": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                130
+              ],
+              [
+                40,
+                420
+              ],
+              [
+                600,
+                420
+              ],
+              [
+                600,
+                130
+              ],
+              [
+                300,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                130
+              ],
+              [
+                120,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 160,
+            "txt": "Caixa isolada e opaca",
+            "tam": 13
+          },
+          {
+            "t": "caminho",
+            "d": "M110.0,175.0 L200.0,135.0 L200.0,215.0 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#f2f2f2"
+          },
+          {
+            "t": "texto",
+            "x": 170,
+            "y": 180,
+            "txt": "PRISMA",
+            "negrito": true,
+            "tam": 11
+          },
+          {
+            "t": "seta",
+            "de": [
+              420,
+              20
+            ],
+            "para": [
+              205,
+              160
+            ],
+            "cor": "#e0a000",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              440,
+              30
+            ],
+            "para": [
+              205,
+              172
+            ],
+            "cor": "#e0a000",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 60,
+            "txt": "Luz solar",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 360,
+            "w": 50,
+            "h": 40,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 175,
+            "y": 386,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "ret",
+            "x": 200,
+            "y": 360,
+            "w": 50,
+            "h": 40,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 225,
+            "y": 386,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 360,
+            "w": 50,
+            "h": 40,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 275,
+            "y": 386,
+            "txt": "C",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "ret",
+            "x": 300,
+            "y": 360,
+            "w": 50,
+            "h": 40,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 325,
+            "y": 386,
+            "txt": "D",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "ret",
+            "x": 350,
+            "y": 360,
+            "w": 50,
+            "h": 40,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 375,
+            "y": 386,
+            "txt": "E",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "espectro": [
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              225,
+              352
+            ],
+            "cor": "#d62020",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              250,
+              352
+            ],
+            "cor": "#f08a00",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              272,
+              352
+            ],
+            "cor": "#e8c800",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              295,
+              352
+            ],
+            "cor": "#2aa02a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              320,
+              352
+            ],
+            "cor": "#2050d0",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              165,
+              195
+            ],
+            "para": [
+              345,
+              352
+            ],
+            "cor": "#8030c0",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 222,
+            "y": 336,
+            "txt": "vermelho",
+            "cor": "#d62020"
+          },
+          {
+            "t": "rotulo",
+            "x": 400,
+            "y": 330,
+            "txt": "violeta",
+            "cor": "#8030c0"
+          }
+        ],
+        "ir": [
+          {
+            "t": "seta",
+            "de": [
+              160,
+              195
+            ],
+            "para": [
+              175,
+              352
+            ],
+            "cor": "#7a1010",
+            "larg": 3,
+            "vetor": false,
+            "tracejado": true
+          },
+          {
+            "t": "rotulo",
+            "x": 95,
+            "y": 285,
+            "txt": "infravermelho",
+            "cor": "#7a1010"
+          }
+        ]
+      },
+      "altura": 430
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Dispersão e infravermelho",
+      "telas": [
+        {
+          "titulo": "O espectro nos recipientes",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O prisma decompõe a luz solar: cada cor sai com um desvio diferente. O violeta é o mais desviado e o vermelho, o menos."
+            },
+            {
+              "t": "texto",
+              "html": "Na montagem, o espectro visível cai sobre os recipientes B a E, com o vermelho do lado do B."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "caixa",
+              "espectro"
+            ]
+          }
+        },
+        {
+          "titulo": "Além do vermelho",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A luz solar traz também radiação infravermelha, invisível, ainda menos desviada que o vermelho: ela cai além do vermelho, sobre o recipiente <b>A</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Foi nessa região, além do vermelho, que Herschel registrou o maior aumento de temperatura: a água absorve fortemente o infravermelho."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "caixa",
+              "espectro",
+              "ir"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

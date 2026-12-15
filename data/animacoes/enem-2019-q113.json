@@ -1,0 +1,72 @@
+{
+  "id": "enem-2019-q113",
+  "formato": "aula",
+  "titulo": "A temperatura final da água",
+  "conceitos": [
+    "Calor sensível",
+    "Rendimento"
+  ],
+  "metodos": [
+    {
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "A energia aproveitada",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela tabela, 10 g de castanha fornecem 70 kcal. Para 2,5 g:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{70 \\cdot 2,5}{10} = 17,5\\ \\text{kcal}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 17\\,500\\ \\text{cal}"
+            },
+            {
+              "t": "texto",
+              "html": "Só 50% dessa energia chegam à água:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 0,50 \\cdot 17\\,500 = 8\\,750\\ \\text{cal}"
+            }
+          ]
+        },
+        {
+          "titulo": "A temperatura final",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "8\\,750 = 350 \\cdot 1 \\cdot \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta T = \\dfrac{8\\,750}{350} = 25\\ ^{\\circ}\\text{C}"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{f} = 20 + 25 = 45\\ ^{\\circ}\\text{C}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

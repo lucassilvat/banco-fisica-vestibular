@@ -221,6 +221,19 @@ cada item antes de publicar no app para revisão.
   Q76: α = 50 dB e α = 20 dB em I/I₀ = 10^(α/10)).
 - Sistemas lineares: escrever as relações como equações (x = k₁c₁ + k₂c₂), não como pares
   ordenados, e resolver um sistema por incógnita (Fuvest 2027 Q35).
+- Mostrar a **unidade** de toda grandeza calculada, mesmo quando ela não é necessária para responder;
+  se a unidade é composta, deduzi-la (fração sobre fração, depois inverter) (ENEM 2022 Q99).
+- Grandezas que se igualam: **igualar** (Q<sub>con</sub> = Q<sub>ág</sub>, cancelar o que é comum e só
+  então isolar), em vez de montar a razão das duas fórmulas (ENEM 2022 Q129).
+- Rendimento: seguir a ordem física: potência útil, depois a potência total pelo rendimento, depois a
+  grandeza pedida (ENEM 2022 Q124).
+- Circuitos com interruptores: em cada alternativa, testar **todas** as combinações de posições, cada uma
+  na sua tela, com o caminho da corrente destacado e ✓/✗ sobre cada lâmpada, indicando quando a
+  combinação é incompatível com o pedido (ENEM 2021 Q105).
+- Quando as forças (ou o raciocínio) já mostram a resposta, não percorrer as alternativas: ir direto à
+  correta (ENEM 2021 Q121). Um desenho que não ajuda sai: basta a justificativa em texto (ENEM 2022 Q96).
+- Instrumentos citados (alcoolômetro, densímetro, amperímetro) são desenhados e, quando o funcionamento
+  importa, animados (ENEM 2021 Q93).
 
 ### 7. Processo
 

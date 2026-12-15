@@ -1,0 +1,100 @@
+{
+  "id": "enem-2019-q109",
+  "formato": "aula",
+  "titulo": "A massa do íon no espectrômetro",
+  "conceitos": [
+    "Força magnética",
+    "Movimento circular uniforme"
+  ],
+  "metodos": [
+    {
+      "nome": "Resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "A velocidade angular",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No plano yz, o movimento é circular uniforme: a força magnética é a resultante centrípeta. Nesse plano, a velocidade v é perpendicular a \\(\\vec{B}\\)."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = q\\, v\\, B"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{cp} = \\dfrac{m\\, v^{2}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, \\marca{a}{v}\\, B = \\dfrac{m\\, v \\cdot \\marca{b}{v}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = \\dfrac{m\\, v}{r}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "No movimento circular, v = ω r:"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = \\dfrac{m\\, \\omega\\, \\marca{c}{r}}{\\marca{d}{r}}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = m\\, \\omega",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{q\\, B}{m}"
+            },
+            {
+              "t": "texto",
+              "html": "A velocidade angular não depende da velocidade do íon, como diz o texto."
+            }
+          ]
+        },
+        {
+          "titulo": "A massa",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em N voltas o íon descreve o ângulo 2πN, no tempo t:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{2 \\pi N}{t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{q\\, B}{m} = \\dfrac{2 \\pi N}{t}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B\\, t}{2 \\pi N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

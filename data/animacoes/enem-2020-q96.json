@@ -1,0 +1,693 @@
+{
+  "id": "enem-2020-q96",
+  "formato": "aula",
+  "titulo": "Onde ligar o equipamento de 9 V",
+  "conceitos": [
+    "Associação de resistores",
+    "Primeira lei de Ohm"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                180
+              ],
+              [
+                60,
+                70
+              ],
+              [
+                300,
+                70
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                322,
+                70
+              ],
+              [
+                580,
+                70
+              ],
+              [
+                580,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                48
+              ],
+              [
+                300,
+                92
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                322,
+                58
+              ],
+              [
+                322,
+                82
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 45,
+            "txt": "+",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 45,
+            "txt": "−",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 311,
+            "y": 118,
+            "txt": "12 V",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 311,
+            "y": 28,
+            "txt": "Fonte CC",
+            "mudo": true,
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                180
+              ],
+              [
+                102,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                178,
+                180
+              ],
+              [
+                212,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                288,
+                180
+              ],
+              [
+                322,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                398,
+                180
+              ],
+              [
+                432,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                508,
+                180
+              ],
+              [
+                580,
+                180
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 102,
+            "y": 164,
+            "w": 76,
+            "h": 32,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 185,
+            "txt": "100 Ω",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 212,
+            "y": 164,
+            "w": 76,
+            "h": 32,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 185,
+            "txt": "100 Ω",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 322,
+            "y": 164,
+            "w": 76,
+            "h": 32,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 185,
+            "txt": "100 Ω",
+            "tam": 13
+          },
+          {
+            "t": "ret",
+            "x": 432,
+            "y": 164,
+            "w": 76,
+            "h": 32,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 185,
+            "txt": "100 Ω",
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                180
+              ],
+              [
+                60,
+                248
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 60,
+            "y": 254,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 42,
+            "y": 260,
+            "txt": "A",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 60,
+            "y": 180,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                195,
+                180
+              ],
+              [
+                195,
+                248
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 195,
+            "y": 254,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 177,
+            "y": 260,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 195,
+            "y": 180,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                180
+              ],
+              [
+                305,
+                248
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 305,
+            "y": 254,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 287,
+            "y": 260,
+            "txt": "C",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 305,
+            "y": 180,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                415,
+                180
+              ],
+              [
+                415,
+                248
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 415,
+            "y": 254,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 397,
+            "y": 260,
+            "txt": "D",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 415,
+            "y": 180,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                580,
+                180
+              ],
+              [
+                580,
+                248
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 580,
+            "y": 254,
+            "r": 7,
+            "cor": "#888888",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 562,
+            "y": 260,
+            "txt": "E",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 580,
+            "y": 180,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "u3": [
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 150,
+            "txt": "3 V",
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 150,
+            "txt": "3 V",
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 150,
+            "txt": "3 V",
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 150,
+            "txt": "3 V",
+            "negrito": true,
+            "cor": "#e08a1e"
+          }
+        ],
+        "nove": [
+          {
+            "t": "cota",
+            "de": [
+              195,
+              310
+            ],
+            "para": [
+              580,
+              310
+            ],
+            "cor": "#c8321e",
+            "txt": "9 V",
+            "rot_em": [
+              387,
+              328
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              60,
+              345
+            ],
+            "para": [
+              415,
+              345
+            ],
+            "cor": "#2a6fb0",
+            "txt": "9 V",
+            "rot_em": [
+              237,
+              363
+            ]
+          }
+        ],
+        "equip": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                195,
+                262
+              ],
+              [
+                195,
+                395
+              ],
+              [
+                330,
+                395
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                395
+              ],
+              [
+                580,
+                395
+              ],
+              [
+                580,
+                262
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 330,
+            "y": 378,
+            "w": 120,
+            "h": 34,
+            "cor": "#fde2dd",
+            "borda": "#c8321e",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 390,
+            "y": 400,
+            "txt": "10 kΩ",
+            "negrito": true,
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 430
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Divisor de tensão",
+      "telas": [
+        {
+          "titulo": "A tensão em cada resistor",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Os quatro resistores iguais estão em série, ligados aos 12 V da fonte:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{\\text{eq}} = 4 \\cdot 100 = 400\\ \\Omega"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{U}{R_{\\text{eq}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{12}{400} = 0,03\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{R} = 100 \\cdot 0,03 = 3\\ \\text{V}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada resistor fica com 3 V."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "u3"
+            ]
+          }
+        },
+        {
+          "titulo": "Onde ligar",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para 9 V = 3 · 3 V, o equipamento vai entre dois pontos separados por três resistores: <b>A e D</b> ou <b>B e E</b>."
+            },
+            {
+              "t": "texto",
+              "html": "O equipamento (10 kΩ = 10 000 Ω) tem resistência muito maior que a do trecho de 300 Ω em que é ligado: praticamente não altera a divisão de tensão e fica com 9,0 V."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "u3",
+              "nove"
+            ]
+          }
+        },
+        {
+          "titulo": "A corrente no equipamento",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{U}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{9,0}{10\\,000} = 9 \\times 10^{-4}\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 0,9\\ \\text{mA}"
+            },
+            {
+              "t": "texto",
+              "html": "Entre A e D a corrente também seria 0,9 mA, mas a alternativa com A e D traz 1,2 mA. A combinação certa é B e E, com 0,9 mA."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "u3",
+              "equip"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

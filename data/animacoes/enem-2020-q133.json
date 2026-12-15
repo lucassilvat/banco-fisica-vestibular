@@ -1,0 +1,123 @@
+{
+  "id": "enem-2020-q133",
+  "formato": "aula",
+  "titulo": "Por que a geladeira gasta mais perto do fogão",
+  "conceitos": [
+    "Refrigeradores",
+    "Máquinas térmicas"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O ciclo da geladeira",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na geladeira, o compressor comprime o fluido refrigerante, que fica quente. No condensador (a grade atrás), o fluido cede calor ao ambiente e se liquefaz."
+            },
+            {
+              "t": "texto",
+              "html": "Para ceder calor, o fluido precisa estar mais quente que o ambiente em volta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "o fluxo de calor por condução no condensador sofre considerável redução."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A troca de calor no condensador não depende só da condução; o que aumenta o consumo é o trabalho extra do compressor para aquecer mais o fluido, o que a alternativa não menciona."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "a temperatura da substância refrigerante no condensador diminui mais rapidamente."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "É o contrário: com o ambiente mais quente, o fluido no condensador esfria mais devagar."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "o fluxo de calor promove significativa elevação da temperatura no interior do refrigerador."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O interior continua isolado e controlado pelo termostato; o problema está no condensador, do lado de fora."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "a liquefação da substância refrigerante no condensador exige mais trabalho do compressor."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Para ceder calor e se liquefazer num ambiente mais quente, o fluido precisa estar a temperatura e pressão maiores: o compressor realiza mais trabalho a cada ciclo e gasta mais energia elétrica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "as correntes de convecção nas proximidades do condensador ocorrem com maior dificuldade."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O problema não é a convecção, e sim a temperatura mais alta do ambiente, que exige mais trabalho do compressor."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa D é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "enem-2020-q130",
+  "formato": "aula",
+  "titulo": "Por que a tensão do gerador aumentou",
+  "conceitos": [
+    "Indução eletromagnética (lei de Faraday)"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A lei de Faraday",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Lei de Faraday: a d.d.p. induzida depende da rapidez com que o fluxo magnético varia."
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = -\\dfrac{\\Delta \\Phi}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "Num gerador em funcionamento, a área das bobinas e o campo do ímã são fixos; o que pode mudar é a velocidade de rotação."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "intervalo de tempo em que as bobinas ficam imersas no campo magnético externo, por meio de uma diminuição de velocidade no eixo de rotação do gerador."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Diminuir a velocidade de rotação torna a variação do fluxo mais lenta: a d.d.p. diminui."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "fluxo magnético através das bobinas, por meio de um aumento em sua área interna exposta ao campo magnético aplicado."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O que gera a d.d.p. é a variação do fluxo, e não o valor dele; e a área das bobinas não muda durante o funcionamento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "intensidade do campo magnético no qual as bobinas estão imersas, por meio de aplicação de campos magnéticos mais intensos."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Aplicar campos mais intensos exigiria mudar o gerador; durante o funcionamento, o campo do ímã é fixo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "rapidez com que o fluxo magnético varia através das bobinas, por meio de um aumento em sua velocidade angular."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Girando mais depressa (por exemplo, com mais vazão de água ou de vapor), o fluxo varia mais rapidamente e a d.d.p. aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "resistência interna do condutor que constitui as bobinas, por meio de um aumento na espessura dos terminais."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A resistência interna não aumenta a d.d.p. gerada; ela só reduziria a tensão nos terminais quando há corrente."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa D é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}
