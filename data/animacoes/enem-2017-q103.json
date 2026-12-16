@@ -1,0 +1,119 @@
+{
+  "id": "enem-2017-q103",
+  "formato": "aula",
+  "titulo": "A estação que funciona sem vento",
+  "conceitos": [
+    "Geração de energia elétrica",
+    "Máquinas térmicas"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O esquema da estação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pelo esquema: com vento, parte da eletricidade das turbinas produz hidrogênio, que é armazenado. O hidrogênio é misturado ao biogás e queimado na planta mista, que gera eletricidade para a rede e calor."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "planta mista de geração de energia realiza eletrólise para enviar energia à rede de distribuição elétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A eletrólise (produção de hidrogênio) consome eletricidade; não é a planta mista que a faz, e ela não envia energia à rede."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "hidrogênio produzido e armazenado é utilizado na combustão com o biogás para gerar calor e eletricidade."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Sem vento, o hidrogênio armazenado é queimado com o biogás na planta mista, que gera calor e eletricidade: a energia eólica guardada na forma química supre a falta de vento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "conjunto de turbinas continua girando com a mesma velocidade, por inércia, mantendo a eficiência anterior."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Sem vento, as turbinas param: a inércia não as mantém girando com a mesma velocidade."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "combustão da mistura biogás-hidrogênio gera diretamente energia elétrica adicional para a manutenção da estação."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A combustão gera calor, que a planta converte em eletricidade; a combustão não gera energia elétrica diretamente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "planta mista de geração de energia é capaz de utilizar todo o calor fornecido na combustão para a geração de eletricidade."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Nenhuma máquina térmica converte todo o calor em eletricidade: parte do calor vai para o destino da energia térmica, como mostra o esquema."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa B é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

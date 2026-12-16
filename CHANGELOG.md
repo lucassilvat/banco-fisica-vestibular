@@ -4,6 +4,15 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.33.0 — 2026-12-15
+
+- **ENEM 2017 no formato aula** (14 questões), em revisão pelo Lucas. O ENEM 2016 continua fora do banco
+  (falta o caderno do 1º dia).
+- Etapas numeradas e justificadas nas contas, como pede a diretriz nova. Desenhos: picos de aceleração dos
+  cintos (Q93), perda na fibra (Q101), polianilina (Q108), ponte com fusível (Q111), trombone de Quincke
+  (Q113), absorção na epilação com a leitura de cada alternativa (Q123), energia cinética no pula-pula com
+  as cinco figuras das alternativas (Q124) e curvas da ducha (Q134).
+
 ## v2.32.0 — 2026-12-14
 
 - **ENEM 2020 e 2019 no formato aula** (30 questões: 16 de 2020 e 14 de 2019), todas aprovadas pelo Lucas.

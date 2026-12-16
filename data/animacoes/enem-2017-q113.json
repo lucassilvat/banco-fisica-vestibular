@@ -1,0 +1,299 @@
+{
+  "id": "enem-2017-q113",
+  "formato": "aula",
+  "titulo": "A frequência no trombone de Quincke",
+  "conceitos": [
+    "Interferência",
+    "Equação fundamental da ondulatória"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "tubo": [
+          {
+            "t": "caminho",
+            "d": "M330,190 L140.0,190 A50.0,50.0 0 0,0 140.0,290 L330,290",
+            "cor": "#111111",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M330,190 L460.0,190 A50.0,50.0 0 0,1 460.0,290 L330,290",
+            "cor": "#111111",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 245,
+            "txt": "D",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 245,
+            "txt": "E",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 305,
+            "y": 110,
+            "w": 50,
+            "h": 26,
+            "cor": "#888888",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 364,
+            "y": 128,
+            "txt": "Fonte sonora",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                136
+              ],
+              [
+                330,
+                190
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 305,
+            "y": 345,
+            "w": 50,
+            "h": 26,
+            "cor": "#888888",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 364,
+            "y": 362,
+            "txt": "Detector",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                290
+              ],
+              [
+                330,
+                345
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 318,
+            "y": 212,
+            "txt": "A",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 318,
+            "y": 280,
+            "txt": "C",
+            "negrito": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              90,
+              60
+            ],
+            "para": [
+              330,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "40 cm",
+            "rot_em": [
+              210.0,
+              50
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              330,
+              60
+            ],
+            "para": [
+              510,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "30 cm",
+            "rot_em": [
+              420.0,
+              50
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                190
+              ],
+              [
+                200,
+                190
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                290
+              ],
+              [
+                200,
+                290
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 6
+          },
+          {
+            "t": "rotulo",
+            "x": 240,
+            "y": 245,
+            "txt": "10 cm + 10 cm a mais",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Interferência",
+      "telas": [
+        {
+          "titulo": "Construtiva e destrutiva",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Com os caminhos ADC e AEC iguais, as duas ondas chegam a C em fase: interferência construtiva, som intenso."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Alongando ADC aos poucos, o som fica praticamente nulo pela primeira vez quando as ondas chegam em oposição de fase: a diferença de caminhos é meio comprimento de onda."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta x = \\dfrac{\\lambda}{2}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "tubo"
+            ]
+          }
+        },
+        {
+          "titulo": "A diferença de caminhos",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Pela figura, o lado D se estende 40 cm e o lado E, 30 cm: a parte móvel foi puxada 10 cm. Como o tubo vai e volta, o caminho ADC ficou 2 · 10 cm maior:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta x = 2 \\cdot 10 = 20\\ \\text{cm} = 0,20\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\lambda}{2} = 0,20"
+            },
+            {
+              "t": "eq",
+              "tex": "\\lambda = 0,40\\ \\text{m}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "tubo",
+              "extra"
+            ],
+            "destacar": [
+              "extra"
+            ]
+          }
+        },
+        {
+          "titulo": "A frequência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Com a velocidade do som no tubo:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\lambda\\, \\marca{f}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{f}{f} = \\dfrac{v}{\\lambda}",
+              "mover": [
+                "f"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{320}{0,40} = 800\\ \\text{Hz}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "tubo",
+              "extra"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

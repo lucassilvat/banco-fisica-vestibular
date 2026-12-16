@@ -1,0 +1,139 @@
+{
+  "id": "enem-2017-q127",
+  "formato": "aula",
+  "titulo": "Dobrar a tensão sem mudar a corrente de curto",
+  "conceitos": [
+    "Indução eletromagnética",
+    "Segunda lei de Ohm"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "As relações",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A tensão máxima do gerador é proporcional ao número de espiras, ao campo, à área das espiras e à frequência de giro:"
+            },
+            {
+              "t": "eq",
+              "tex": "V = N\\, B\\, A \\cdot 2\\pi f"
+            },
+            {
+              "t": "texto",
+              "html": "Em curto-circuito, a corrente é limitada só pela resistência R do próprio fio, que depende do comprimento L e da área da seção do fio:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{V}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\rho\\, \\dfrac{L}{A_{\\text{fio}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Queremos V em dobro com i igual: R também precisa dobrar."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "número de espiras."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com o dobro de espiras, V dobra; o fio fica com o dobro do comprimento, e R também dobra. A corrente de curto i = V/R não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "frequência de giro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro da frequência, V dobra, mas R não muda: a corrente de curto dobraria."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "intensidade do campo magnético."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro do campo, V dobra, mas R não muda: a corrente de curto dobraria."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "área das espiras."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro da área, V dobra, mas o comprimento de cada espira aumenta só √2 vezes: R fica √2 vezes maior, e a corrente de curto aumentaria."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "diâmetro do fio."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro do diâmetro do fio, V não muda; a área da seção fica 4 vezes maior e R fica 4 vezes menor: a corrente de curto quadruplicaria."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A dobra V mantendo i."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

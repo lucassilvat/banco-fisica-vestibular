@@ -1,0 +1,109 @@
+{
+  "id": "enem-2017-q125",
+  "formato": "aula",
+  "titulo": "Quanto o motorista desatento anda a mais",
+  "conceitos": [
+    "MRUV",
+    "Equação de Torricelli"
+  ],
+  "metodos": [
+    {
+      "nome": "MRUV",
+      "telas": [
+        {
+          "titulo": "O tempo de reação a mais",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Até 14,0 m/s, os dois fazem o mesmo percurso. O desatento continua acelerando a 1,00 m/s² por mais 1,00 s. Primeiro, calculamos a velocidade dele ao frear:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} + a\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 14,0 + 1,00 \\cdot 1,00 = 15,0\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, a distância que ele percorre nesse 1,00 s a mais:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = 14,0 \\cdot 1,00 + \\dfrac{1,00 \\cdot 1,00^{2}}{2} = 14,5\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "As frenagens",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Na frenagem, a aceleração é −5,00 m/s² até parar (v = 0). Pela equação de Torricelli:"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = v_{0}^{2} + 2\\, a\\, d"
+            },
+            {
+              "t": "texto",
+              "html": "Atento (v<sub>0</sub> = 14,0 m/s):"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 14,0^{2} - 2 \\cdot 5,00 \\cdot d_{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{1} = \\dfrac{196}{10} = 19,6\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Desatento (v<sub>0</sub> = 15,0 m/s):"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 15,0^{2} - 2 \\cdot 5,00 \\cdot d_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "d_{2} = \\dfrac{225}{10} = 22,5\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "A distância a mais",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Por fim, somamos o que o desatento anda a mais antes de frear e na frenagem:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta d = 14,5 + (22,5 - 19,6)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta d = 14,5 + 2,9 = 17,4\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

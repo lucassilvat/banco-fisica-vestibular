@@ -1,0 +1,66 @@
+{
+  "id": "enem-2017-q130",
+  "formato": "aula",
+  "titulo": "A resistência interna da cerca",
+  "conceitos": [
+    "Geradores e resistência interna",
+    "Primeira lei de Ohm"
+  ],
+  "metodos": [
+    {
+      "nome": "Resistência total",
+      "telas": [
+        {
+          "titulo": "A resistência do gerador",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a resistência total que limita a corrente a 0,01 A com 10 000 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, \\marca{i}{i}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{U}{\\marca{i}{i}} = R",
+              "mover": [
+                "i"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{10\\,000}{0,01} = 1\\,000\\,000\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Essa resistência é a soma da resistência do corpo com a resistência interna do gerador (em série):"
+            },
+            {
+              "t": "eq",
+              "tex": "R = R_{\\text{corpo}} + r"
+            },
+            {
+              "t": "eq",
+              "tex": "r = 1\\,000\\,000 - 1\\,000 = 999\\,000\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Comparando com o corpo (1 000 Ω): r é cerca de mil vezes maior."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}
