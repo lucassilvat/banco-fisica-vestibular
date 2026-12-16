@@ -6,7 +6,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
 ## v2.32.0 — 2026-12-14
 
-- **ENEM 2020 e 2019 no formato aula** (30 questões: 16 de 2020 e 14 de 2019), em revisão pelo Lucas.
+- **ENEM 2020 e 2019 no formato aula** (30 questões: 16 de 2020 e 14 de 2019), todas aprovadas pelo Lucas.
   Alternativa por alternativa nas conceituais e nas de figuras (2020 Q106, os cinco esquemas do amperímetro
   desenhados); direto ao gabarito nas de cálculo e quando o raciocínio já mostra a resposta.
 - Desenhos: ondas em oposição de fase (2020 Q94), divisor de tensão (Q96), lançamento horizontal com
