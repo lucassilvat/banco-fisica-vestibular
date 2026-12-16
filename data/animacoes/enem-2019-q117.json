@@ -1,0 +1,386 @@
+{
+  "id": "enem-2019-q117",
+  "formato": "aula",
+  "titulo": "A força da fita nas árvores",
+  "conceitos": [
+    "Equilíbrio do ponto material",
+    "Decomposição de vetores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "cena": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                330
+              ],
+              [
+                620,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 50,
+            "y": 120,
+            "w": 20,
+            "h": 210,
+            "cor": "#8a6a4a"
+          },
+          {
+            "t": "ret",
+            "x": 570,
+            "y": 120,
+            "w": 20,
+            "h": 210,
+            "cor": "#8a6a4a"
+          },
+          {
+            "t": "circ",
+            "x": 60,
+            "y": 95,
+            "r": 45,
+            "cor": "#6a9a5a"
+          },
+          {
+            "t": "circ",
+            "x": 580,
+            "y": 95,
+            "r": 45,
+            "cor": "#6a9a5a"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                150
+              ],
+              [
+                320,
+                196
+              ],
+              [
+                580,
+                150
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                196
+              ],
+              [
+                580,
+                196
+              ]
+            ],
+            "cor": "#999999",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "angs": [
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              196
+            ],
+            "de": 180,
+            "ate": 190,
+            "r": 70,
+            "cor": "acel",
+            "rotulo": "10°"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              196
+            ],
+            "de": 350,
+            "ate": 360,
+            "r": 70,
+            "cor": "acel",
+            "rotulo": "10°"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 196,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              196
+            ],
+            "para": [
+              123.0,
+              161.3
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "rotulo": "T",
+            "rot_em": [
+              200,
+              148
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              196
+            ],
+            "para": [
+              517.0,
+              161.3
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "rotulo": "T",
+            "rot_em": [
+              440,
+              148
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              196
+            ],
+            "para": [
+              320,
+              265.5
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              334,
+              246
+            ],
+            "ancora": "start"
+          }
+        ],
+        "comp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                517.0,
+                161.3
+              ],
+              [
+                517.0,
+                196
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                123.0,
+                161.3
+              ],
+              [
+                123.0,
+                196
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 525.0,
+            "y": 186,
+            "txt": "Ty",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 115.0,
+            "y": 186,
+            "txt": "Ty",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
+          }
+        ],
+        "soma": [
+          {
+            "t": "seta",
+            "de": [
+              323,
+              196
+            ],
+            "para": [
+              323,
+              126.5
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "rotulo": "2T",
+            "sub": "y",
+            "rot_em": [
+              336,
+              144.5
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 266,
+            "txt": "2Ty e P: mesmo tamanho",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 360
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Equilíbrio",
+      "telas": [
+        {
+          "titulo": "As forças no ponto da atleta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No meio da fita, onde está a atleta, atuam o peso e as trações das duas metades da fita, iguais por simetria, cada uma inclinada 10° com a horizontal."
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 80 \\cdot 10 = 800\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cena",
+              "angs",
+              "forcas"
+            ]
+          }
+        },
+        {
+          "titulo": "A componente vertical",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No triângulo retângulo formado por T e suas componentes, a componente vertical é o cateto oposto ao ângulo de 10°:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{y} = T\\, \\text{sen}\\, 10^{\\circ}"
+            },
+            {
+              "t": "texto",
+              "html": "As componentes horizontais das duas trações são iguais e opostas: se anulam. As duas componentes verticais somam 2T<sub>y</sub>, para cima, que equilibra o peso: no desenho, 2T<sub>y</sub> e P têm o mesmo tamanho."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cena",
+              "angs",
+              "forcas",
+              "comp",
+              "soma"
+            ]
+          }
+        },
+        {
+          "titulo": "O equilíbrio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Na vertical, para cima positivo, a resultante é nula:"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T\\, \\text{sen}\\, 10^{\\circ} - P = 0"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T \\cdot 0,17 = 800"
+            },
+            {
+              "t": "eq",
+              "tex": "0,34\\, T = 800"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{800}{0,34} \\approx 2\\,353\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "T \\approx 2,4 \\times 10^{3}\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "A fita transmite essa tração a cada árvore. Com um ângulo pequeno, a tração fica bem maior que o peso."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cena",
+              "angs",
+              "forcas",
+              "comp",
+              "soma"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-16T00:06:42.971Z"
+  }
+}

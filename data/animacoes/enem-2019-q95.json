@@ -1,0 +1,124 @@
+{
+  "id": "enem-2019-q95",
+  "formato": "aula",
+  "titulo": "Como evitar o choque na cerca",
+  "conceitos": [
+    "Indução eletromagnética",
+    "Aterramento"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A indução na cerca",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O campo magnético variável da rede induz uma força eletromotriz no arame da cerca: ele fica com um potencial diferente do solo. Quem toca o arame, com os pés no chão, fecha o circuito com a terra e leva choque."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Fazer o aterramento dos arames da cerca."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Ligado à terra, o arame fica no potencial do solo: as cargas induzidas escoam para a terra, e não há diferença de potencial entre o arame e quem está no chão."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Acrescentar fusível de segurança na cerca."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Um fusível só interrompe correntes grandes; não impede a indução nem a diferença de potencial entre o arame e o solo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Realizar o aterramento da rede de alta tensão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Aterrar a rede não elimina a corrente alternada nos cabos, nem o campo magnético variável que induz a corrente na cerca."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Instalar fusível de segurança na rede de alta tensão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O fusível na rede não muda o campo magnético variável produzido pela corrente normal da rede."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Utilizar fios encapados com isolante na rede de alta tensão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O isolante dos fios não blinda o campo magnético: a indução na cerca continua."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T00:37:21.423Z"
+  }
+}

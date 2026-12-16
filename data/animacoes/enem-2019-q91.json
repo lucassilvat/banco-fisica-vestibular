@@ -1,0 +1,885 @@
+{
+  "id": "enem-2019-q91",
+  "formato": "aula",
+  "titulo": "Quantas lâmpadas sem desligar a TV",
+  "conceitos": [
+    "Associação de resistores",
+    "Primeira lei de Ohm"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                60
+              ],
+              [
+                110,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                160,
+                60
+              ],
+              [
+                530,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                290
+              ],
+              [
+                530,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                60
+              ],
+              [
+                60,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                185
+              ],
+              [
+                60,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                165
+              ],
+              [
+                80,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                50,
+                185
+              ],
+              [
+                70,
+                185
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 150,
+            "txt": "120 V",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 110,
+            "y": 48,
+            "w": 50,
+            "h": 24,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 135,
+            "y": 40,
+            "txt": "10 Ω (cabo)",
+            "tam": 12
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                165,
+                60
+              ],
+              [
+                165,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                165,
+                130
+              ],
+              [
+                165,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                165,
+                230
+              ],
+              [
+                165,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 154,
+            "y": 160,
+            "w": 22,
+            "h": 70,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 147,
+            "y": 199.0,
+            "txt": "200 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                235,
+                60
+              ],
+              [
+                235,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                235,
+                130
+              ],
+              [
+                235,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                235,
+                230
+              ],
+              [
+                235,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 224,
+            "y": 160,
+            "w": 22,
+            "h": 70,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 217,
+            "y": 199.0,
+            "txt": "200 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                60
+              ],
+              [
+                305,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                130
+              ],
+              [
+                305,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                230
+              ],
+              [
+                305,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 294,
+            "y": 160,
+            "w": 22,
+            "h": 70,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 287,
+            "y": 199.0,
+            "txt": "200 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375,
+                60
+              ],
+              [
+                375,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375,
+                130
+              ],
+              [
+                375,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375,
+                230
+              ],
+              [
+                375,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 364,
+            "y": 160,
+            "w": 22,
+            "h": 70,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 357,
+            "y": 199.0,
+            "txt": "200 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                445,
+                60
+              ],
+              [
+                445,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                445,
+                130
+              ],
+              [
+                445,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                445,
+                230
+              ],
+              [
+                445,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 434,
+            "y": 160,
+            "w": 22,
+            "h": 70,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 427,
+            "y": 199.0,
+            "txt": "200 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                60
+              ],
+              [
+                530,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                210
+              ],
+              [
+                530,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 519,
+            "y": 140,
+            "w": 22,
+            "h": 70,
+            "cor": "#e8f2fb",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 548,
+            "y": 180,
+            "txt": "50 Ω (TV)",
+            "tam": 12,
+            "ancora": "start"
+          }
+        ],
+        "ch2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                165,
+                90
+              ],
+              [
+                165,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 165,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                235,
+                90
+              ],
+              [
+                235,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 235,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                130
+              ],
+              [
+                323,
+                96
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 305,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375,
+                130
+              ],
+              [
+                393,
+                96
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 375,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                445,
+                130
+              ],
+              [
+                463,
+                96
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 445,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          }
+        ],
+        "ch3": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                165,
+                90
+              ],
+              [
+                165,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 165,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                235,
+                90
+              ],
+              [
+                235,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 235,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                305,
+                90
+              ],
+              [
+                305,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 305,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375,
+                130
+              ],
+              [
+                393,
+                96
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 375,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                445,
+                130
+              ],
+              [
+                463,
+                96
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 445,
+            "y": 130,
+            "r": 3.5,
+            "cor": "#111111"
+          }
+        ]
+      },
+      "altura": 330
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Associação mista",
+      "telas": [
+        {
+          "titulo": "A condição para a TV",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Lâmpadas e TV ficam em paralelo; esse conjunto está em série com o cabo de 10 Ω. A TV funciona com pelo menos 90 V, então o cabo pode ficar com no máximo 30 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{\\text{cabo}} = 120 - U_{\\text{TV}}"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{\\text{cabo}} = 120 - 90 = 30\\ \\text{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "30 = 10\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 3\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente total pode ser de no máximo 3 A. Com 90 V e 3 A, o conjunto em paralelo precisa ter pelo menos:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{90}{3} = 30\\ \\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          }
+        },
+        {
+          "titulo": "Com n lâmpadas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Com n lâmpadas ligadas, em paralelo com a TV:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{p}} = \\dfrac{1}{50} + \\dfrac{n}{200}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{p}} = \\dfrac{4 + n}{200}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{200}{4 + n}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          }
+        },
+        {
+          "titulo": "Duas lâmpadas",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{200}{4 + 2} \\approx 33,3\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Maior que 30 Ω: a TV funciona. Conferindo:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{120}{10 + 33,3} \\approx 2,77\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{\\text{TV}} = 120 - 10 \\cdot 2,77 \\approx 92,3\\ \\text{V}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "ch2"
+            ]
+          }
+        },
+        {
+          "titulo": "Três lâmpadas",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{200}{4 + 3} \\approx 28,6\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Menor que 30 Ω: a corrente passa de 3 A e a TV fica com menos de 90 V."
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{120}{10 + 28,6} \\approx 3,11\\ \\text{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{\\text{TV}} = 120 - 10 \\cdot 3,11 \\approx 88,9\\ \\text{V}"
+            },
+            {
+              "t": "texto",
+              "html": "O máximo é de 2 lâmpadas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "ch3"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T00:25:55.068Z"
+  }
+}

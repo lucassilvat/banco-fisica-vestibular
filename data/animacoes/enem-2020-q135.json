@@ -1,0 +1,97 @@
+{
+  "id": "enem-2020-q135",
+  "formato": "aula",
+  "titulo": "A pressão da torre e do modelo",
+  "conceitos": [
+    "Pressão",
+    "Densidade e escala"
+  ],
+  "metodos": [
+    {
+      "nome": "Escala",
+      "telas": [
+        {
+          "titulo": "Massa e área",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Mesmo material: mesma densidade. Cada dimensão do modelo é 100 vezes menor."
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{M}{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "M = d\\, V"
+            },
+            {
+              "t": "texto",
+              "html": "A massa é proporcional ao volume, que depende do cubo das dimensões:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{M_{\\text{torre}}}{M_{\\text{modelo}}} = 100^{3} = 10^{6}"
+            },
+            {
+              "t": "texto",
+              "html": "A área de apoio depende do quadrado das dimensões:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{A_{\\text{torre}}}{A_{\\text{modelo}}} = 100^{2} = 10^{4}"
+            }
+          ]
+        },
+        {
+          "titulo": "A razão das pressões",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{M\\, g}{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{\\dfrac{M_{\\text{torre}}\\, g}{A_{\\text{torre}}}}{\\dfrac{M_{\\text{modelo}}\\, g}{A_{\\text{modelo}}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{M_{\\text{torre}}\\, \\marca{a}{g}}{A_{\\text{torre}}} \\cdot \\dfrac{A_{\\text{modelo}}}{M_{\\text{modelo}}\\, \\marca{b}{g}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{M_{\\text{torre}}}{M_{\\text{modelo}}} \\cdot \\dfrac{A_{\\text{modelo}}}{A_{\\text{torre}}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = 10^{6} \\cdot \\dfrac{1}{10^{4}} = 10^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T23:57:25.187Z"
+  }
+}

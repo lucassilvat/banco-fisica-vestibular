@@ -1,0 +1,302 @@
+{
+  "id": "enem-2019-q103",
+  "formato": "aula",
+  "titulo": "A cor que os dois voluntários veem igual",
+  "conceitos": [
+    "Cor dos objetos",
+    "Visão"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "venn": [
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 160,
+            "r": 110,
+            "cor": "rgba(220,40,40,0.55)",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 390,
+            "y": 160,
+            "r": 110,
+            "cor": "rgba(40,170,60,0.55)",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 280,
+            "r": 110,
+            "cor": "rgba(40,80,220,0.55)",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 150,
+            "txt": "Vermelho",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 150,
+            "txt": "Verde",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 355,
+            "txt": "Azul",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 110,
+            "txt": "Amarelo",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 205,
+            "txt": "Branco",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 245,
+            "y": 255,
+            "txt": "Magenta",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 395,
+            "y": 255,
+            "txt": "Ciano",
+            "negrito": true,
+            "tam": 14
+          }
+        ],
+        "sem": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                80
+              ],
+              [
+                330,
+                240
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                80
+              ],
+              [
+                170,
+                240
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "rotulo",
+            "x": 140,
+            "y": 40,
+            "txt": "sem receptores do vermelho",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "As cores básicas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pela figura: amarelo = vermelho + verde; magenta = vermelho + azul; ciano = verde + azul; branco = vermelho + verde + azul."
+            },
+            {
+              "t": "texto",
+              "html": "Com protanopia severa, faltam os receptores do vermelho: toda cor que depende do vermelho é percebida de outro jeito."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Vermelho."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O vermelho é percebido só pelos receptores do vermelho, que faltam: a pessoa com protanopia não o identifica como vermelho."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Magenta."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Magenta = vermelho + azul: sem o vermelho, a pessoa com protanopia percebe só a componente azul."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Amarelo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Amarelo = vermelho + verde: sem o vermelho, percebe só a componente verde."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Branco."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Branco = vermelho + verde + azul: sem o vermelho, percebe só verde + azul, que dá ciano."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Azul."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O azul não depende dos receptores do vermelho: os dois voluntários o identificam da mesma forma."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa E é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "venn",
+              "sem"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T01:43:28.345Z"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "enem-2020-q101",
+  "formato": "aula",
+  "titulo": "Quanto o aquário esfria em 1 h",
+  "conceitos": [
+    "Calor sensível",
+    "Potência"
+  ],
+  "metodos": [
+    {
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "O calor perdido",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Ligado, o aquecedor de 50 W repõe exatamente o calor que o aquário perde: sem ele, a água perde 50 J a cada segundo."
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = P\\, \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 50 \\cdot 3\\,600 = 180\\,000\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "Como a água cede esse calor, o sinal é negativo: Q = −180 000 J."
+            }
+          ]
+        },
+        {
+          "titulo": "A redução de temperatura",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Massa de água: 50 L × 1 kg/L = 50 kg. Calor específico: 4,0 kJ/(kg K) = 4 000 J/(kg K)."
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "-180\\,000 = 50 \\cdot 4\\,000 \\cdot \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "-180\\,000 = 200\\,000\\, \\Delta T"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta T = -0,9\\ \\text{K}"
+            },
+            {
+              "t": "texto",
+              "html": "Uma variação de 1 K é igual a uma variação de 1 °C: a temperatura cai 0,9 °C."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T23:08:36.376Z"
+  }
+}

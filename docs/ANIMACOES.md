@@ -221,6 +221,33 @@ cada item antes de publicar no app para revisão.
   Q76: α = 50 dB e α = 20 dB em I/I₀ = 10^(α/10)).
 - Sistemas lineares: escrever as relações como equações (x = k₁c₁ + k₂c₂), não como pares
   ordenados, e resolver um sistema por incógnita (Fuvest 2027 Q35).
+- Mostrar a **unidade** de toda grandeza calculada, mesmo quando ela não é necessária para responder;
+  se a unidade é composta, deduzi-la (fração sobre fração, depois inverter) (ENEM 2022 Q99).
+- Grandezas que se igualam: **igualar** (Q<sub>con</sub> = Q<sub>ág</sub>, cancelar o que é comum e só
+  então isolar), em vez de montar a razão das duas fórmulas (ENEM 2022 Q129).
+- Rendimento: seguir a ordem física: potência útil, depois a potência total pelo rendimento, depois a
+  grandeza pedida (ENEM 2022 Q124).
+- Circuitos com interruptores: em cada alternativa, testar **todas** as combinações de posições, cada uma
+  na sua tela, com o caminho da corrente destacado e ✓/✗ sobre cada lâmpada, indicando quando a
+  combinação é incompatível com o pedido (ENEM 2021 Q105).
+- Quando as forças (ou o raciocínio) já mostram a resposta, não percorrer as alternativas: ir direto à
+  correta (ENEM 2021 Q121). Um desenho que não ajuda sai: basta a justificativa em texto (ENEM 2022 Q96).
+- Instrumentos citados (alcoolômetro, densímetro, amperímetro) são desenhados e, quando o funcionamento
+  importa, animados (ENEM 2021 Q93).
+- **Organizar o pensamento do aluno**: intercalar as contas com frases que dizem o que vai ser calculado e
+  por quê, numeradas quando há várias etapas ("1) Primeiro, o tempo até chegar a 20 m/s…; 2) Agora, a
+  distância…; 3) Por fim, com velocidade constante…"). Ajudar o aluno a organizar o raciocínio vale mais do
+  que só resolver (ENEM 2020 Q122).
+- Justificar pela propriedade da associação, sem conta desnecessária: em série, a ddp total é a soma das
+  ddps e, com resistores iguais, cada um recebe a mesma parte (ENEM 2020 Q96).
+- MCU: isolar primeiro a grandeza pedida; usar o período (T = t/N), mais fácil de visualizar que o ângulo
+  2πN, e depois ω = 2π/T, substituindo na fórmula do início (ENEM 2019 Q109).
+- Escala dos vetores em equilíbrio: a soma das componentes desenhada com o mesmo tamanho da força que ela
+  equilibra (2T<sub>y</sub> = P) (ENEM 2019 Q117).
+- Vista do desenho coerente: em vista frontal, um disco de perfil é um segmento (ENEM 2019 Q97). Grandeza
+  que a figura já mostra (2h/3) não precisa ser calculada à parte antes da fórmula.
+- Desenho só quando ajuda: questões que se resolvem pela leitura do texto ou com uma conta direta ficam só
+  na lousa (ENEM 2019 Q120, 2020 Q134).
 
 ### 7. Processo
 

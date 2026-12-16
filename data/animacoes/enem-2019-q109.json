@@ -1,0 +1,145 @@
+{
+  "id": "enem-2019-q109",
+  "formato": "aula",
+  "titulo": "A massa do íon no espectrômetro",
+  "conceitos": [
+    "Força magnética",
+    "Movimento circular uniforme"
+  ],
+  "metodos": [
+    {
+      "nome": "Resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "A massa em função de ω",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No plano yz, o movimento é circular uniforme: a força magnética é a resultante centrípeta. Nesse plano, a velocidade v é perpendicular a \\(\\vec{B}\\)."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = q\\, v\\, B"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{cp} = \\dfrac{m\\, v^{2}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, \\marca{a}{v}\\, B = \\dfrac{m\\, v \\cdot \\marca{b}{v}}{r}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = \\dfrac{m\\, v}{r}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "No movimento circular, v = ω r:"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = \\dfrac{m\\, \\omega\\, \\marca{c}{r}}{\\marca{d}{r}}"
+            },
+            {
+              "t": "eq",
+              "tex": "q\\, B = m\\, \\marca{w}{\\omega}",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B}{\\marca{w}{\\omega}}",
+              "mover": [
+                "w"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "O período e a velocidade angular",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O íon dá N voltas no tempo t: o período (tempo de uma volta) é"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{t}{N}"
+            },
+            {
+              "t": "texto",
+              "html": "A velocidade angular é uma volta (2π) dividida pelo período:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{2\\pi}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{2\\pi}{\\dfrac{t}{N}}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = 2\\pi \\cdot \\dfrac{N}{t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{2\\pi N}{t}"
+            }
+          ]
+        },
+        {
+          "titulo": "A massa do íon",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Substituindo ω na fórmula da massa:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B}{\\dfrac{2\\pi N}{t}}"
+            },
+            {
+              "t": "texto",
+              "html": "De novo, dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = q\\, B \\cdot \\dfrac{t}{2\\pi N}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B\\, t}{2\\pi N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-16T00:06:03.597Z"
+  }
+}

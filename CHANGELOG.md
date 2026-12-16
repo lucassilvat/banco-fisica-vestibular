@@ -4,6 +4,23 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.32.0 — 2026-12-14
+
+- **ENEM 2020 e 2019 no formato aula** (30 questões: 16 de 2020 e 14 de 2019), todas aprovadas pelo Lucas.
+  Alternativa por alternativa nas conceituais e nas de figuras (2020 Q106, os cinco esquemas do amperímetro
+  desenhados); direto ao gabarito nas de cálculo e quando o raciocínio já mostra a resposta.
+- Desenhos: ondas em oposição de fase (2020 Q94), divisor de tensão (Q96), lançamento horizontal com
+  simulação e as cinco trajetórias das alternativas (Q108), provetas com as moedas (Q113), semáforos com o
+  carro animado (Q122), prisma e infravermelho (Q131), bolsão de ar e gráfico de descompressão (Q134);
+  TV e lâmpadas com as chaves (2019 Q91), disco de Maxwell descendo (Q97), cores básicas (Q103), forças no
+  slackline (Q117) e reentrada do foguete (Q120).
+- Revisão do Lucas: 22 aprovadas; 8 refeitas — 2020 Q96 (3 V por resistor pela propriedade da série, sem
+  calcular a corrente), Q108 (figura da alternativa E fiel à prova), Q122 (etapas numeradas e justificadas),
+  Q134 (sem desenho); 2019 Q97 (disco de perfil na vista frontal, sem calcular Δh à parte), Q109 (m isolada
+  primeiro, período T = t/N e ω = 2π/T), Q117 (2T<sub>y</sub> do tamanho de P) e Q120 (sem desenho).
+- docs/ANIMACOES.md: diretrizes novas das revisões do ENEM 2021/2022 (unidades, igualar em vez de razão,
+  ordem do rendimento, combinações de interruptores, instrumentos desenhados).
+
 ## v2.31.0 — 2026-12-13
 
 - **ENEM 2022 e 2021 no formato aula** (30 questões: 16 de 2022 e 14 de 2021).

@@ -1,0 +1,77 @@
+{
+  "id": "enem-2020-q109",
+  "formato": "aula",
+  "titulo": "A próxima ressonância da cavidade",
+  "conceitos": [
+    "Tubos sonoros",
+    "Ressonância"
+  ],
+  "metodos": [
+    {
+      "nome": "Tubo fechado",
+      "telas": [
+        {
+          "titulo": "Os harmônicos",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A cavidade funciona como um tubo fechado de comprimento L = 30 m. Num tubo fechado, só há harmônicos ímpares:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{n} = n\\, \\dfrac{v}{4L}\\quad (n\\ \\text{ímpar})"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{v}{4L} = \\dfrac{360}{4 \\cdot 30} = 3\\ \\text{Hz}"
+            },
+            {
+              "t": "texto",
+              "html": "A menor frequência medida, 135 Hz, é o harmônico:"
+            },
+            {
+              "t": "eq",
+              "tex": "135 = n \\cdot 3"
+            },
+            {
+              "t": "eq",
+              "tex": "n = 45"
+            }
+          ]
+        },
+        {
+          "titulo": "A próxima frequência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A próxima ressonância é o próximo harmônico ímpar, n = 47:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{47} = 47 \\cdot 3 = 141\\ \\text{Hz}"
+            },
+            {
+              "t": "texto",
+              "html": "Duas ressonâncias consecutivas diferem de 2 · 3 = 6 Hz: 135 + 6 = 141 Hz."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T23:13:41.106Z"
+  }
+}

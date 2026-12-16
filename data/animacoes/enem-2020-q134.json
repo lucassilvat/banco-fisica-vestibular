@@ -1,0 +1,77 @@
+{
+  "id": "enem-2020-q134",
+  "formato": "aula",
+  "titulo": "O tempo de descompressão do mergulhador",
+  "conceitos": [
+    "Teorema de Stevin",
+    "Leitura de gráficos"
+  ],
+  "metodos": [
+    {
+      "nome": "Teorema de Stevin",
+      "telas": [
+        {
+          "titulo": "A pressão no bolsão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O ar do bolsão está em equilíbrio com a água na superfície livre dele, 50 m abaixo da superfície do mar. A distância de 30 m é horizontal e não importa."
+            },
+            {
+              "t": "eq",
+              "tex": "p = p_{\\text{atm}} + \\rho\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "p = 1,0 \\times 10^{5} + 1\\,000 \\cdot 10 \\cdot 50"
+            },
+            {
+              "t": "eq",
+              "tex": "p = 1,0 \\times 10^{5} + 5,0 \\times 10^{5}"
+            },
+            {
+              "t": "eq",
+              "tex": "p = 6,0 \\times 10^{5}\\ \\text{Pa}"
+            }
+          ]
+        },
+        {
+          "titulo": "A leitura do gráfico",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Ao voltar à superfície, a pressão sobre o mergulhador cai até a atmosférica:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta p = 6,0 \\times 10^{5} - 1,0 \\times 10^{5}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta p = 5,0 \\times 10^{5}\\ \\text{Pa} = 500\\ \\text{kPa}"
+            },
+            {
+              "t": "texto",
+              "html": "No gráfico, 500 kPa corresponde a <b>60 min</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-16T00:10:20.999Z"
+  }
+}

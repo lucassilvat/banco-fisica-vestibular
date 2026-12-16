@@ -1,0 +1,106 @@
+{
+  "id": "enem-2019-q107",
+  "formato": "aula",
+  "titulo": "A força do tijolo no capacete",
+  "conceitos": [
+    "Impulso e quantidade de movimento",
+    "Queda livre"
+  ],
+  "metodos": [
+    {
+      "nome": "Impulso",
+      "telas": [
+        {
+          "titulo": "A velocidade ao atingir o capacete",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Queda livre de 5 m, a partir do repouso (para baixo positivo):"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = v_{0}^{2} + 2\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 0 + 2 \\cdot 10 \\cdot 5 = 100"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 10\\ \\text{m/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "O impacto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "No impacto, o tijolo para: a velocidade passa de 10 m/s a 0."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m}\\, \\Delta t = \\Delta Q"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta Q = m \\cdot 0 - m\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta Q = 0 - 2,5 \\cdot 10 = -25\\ \\text{kg·m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = \\dfrac{\\Delta Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = \\dfrac{-25}{0,5} = -50\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica que a força do capacete sobre o tijolo é para cima. Em módulo, 50 N."
+            }
+          ]
+        },
+        {
+          "titulo": "Comparação com o peso",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 2,5 \\cdot 10 = 25\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{50\\ \\text{N}}{25\\ \\text{N}} = 2"
+            },
+            {
+              "t": "texto",
+              "html": "A força equivale ao peso de 2 tijolos."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-15T01:47:15.861Z"
+  }
+}
