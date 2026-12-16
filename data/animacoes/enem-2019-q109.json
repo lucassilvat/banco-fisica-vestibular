@@ -11,7 +11,7 @@
       "nome": "Resultante centrípeta",
       "telas": [
         {
-          "titulo": "A velocidade angular",
+          "titulo": "A massa em função de ω",
           "blocos": [
             {
               "t": "texto",
@@ -47,7 +47,7 @@
             },
             {
               "t": "eq",
-              "tex": "q\\, B = m\\, \\omega",
+              "tex": "q\\, B = m\\, \\marca{w}{\\omega}",
               "cancelar": [
                 "c",
                 "d"
@@ -55,32 +55,72 @@
             },
             {
               "t": "eq",
-              "tex": "\\omega = \\dfrac{q\\, B}{m}"
-            },
-            {
-              "t": "texto",
-              "html": "A velocidade angular não depende da velocidade do íon, como diz o texto."
+              "tex": "m = \\dfrac{q\\, B}{\\marca{w}{\\omega}}",
+              "mover": [
+                "w"
+              ]
             }
           ]
         },
         {
-          "titulo": "A massa",
+          "titulo": "O período e a velocidade angular",
           "blocos": [
             {
               "t": "texto",
-              "html": "Em N voltas o íon descreve o ângulo 2πN, no tempo t:"
+              "html": "O íon dá N voltas no tempo t: o período (tempo de uma volta) é"
             },
             {
               "t": "eq",
-              "tex": "\\omega = \\dfrac{2 \\pi N}{t}"
+              "tex": "T = \\dfrac{t}{N}"
+            },
+            {
+              "t": "texto",
+              "html": "A velocidade angular é uma volta (2π) dividida pelo período:"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{q\\, B}{m} = \\dfrac{2 \\pi N}{t}"
+              "tex": "\\omega = \\dfrac{2\\pi}{T}"
             },
             {
               "t": "eq",
-              "tex": "m = \\dfrac{q\\, B\\, t}{2 \\pi N}"
+              "tex": "\\omega = \\dfrac{2\\pi}{\\dfrac{t}{N}}"
+            },
+            {
+              "t": "texto",
+              "html": "Dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = 2\\pi \\cdot \\dfrac{N}{t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{2\\pi N}{t}"
+            }
+          ]
+        },
+        {
+          "titulo": "A massa do íon",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Substituindo ω na fórmula da massa:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B}{\\dfrac{2\\pi N}{t}}"
+            },
+            {
+              "t": "texto",
+              "html": "De novo, dividir por uma fração é multiplicar pelo inverso:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = q\\, B \\cdot \\dfrac{t}{2\\pi N}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{q\\, B\\, t}{2\\pi N}"
             },
             {
               "t": "gabarito",

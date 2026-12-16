@@ -402,6 +402,10 @@
           "titulo": "A fase acelerada",
           "blocos": [
             {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, calculamos o tempo que o carro leva, a partir do repouso e com aceleração de 1 m/s², para chegar a 72 km/h:"
+            },
+            {
               "t": "eq",
               "tex": "72\\ \\text{km/h} = \\dfrac{72}{3,6} = 20\\ \\text{m/s}"
             },
@@ -416,6 +420,10 @@
             {
               "t": "eq",
               "tex": "t = 20\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, calculamos a distância percorrida nesses 20 s:"
             },
             {
               "t": "eq",
@@ -442,7 +450,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "A fica a 500 m de O e deve abrir com o carro a 100 m dele, isto é, a 400 m de O. Depois dos 200 m da fase acelerada, faltam 200 m a 20 m/s:"
+              "html": "<b>3)</b> Por fim, com a velocidade constante de 20 m/s, calculamos o tempo até o carro chegar a 100 m do semáforo A. A fica a 500 m de O: o carro precisa chegar a 400 m de O. Depois dos 200 m da fase acelerada, faltam 200 m:"
             },
             {
               "t": "eq",
@@ -458,6 +466,10 @@
             {
               "t": "eq",
               "tex": "\\Delta t = \\dfrac{200}{20} = 10\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O semáforo A abre no instante em que o carro chega a esse ponto: 20 s da fase acelerada mais 10 s da fase uniforme."
             },
             {
               "t": "eq",
@@ -477,7 +489,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "De um ponto de abertura ao seguinte, o carro anda 500 m a 20 m/s:"
+              "html": "<b>5)</b> Os semáforos B e C abrem quando o carro está a 100 m de cada um. De um ponto de abertura ao seguinte, o carro anda 500 m, sempre a 20 m/s:"
             },
             {
               "t": "eq",

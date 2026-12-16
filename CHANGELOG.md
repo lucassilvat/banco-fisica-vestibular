@@ -14,6 +14,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   carro animado (Q122), prisma e infravermelho (Q131), bolsão de ar e gráfico de descompressão (Q134);
   TV e lâmpadas com as chaves (2019 Q91), disco de Maxwell descendo (Q97), cores básicas (Q103), forças no
   slackline (Q117) e reentrada do foguete (Q120).
+- Revisão do Lucas: 22 aprovadas; 8 refeitas — 2020 Q96 (3 V por resistor pela propriedade da série, sem
+  calcular a corrente), Q108 (figura da alternativa E fiel à prova), Q122 (etapas numeradas e justificadas),
+  Q134 (sem desenho); 2019 Q97 (disco de perfil na vista frontal, sem calcular Δh à parte), Q109 (m isolada
+  primeiro, período T = t/N e ω = 2π/T), Q117 (2T<sub>y</sub> do tamanho de P) e Q120 (sem desenho).
 - docs/ANIMACOES.md: diretrizes novas das revisões do ENEM 2021/2022 (unidades, igualar em vez de razão,
   ordem do rendimento, combinações de interruptores, instrumentos desenhados).
 

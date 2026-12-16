@@ -75,7 +75,7 @@
               ],
               [
                 270,
-                120
+                92
               ]
             ],
             "cor": "#777777",
@@ -90,7 +90,7 @@
               ],
               [
                 370,
-                120
+                92
               ]
             ],
             "cor": "#777777",
@@ -117,22 +117,6 @@
         ],
         "disco": [
           {
-            "t": "circ",
-            "x": 320,
-            "y": 92,
-            "r": 30,
-            "cor": "#dddddd",
-            "borda": "#111111",
-            "larg": 2.5
-          },
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 92,
-            "r": 6,
-            "cor": "#555555"
-          },
-          {
             "t": "linha",
             "pontos": [
               [
@@ -145,57 +129,21 @@
               ]
             ],
             "cor": "#111111",
-            "larg": 3
+            "larg": 4
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                64
-              ],
-              [
-                320,
-                120
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 1.5
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                292,
-                92
-              ],
-              [
-                348,
-                92
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 1.5
+            "t": "ret",
+            "x": 314,
+            "y": 62,
+            "w": 12,
+            "h": 60,
+            "cor": "#bbbbbb",
+            "borda": "#111111",
+            "larg": 2
           }
         ],
         "disco-b": [
           {
-            "t": "circ",
-            "x": 320,
-            "y": 303.3,
-            "r": 30,
-            "cor": "#dddddd",
-            "borda": "#111111",
-            "larg": 2.5
-          },
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 303.3,
-            "r": 6,
-            "cor": "#555555"
-          },
-          {
             "t": "linha",
             "pontos": [
               [
@@ -208,37 +156,17 @@
               ]
             ],
             "cor": "#111111",
-            "larg": 3
+            "larg": 4
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                320,
-                275.3
-              ],
-              [
-                320,
-                331.3
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 1.5
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                292,
-                303.3
-              ],
-              [
-                348,
-                303.3
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 1.5
+            "t": "ret",
+            "x": 314,
+            "y": 273.3,
+            "w": 12,
+            "h": 60,
+            "cor": "#bbbbbb",
+            "borda": "#111111",
+            "larg": 2
           }
         ],
         "baixo": [
@@ -377,15 +305,11 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "A altura do brinquedo é h = 410 mm = 0,41 m. O disco parte do alto da haste e, no ponto mais baixo, o topo dele fica a h/3 do chão: ele desce 2h/3."
+              "html": "A altura do brinquedo é h = 410 mm = 0,41 m (o A da especificação)."
             },
             {
-              "t": "eq",
-              "tex": "\\Delta h = \\dfrac{2}{3} \\cdot 0,41"
-            },
-            {
-              "t": "eq",
-              "tex": "\\Delta h \\approx 0,273\\ \\text{m}"
+              "t": "texto",
+              "html": "O disco parte do alto da haste e, no ponto mais baixo, o topo dele fica a h/3 do chão: ele desce 2h/3, como indica a figura."
             }
           ],
           "cena": {
@@ -413,6 +337,10 @@
             {
               "t": "eq",
               "tex": "E_{\\text{rot}} = m\\, g\\, \\Delta h"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta h = \\dfrac{2}{3}\\, h"
             },
             {
               "t": "eq",

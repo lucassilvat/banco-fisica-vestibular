@@ -595,27 +595,23 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Os quatro resistores iguais estão em série, ligados aos 12 V da fonte:"
+              "html": "Os quatro resistores estão em série, ligados aos 12 V da fonte. Numa associação em série, a ddp total é a soma das ddps dos resistores:"
             },
             {
               "t": "eq",
-              "tex": "R_{\\text{eq}} = 4 \\cdot 100 = 400\\ \\Omega"
+              "tex": "U = U_{1} + U_{2} + U_{3} + U_{4}"
+            },
+            {
+              "t": "texto",
+              "html": "Como os resistores são iguais (e percorridos pela mesma corrente), todos recebem a mesma ddp U<sub>R</sub>:"
             },
             {
               "t": "eq",
-              "tex": "U = R\\, i"
+              "tex": "12 = 4\\, U_{R}"
             },
             {
               "t": "eq",
-              "tex": "i = \\dfrac{U}{R_{\\text{eq}}}"
-            },
-            {
-              "t": "eq",
-              "tex": "i = \\dfrac{12}{400} = 0,03\\ \\text{A}"
-            },
-            {
-              "t": "eq",
-              "tex": "U_{R} = 100 \\cdot 0,03 = 3\\ \\text{V}"
+              "tex": "U_{R} = \\dfrac{12}{4} = 3\\ \\text{V}"
             },
             {
               "t": "texto",

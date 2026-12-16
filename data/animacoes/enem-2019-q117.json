@@ -133,8 +133,8 @@
               196
             ],
             "para": [
-              152.6,
-              166.5
+              123.0,
+              161.3
             ],
             "cor": "#2a6fb0",
             "larg": 4,
@@ -151,8 +151,8 @@
               196
             ],
             "para": [
-              487.4,
-              166.5
+              517.0,
+              161.3
             ],
             "cor": "#2a6fb0",
             "larg": 4,
@@ -170,7 +170,7 @@
             ],
             "para": [
               320,
-              254
+              265.5
             ],
             "cor": "peso",
             "larg": 4,
@@ -187,11 +187,11 @@
             "t": "linha",
             "pontos": [
               [
-                487.4,
-                166.5
+                517.0,
+                161.3
               ],
               [
-                487.4,
+                517.0,
                 196
               ]
             ],
@@ -200,34 +200,69 @@
             "tracejado": true
           },
           {
-            "t": "seta",
-            "de": [
-              320,
-              196
-            ],
-            "para": [
-              320,
-              166.5
+            "t": "linha",
+            "pontos": [
+              [
+                123.0,
+                161.3
+              ],
+              [
+                123.0,
+                196
+              ]
             ],
             "cor": "#c8321e",
-            "larg": 3.5,
-            "rotulo": "T",
-            "sub": "y",
-            "rot_em": [
-              308,
-              156
-            ],
-            "ancora": "end"
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "texto",
-            "x": 495.4,
-            "y": 184,
-            "txt": "T sen 10°",
+            "x": 525.0,
+            "y": 186,
+            "txt": "Ty",
             "cor": "#c8321e",
             "negrito": true,
-            "tam": 13,
+            "tam": 14,
             "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 115.0,
+            "y": 186,
+            "txt": "Ty",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
+          }
+        ],
+        "soma": [
+          {
+            "t": "seta",
+            "de": [
+              323,
+              196
+            ],
+            "para": [
+              323,
+              126.5
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "rotulo": "2T",
+            "sub": "y",
+            "rot_em": [
+              336,
+              144.5
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 266,
+            "txt": "2Ty e P: mesmo tamanho",
+            "cor": "#c8321e"
           }
         ]
       },
@@ -275,7 +310,7 @@
             },
             {
               "t": "texto",
-              "html": "As componentes horizontais das duas trações são iguais e opostas: se anulam."
+              "html": "As componentes horizontais das duas trações são iguais e opostas: se anulam. As duas componentes verticais somam 2T<sub>y</sub>, para cima, que equilibra o peso: no desenho, 2T<sub>y</sub> e P têm o mesmo tamanho."
             }
           ],
           "cena": {
@@ -283,7 +318,8 @@
               "cena",
               "angs",
               "forcas",
-              "comp"
+              "comp",
+              "soma"
             ]
           }
         },
@@ -331,7 +367,8 @@
               "cena",
               "angs",
               "forcas",
-              "comp"
+              "comp",
+              "soma"
             ]
           }
         }
