@@ -1,0 +1,122 @@
+{
+  "id": "enem-2018-q124",
+  "formato": "aula",
+  "titulo": "A caixa de som com a polaridade invertida",
+  "conceitos": [
+    "Interferência"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A inversão dos fios",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Invertendo os fios da caixa D, a corrente nela tem, a cada instante, sentido oposto ao da corrente em E: quando o cone de E avança, o de D recua."
+            },
+            {
+              "t": "texto",
+              "html": "As duas caixas emitem a mesma frequência, mas em <b>oposição de fase</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O alto-falante <b>E</b> funciona normalmente e o <b>D</b> entra em curto-circuito e não emite som."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Não há curto-circuito: o alto-falante D continua ligado aos dois terminais e emite som."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "O alto-falante <b>E</b> emite ondas sonoras com frequências ligeiramente diferentes do alto-falante <b>D</b> provocando o fenômeno de batimento."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As frequências são iguais (o equipamento é o mesmo): não há batimento."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "O alto-falante <b>E</b> emite ondas sonoras com frequências e fases diferentes do alto-falante <b>D</b> provocando o fenômeno conhecido como ruído."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As frequências são iguais; só a fase muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "O alto-falante <b>E</b> emite ondas sonoras que apresentam um lapso de tempo em relação às emitidas pelo alto-falante <b>D</b> provocando o fenômeno de reverberação."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Não há atraso no tempo: as duas caixas recebem o sinal ao mesmo tempo, com a corrente invertida em D."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "O alto-falante <b>E</b> emite ondas sonoras em oposição de fase às emitidas pelo alto-falante <b>D</b> provocando o fenômeno de interferência destrutiva nos pontos equidistantes aos alto-falantes."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "As ondas de E e D estão em oposição de fase. Em pontos equidistantes das caixas, elas chegam ao mesmo tempo, compressão de uma com rarefação da outra: interferência destrutiva, som enfraquecido."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa E é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

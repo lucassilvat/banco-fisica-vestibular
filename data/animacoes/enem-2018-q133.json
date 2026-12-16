@@ -1,0 +1,131 @@
+{
+  "id": "enem-2018-q133",
+  "formato": "aula",
+  "titulo": "Rodas maiores: centro de massa e velocímetro",
+  "conceitos": [
+    "Centro de massa e estabilidade",
+    "Velocidade angular"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "As duas consequências",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Rodas de diâmetro maior levantam a carroceria: o centro de massa sobe, e o veículo fica mais instável (tomba com mais facilidade nas curvas)."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O velocímetro mede a rotação das rodas e a converte em velocidade usando o raio original:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\omega\\, R"
+            },
+            {
+              "t": "texto",
+              "html": "Com raio maior, para a mesma rotação o carro anda mais rápido do que o velocímetro indica."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Elevar a posição do centro de massa do veículo tornando-o mais instável e aumentar a velocidade do automóvel em relação à indicada no velocímetro."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O centro de massa sobe, o carro fica mais instável, e a velocidade real fica maior que a indicada no velocímetro."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Abaixar a posição do centro de massa do veículo tornando-o mais instável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Rodas maiores elevam o centro de massa, e a velocidade real fica maior que a indicada."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Elevar a posição do centro de massa do veículo tornando-o mais estável e aumentar a velocidade do automóvel em relação à indicada no velocímetro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Centro de massa mais alto deixa o carro mais instável, e não mais estável."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Abaixar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O centro de massa sobe, e a velocidade real fica maior que a indicada."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Elevar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O carro fica mais instável, e a velocidade real fica maior que a indicada."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

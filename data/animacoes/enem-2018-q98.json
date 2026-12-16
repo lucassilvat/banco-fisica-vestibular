@@ -1,0 +1,64 @@
+{
+  "id": "enem-2018-q98",
+  "formato": "aula",
+  "titulo": "Quadruplicar a velocidade do cubo",
+  "conceitos": [
+    "Energia potencial elástica",
+    "Conservação da energia mecânica"
+  ],
+  "metodos": [
+    {
+      "nome": "Conservação da energia",
+      "telas": [
+        {
+          "titulo": "A velocidade de lançamento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Sem atrito, a energia potencial elástica da mola vira energia cinética do cubo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{k\\, x^{2}}{2} = \\dfrac{m\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\dfrac{k\\, x^{2}}{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = x \\sqrt{\\dfrac{k}{m}}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Com a mesma mola (mesmo k) e o mesmo cubo, a velocidade é proporcional à deformação x: para quadruplicar v, quadruplicamos x."
+            }
+          ]
+        },
+        {
+          "titulo": "Conferindo as outras opções",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Mantendo x, v é proporcional a √k: para quadruplicar v, seria preciso uma mola 16 vezes mais dura (√16 = 4), o que não aparece nas alternativas. Com k duas ou quatro vezes maior, v aumentaria só √2 ou 2 vezes."
+            },
+            {
+              "t": "texto",
+              "html": "A resposta é manter a mola e aumentar quatro vezes a deformação."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "enem-2018-q131",
+  "formato": "aula",
+  "titulo": "Os carros com ventoinha e vela",
+  "conceitos": [
+    "Conservação da quantidade de movimento",
+    "Terceira lei de Newton"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Quantidade de movimento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Considere o sistema carro + ar. O carro só ganha quantidade de movimento num sentido se o ar sair do sistema com quantidade de movimento no sentido oposto."
+            },
+            {
+              "t": "texto",
+              "html": "No carro B, a ventoinha joga ar para a esquerda, para longe do carro: o carro é empurrado para a direita, como por uma hélice."
+            },
+            {
+              "t": "texto",
+              "html": "No carro A, a ventoinha joga ar para a direita, contra a vela côncava, que o desvia de volta para a esquerda. O ar sai do sistema para a esquerda, e o carro também anda para a direita; mas parte da quantidade de movimento se perde no choque com a vela e na turbulência: o efeito é menor."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "<i>V</i><sub>A</sub> = 0; <i>V</i><sub>B</sub> > 0; o carro <b>A</b> não se move."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A vela côncava devolve o ar para a esquerda: o carro A também anda, só que menos que o B."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "0 < <i>V</i><sub>A</sub> < <i>V</i><sub>B</sub>; o carro <b>A</b> se move para a direita."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O carro A anda para a direita, mas com velocidade menor que a do B: 0 < V<sub>A</sub> < V<sub>B</sub>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "0 < <i>V</i><sub>A</sub> < <i>V</i><sub>B</sub>; o carro <b>A</b> se move para a esquerda."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O ar sai do carro A para a esquerda (desviado pela vela): o carro vai para a direita, e não para a esquerda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "0 < <i>V</i><sub>B</sub> < <i>V</i><sub>A</sub>; o carro <b>A</b> se move para a direita."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No carro A, parte da quantidade de movimento do ar se perde no choque com a vela: ele é mais lento que o B."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "0 < <i>V</i><sub>B</sub> < <i>V</i><sub>A</sub>; o carro <b>A</b> se move para a esquerda."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O carro A é mais lento que o B e anda para a direita."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa B é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}
