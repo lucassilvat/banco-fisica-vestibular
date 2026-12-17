@@ -16,6 +16,12 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   (Q106), as cinco figuras de R × i (Q110), curva de energia de ligação com os pontos médios (Q122),
   densímetro na água pura e nas soluções com as figuras das alternativas (Q127) e prisma, espelho e filme
   (Q128).
+- Revisão do Lucas: 20 aprovadas; 9 refeitas e de volta à revisão — 2017 Q93 (sem o item 2), Q97 (resultante
+  centrípeta, sem aceleração centrífuga), Q111 (circuito redesenhado e correntes resistor a resistor),
+  Q113 (ondas em fase e defasadas de λ/2 desenhadas), Q123 (leitura direta em 700 nm), Q127 (equação de i
+  desenvolvida, N cancela); 2018 Q96 (curvas digitalizadas da prova, direto à alternativa), Q127 (empuxo,
+  acréscimo de densidade em notação científica, direto à alternativa) e Q133 (direto à alternativa).
+- docs/ANIMACOES.md: diretrizes novas das revisões do ENEM 2017/2018.
 
 ## v2.32.0 — 2026-12-14
 

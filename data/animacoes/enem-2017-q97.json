@@ -11,15 +11,23 @@
       "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "Uma decantação acelerada",
+          "titulo": "Por que o mais denso vai para fora",
           "blocos": [
             {
               "t": "texto",
-              "html": "No recipiente em rotação, tudo se passa como numa decantação com uma “gravidade” muito maior, apontando para fora do eixo (a aceleração centrífuga, no referencial que gira com o recipiente)."
+              "html": "Para girar junto com o recipiente, cada porção da mistura precisa de uma resultante centrípeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{cp}} = m\\, \\omega^{2}\\, r"
             },
             {
               "t": "texto",
-              "html": "Na decantação, o material mais denso vai para o fundo; na centrífuga, o “fundo” é a parte mais afastada do eixo."
+              "html": "No mesmo lugar do tubo (mesmos ω e r), uma porção mais densa tem mais massa no mesmo volume e precisa de uma força maior. O líquido em volta não consegue fornecer essa força: a porção mais densa não acompanha a curva e se afasta do eixo, indo para o fundo do tubo. As menos densas são empurradas para perto do eixo."
+            },
+            {
+              "t": "texto",
+              "html": "É o que acontece numa decantação, em que o mais denso vai para o fundo, só que muito mais rápido."
             }
           ]
         },
@@ -34,7 +42,7 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "Como na decantação, a porção mais densa vai para fora (fundo do tubo) e a menos densa fica mais perto do eixo."
+              "html": "A porção mais densa, que precisaria de uma força centrípeta maior, vai para fora (fundo do tubo), e a menos densa fica mais perto do eixo."
             }
           ]
         },
@@ -119,5 +127,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não cite \"aceleração centrífuga\" no referencial do sistema giratório. Um aluno do ensino médio não entenderia isso facilmente. Utilize outro argumento.",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
 }

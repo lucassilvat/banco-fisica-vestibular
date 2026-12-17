@@ -249,6 +249,27 @@ cada item antes de publicar no app para revisão.
 - Desenho só quando ajuda: questões que se resolvem pela leitura do texto ou com uma conta direta ficam só
   na lousa (ENEM 2019 Q120, 2020 Q134).
 
+Revisões do ENEM 2017 e 2018 (dez/2026):
+
+- Alternativa por alternativa só quando cada alternativa pede um argumento próprio. Se a justificativa ou a
+  leitura do gráfico já mostra a resposta, concluir e ir direto à alternativa (ENEM 2017 Q123; 2018 Q96,
+  Q127, Q133).
+- Gráficos redesenhados com as curvas digitalizadas da figura da prova: os pontos marcados têm de cair
+  sobre a curva, nos valores que o texto da questão cita (ENEM 2018 Q96).
+- Circuito confuso: redesenhar deixando claro o que está em série e o que está em paralelo, e seguir as
+  correntes e tensões resistor a resistor (a corrente conhecida dá a tensão, que dá a corrente do
+  paralelo, e assim por diante), somando as tensões no fim (ENEM 2017 Q111).
+- Mostrar a física visualmente quando ela é o ponto da questão: na interferência, desenhar primeiro as
+  ondas em fase (construtiva) e depois a mesma onda atrasada de meio comprimento de onda (destrutiva)
+  (ENEM 2017 Q113).
+- Desenvolver a equação literal antes de discutir as alternativas: substituir tudo e simplificar
+  (ex.: i = V/R com V = NBA·2πf, L = N·2πr e A = πD²/4, cancelando N) (ENEM 2017 Q127).
+- Não usar dado que a questão não forneceu (densidade da água): trabalhar com o que pode ser calculado
+  (o acréscimo de densidade), em notação científica quando for para comparar com a escala do instrumento
+  (ENEM 2018 Q127).
+- Sem referencial não inercial (aceleração ou força centrífuga): argumentar com a resultante centrípeta
+  (ENEM 2017 Q97).
+
 ### 7. Processo
 
 - Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de

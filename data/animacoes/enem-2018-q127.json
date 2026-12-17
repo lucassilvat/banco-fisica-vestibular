@@ -1788,27 +1788,31 @@
       "nome": "Densidade e empuxo",
       "telas": [
         {
-          "titulo": "As densidades",
+          "titulo": "Afunda ou sobe?",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Os íons ocupam os espaços entre as moléculas: o volume continua 2 L = 2 000 cm³. A massa de 2 L de água pura é 2 000 g."
+              "html": "<b>1)</b> Primeiro, vemos se o densímetro afunda mais ou menos. Ele flutua em equilíbrio: o empuxo equilibra o peso."
             },
             {
               "t": "eq",
-              "tex": "d = \\dfrac{m}{V}"
+              "tex": "E = P"
             },
             {
               "t": "eq",
-              "tex": "d_{A} = \\dfrac{2\\,000 + 100}{2\\,000} = 1,05\\ \\text{g/cm}^{3}"
+              "tex": "d_{\\text{líq}}\\, V_{\\text{sub}}\\, \\marca{a}{g} = m\\, \\marca{b}{g}"
             },
             {
               "t": "eq",
-              "tex": "d_{B} = \\dfrac{2\\,000 + 200}{2\\,000} = 1,10\\ \\text{g/cm}^{3}"
+              "tex": "V_{\\text{sub}} = \\dfrac{m}{d_{\\text{líq}}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
             },
             {
               "t": "texto",
-              "html": "<b>2)</b> Em relação à água pura (1,00 g/cm³), os aumentos são de 0,05 e 0,10 g/cm³: uma e duas divisões da escala (cada divisão vale 0,05 g/cm³)."
+              "html": "Ao dissolver o sal, a massa aumenta e o volume não muda (os íons ocupam os espaços entre as moléculas): a densidade do líquido aumenta. Com isso, o volume submerso diminui, e o densímetro <b>sobe</b>."
             }
           ],
           "cena": {
@@ -1818,147 +1822,44 @@
           }
         },
         {
-          "titulo": "A flutuação",
+          "titulo": "O acréscimo de densidade",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> O densímetro flutua: o empuxo equilibra o peso."
+              "html": "<b>2)</b> A densidade da água não foi dada, mas podemos calcular o <b>acréscimo</b> de densidade: a massa de sal dividida pelo volume, 2 L = 2 000 cm³."
             },
             {
               "t": "eq",
-              "tex": "E = P"
+              "tex": "\\Delta d = \\dfrac{\\Delta m}{V}"
             },
             {
               "t": "eq",
-              "tex": "d_{\\text{líq}}\\, V_{\\text{sub}}\\, g = m\\, g"
+              "tex": "\\Delta d_{A} = \\dfrac{100}{2\\,000} = 0,05\\ \\text{g/cm}^{3}"
             },
             {
               "t": "eq",
-              "tex": "V_{\\text{sub}} = \\dfrac{m}{d_{\\text{líq}}}"
-            },
-            {
-              "t": "texto",
-              "html": "Num líquido mais denso, o volume submerso é menor: o densímetro flutua mais alto. Em A ele sobe uma divisão em relação à água pura; em B, duas."
+              "tex": "\\Delta d_{B} = \\dfrac{200}{2\\,000} = 0,10\\ \\text{g/cm}^{3}"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "agua",
-              "AB"
-            ]
-          }
+          ]
         },
         {
-          "titulo": "Alternativa A",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em A e em B, o densímetro fica com 3 faixas fora d'água, como na água pura: não subiu nada."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "ref",
-              "alt-a"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O densímetro afunda em A e ainda mais em B: seria o caso de líquidos menos densos que a água."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "ref",
-              "alt-b"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O densímetro afunda em A e em B: seria o caso de líquidos menos densos que a água."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "ref",
-              "alt-c"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Em A, uma faixa a mais fora d'água (4); em B, duas a mais (5): uma e duas divisões, como calculado."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "ref",
-              "alt-d"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "<i>(esquema da figura desta alternativa)</i>"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em A, o densímetro já sobe duas divisões (5 faixas fora d'água); deveria subir só uma."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "ref",
-              "alt-e"
-            ]
-          }
-        },
-        {
-          "titulo": "Conclusão",
+          "titulo": "Comparando com a escala",
           "blocos": [
             {
               "t": "texto",
-              "html": "Só a figura D está de acordo."
+              "html": "<b>3)</b> Em notação científica, para comparar com a menor divisão da escala (5,0 × 10⁻² g/cm³):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta d_{A} = 5,0 \\times 10^{-2}\\ \\text{g/cm}^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta d_{B} = 10 \\times 10^{-2} = 2 \\cdot (5,0 \\times 10^{-2})\\ \\text{g/cm}^{3}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Em relação à água pura, o densímetro sobe uma divisão em A e duas em B: é a figura da alternativa D."
             },
             {
               "t": "gabarito",
@@ -1980,5 +1881,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "1º Determine se a boia afundará mais ou não. Use a fórmula do empuxo. Não precisa calcular a densidade do líquido. Basta dizer que a densidade está aumentando.\n2º A densidade da água não foi fornecida e, portanto, não pode ser utilizada. Mas sabemos que há um acréscimo de densidade em A e B, que pode (e deve) ser calculado.\n3º Deixe em notação científica para poder comparar com a gradação do equipamento.\n4º Conclua e vá direto para a alternativa.",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
 }

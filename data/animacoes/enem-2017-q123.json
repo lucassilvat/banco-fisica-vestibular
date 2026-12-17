@@ -435,6 +435,27 @@
             "y": 340.0,
             "r": 6,
             "cor": "#c8321e"
+          },
+          {
+            "t": "rotulo",
+            "x": 361.4,
+            "y": 96.0,
+            "txt": "melanina ≈ 37%",
+            "cor": "#111111"
+          },
+          {
+            "t": "rotulo",
+            "x": 372.0,
+            "y": 214.0,
+            "txt": "oxi-hemoglobina e água: 0",
+            "cor": "#c8321e"
+          },
+          {
+            "t": "circ",
+            "x": 291.4,
+            "y": 340.0,
+            "r": 6,
+            "cor": "#2a6fb0"
           }
         ],
         "lC": [
@@ -553,18 +574,14 @@
   },
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "Leitura do gráfico",
       "telas": [
         {
           "titulo": "O que se procura",
           "blocos": [
             {
               "t": "texto",
-              "html": "O ideal é um comprimento de onda bem absorvido pela melanina dos pelos e o menos possível pela oxi-hemoglobina do sangue e pela água dos tecidos."
-            },
-            {
-              "t": "texto",
-              "html": "Em cada alternativa, lemos no gráfico as três absorções nesse comprimento de onda."
+              "html": "<b>1)</b> O ideal é um comprimento de onda bem absorvido pela melanina dos pelos e o menos possível pela oxi-hemoglobina do sangue e pela água dos tecidos, para não aquecê-los."
             }
           ],
           "cena": {
@@ -574,113 +591,16 @@
           }
         },
         {
-          "titulo": "Alternativa A",
+          "titulo": "Em 700 nm",
           "blocos": [
             {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "400"
+              "t": "texto",
+              "html": "<b>2)</b> Em 700 nm, a curva da oxi-hemoglobina chega a zero, e a água ainda não absorve nada (a curva dela só começa em 900 nm)."
             },
             {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em 400 nm a melanina absorve bastante (≈ 43%), mas a oxi-hemoglobina absorve ainda mais (≈ 46%): o sangue seria aquecido."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "grafico",
-              "lA"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "700"
+              "t": "texto",
+              "html": "<b>3)</b> A melanina, por outro lado, absorve cerca de 37%: só ela é aquecida."
             },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "Em 700 nm a oxi-hemoglobina praticamente não absorve, a água também não (só começa perto de 900 nm), e a melanina ainda absorve cerca de 37%."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "grafico",
-              "lB"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "1 100"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em 1 100 nm a melanina absorve menos (≈ 23%), e a água (≈ 21%) e a oxi-hemoglobina (≈ 14%) absorvem bastante."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "grafico",
-              "lC"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "900"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em 900 nm a água ainda quase não absorve, mas a oxi-hemoglobina absorve cerca de 10%, e a melanina absorve menos que em 700 nm."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "grafico",
-              "lD"
-            ]
-          }
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "500"
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Em 500 nm a oxi-hemoglobina absorve muito (≈ 28%): o sangue seria aquecido."
-            }
-          ],
-          "cena": {
-            "mostrar": [
-              "grafico",
-              "lE"
-            ]
-          }
-        },
-        {
-          "titulo": "Conclusão",
-          "blocos": [
             {
               "t": "texto",
               "html": "O comprimento de onda ideal é 700 nm."
@@ -705,5 +625,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não vá alternativa a alternativa. Mostre no gráfico que, em 700 nm, nem a água nem a oxi-hemoglobina absorvem nada, apenas a melanina.",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
 }

@@ -8,10 +8,10 @@
   ],
   "metodos": [
     {
-      "nome": "Alternativa por alternativa",
+      "nome": "As duas consequências",
       "telas": [
         {
-          "titulo": "As duas consequências",
+          "titulo": "Centro de massa e velocímetro",
           "blocos": [
             {
               "t": "texto",
@@ -27,91 +27,11 @@
             },
             {
               "t": "texto",
-              "html": "Com raio maior, para a mesma rotação o carro anda mais rápido do que o velocímetro indica."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa A",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "A",
-              "html": "Elevar a posição do centro de massa do veículo tornando-o mais instável e aumentar a velocidade do automóvel em relação à indicada no velocímetro."
+              "html": "Com raio maior, para a mesma rotação ω, o carro anda mais rápido do que o velocímetro indica: a velocidade real aumenta em relação à indicada."
             },
-            {
-              "t": "veredito",
-              "ok": true,
-              "html": "O centro de massa sobe, o carro fica mais instável, e a velocidade real fica maior que a indicada no velocímetro."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa B",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "B",
-              "html": "Abaixar a posição do centro de massa do veículo tornando-o mais instável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Rodas maiores elevam o centro de massa, e a velocidade real fica maior que a indicada."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa C",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "C",
-              "html": "Elevar a posição do centro de massa do veículo tornando-o mais estável e aumentar a velocidade do automóvel em relação à indicada no velocímetro."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "Centro de massa mais alto deixa o carro mais instável, e não mais estável."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa D",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "D",
-              "html": "Abaixar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O centro de massa sobe, e a velocidade real fica maior que a indicada."
-            }
-          ]
-        },
-        {
-          "titulo": "Alternativa E",
-          "blocos": [
-            {
-              "t": "alternativa",
-              "letra": "E",
-              "html": "Elevar a posição do centro de massa do veículo tornando-o mais estável e diminuir a velocidade do automóvel em relação à indicada no velocímetro."
-            },
-            {
-              "t": "veredito",
-              "ok": false,
-              "html": "O carro fica mais instável, e a velocidade real fica maior que a indicada."
-            }
-          ]
-        },
-        {
-          "titulo": "Conclusão",
-          "blocos": [
             {
               "t": "texto",
-              "html": "Só a alternativa A é verdadeira."
+              "html": "Centro de massa mais alto, carro mais instável e velocidade maior que a indicada: alternativa A."
             },
             {
               "t": "gabarito",
@@ -127,5 +47,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não precisa ir alternativa por alternativa. Nesse caso, após a justificativa, indique diretamente qual é a resposta correta.",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
 }

@@ -11,11 +11,11 @@
       "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "As relações",
+          "titulo": "As equações",
           "blocos": [
             {
               "t": "texto",
-              "html": "A tensão máxima do gerador é proporcional ao número de espiras, ao campo, à área das espiras e à frequência de giro:"
+              "html": "<b>1)</b> A tensão máxima do gerador:"
             },
             {
               "t": "eq",
@@ -23,7 +23,7 @@
             },
             {
               "t": "texto",
-              "html": "Em curto-circuito, a corrente é limitada só pela resistência R do próprio fio, que depende do comprimento L e da área da seção do fio:"
+              "html": "<b>2)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:"
             },
             {
               "t": "eq",
@@ -35,7 +35,46 @@
             },
             {
               "t": "texto",
-              "html": "Queremos V em dobro com i igual: R também precisa dobrar."
+              "html": "<b>3)</b> O fio tem N voltas, cada uma com o perímetro da espira (raio r), e a seção do fio é um círculo de diâmetro D:"
+            },
+            {
+              "t": "eq",
+              "tex": "L = N \\cdot 2\\pi r"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{\\text{fio}} = \\dfrac{\\pi D^{2}}{4}"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente de curto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Substituindo tudo em i = V/R:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{N\\, B\\, A \\cdot 2\\pi f}{\\rho\\, \\dfrac{N \\cdot 2\\pi r}{\\pi D^{2}/4}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{\\marca{a}{N}\\, B\\, A \\cdot \\marca{c}{2\\pi} f \\cdot \\pi D^{2}}{4\\, \\rho\\, \\marca{b}{N} \\cdot \\marca{d}{2\\pi} r}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{B\\, A\\, f \\cdot \\pi D^{2}}{4\\, \\rho\\, r}",
+              "cancelar": [
+                "a",
+                "b",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "A tensão V é proporcional a N, mas a corrente de curto <b>não depende</b> de N."
             }
           ]
         },
@@ -50,7 +89,7 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "Com o dobro de espiras, V dobra; o fio fica com o dobro do comprimento, e R também dobra. A corrente de curto i = V/R não muda."
+              "html": "Com o dobro de espiras, V dobra; N não aparece na expressão de i, e a corrente de curto não muda."
             }
           ]
         },
@@ -65,7 +104,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro da frequência, V dobra, mas R não muda: a corrente de curto dobraria."
+              "html": "Com o dobro da frequência, V dobra, mas i também dobra (f está na expressão de i)."
             }
           ]
         },
@@ -80,7 +119,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro do campo, V dobra, mas R não muda: a corrente de curto dobraria."
+              "html": "Com o dobro do campo, V dobra, mas i também dobra (B está na expressão de i)."
             }
           ]
         },
@@ -95,7 +134,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro da área, V dobra, mas o comprimento de cada espira aumenta só √2 vezes: R fica √2 vezes maior, e a corrente de curto aumentaria."
+              "html": "Com o dobro da área, V dobra; o raio da espira aumenta √2 vezes, e i = (…) A/r aumentaria √2 vezes."
             }
           ]
         },
@@ -110,7 +149,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro do diâmetro do fio, V não muda; a área da seção fica 4 vezes maior e R fica 4 vezes menor: a corrente de curto quadruplicaria."
+              "html": "Com o dobro do diâmetro do fio, V não muda e i, proporcional a D², quadruplicaria."
             }
           ]
         },
@@ -135,5 +174,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Desenvolva primeiro a equação (V = N B A 2 pi f). Depois, siga pelo caminho indicado.",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
 }
