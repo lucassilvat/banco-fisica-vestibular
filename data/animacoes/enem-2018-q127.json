@@ -1792,27 +1792,23 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Primeiro, vemos se o densímetro afunda mais ou menos. Ele flutua em equilíbrio: o empuxo equilibra o peso."
+              "html": "<b>1)</b> O densímetro flutua em equilíbrio:"
             },
             {
               "t": "eq",
               "tex": "E = P"
             },
             {
-              "t": "eq",
-              "tex": "d_{\\text{líq}}\\, V_{\\text{sub}}\\, \\marca{a}{g} = m\\, \\marca{b}{g}"
+              "t": "texto",
+              "html": "Como o peso do densímetro não muda, o empuxo também é constante. Mas o empuxo é dado por:"
             },
             {
               "t": "eq",
-              "tex": "V_{\\text{sub}} = \\dfrac{m}{d_{\\text{líq}}}",
-              "cancelar": [
-                "a",
-                "b"
-              ]
+              "tex": "E = d_{\\text{líq}}\\, V_{\\text{sub}}\\, g"
             },
             {
               "t": "texto",
-              "html": "Ao dissolver o sal, a massa aumenta e o volume não muda (os íons ocupam os espaços entre as moléculas): a densidade do líquido aumenta. Com isso, o volume submerso diminui, e o densímetro <b>sobe</b>."
+              "html": "Se a densidade do líquido aumenta, o volume submerso precisa diminuir para o empuxo continuar o mesmo. Ao dissolver o sal, a densidade aumenta: o densímetro <b>sobe</b>."
             }
           ],
           "cena": {
@@ -1826,7 +1822,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> A densidade da água não foi dada, mas podemos calcular o <b>acréscimo</b> de densidade: a massa de sal dividida pelo volume, 2 L = 2 000 cm³."
+              "html": "<b>2)</b> A densidade da água não foi dada, mas podemos calcular o <b>acréscimo</b> de densidade: a massa de sal dividida pelo volume, que continua 2 L = 2 000 cm³ (os íons ocupam os espaços entre as moléculas)."
             },
             {
               "t": "eq",
@@ -1884,7 +1880,7 @@
   "atualizadoEm": "2026-12-14T21:30:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "1º Determine se a boia afundará mais ou não. Use a fórmula do empuxo. Não precisa calcular a densidade do líquido. Basta dizer que a densidade está aumentando.\n2º A densidade da água não foi fornecida e, portanto, não pode ser utilizada. Mas sabemos que há um acréscimo de densidade em A e B, que pode (e deve) ser calculado.\n3º Deixe em notação científica para poder comparar com a gradação do equipamento.\n4º Conclua e vá direto para a alternativa.",
+    "comentario": "O começo ainda não está bom. É melhor simplificar. Sugiro:\n\nE = P. Como o peso da boia não muda, o valor do empuxo é constante. Porém, sabemos que E = dVg. Então, se a densidade do líquido subir, o volume submerso precisa diminuir para que o empuxo permaneça o mesmo. Assim, ao dissolvermos mais sal, a densidade do líquido aumenta a boia sobe mais. (Algo desse tipo).",
     "atualizadoEm": "2026-12-17T01:20:00Z"
   }
 }

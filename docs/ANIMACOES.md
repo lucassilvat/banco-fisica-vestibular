@@ -256,14 +256,16 @@ Revisões do ENEM 2017 e 2018 (dez/2026):
   Q127, Q133).
 - Gráficos redesenhados com as curvas digitalizadas da figura da prova: os pontos marcados têm de cair
   sobre a curva, nos valores que o texto da questão cita (ENEM 2018 Q96).
-- Circuito confuso: redesenhar deixando claro o que está em série e o que está em paralelo, e seguir as
+- Circuito confuso: redesenhar deixando claro o que está em série e o que está em paralelo (conferir cada
+  ligação contra a figura da prova: na Q111, o 30 Ω liga o nó de cima ao nó da direita), e seguir as
   correntes e tensões resistor a resistor (a corrente conhecida dá a tensão, que dá a corrente do
   paralelo, e assim por diante), somando as tensões no fim (ENEM 2017 Q111).
-- Mostrar a física visualmente quando ela é o ponto da questão: na interferência, desenhar primeiro as
-  ondas em fase (construtiva) e depois a mesma onda atrasada de meio comprimento de onda (destrutiva)
-  (ENEM 2017 Q113).
+- Fórmula que o aluno não precisa decorar: deduzir na lousa com o que ele sabe (ex.: lei de Faraday num
+  quarto de volta, ε = 4NBAf, para chegar à proporcionalidade de V = NBA·2πf) (ENEM 2017 Q127).
 - Desenvolver a equação literal antes de discutir as alternativas: substituir tudo e simplificar
   (ex.: i = V/R com V = NBA·2πf, L = N·2πr e A = πD²/4, cancelando N) (ENEM 2017 Q127).
+- Empuxo de corpo flutuando, de forma simples: E = P e o peso não muda, então o empuxo é constante; como
+  E = dVg, se d aumenta, V submerso diminui e o corpo sobe (ENEM 2018 Q127).
 - Não usar dado que a questão não forneceu (densidade da água): trabalhar com o que pode ser calculado
   (o acréscimo de densidade), em notação científica quando for para comparar com a escala do instrumento
   (ENEM 2018 Q127).

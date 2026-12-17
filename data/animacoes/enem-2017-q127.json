@@ -11,11 +11,40 @@
       "nome": "Alternativa por alternativa",
       "telas": [
         {
+          "titulo": "De onde vem a tensão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> De onde vem a tensão? Pela lei de Faraday, ela depende da rapidez com que o fluxo magnético nas N espiras varia:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = -N\\, \\dfrac{\\Delta \\Phi}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "Em um quarto de volta, a espira passa de perpendicular ao campo (fluxo B · A) para paralela a ele (fluxo zero), num quarto do período:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta \\Phi = 0 - B\\, A = -B\\, A"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{T}{4} = \\dfrac{1}{4 f}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = -N\\, \\dfrac{(-B\\, A)}{\\dfrac{1}{4 f}} = 4\\, N\\, B\\, A\\, f"
+            }
+          ]
+        },
+        {
           "titulo": "As equações",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> A tensão máxima do gerador:"
+              "html": "<b>2)</b> Esse é o valor médio no quarto de volta. Como a tensão varia de forma senoidal, o valor máximo tem 2π no lugar de 4:"
             },
             {
               "t": "eq",
@@ -23,7 +52,11 @@
             },
             {
               "t": "texto",
-              "html": "<b>2)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:"
+              "html": "Para a questão, o que importa é a proporcionalidade, igual nas duas expressões: V é proporcional a N, B, A e f."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:"
             },
             {
               "t": "eq",
@@ -35,7 +68,7 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> O fio tem N voltas, cada uma com o perímetro da espira (raio r), e a seção do fio é um círculo de diâmetro D:"
+              "html": "<b>4)</b> O fio tem N voltas, cada uma com o perímetro da espira (raio r), e a seção do fio é um círculo de diâmetro D:"
             },
             {
               "t": "eq",
@@ -52,7 +85,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>4)</b> Substituindo tudo em i = V/R:"
+              "html": "<b>5)</b> Substituindo tudo em i = V/R:"
             },
             {
               "t": "eq",
@@ -177,7 +210,7 @@
   "atualizadoEm": "2026-12-14T21:30:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "Desenvolva primeiro a equação (V = N B A 2 pi f). Depois, siga pelo caminho indicado.",
+    "comentario": "A ideia aqui é a seguinte: como sabemos que V é calculado assim? Como um aluno poderia desenvolver essa equação na prova, sem precisar memorizá-la?",
     "atualizadoEm": "2026-12-17T01:20:00Z"
   }
 }
