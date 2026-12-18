@@ -20,6 +20,9 @@ Responda e escreva documentação em português do Brasil.
 6. **Merge só pelo Lucas.** Mudanças sobem ao GitHub num ramo novo, com pull request para
    o `main`. Nunca enviar direto ao `main` nem fazer o merge do pull request, mesmo que
    haja permissão para isso: o merge é sempre feito pelo Lucas.
+7. **Nada de alteração não pedida.** Ao identificar um erro ou uma possível mudança que o Lucas
+   não pediu (em questões, resoluções, figuras, código ou documentação), apontar na conversa e
+   esperar a autorização dele antes de alterar qualquer coisa.
 
 ## Fluxo
 

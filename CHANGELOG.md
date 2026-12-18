@@ -22,6 +22,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   de absorção em 650 nm (Q125).
 - ENEM 2017 Q111: resolução comentada corrigida (o 30 Ω fica em paralelo com o 60 Ω de cima, não entre os
   nós de cima e de baixo); o gabarito (D) não muda.
+- CLAUDE.md: regra 7 — erro ou possível mudança não pedida é apontada na conversa e só é feita com a
+  autorização do Lucas.
 - `fontes/` passa a ter `enem-2016-caderno.pdf` (agora o do 1º dia) e `enem-2026-caderno.pdf`, registrados
   no manifesto.
 
