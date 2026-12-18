@@ -11,11 +11,11 @@
       "nome": "Alternativa por alternativa",
       "telas": [
         {
-          "titulo": "De onde vem a tensão",
+          "titulo": "A tensão",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> De onde vem a tensão? Pela lei de Faraday, ela depende da rapidez com que o fluxo magnético nas N espiras varia:"
+              "html": "<b>1)</b> Pela lei de Faraday, a tensão induzida depende do número de espiras e da rapidez com que o fluxo magnético varia em cada uma:"
             },
             {
               "t": "eq",
@@ -23,37 +23,29 @@
             },
             {
               "t": "texto",
-              "html": "Em um quarto de volta, a espira passa de perpendicular ao campo (fluxo B · A) para paralela a ele (fluxo zero), num quarto do período:"
+              "html": "<b>2)</b> Analisando cada grandeza:"
             },
             {
-              "t": "eq",
-              "tex": "\\Delta \\Phi = 0 - B\\, A = -B\\, A"
+              "t": "texto",
+              "html": "• <b>N</b>: com o dobro de espiras, há o dobro de espiras somando tensão: V dobra."
             },
             {
-              "t": "eq",
-              "tex": "\\Delta t = \\dfrac{T}{4} = \\dfrac{1}{4 f}"
+              "t": "texto",
+              "html": "• <b>B</b> e <b>A</b>: o fluxo em cada espira é B · A. Dobrando o campo ou a área, a variação do fluxo dobra: V dobra."
             },
             {
-              "t": "eq",
-              "tex": "\\varepsilon = -N\\, \\dfrac{(-B\\, A)}{\\dfrac{1}{4 f}} = 4\\, N\\, B\\, A\\, f"
+              "t": "texto",
+              "html": "• <b>f</b>: girando duas vezes mais rápido, o fluxo varia o mesmo tanto na metade do tempo: V dobra."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>D</b>: a espessura do fio não muda o fluxo nem a rapidez da variação: V não muda."
             }
           ]
         },
         {
-          "titulo": "As equações",
+          "titulo": "A corrente de curto",
           "blocos": [
-            {
-              "t": "texto",
-              "html": "<b>2)</b> Esse é o valor médio no quarto de volta. Como a tensão varia de forma senoidal, o valor máximo tem 2π no lugar de 4:"
-            },
-            {
-              "t": "eq",
-              "tex": "V = N\\, B\\, A \\cdot 2\\pi f"
-            },
-            {
-              "t": "texto",
-              "html": "Para a questão, o que importa é a proporcionalidade, igual nas duas expressões: V é proporcional a N, B, A e f."
-            },
             {
               "t": "texto",
               "html": "<b>3)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:"
@@ -68,46 +60,11 @@
             },
             {
               "t": "texto",
-              "html": "<b>4)</b> O fio tem N voltas, cada uma com o perímetro da espira (raio r), e a seção do fio é um círculo de diâmetro D:"
-            },
-            {
-              "t": "eq",
-              "tex": "L = N \\cdot 2\\pi r"
-            },
-            {
-              "t": "eq",
-              "tex": "A_{\\text{fio}} = \\dfrac{\\pi D^{2}}{4}"
-            }
-          ]
-        },
-        {
-          "titulo": "A corrente de curto",
-          "blocos": [
-            {
-              "t": "texto",
-              "html": "<b>5)</b> Substituindo tudo em i = V/R:"
-            },
-            {
-              "t": "eq",
-              "tex": "i = \\dfrac{N\\, B\\, A \\cdot 2\\pi f}{\\rho\\, \\dfrac{N \\cdot 2\\pi r}{\\pi D^{2}/4}}"
-            },
-            {
-              "t": "eq",
-              "tex": "i = \\dfrac{\\marca{a}{N}\\, B\\, A \\cdot \\marca{c}{2\\pi} f \\cdot \\pi D^{2}}{4\\, \\rho\\, \\marca{b}{N} \\cdot \\marca{d}{2\\pi} r}"
-            },
-            {
-              "t": "eq",
-              "tex": "i = \\dfrac{B\\, A\\, f \\cdot \\pi D^{2}}{4\\, \\rho\\, r}",
-              "cancelar": [
-                "a",
-                "b",
-                "c",
-                "d"
-              ]
+              "html": "A resistência aumenta com o comprimento L do fio (número de espiras e tamanho de cada uma) e diminui com a área da seção do fio, que depende do diâmetro D."
             },
             {
               "t": "texto",
-              "html": "A tensão V é proporcional a N, mas a corrente de curto <b>não depende</b> de N."
+              "html": "Precisamos dobrar V sem mudar i: a resistência também tem de dobrar."
             }
           ]
         },
@@ -122,7 +79,7 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "Com o dobro de espiras, V dobra; N não aparece na expressão de i, e a corrente de curto não muda."
+              "html": "Com o dobro de espiras, V dobra. O fio também fica com o dobro do comprimento, e R dobra: i = V/R não muda."
             }
           ]
         },
@@ -137,7 +94,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro da frequência, V dobra, mas i também dobra (f está na expressão de i)."
+              "html": "Com o dobro da frequência, V dobra, mas o fio é o mesmo (R não muda): i dobra."
             }
           ]
         },
@@ -152,7 +109,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro do campo, V dobra, mas i também dobra (B está na expressão de i)."
+              "html": "Com o dobro do campo, V dobra, mas o fio é o mesmo (R não muda): i dobra."
             }
           ]
         },
@@ -167,7 +124,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro da área, V dobra; o raio da espira aumenta √2 vezes, e i = (…) A/r aumentaria √2 vezes."
+              "html": "Com o dobro da área, V dobra. O perímetro de cada espira aumenta, mas menos que a área (cerca de 1,4 vez): R não chega a dobrar, e i aumenta."
             }
           ]
         },
@@ -182,7 +139,7 @@
             {
               "t": "veredito",
               "ok": false,
-              "html": "Com o dobro do diâmetro do fio, V não muda e i, proporcional a D², quadruplicaria."
+              "html": "Com o dobro do diâmetro, V não muda. A seção do fio fica 4 vezes maior, R fica 4 vezes menor e i quadruplica."
             }
           ]
         },
@@ -210,7 +167,7 @@
   "atualizadoEm": "2026-12-14T21:30:00-03:00",
   "revisao": {
     "estado": "comentada",
-    "comentario": "A ideia aqui é a seguinte: como sabemos que V é calculado assim? Como um aluno poderia desenvolver essa equação na prova, sem precisar memorizá-la?",
-    "atualizadoEm": "2026-12-17T01:20:00Z"
+    "comentario": "Vamos esquecer a demonstração. Acho mais interessante fazer algo qualitativo. Indicar primeiro a lei de faraday, depois analisar o que cada uma das grandezas pode fazer com a tensão. Qualitativamente.",
+    "atualizadoEm": "2026-12-18T18:10:00Z"
   }
 }

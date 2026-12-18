@@ -260,10 +260,9 @@ Revisões do ENEM 2017 e 2018 (dez/2026):
   ligação contra a figura da prova: na Q111, o 30 Ω liga o nó de cima ao nó da direita), e seguir as
   correntes e tensões resistor a resistor (a corrente conhecida dá a tensão, que dá a corrente do
   paralelo, e assim por diante), somando as tensões no fim (ENEM 2017 Q111).
-- Fórmula que o aluno não precisa decorar: deduzir na lousa com o que ele sabe (ex.: lei de Faraday num
-  quarto de volta, ε = 4NBAf, para chegar à proporcionalidade de V = NBA·2πf) (ENEM 2017 Q127).
-- Desenvolver a equação literal antes de discutir as alternativas: substituir tudo e simplificar
-  (ex.: i = V/R com V = NBA·2πf, L = N·2πr e A = πD²/4, cancelando N) (ENEM 2017 Q127).
+- Fórmula que o aluno não precisa decorar: em vez de demonstrar, partir da lei geral (ex.: lei de Faraday) e
+  analisar qualitativamente o efeito de cada grandeza (dobrar N, B, A ou f dobra V; a espessura do fio não
+  muda V; dobrar N também dobra o comprimento do fio e R) (ENEM 2017 Q127).
 - Empuxo de corpo flutuando, de forma simples: E = P e o peso não muda, então o empuxo é constante; como
   E = dVg, se d aumenta, V submerso diminui e o corpo sobe (ENEM 2018 Q127).
 - Não usar dado que a questão não forneceu (densidade da água): trabalhar com o que pode ser calculado

@@ -18,8 +18,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   (Q128).
 - Revisão do Lucas: 25 aprovadas (com as correções de 2017 Q93, Q97, Q123 e 2018 Q96, Q133); 4 refeitas e de
   volta à revisão — 2017 Q111 (circuito redesenhado de novo: o 30 Ω fica em paralelo com o 60 Ω de cima;
-  correntes resistor a resistor no ramo de baixo), Q113 (volta à resolução original), Q127 (V = NBA·2πf
-  deduzida pela lei de Faraday num quarto de volta; equação de i desenvolvida, N cancela) e 2018 Q127
+  correntes resistor a resistor no ramo de baixo), Q113 (volta à resolução original), Q127 (análise
+  qualitativa pela lei de Faraday e por R = ρL/A, sem demonstração) e 2018 Q127
   (empuxo constante e E = dVg; acréscimo de densidade em notação científica; direto à alternativa).
 - docs/ANIMACOES.md: diretrizes novas das revisões do ENEM 2017/2018.
 

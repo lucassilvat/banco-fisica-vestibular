@@ -249,7 +249,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 53. v2.30.0: ENEM 2024 e 2023 (32 questões) no formato aula. Todas aprovadas pelo Lucas.
 54. v2.31.0: ENEM 2022 e 2021 (30 questões) no formato aula. Todas aprovadas pelo Lucas (7 depois de refeitas a partir dos comentários: 2021 Q93, Q105 e Q121; 2022 Q96, Q99, Q124 e Q129). ENEM 2022 Q108 com as figuras recortadas de novo.
 55. v2.32.0: ENEM 2020 e 2019 (30 questões) no formato aula. Todas aprovadas pelo Lucas (8 depois de refeitas a partir dos comentários: 2020 Q96, Q108, Q122 e Q134; 2019 Q97, Q109, Q117 e Q120).
-56. v2.33.0: ENEM 2018 (15 questões) e ENEM 2017 (14 questões) no formato aula. Revisão do Lucas: 25 aprovadas; 4 refeitas pelos comentários (2017 Q111, Q113, Q127; 2018 Q127) e de volta à revisão dele. ENEM 2016 sem questões no banco (falta o caderno do 1º dia).
+56. v2.33.0: ENEM 2018 (15 questões) e ENEM 2017 (14 questões) no formato aula. Revisão do Lucas: 28 aprovadas; 2017 Q127 refeita (análise qualitativa) e de volta à revisão dele. ENEM 2016 sem questões no banco (falta o caderno do 1º dia).
 
 ## Pendências
 
