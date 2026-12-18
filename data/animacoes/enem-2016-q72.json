@@ -1,0 +1,72 @@
+{
+  "id": "enem-2016-q72",
+  "formato": "aula",
+  "titulo": "O número mínimo de polias móveis",
+  "conceitos": [
+    "Força de atrito",
+    "Polias móveis"
+  ],
+  "metodos": [
+    {
+      "nome": "Polias móveis",
+      "telas": [
+        {
+          "titulo": "A força necessária",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a força necessária para o navio começar a se mover: o atrito estático máximo. Na superfície horizontal, a normal é igual ao peso."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{at}} = \\mu\\, N = \\mu\\, m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{at}} = 0,8 \\cdot 3\\,000 \\cdot 10 = 24\\,000\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Cada polia móvel ideal divide a força por 2. Com <i>n</i> polias móveis:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = \\dfrac{24\\,000}{2^{n}}"
+            }
+          ]
+        },
+        {
+          "titulo": "Quantas polias",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Dividindo por 2 a cada polia, até chegar a 400 N ou menos:"
+            },
+            {
+              "t": "texto",
+              "html": "24 000 → 12 000 → 6 000 → 3 000 → 1 500 → 750 → <b>375</b> N"
+            },
+            {
+              "t": "texto",
+              "html": "Com 5 polias, Arquimedes precisaria de 750 N; com 6, bastam 375 N, menos que os 400 N que ele aplicou."
+            },
+            {
+              "t": "texto",
+              "html": "O número mínimo é 6 polias móveis."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

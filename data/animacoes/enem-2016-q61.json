@@ -1,0 +1,320 @@
+{
+  "id": "enem-2016-q61",
+  "formato": "aula",
+  "titulo": "A razão entre as resistências AB e BC",
+  "conceitos": [
+    "Associação de resistores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "sorvete": [
+          {
+            "t": "caminho",
+            "d": "M190,110 C 190,10 410,10 410,110",
+            "cor": "#111111",
+            "larg": 6,
+            "preench": null
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                110
+              ],
+              [
+                212.0,
+                110.0
+              ],
+              [
+                226.7,
+                120.0
+              ],
+              [
+                241.3,
+                100.0
+              ],
+              [
+                256.0,
+                120.0
+              ],
+              [
+                270.7,
+                100.0
+              ],
+              [
+                285.3,
+                120.0
+              ],
+              [
+                300.0,
+                100.0
+              ],
+              [
+                314.7,
+                120.0
+              ],
+              [
+                329.3,
+                100.0
+              ],
+              [
+                344.0,
+                120.0
+              ],
+              [
+                358.7,
+                100.0
+              ],
+              [
+                373.3,
+                120.0
+              ],
+              [
+                388.0,
+                110.0
+              ],
+              [
+                410,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                110
+              ],
+              [
+                300,
+                340
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                110
+              ],
+              [
+                300,
+                340
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 110,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 410,
+            "y": 110,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 340,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 176,
+            "y": 115,
+            "txt": "A",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 424,
+            "y": 115,
+            "txt": "B",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 368,
+            "txt": "C",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 28,
+            "txt": "5 kΩ",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 140,
+            "txt": "20 kΩ",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 220,
+            "y": 230,
+            "txt": "10 kΩ",
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 230,
+            "txt": "10 kΩ",
+            "tam": 14,
+            "ancora": "start"
+          }
+        ],
+        "ab": [
+          {
+            "t": "rotulo",
+            "x": 300,
+            "y": 175,
+            "txt": "A–B: 5, 20 e (10 + 10) em paralelo",
+            "cor": "#c8321e"
+          }
+        ],
+        "bc": [
+          {
+            "t": "rotulo",
+            "x": 150,
+            "y": 300,
+            "txt": "caminho B → A → C: 4 + 10 = 14 kΩ",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 300,
+            "txt": "caminho direto: 10 kΩ",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 380
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Associação mista",
+      "telas": [
+        {
+          "titulo": "Entre A e B",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Entre A e B, há três caminhos ligando os mesmos dois pontos: o arco de 5 kΩ, o traço de 20 kΩ e a casquinha (10 kΩ + 10 kΩ = 20 kΩ). Estão em paralelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{AB}} = \\dfrac{1}{5} + \\dfrac{1}{20} + \\dfrac{1}{20} = \\dfrac{4 + 1 + 1}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{AB} = \\dfrac{20}{6} = \\dfrac{10}{3}\\ \\text{k}\\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "ab"
+            ]
+          }
+        },
+        {
+          "titulo": "Entre B e C",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Entre B e C, há dois caminhos. O direto, de 10 kΩ. E o que passa por A: o paralelo de 5 kΩ com 20 kΩ, em série com o 10 kΩ de A até C:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{5 \\cdot 20}{5 + 20} = 4\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "eq",
+              "tex": "4 + 10 = 14\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Os dois caminhos estão em paralelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{BC} = \\dfrac{10 \\cdot 14}{10 + 14} = \\dfrac{140}{24} = \\dfrac{35}{6}\\ \\text{k}\\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "bc"
+            ]
+          }
+        },
+        {
+          "titulo": "A razão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Por fim, a razão:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10/3}{35/6}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10}{3} \\cdot \\dfrac{6}{35} = \\dfrac{60}{105} = \\dfrac{4}{7}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

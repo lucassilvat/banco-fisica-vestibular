@@ -1,0 +1,28 @@
+{
+  "id": "enem-2026-q112",
+  "banca": "ENEM",
+  "ano": 2026,
+  "numero": "112",
+  "fase": "2º dia · Caderno Azul",
+  "fonte": {
+    "descricao": "INEP, ENEM 2026, 2º dia (Ciências da Natureza e Matemática), caderno de questões aplicado, Caderno 7 Azul"
+  },
+  "enunciado": "A mudança da resistência elétrica de alguns materiais em função da temperatura é utilizada para construir sensores que podem medir desde a temperatura ambiente até a de fornos. A figura representa um circuito elétrico usado para fazer a correspondência entre temperatura e tensão elétrica, na qual a resistência elétrica <i>R<sub>s</sub></i> varia com a temperatura segundo a expressão <i>R<sub>s</sub></i> = 20[1 + 0,002(<i>T</i> – 300)]. A temperatura é medida em Kelvin.\n\n[[figura 1]]\n\nA tensão elétrica, em volt, entre os pontos <b>A</b> e <b>B</b> da figura, quando o sensor estiver à temperatura de 800 K é de\n\n(A) 5,0 V.\n(B) 4,0 V.\n(C) 3,0 V.\n(D) 2,0 V.\n(E) 1,0 V.",
+  "figuras": [
+    "enem-2026-q112-1.png"
+  ],
+  "gabarito": "D",
+  "gabaritoFonte": "oficial",
+  "resolucao": "1. Resistência do sensor a 800 K: \\(R_s = 20\\,[1 + 0,002\\,(800 - 300)] = 20\\,(1 + 1) = 40\\) Ω.\n2. A fonte de 12 V alimenta dois ramos em paralelo: o da esquerda, 40 Ω (em cima) e <i>R<sub>s</sub></i> = 40 Ω (embaixo), com A no meio; o da direita, 40 Ω e 20 Ω, com B no meio. Tomando o terra (embaixo) como 0 V:\n3. Ramo da esquerda: \\(i = \\dfrac{12}{80} = 0,15\\) A, e \\(V_A = 40 \\cdot 0,15 = 6\\) V.\n4. Ramo da direita: \\(i = \\dfrac{12}{60} = 0,2\\) A, e \\(V_B = 20 \\cdot 0,2 = 4\\) V.\n5. \\(U_{AB} = V_A - V_B = 6 - 4 = 2,0\\) V.\nGabarito: D.",
+  "topicos": [
+    "associacao-de-resistores",
+    "potencial-eletrico-e-diferenca-de-potencial",
+    "amperimetro-voltimetro-e-ponte-de-wheatstone"
+  ],
+  "status": "publicado",
+  "criadoEm": "2026-12-18T18:20:08.000Z",
+  "atualizadoEm": "2026-12-18T19:00:00.000Z",
+  "revisao": {
+    "notas": "Gabarito oficial do INEP (caderno 7, azul, aplicação regular), lido na reprodução publicada pelo Clique Vestibular (gabarito oficial divulgado em 18/11/2026); o PDF do INEP não pôde ser baixado nesta sessão. Confere com a resolução e com o gabarito extraoficial do Vestibulando Web. Divergências aceitas: palavras com letras separadas na camada de texto do caderno (O itav as, R ev bea, P rincí pios)."
+  }
+}

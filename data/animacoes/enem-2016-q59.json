@@ -1,0 +1,80 @@
+{
+  "id": "enem-2016-q59",
+  "formato": "aula",
+  "titulo": "A potência não aproveitada em Itaipu",
+  "conceitos": [
+    "Potência",
+    "Energia potencial gravitacional"
+  ],
+  "metodos": [
+    {
+      "nome": "Potência",
+      "telas": [
+        {
+          "titulo": "A potência teórica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a massa de água que passa por uma unidade a cada segundo:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = d\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 1\\,000 \\cdot 690 = 690\\,000\\ \\text{kg}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, a potência teórica: a energia potencial dessa água a cada segundo."
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{m\\, g\\, h}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{690\\,000 \\cdot 10 \\cdot 118,4}{1} = 816\\,960\\,000\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 816,96\\ \\text{MW}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência não aproveitada",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A potência instalada por unidade:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{inst}} = \\dfrac{14\\,000}{20} = 700\\ \\text{MW}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Por fim, a diferença:"
+            },
+            {
+              "t": "eq",
+              "tex": "816,96 - 700 = 116,96\\ \\text{MW}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

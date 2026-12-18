@@ -1,0 +1,59 @@
+{
+  "id": "enem-2016-q76",
+  "formato": "aula",
+  "titulo": "O fluxo mínimo de água no arrefecimento",
+  "conceitos": [
+    "Calor sensível",
+    "Potência"
+  ],
+  "metodos": [
+    {
+      "nome": "Calor sensível",
+      "telas": [
+        {
+          "titulo": "O fluxo de água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a potência dissipada como calor: o dobro da elétrica."
+            },
+            {
+              "t": "eq",
+              "tex": "P = 2 \\cdot 1,0 = 2,0\\ \\text{MW} = 2\\,000\\ \\text{kJ/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A cada segundo, uma massa <i>m</i> de água recebe esses 2 000 kJ e pode aquecer no máximo 3 °C:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\,000 = m \\cdot 4 \\cdot 3"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{2\\,000}{12} \\approx 167\\ \\text{kg}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Com menos água por segundo, o aquecimento passaria de 3 °C: o fluxo mínimo é cerca de 167 kg/s."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

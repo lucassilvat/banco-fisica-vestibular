@@ -1,0 +1,62 @@
+{
+  "id": "enem-2026-q119",
+  "formato": "aula",
+  "titulo": "A energia gasta em espera",
+  "conceitos": [
+    "Energia elétrica"
+  ],
+  "metodos": [
+    {
+      "nome": "Energia elétrica",
+      "telas": [
+        {
+          "titulo": "Uso e espera",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A energia é a potência vezes o tempo:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P\\, \\Delta t"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Em uso, 4 h; em espera, o resto do dia, 24 − 4 = 20 h:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\text{uso}} = 158 \\cdot 4 = 632\\ \\text{Wh}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\text{espera}} = 1 \\cdot 20 = 20\\ \\text{Wh}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\text{total}} = 632 + 20 = 652\\ \\text{Wh}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Por fim, a porcentagem:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{20}{652} \\approx 0,031 \\approx 3,0\\%"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

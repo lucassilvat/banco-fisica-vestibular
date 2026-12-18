@@ -1,0 +1,26 @@
+{
+  "id": "enem-2016-q59",
+  "banca": "ENEM",
+  "ano": 2016,
+  "numero": "59",
+  "fase": "1º dia · Caderno Amarelo",
+  "fonte": {
+    "descricao": "INEP, ENEM 2016, 1º dia (Ciências Humanas e Ciências da Natureza), caderno de questões aplicado, Caderno 2 Amarelo"
+  },
+  "enunciado": "A usina de Itaipu é uma das maiores hidrelétricas do mundo em geração de energia. Com 20 unidades geradoras e 14 000 MW de potência total instalada, apresenta uma queda de 118,4 m e vazão nominal de 690 m<sup>3</sup>/s por unidade geradora. O cálculo da potência teórica leva em conta a altura da massa de água represada pela barragem, a gravidade local (10 m/s<sup>2</sup>) e a densidade da água (1 000 kg/m<sup>3</sup>). A diferença entre a potência teórica e a instalada é a potência não aproveitada.\n\nDisponível em: www.itaipu.gov.br. Acesso em: 11 maio 2013 (adaptado).\n\nQual é a potência, em MW, não aproveitada em cada unidade geradora de Itaipu?\n\n(A) 0\n(B) 1,18\n(C) 116,96\n(D) 816,96\n(E) 13 183,04",
+  "figuras": [],
+  "gabarito": "C",
+  "gabaritoFonte": "resolucao-propria",
+  "resolucao": "1. A cada segundo, passam por uma unidade 690 m<sup>3</sup> de água, isto é, \\(m = d\\,V = 1\\,000 \\cdot 690 = 690\\,000\\) kg.\n2. Potência teórica: a energia potencial dessa água por segundo: \\(P = \\dfrac{m\\,g\\,h}{\\Delta t} = 690\\,000 \\cdot 10 \\cdot 118,4 = 816\\,960\\,000\\) W = 816,96 MW.\n3. Potência instalada por unidade: \\(\\dfrac{14\\,000}{20} = 700\\) MW.\n4. Potência não aproveitada: 816,96 − 700 = 116,96 MW.\nGabarito: C.",
+  "topicos": [
+    "potencia-e-rendimento",
+    "energia-potencial-gravitacional",
+    "usinas-e-geracao-de-energia-eletrica"
+  ],
+  "status": "publicado",
+  "criadoEm": "2026-12-18T18:20:07.000Z",
+  "atualizadoEm": "2026-12-18T19:00:00.000Z",
+  "revisao": {
+    "notas": "Gabarito da resolução própria; confere com o gabarito oficial do caderno 2 amarelo (1º dia) reproduzido no SlideShare. Trocar para 'oficial' quando houver o PDF do INEP (2016_GB_impresso_D1_CD2.pdf)."
+  }
+}

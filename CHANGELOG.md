@@ -4,6 +4,27 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.34.0 — 2026-12-18
+
+- **ENEM 2016** (1º dia, caderno 2 amarelo, Q46–Q90): 14 questões — Q46, Q51, Q54, Q56, Q59, Q61, Q64, Q69,
+  Q72, Q74, Q76, Q77, Q80 e Q90. Gabarito da resolução própria, conferido com o gabarito oficial do caderno
+  amarelo reproduzido no SlideShare.
+- **ENEM 2026** (2º dia, caderno 7 azul): 16 questões — Q95, Q97, Q98, Q99, Q104, Q106, Q108, Q111, Q112,
+  Q113, Q116, Q119, Q122, Q125, Q132 e Q134. Gabarito oficial do INEP, lido na reprodução do Clique
+  Vestibular. É o primeiro ENEM do banco em caderno azul (os demais são do amarelo).
+- 40 figuras novas recortadas dos cadernos (inclusive as alternativas em figura: 2016 Q46 e Q54, 2026 Q97).
+  O banco passa a ter 646 questões.
+- Resoluções animadas no formato aula das 30 questões, em revisão pelo Lucas. Desenhos: frentes de onda e
+  gráfico de Doppler (2016 Q46), lâmpadas em paralelo com as correntes (Q51), v × d na freada (Q54), sorvete
+  de grafite (Q61), curvas do alto-falante com as faixas (Q77), onda estacionária com ventres e nós (Q90);
+  circuito da maquete redesenhado, com cada lâmpada queimada (2026 Q95), F × t no colapso do átomo (Q97),
+  diagrama de fases (Q108), ponte com o sensor (Q112), tubo em U antes e depois (Q116) e leitura do espectro
+  de absorção em 650 nm (Q125).
+- ENEM 2017 Q111: resolução comentada corrigida (o 30 Ω fica em paralelo com o 60 Ω de cima, não entre os
+  nós de cima e de baixo); o gabarito (D) não muda.
+- `fontes/` passa a ter `enem-2016-caderno.pdf` (agora o do 1º dia) e `enem-2026-caderno.pdf`, registrados
+  no manifesto.
+
 ## v2.33.0 — 2026-12-15
 
 - **ENEM 2018 e 2017 no formato aula** (29 questões: 15 de 2018 e 14 de 2017), em revisão pelo Lucas.

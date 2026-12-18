@@ -1,0 +1,84 @@
+{
+  "id": "enem-2026-q111",
+  "formato": "aula",
+  "titulo": "A energia cinética do nêutron",
+  "conceitos": [
+    "Conservação da quantidade de movimento",
+    "Energia cinética"
+  ],
+  "metodos": [
+    {
+      "nome": "Quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "As velocidades",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A quantidade de movimento total antes é nula; depois, também. A partícula α e o nêutron saem em sentidos opostos, com quantidades de movimento de mesmo módulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{\\alpha}\\, v_{\\alpha} = m_{n}\\, v_{n}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A partícula α tem dois prótons e dois nêutrons, de massas iguais: m<sub>α</sub> = 4 m<sub>n</sub>."
+            },
+            {
+              "t": "eq",
+              "tex": "4\\, m_{n}\\, v_{\\alpha} = m_{n}\\, v_{n}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{n} = 4\\, v_{\\alpha}"
+            }
+          ]
+        },
+        {
+          "titulo": "As energias",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Agora, as energias cinéticas:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{n} = \\dfrac{m_{n}\\, (4\\, v_{\\alpha})^{2}}{2} = 16 \\cdot \\dfrac{m_{n}\\, v_{\\alpha}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\alpha} = \\dfrac{4\\, m_{n}\\, v_{\\alpha}^{2}}{2} = 4 \\cdot \\dfrac{m_{n}\\, v_{\\alpha}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{n} = 4\\, E_{\\alpha}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Por fim, a soma é 20 MeV:"
+            },
+            {
+              "t": "eq",
+              "tex": "4\\, E_{\\alpha} + E_{\\alpha} = 20"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\alpha} = 4\\ \\text{MeV} \\quad E_{n} = 16\\ \\text{MeV}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

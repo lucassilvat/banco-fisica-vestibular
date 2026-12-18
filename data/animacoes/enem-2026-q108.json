@@ -1,0 +1,247 @@
+{
+  "id": "enem-2026-q108",
+  "formato": "aula",
+  "titulo": "De A para B no diagrama de fases",
+  "conceitos": [
+    "Diagrama de fases",
+    "Mudanças de estado"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "diagrama": [
+          {
+            "t": "seta",
+            "de": [
+              80,
+              330
+            ],
+            "para": [
+              520,
+              330
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              100,
+              350
+            ],
+            "para": [
+              100,
+              40
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 510,
+            "y": 356,
+            "txt": "T (°C)",
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 50,
+            "txt": "p (atm)",
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "caminho",
+            "d": "M140,300 Q200,285 230,230",
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "preench": null
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                230
+              ],
+              [
+                215,
+                70
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5
+          },
+          {
+            "t": "caminho",
+            "d": "M230,230 Q330,200 400,80",
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "preench": null
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 150,
+            "txt": "sólido",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 110,
+            "txt": "líquido",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 290,
+            "txt": "gasoso",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 230,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 244,
+            "y": 234,
+            "txt": "ponto triplo",
+            "tam": 12,
+            "ancora": "start"
+          }
+        ],
+        "trajeto": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                130,
+                262
+              ],
+              [
+                340,
+                262
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 130,
+            "y": 262,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 262,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 118,
+            "y": 268,
+            "txt": "A",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 352,
+            "y": 268,
+            "txt": "B",
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "cruza": [
+          {
+            "t": "circ",
+            "x": 192,
+            "y": 262,
+            "r": 10,
+            "cor": "none",
+            "borda": "#e08a1e",
+            "larg": 3
+          },
+          {
+            "t": "rotulo",
+            "x": 190,
+            "y": 300,
+            "txt": "cruza a curva de sublimação",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "altura": 380
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Diagrama de fases",
+      "telas": [
+        {
+          "titulo": "As regiões",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> As três curvas se encontram no ponto triplo. Acima dele ficam a curva de fusão (sólido/líquido) e a de vaporização (líquido/gás). Abaixo dele, a curva de sublimação separa o sólido do gás."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "diagrama"
+            ]
+          }
+        },
+        {
+          "titulo": "O trajeto tracejado",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O trajeto de A até B está numa pressão abaixo do ponto triplo. A fica na região do sólido; B, na do gás."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No caminho, a água cruza só a curva de sublimação: passa diretamente do estado sólido para o gasoso."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "diagrama",
+              "trajeto",
+              "cruza"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

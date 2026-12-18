@@ -1,0 +1,76 @@
+{
+  "id": "enem-2016-q69",
+  "formato": "aula",
+  "titulo": "A massa do carrinho 2",
+  "conceitos": [
+    "Conservação da quantidade de movimento",
+    "Colisões"
+  ],
+  "metodos": [
+    {
+      "nome": "Conservação da quantidade de movimento",
+      "telas": [
+        {
+          "titulo": "As velocidades",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a velocidade do carrinho 1 antes do choque: de 15,0 cm a 30,0 cm em 1,0 s."
+            },
+            {
+              "t": "eq",
+              "tex": "v_{1} = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{30,0 - 15,0}{1,0} = 15,0\\ \\text{cm/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, a velocidade dos dois juntos depois do choque: de 75,0 cm a 90,0 cm, entre 8,0 s e 11,0 s."
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{90,0 - 75,0}{11,0 - 8,0} = \\dfrac{15,0}{3,0} = 5,0\\ \\text{cm/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "O choque",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No choque, a quantidade de movimento do sistema se conserva (sem atrito, as forças horizontais externas são desprezíveis):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{\\text{antes}} = Q_{\\text{depois}}"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{1}\\, v_{1} = (m_{1} + m_{2})\\, v"
+            },
+            {
+              "t": "eq",
+              "tex": "150,0 \\cdot 15,0 = (150,0 + m_{2}) \\cdot 5,0"
+            },
+            {
+              "t": "eq",
+              "tex": "450,0 = 150,0 + m_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{2} = 300,0\\ \\text{g}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}

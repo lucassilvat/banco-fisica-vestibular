@@ -1,0 +1,71 @@
+{
+  "id": "enem-2016-q80",
+  "formato": "aula",
+  "titulo": "A frequência do ponteiro",
+  "conceitos": [
+    "Transmissão por engrenagens"
+  ],
+  "metodos": [
+    {
+      "nome": "Engrenagens",
+      "telas": [
+        {
+          "titulo": "De A para B",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Engrenagens acopladas pelos dentes têm a mesma velocidade na borda. A frequência é inversamente proporcional ao número de dentes:"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}\\, N_{1} = f_{2}\\, N_{2}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Primeiro, de A (no eixo do motor, 18 RPM) para B:"
+            },
+            {
+              "t": "eq",
+              "tex": "18 \\cdot 24 = f_{B} \\cdot 72"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{B} = 6\\ \\text{RPM}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> C está no mesmo eixo de B: f<sub>C</sub> = 6 RPM."
+            }
+          ]
+        },
+        {
+          "titulo": "De C para D",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Por fim, de C para D, que leva o ponteiro:"
+            },
+            {
+              "t": "eq",
+              "tex": "6 \\cdot 36 = f_{D} \\cdot 108"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{D} = \\dfrac{216}{108} = 2\\ \\text{RPM}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+}
