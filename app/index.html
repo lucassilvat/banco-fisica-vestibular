@@ -650,6 +650,7 @@ function renderViewer() {
   res.append(el("div", { class: "res-actions" }, tbtn, rot ? el("button", { class: "btn anim-btn", type: "button", text: "Resolução animada", title: "Passo a passo animado, com os conceitos físicos", onclick: () => openPlayer(q, rot) }) : null,
     rot && rot.formato === "aula" ? el("label", { class: "anim-modo", title: "Mostra a resolução animada logo abaixo da questão, em vez de numa janela" }, modo, "Abrir abaixo da questão") : null,
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
+  if (state.aulaInline && state.aulaInline.id === q._id) res.append(state.aulaInline.node);
   if (REVISAO && rot) res.append(revPanel(q));
   if (state.showRes) {
     const r = el("div", { class: "res" }); r.innerHTML = safeInline(q.resolucao || "Resolução ainda não cadastrada.");
@@ -664,7 +665,7 @@ function renderViewer() {
   (q.topicos || []).filter(t => TOPIC.has(t)).forEach(t => foot.append(el("span", { class: "tag" + (state.sel.has(t) ? " hit" : ""), text: TOPIC.get(t).name })));
   if (q.origem) foot.append(el("span", { class: "orig", text: "Fonte: " + q.origem }));
   box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, foot));
-  if (state.aulaInline) { if (state.aulaInline.id === q._id) box.append(state.aulaInline.node); else state.aulaInline.fechar(); }
+  if (state.aulaInline && state.aulaInline.id !== q._id) state.aulaInline.fechar();
 }
 
 function toggleList(id, on) {
@@ -1921,7 +1922,7 @@ CENAS["diagrama"] = (svg, P) => {
 function openPlayer(q, rot) {
   if (rot.formato === "aula") {
     if (!state.animInline) return openAula(q, rot);
-    if (state.aulaInline && state.aulaInline.id === q._id) { state.aulaInline.node.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    if (state.aulaInline && state.aulaInline.id === q._id) { rolarAte(state.aulaInline.node); return; }
     if (state.aulaInline) state.aulaInline.fechar();
     return openAula(q, rot, true);
   }
@@ -1994,6 +1995,16 @@ function openPlayer(q, rot) {
 /* Resolução no formato "aula" (v2.15.0): cadência de professor. Cada tela mostra seus blocos um a um
    (texto, equação, gabarito); uma equação pode derivar da anterior riscando trechos (cancelar) ou
    levando trechos para a nova posição (mover), usando \marca{id}{...}. Métodos em abas. */
+/* Rola a página até o elemento depois que ele já tem altura (no celular, rolar no mesmo quadro em que
+   o elemento entra na página não funcionava). Tenta scrollIntoView e, se não mexer, window.scrollTo. */
+function rolarAte(n) {
+  const ir = () => {
+    const y = n.getBoundingClientRect().top + window.scrollY - 12;
+    try { n.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { n.scrollIntoView(true); }
+    setTimeout(() => { if (Math.abs(n.getBoundingClientRect().top - 12) > 40) window.scrollTo(0, y); }, 700);
+  };
+  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(ir, 60)));
+}
 function openAula(q, rot, inline = false) {
   const ov = inline ? null : el("div", { class: "ap-overlay" });
   const dlg = inline ? el("section", { class: "ap aula inline", role: "region", "aria-label": "Resolução animada", tabindex: "-1" })
@@ -2010,7 +2021,7 @@ function openAula(q, rot, inline = false) {
   const again = el("button", { class: "btn ghost", type: "button", text: "↻ Repetir tela" });
   const pos = el("span", { class: "aula-pos" });
   dlg.append(el("footer", {}, pos, el("div", { class: "ap-nav" }, again, prev, next)));
-  if (inline) $("viewer").append(dlg); else { ov.append(dlg); document.body.append(ov); }
+  if (inline) { const acoes = document.querySelector("#viewer .res-actions"); if (acoes) acoes.after(dlg); else $("viewer").append(dlg); } else { ov.append(dlg); document.body.append(ov); }
   let cena = null;
   if (rot.cena && CENAS[rot.cena.modelo]) { try { cena = CENAS[rot.cena.modelo](svg, rot.cena.parametros || {}); Object.values(cena.el).forEach(n => n.classList.add("ae")); } catch (e) { console.warn(e); cena = null; } }
   const telas = [];
@@ -2089,7 +2100,7 @@ function openAula(q, rot, inline = false) {
   prev.onclick = () => mostrar(cur - 1, false); next.onclick = () => { if (!completar()) mostrar(cur + 1); }; again.onclick = () => mostrar(cur, true);
   if (inline) state.aulaInline = { id: q._id, node: dlg, fechar }; else state.player = { fechar };
   mostrar(0);
-  if (inline) { next.focus({ preventScroll: true }); dlg.scrollIntoView({ behavior: "smooth", block: "start" }); } else next.focus();
+  if (inline) { next.focus({ preventScroll: true }); rolarAte(dlg); } else next.focus();
 }
 
 /* Modo site estático: questões em questoes.json e download do .docx direto pelo navegador. */

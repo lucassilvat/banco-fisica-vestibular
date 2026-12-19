@@ -10,7 +10,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   janela: o aluno rola a página e volta ao enunciado com a resolução aberta. O alternador "Abrir abaixo
   da questão", ao lado do botão, volta para a janela (a escolha fica salva no navegador). As setas do
   teclado trocam as telas só com o foco dentro da resolução; fora dela, continuam trocando de questão.
-  Em teste no app de revisão.
+  A resolução aparece logo abaixo dos botões (onde o aluno já está olhando) e a página rola até ela
+  depois que ela entra na tela (no celular, a rolagem imediata não funcionava). Em teste no app de revisão.
 
 ## v2.34.0 — 2026-12-18
 
