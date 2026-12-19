@@ -6,7 +6,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
 ## v2.33.0 — 2026-12-15
 
-- **ENEM 2018 e 2017 no formato aula** (29 questões: 15 de 2018 e 14 de 2017), em revisão pelo Lucas.
+- **ENEM 2018 e 2017 no formato aula** (29 questões: 15 de 2018 e 14 de 2017), todas aprovadas pelo Lucas.
   O ENEM 2016 continua fora do banco (falta o caderno do 1º dia).
 - Etapas numeradas e justificadas nas contas, como pede a diretriz nova. Desenhos: picos de aceleração dos
   cintos (Q93), perda na fibra (Q101), polianilina (Q108), ponte com fusível (Q111), trombone de Quincke
