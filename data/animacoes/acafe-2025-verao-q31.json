@@ -1,0 +1,107 @@
+{
+  "id": "acafe-2025-verao-q31",
+  "formato": "aula",
+  "titulo": "O ciclo de Carnot",
+  "conceitos": [
+    "Máquinas térmicas",
+    "Segunda lei da termodinâmica"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "O ciclo de Carnot consiste, exclusivamente, em processos isotérmicos e adiabáticos, nos quais o trabalho realizado é máximo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O ciclo de Carnot tem duas transformações isotérmicas e duas adiabáticas, reversíveis. É o ciclo de maior rendimento entre duas temperaturas: o máximo trabalho para o calor recebido."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Uma máquina de Carnot pode atingir 100% de rendimento se for operada entre uma fonte quente a 500 K e uma fonte fria a 300 K, desde que o ciclo seja ideal."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O rendimento de Carnot é"
+            },
+            {
+              "t": "eq",
+              "tex": "\\eta = 1 - \\dfrac{T_{F}}{T_{Q}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\eta = 1 - \\dfrac{300}{500} = 0,4 = 40\\%"
+            },
+            {
+              "t": "texto",
+              "html": "Para 100%, a fonte fria teria de estar a 0 K."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Segundo o princípio de Carnot, algumas máquinas térmicas, como as frigoríficas, podem ter rendimento superior a uma máquina de Carnot, que opera entre as mesmas fontes térmicas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Pelo princípio de Carnot, <b>nenhuma</b> máquina operando entre as mesmas fontes supera o rendimento da máquina de Carnot."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "O ciclo de Carnot descreve um processo real onde a entropia do sistema diminui, violando a segunda lei da termodinâmica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O ciclo de Carnot é ideal (reversível) e não viola a segunda lei: ao fim do ciclo, a entropia do sistema volta ao valor inicial."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A está correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

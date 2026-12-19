@@ -1,0 +1,162 @@
+{
+  "id": "acafe-2026-verao-q30",
+  "formato": "aula",
+  "titulo": "O MHS do bisturi eletrônico",
+  "conceitos": [
+    "Movimento harmônico simples"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmativa por afirmativa",
+      "telas": [
+        {
+          "titulo": "A função horária",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Comparando a função dada com a função horária do MHS:"
+            },
+            {
+              "t": "eq",
+              "tex": "x = A \\cos(\\omega t + \\theta_{0})"
+            },
+            {
+              "t": "eq",
+              "tex": "x = 5 \\cos\\left(4\\pi t + \\dfrac{\\pi}{3}\\right)"
+            },
+            {
+              "t": "texto",
+              "html": "Amplitude <i>A</i> = 5 mm, pulsação <i>ω</i> = 4π rad/s e fase inicial <i>θ</i><sub>0</sub> = π/3 rad."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "A pulsação do movimento é 4π rad/s, o que corresponde a uma frequência de 2 Hz."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A pulsação é 4π rad/s, e a frequência vem de <i>ω</i> = 2π<i>f</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{\\omega}{2\\pi}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{4\\marca{a}{\\pi}}{2\\marca{b}{\\pi}}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{4}{2} = 2\\ \\text{Hz}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "A elongação máxima da lâmina durante o movimento é de 5 mm."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A elongação máxima é a amplitude: 5 mm."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "No MHS, a aceleração é sempre proporcional à elongação e tem sinal oposto a ela."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "No MHS, a aceleração é"
+            },
+            {
+              "t": "eq",
+              "tex": "a = -\\omega^{2} x"
+            },
+            {
+              "t": "texto",
+              "html": "proporcional à elongação, com o sinal oposto ao dela (o sinal de menos)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "O módulo da velocidade máxima da lâmina é 20π mm/s."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A velocidade máxima ocorre na posição de equilíbrio:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{\\text{máx}} = \\omega A"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{\\text{máx}} = 4\\pi \\cdot 5 = 20\\pi\\ \\text{mm/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "A energia mecânica do sistema varia, continuamente, ao longo do tempo, devido ao trabalho realizado pela força restauradora presente no MHS."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No MHS ideal, a força restauradora é conservativa: a energia mecânica é <b>constante</b>. O que varia é a divisão entre energia cinética e potencial."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As afirmativas I, II, III e IV estão corretas. A massa de 10 g nem foi necessária."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

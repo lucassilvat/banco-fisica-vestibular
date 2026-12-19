@@ -1,0 +1,93 @@
+{
+  "id": "acafe-2023-verao-q33",
+  "formato": "aula",
+  "titulo": "A garrafa que amassa no freezer",
+  "conceitos": [
+    "Transformação isobárica",
+    "Trabalho de um gás"
+  ],
+  "metodos": [
+    {
+      "nome": "Isobárica",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O ar ocupa o espaço que a água não ocupa:"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{0} = 2,0 - 0,6 = 1,4\\ \\text{L}"
+            },
+            {
+              "t": "texto",
+              "html": "As temperaturas em kelvin:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{0} = 27 + 273 = 300\\ \\text{K}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 7 + 273 = 280\\ \\text{K}"
+            }
+          ]
+        },
+        {
+          "titulo": "O novo volume",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Transformação isobárica:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{0}}{T_{0}} = \\dfrac{V}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1,4 \\cdot 280}{300} \\approx 1,307\\ \\text{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V \\approx -0,093\\ \\text{L} = -9,3 \\times 10^{-5}\\ \\text{m}^{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "O trabalho",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Trabalho a pressão constante (1 atm ≈ 10<sup>5</sup> Pa):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = p\\, \\Delta V"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = 10^{5} \\cdot (-9,3 \\times 10^{-5}) \\approx -9,3\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica trabalho realizado <b>sobre</b> o ar (compressão). Em módulo, cerca de 9,3 J ≈ 10 J."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

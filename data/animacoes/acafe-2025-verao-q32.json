@@ -1,0 +1,261 @@
+{
+  "id": "acafe-2025-verao-q32",
+  "formato": "aula",
+  "titulo": "Reflexão total na lente de contato",
+  "conceitos": [
+    "Reflexão total",
+    "Lei de Snell"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "meios": [
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 40,
+            "w": 560,
+            "h": 180,
+            "cor": "#dfe9f5"
+          },
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 220,
+            "w": 560,
+            "h": 170,
+            "cor": "#f5ecd9"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                220
+              ],
+              [
+                600,
+                220
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 70,
+            "txt": "lente: n = 1,50",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 370,
+            "txt": "humor aquoso: n = 1,23",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start",
+            "cor": "#8a5a10"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                50
+              ],
+              [
+                320,
+                380
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 326,
+            "y": 60,
+            "txt": "normal",
+            "tam": 12,
+            "cor": "#8a8a8a",
+            "ancora": "start"
+          }
+        ],
+        "limite": [
+          {
+            "t": "seta",
+            "de": [
+              156.2,
+              105.3
+            ],
+            "para": [
+              320,
+              220
+            ],
+            "cor": "#c8321e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              580,
+              218
+            ],
+            "cor": "#c8321e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              220
+            ],
+            "de": -145,
+            "ate": -90,
+            "r": 60,
+            "cor": "perigo",
+            "rotulo": "L ≈ 55°"
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 208,
+            "txt": "refratado rasante (90°)",
+            "cor": "#c8321e",
+            "tam": 13,
+            "negrito": true
+          }
+        ],
+        "total": [
+          {
+            "t": "seta",
+            "de": [
+              132.1,
+              151.6
+            ],
+            "para": [
+              320,
+              220
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              507.9,
+              151.6
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 120,
+            "txt": "i > L: reflexão total",
+            "cor": "#1f8a3a"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Ângulo limite",
+      "telas": [
+        {
+          "titulo": "O sentido da luz",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Reflexão total só acontece quando a luz vai do meio <b>mais refringente</b> para o menos refringente: da lente (1,50) para o humor aquoso (1,23). Isso elimina A."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "meios"
+            ]
+          }
+        },
+        {
+          "titulo": "O ângulo limite",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> No ângulo limite <i>L</i>, o raio refratado sai rasante (90°). Pela lei de Snell:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{\\text{lente}} \\sen L = n_{\\text{humor}} \\sen 90^\\circ"
+            },
+            {
+              "t": "eq",
+              "tex": "1,50 \\sen L = 1,23 \\cdot 1"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen L = \\dfrac{1,23}{1,50} = 0,82"
+            },
+            {
+              "t": "texto",
+              "html": "Isso dá <i>L</i> ≈ 55°, e não 45° nem 30°: B e D ficam de fora."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "meios",
+              "limite"
+            ]
+          }
+        },
+        {
+          "titulo": "A reflexão total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Para ângulos de incidência maiores que <i>L</i>, isto é, com seno maior que 0,82, a luz é toda refletida de volta para a lente."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "meios",
+              "limite",
+              "total"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

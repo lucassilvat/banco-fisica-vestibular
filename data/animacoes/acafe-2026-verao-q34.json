@@ -1,0 +1,1085 @@
+{
+  "id": "acafe-2026-verao-q34",
+  "formato": "aula",
+  "titulo": "O circuito RC do desfibrilador",
+  "conceitos": [
+    "Capacitores",
+    "Circuitos elétricos",
+    "Energia no capacitor"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "base": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                60
+              ],
+              [
+                530,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                380
+              ],
+              [
+                530,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                60
+              ],
+              [
+                80,
+                115
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                165
+              ],
+              [
+                80,
+                245
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 115,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 165,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 66,
+            "y": 145,
+            "txt": "ch. A",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                245
+              ],
+              [
+                80,
+                306.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                318.5
+              ],
+              [
+                80,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                64,
+                306.5
+              ],
+              [
+                96,
+                306.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                72,
+                318.5
+              ],
+              [
+                88,
+                318.5
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 54,
+            "y": 318,
+            "txt": "U",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 54,
+            "y": 300,
+            "txt": "+",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 102,
+            "y": 335,
+            "txt": "300 V",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                60
+              ],
+              [
+                230.0,
+                91.5
+              ],
+              [
+                221.0,
+                99.2
+              ],
+              [
+                239.0,
+                106.9
+              ],
+              [
+                221.0,
+                114.6
+              ],
+              [
+                239.0,
+                122.3
+              ],
+              [
+                221.0,
+                130.0
+              ],
+              [
+                239.0,
+                137.7
+              ],
+              [
+                221.0,
+                145.4
+              ],
+              [
+                239.0,
+                153.1
+              ],
+              [
+                221.0,
+                160.8
+              ],
+              [
+                230.0,
+                168.5
+              ],
+              [
+                230,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                200
+              ],
+              [
+                230,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                250
+              ],
+              [
+                230,
+                309.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                321.0
+              ],
+              [
+                230,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                214,
+                309.0
+              ],
+              [
+                246,
+                309.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                214,
+                321.0
+              ],
+              [
+                246,
+                321.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                60
+              ],
+              [
+                380,
+                119.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                131.0
+              ],
+              [
+                380,
+                190
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                364,
+                119.0
+              ],
+              [
+                396,
+                119.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                364,
+                131.0
+              ],
+              [
+                396,
+                131.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                190
+              ],
+              [
+                380,
+                240
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                240
+              ],
+              [
+                380.0,
+                271.5
+              ],
+              [
+                371.0,
+                279.2
+              ],
+              [
+                389.0,
+                286.9
+              ],
+              [
+                371.0,
+                294.6
+              ],
+              [
+                389.0,
+                302.3
+              ],
+              [
+                371.0,
+                310.0
+              ],
+              [
+                389.0,
+                317.7
+              ],
+              [
+                371.0,
+                325.4
+              ],
+              [
+                389.0,
+                333.1
+              ],
+              [
+                371.0,
+                340.8
+              ],
+              [
+                380.0,
+                348.5
+              ],
+              [
+                380,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                60
+              ],
+              [
+                530.0,
+                93.8
+              ],
+              [
+                521.0,
+                102.0
+              ],
+              [
+                539.0,
+                110.2
+              ],
+              [
+                521.0,
+                118.5
+              ],
+              [
+                539.0,
+                126.8
+              ],
+              [
+                521.0,
+                135.0
+              ],
+              [
+                539.0,
+                143.2
+              ],
+              [
+                521.0,
+                151.5
+              ],
+              [
+                539.0,
+                159.8
+              ],
+              [
+                521.0,
+                168.0
+              ],
+              [
+                530.0,
+                176.2
+              ],
+              [
+                530,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                230
+              ],
+              [
+                530.0,
+                263.8
+              ],
+              [
+                521.0,
+                272.0
+              ],
+              [
+                539.0,
+                280.2
+              ],
+              [
+                521.0,
+                288.5
+              ],
+              [
+                539.0,
+                296.8
+              ],
+              [
+                521.0,
+                305.0
+              ],
+              [
+                539.0,
+                313.2
+              ],
+              [
+                521.0,
+                321.5
+              ],
+              [
+                539.0,
+                329.8
+              ],
+              [
+                521.0,
+                338.0
+              ],
+              [
+                530.0,
+                346.2
+              ],
+              [
+                530,
+                380
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                530,
+                210
+              ],
+              [
+                530,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 60,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 380,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 380,
+            "y": 60,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 380,
+            "y": 380,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 246,
+            "y": 135,
+            "txt": "R₁ = 2 kΩ",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 252,
+            "y": 320,
+            "txt": "C₁ = 10 µF",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 402,
+            "y": 130,
+            "txt": "C₂ = 20 µF",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 396,
+            "y": 315,
+            "txt": "R₂ = 1 kΩ",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 546,
+            "y": 140,
+            "txt": "R₃ = 4 kΩ",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 546,
+            "y": 310,
+            "txt": "R₄ = 6 kΩ",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 230,
+            "y": 30,
+            "txt": "ramo 1",
+            "tam": 13,
+            "negrito": true,
+            "cor": "#8a8a8a"
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 30,
+            "txt": "ramo 2",
+            "tam": 13,
+            "negrito": true,
+            "cor": "#8a8a8a"
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 30,
+            "txt": "ramo 3",
+            "tam": 13,
+            "negrito": true,
+            "cor": "#8a8a8a"
+          }
+        ],
+        "chave_f": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                115
+              ],
+              [
+                80,
+                165
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          }
+        ],
+        "chave_a": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                165
+              ],
+              [
+                110,
+                122
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          }
+        ],
+        "cam3": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                380
+              ],
+              [
+                80,
+                60
+              ],
+              [
+                530,
+                60
+              ],
+              [
+                530,
+                380
+              ],
+              [
+                80,
+                380
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 8,
+            "opac": 0.45
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              46
+            ],
+            "para": [
+              360,
+              46
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 38,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "zero12": [
+          {
+            "t": "rotulo",
+            "x": 170,
+            "y": 220,
+            "txt": "i = 0",
+            "cor": "#c8321e"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 220,
+            "txt": "i = 0",
+            "cor": "#c8321e"
+          }
+        ],
+        "v300": [
+          {
+            "t": "rotulo",
+            "x": 168,
+            "y": 300,
+            "txt": "300 V",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 318,
+            "y": 130,
+            "txt": "300 V",
+            "cor": "#2a6fb0"
+          }
+        ],
+        "desc": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                60
+              ],
+              [
+                530,
+                60
+              ],
+              [
+                530,
+                380
+              ],
+              [
+                230,
+                380
+              ],
+              [
+                230,
+                60
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 8,
+            "opac": 0.35
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                60
+              ],
+              [
+                380,
+                380
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 8,
+            "opac": 0.35
+          },
+          {
+            "t": "rotulo",
+            "x": 450,
+            "y": 405,
+            "txt": "descarga: corrente passageira",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Afirmativa por afirmativa",
+      "telas": [
+        {
+          "titulo": "Capacitores carregados",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Com a chave fechada por tempo suficiente, os capacitores ficam carregados e <b>não deixam passar corrente</b>: nos ramos 1 e 2, a corrente é nula."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Só o ramo 3 (R<sub>3</sub> e R<sub>4</sub>) conduz corrente."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "cam3",
+              "zero12"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "Com a chave A fechada, a corrente que atravessa a fonte ideal é de 30 mA."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Só o ramo 3 conduz, com R<sub>3</sub> e R<sub>4</sub> em série:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{\\text{eq}} = R_{3} + R_{4} = 4 + 6 = 10\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Pela lei de Ohm:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R_{\\text{eq}}\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{U}{R_{\\text{eq}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{300}{10 \\times 10^{3}} = 0,03\\ \\text{A} = 30\\ \\text{mA}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "cam3",
+              "zero12"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "Com a chave A fechada, a energia armazenada no capacitor C<sub>1</sub>, totalmente carregado, é de 450 mJ."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Sem corrente em R<sub>1</sub>, a ddp nele é nula (<i>U</i> = <i>R</i> · 0 = 0): o capacitor C<sub>1</sub> fica com toda a ddp do ramo, 300 V."
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{C\\, U^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{10 \\times 10^{-6} \\cdot 300^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{10 \\times 10^{-6} \\cdot 9 \\times 10^{4}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,45\\ \\text{J} = 450\\ \\text{mJ}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "zero12",
+              "v300"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Com a chave A fechada e o capacitor C<sub>2</sub> completamente carregado, o potencial elétrico sobre ele é menor que 300 V, pois está em série com o resistor R<sub>2</sub>."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com C<sub>2</sub> carregado, não há corrente em R<sub>2</sub>, e a ddp em R<sub>2</sub> é nula: C<sub>2</sub> fica com os <b>300 V</b> do ramo."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "zero12",
+              "v300"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "Com os capacitores completamente carregados, a carga elétrica total acumulada na associação é de 9 mC."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Cada capacitor está com 300 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = C\\, U"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{1} = 10 \\times 10^{-6} \\cdot 300 = 3 \\times 10^{-3}\\ \\text{C} = 3\\ \\text{mC}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{2} = 20 \\times 10^{-6} \\cdot 300 = 6 \\times 10^{-3}\\ \\text{C} = 6\\ \\text{mC}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{\\text{total}} = 3 + 6 = 9\\ \\text{mC}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "v300"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "Com a chave A aberta, não haverá corrente percorrendo o circuito RC."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Ao abrir a chave, só a fonte sai do circuito. Os três ramos continuam ligados entre si: os capacitores <b>se descarregam</b> através dos resistores, e há corrente durante algum tempo."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_a",
+              "desc"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As afirmativas I, II e IV estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "base",
+              "chave_f",
+              "cam3",
+              "zero12"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

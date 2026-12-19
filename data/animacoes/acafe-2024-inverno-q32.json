@@ -1,0 +1,198 @@
+{
+  "id": "acafe-2024-inverno-q32",
+  "formato": "aula",
+  "titulo": "A altura da bolsa de soro",
+  "conceitos": [
+    "Pressão hidrostática",
+    "Lei de Stevin"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "soro": [
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 50,
+            "w": 80,
+            "h": 100,
+            "cor": "#dbeaf7",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 105,
+            "txt": "soro",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                290,
+                30
+              ],
+              [
+                290,
+                50
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                290,
+                150
+              ],
+              [
+                290,
+                340
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3
+          },
+          {
+            "t": "caminho",
+            "d": "M200,350 Q290,330 420,350 Q430,372 420,385 Q290,370 200,385 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#f1d9c6"
+          },
+          {
+            "t": "texto",
+            "x": 430,
+            "y": 395,
+            "txt": "braço",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                150
+              ],
+              [
+                180,
+                150
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                358
+              ],
+              [
+                180,
+                358
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              180,
+              150
+            ],
+            "para": [
+              180,
+              358
+            ],
+            "cor": "#111111",
+            "txt": "h",
+            "rot_em": [
+              168,
+              260
+            ],
+            "ancora": "end"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Pressões iguais",
+      "telas": [
+        {
+          "titulo": "A pressão arterial em pascal",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A pressão da coluna de soro deve igualar a pressão arterial. Primeiro, 90 mmHg em pascal (760 mmHg = 10<sup>5</sup> Pa), por regra de três:"
+            },
+            {
+              "t": "eq",
+              "tex": "p = \\dfrac{90}{760} \\cdot 10^{5}\\ \\text{Pa}"
+            },
+            {
+              "t": "eq",
+              "tex": "p \\approx 1,18 \\times 10^{4}\\ \\text{Pa}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "soro"
+            ]
+          }
+        },
+        {
+          "titulo": "A altura",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A pressão de uma coluna de líquido de altura <i>h</i> (lei de Stevin):"
+            },
+            {
+              "t": "eq",
+              "tex": "p = \\mu\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "h = \\dfrac{p}{\\mu\\, g}"
+            },
+            {
+              "t": "eq",
+              "tex": "h = \\dfrac{1,18 \\times 10^{4}}{10^{3} \\cdot 10} \\approx 1,18\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "soro"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

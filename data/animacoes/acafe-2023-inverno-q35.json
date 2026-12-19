@@ -1,0 +1,298 @@
+{
+  "id": "acafe-2023-inverno-q35",
+  "formato": "aula",
+  "titulo": "A bicicleta que aquece a água",
+  "conceitos": [
+    "Transmissão de movimento circular",
+    "Indução eletromagnética"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "transm": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                110
+              ],
+              [
+                470,
+                170
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                310
+              ],
+              [
+                470,
+                250
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 350,
+            "txt": "coroa (pedais)",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 290,
+            "txt": "catraca (roda)",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 100,
+            "txt": "correia: mesma v",
+            "negrito": true,
+            "tam": 13,
+            "cor": "#8a8a8a"
+          }
+        ],
+        "coroa": [
+          {
+            "t": "caminho",
+            "d": "M287.0,210.0 L294.9,215.2 L294.5,220.3 L286.0,224.2 L285.1,228.9 L291.9,235.5 L290.5,240.5 L281.3,242.7 L279.6,247.1 L284.9,254.9 L282.6,259.5 L273.2,259.9 L270.7,263.9 L274.3,272.5 L271.2,276.6 L261.9,275.1 L258.6,278.6 L260.5,287.8 L256.6,291.2 L247.8,287.9 L243.9,290.7 L244.0,300.1 L239.5,302.6 L231.5,297.7 L227.1,299.6 L225.4,308.9 L220.5,310.5 L213.6,304.1 L208.9,305.1 L205.4,313.9 L200.3,314.5 L194.8,306.9 L190.0,307.0 L184.8,314.9 L179.7,314.5 L175.8,306.0 L171.1,305.1 L164.5,311.9 L159.5,310.5 L157.3,301.3 L152.9,299.6 L145.1,304.9 L140.5,302.6 L140.1,293.2 L136.1,290.7 L127.5,294.3 L123.4,291.2 L124.9,281.9 L121.4,278.6 L112.2,280.5 L108.8,276.6 L112.1,267.8 L109.3,263.9 L99.9,264.0 L97.4,259.5 L102.3,251.5 L100.4,247.1 L91.1,245.4 L89.5,240.5 L95.9,233.6 L94.9,228.9 L86.1,225.4 L85.5,220.3 L93.1,214.8 L93.0,210.0 L85.1,204.8 L85.5,199.7 L94.0,195.8 L94.9,191.1 L88.1,184.5 L89.5,179.5 L98.7,177.3 L100.4,172.9 L95.1,165.1 L97.4,160.5 L106.8,160.1 L109.3,156.1 L105.7,147.5 L108.8,143.4 L118.1,144.9 L121.4,141.4 L119.5,132.2 L123.4,128.8 L132.2,132.1 L136.1,129.3 L136.0,119.9 L140.5,117.4 L148.5,122.3 L152.9,120.4 L154.6,111.1 L159.5,109.5 L166.4,115.9 L171.1,114.9 L174.6,106.1 L179.7,105.5 L185.2,113.1 L190.0,113.0 L195.2,105.1 L200.3,105.5 L204.2,114.0 L208.9,114.9 L215.5,108.1 L220.5,109.5 L222.7,118.7 L227.1,120.4 L234.9,115.1 L239.5,117.4 L239.9,126.8 L243.9,129.3 L252.5,125.7 L256.6,128.8 L255.1,138.1 L258.6,141.4 L267.8,139.5 L271.2,143.4 L267.9,152.2 L270.7,156.1 L280.1,156.0 L282.6,160.5 L277.7,168.5 L279.6,172.9 L288.9,174.6 L290.5,179.5 L284.1,186.4 L285.1,191.1 L293.9,194.6 L294.5,199.7 L286.9,205.2 Z",
+            "cor": "#111111",
+            "larg": 1.8,
+            "preench": "#e9e1cf"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                210
+              ],
+              [
+                282,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 190,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "catraca": [
+          {
+            "t": "caminho",
+            "d": "M507.0,210.0 L514.7,215.4 L513.7,220.8 L504.6,223.1 L502.8,227.2 L507.0,235.6 L503.7,239.8 L494.5,237.7 L491.0,240.5 L490.9,249.8 L486.0,252.1 L478.9,245.9 L474.5,246.7 L470.0,255.0 L464.6,254.7 L461.1,245.9 L456.9,244.6 L449.1,249.8 L444.4,247.0 L445.5,237.7 L442.3,234.5 L433.0,235.6 L430.2,230.9 L435.4,223.1 L434.1,218.9 L425.3,215.4 L425.0,210.0 L433.3,205.5 L434.1,201.1 L427.9,194.0 L430.2,189.1 L439.5,189.0 L442.3,185.5 L440.2,176.3 L444.4,173.0 L452.8,177.2 L456.9,175.4 L459.2,166.3 L464.6,165.3 L470.0,173.0 L474.5,173.3 L480.8,166.3 L486.0,167.9 L487.2,177.2 L491.0,179.5 L499.8,176.3 L503.7,180.2 L500.5,189.0 L502.8,192.8 L512.1,194.0 L513.7,199.2 L506.7,205.5 Z",
+            "cor": "#111111",
+            "larg": 1.8,
+            "preench": "#d6e3f0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                210
+              ],
+              [
+                502,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 210,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "w": [
+          {
+            "t": "rotulo",
+            "x": 190,
+            "y": 380,
+            "txt": "ω menor",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 470,
+            "y": 320,
+            "txt": "ω maior",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "animacoes": {
+        "g1": {
+          "alvo": "coroa",
+          "tipo": "girar",
+          "centro": [
+            190,
+            210
+          ],
+          "graus_por_s": 40
+        },
+        "g2": {
+          "alvo": "catraca",
+          "tipo": "girar",
+          "centro": [
+            470,
+            210
+          ],
+          "graus_por_s": 100
+        }
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Afirmativa por afirmativa",
+      "telas": [
+        {
+          "titulo": "Afirmativa I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "No gerador responsável pela transmissão de energia, as energias envolvidas no processo são: cinética, potencial gravitacional, elétrica e térmica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No gerador, a energia cinética de rotação vira energia elétrica, que depois vira térmica na água. A energia potencial gravitacional não participa."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "O princípio de funcionamento do gerador está baseado na lei de Lenz."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Pelo gabarito, incorreta: o funcionamento do gerador se baseia na indução eletromagnética (lei de Faraday); a lei de Lenz só dá o sentido da corrente induzida."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "A transmissão de movimentos entre a coroa e a catraca na bicicleta ocorre, pois ambas têm a mesma velocidade angular."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Coroa e catraca, ligadas pela correia, têm a mesma velocidade <b>linear</b> na borda. Como os raios são diferentes, as velocidades angulares são diferentes:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega = \\dfrac{v}{R}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "transm",
+              "coroa",
+              "catraca",
+              "w"
+            ],
+            "animar": [
+              "g1",
+              "g2"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmativa IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "Para aumentar a potência de aquecimento da água, no reservatório, deve-se reduzir o diâmetro da catraca e/ou aumentar o diâmetro da coroa da bicicleta."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com a mesma velocidade da correia:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega_{\\text{cat}}\\, R_{\\text{cat}} = \\omega_{\\text{cor}}\\, R_{\\text{cor}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\omega_{\\text{cat}} = \\dfrac{\\omega_{\\text{cor}}\\, R_{\\text{cor}}}{R_{\\text{cat}}}"
+            },
+            {
+              "t": "texto",
+              "html": "Catraca menor ou coroa maior fazem a catraca (e a roda) girar mais depressa. O gerador gira mais rápido: a f.e.m. induzida e a potência entregue à água aumentam."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "transm",
+              "coroa",
+              "catraca",
+              "w"
+            ],
+            "animar": [
+              "g1",
+              "g2"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a afirmativa IV está correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

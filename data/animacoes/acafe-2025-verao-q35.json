@@ -1,0 +1,385 @@
+{
+  "id": "acafe-2025-verao-q35",
+  "formato": "aula",
+  "titulo": "As três cordas que seguram a esfera",
+  "conceitos": [
+    "Equilíbrio de forças",
+    "Decomposição de vetores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "esfera": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 220,
+            "r": 22,
+            "cor": "#9aa7b5",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                10
+              ],
+              [
+                320,
+                220
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 220,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              246.4,
+              92.5
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "T",
+            "sub": "1",
+            "rot_em": [
+              234.4,
+              88.5
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              393.6,
+              177.5
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3.5,
+            "rotulo": "T",
+            "sub": "2",
+            "rot_em": [
+              405.6,
+              173.5
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              320,
+              390
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "T",
+            "sub": "3",
+            "rot_em": [
+              332,
+              384
+            ]
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              220
+            ],
+            "de": -120,
+            "ate": -90,
+            "r": 60,
+            "cor": "#2a6fb0",
+            "rotulo": "30°"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              220
+            ],
+            "de": -90,
+            "ate": -30,
+            "r": 34,
+            "cor": "#1f8a3a",
+            "rotulo": "60°",
+            "dist": 14
+          }
+        ],
+        "comp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246.4,
+                92.5
+              ],
+              [
+                320,
+                92.5
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                393.6,
+                177.5
+              ],
+              [
+                320,
+                177.5
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246.4,
+                92.5
+              ],
+              [
+                246.4,
+                220
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                393.6,
+                177.5
+              ],
+              [
+                393.6,
+                220
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              246.4,
+              220
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              220
+            ],
+            "para": [
+              393.6,
+              220
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 240.4,
+            "y": 248,
+            "txt": "T₁ sen 30°",
+            "cor": "#2a6fb0",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 399.6,
+            "y": 248,
+            "txt": "T₂ sen 60°",
+            "cor": "#1f8a3a",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 238.4,
+            "y": 161.3,
+            "txt": "T₁ cos 30°",
+            "cor": "#2a6fb0",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 401.6,
+            "y": 210.8,
+            "txt": "T₂ cos 60°",
+            "cor": "#1f8a3a",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Componentes",
+      "telas": [
+        {
+          "titulo": "As componentes",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Os ângulos são medidos a partir da vertical. Em cada tração, o lado oposto ao ângulo é a componente horizontal, e o lado adjacente, a vertical:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{x} = T \\sen\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{y} = T \\cos\\theta"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esfera",
+              "forcas",
+              "comp"
+            ]
+          }
+        },
+        {
+          "titulo": "Equilíbrio na horizontal",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Na horizontal, as componentes se equilibram:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} \\sen 30^\\circ = T_{2} \\sen 60^\\circ"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{T_{1}}{\\marca{a}{2}} = \\dfrac{T_{2}\\sqrt{3}}{\\marca{b}{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} = \\sqrt{3}\\, T_{2}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esfera",
+              "forcas",
+              "comp"
+            ]
+          }
+        },
+        {
+          "titulo": "Equilíbrio na vertical",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Na vertical, as componentes para cima equilibram <i>T</i><sub>3</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} \\cos 30^\\circ + T_{2} \\cos 60^\\circ = T_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sqrt{3}\\, T_{2} \\cdot \\dfrac{\\sqrt{3}}{2} + \\dfrac{T_{2}}{2} = T_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{3\\, T_{2}}{2} + \\dfrac{T_{2}}{2} = T_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T_{2} = T_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{2} = \\dfrac{T_{3}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Voltando em <i>T</i><sub>1</sub> = √3 <i>T</i><sub>2</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} = \\dfrac{\\sqrt{3}\\, T_{3}}{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esfera",
+              "forcas",
+              "comp"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

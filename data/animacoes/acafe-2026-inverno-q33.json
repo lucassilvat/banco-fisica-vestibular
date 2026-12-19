@@ -1,0 +1,64 @@
+{
+  "id": "acafe-2026-inverno-q33",
+  "formato": "aula",
+  "titulo": "O campo elétrico na membrana do neurônio",
+  "conceitos": [
+    "Campo elétrico uniforme",
+    "Trabalho da força elétrica"
+  ],
+  "metodos": [
+    {
+      "nome": "Trabalho da força elétrica",
+      "telas": [
+        {
+          "titulo": "O trabalho da força elétrica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A força elétrica é a única força: o trabalho dela é o aumento de energia do íon. No campo uniforme, a força é <i>F</i> = <i>qE</i> e age ao longo de <i>d</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau = q\\, E\\, d"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O Na<sup>+</sup> tem uma carga elementar, <i>q</i> = 1,6 × 10<sup>−19</sup> C, e <i>d</i> = 2,0 nm = 2,0 × 10<sup>−9</sup> m."
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{\\tau}{q\\, d}"
+            }
+          ]
+        },
+        {
+          "titulo": "O módulo do campo",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{4,8 \\times 10^{-21}}{1,6 \\times 10^{-19} \\cdot 2,0 \\times 10^{-9}}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{4,8 \\times 10^{-21}}{3,2 \\times 10^{-28}}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 1,5 \\times 10^{7}\\ \\text{V/m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}
