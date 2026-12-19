@@ -257,7 +257,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     em dúvida Q65, Q83 e Q86); 2026 as 13 certas e as 3 em dúvida (Q99, Q106, Q108). Em 2016, Ciências da
     Natureza caiu no 1º dia (numeração 46–90). Os PDFs de 2026 têm cropbox deslocada (34,8 pt): os
     recortes de figura precisam somar esse deslocamento. ENEM 2017 Q111: resolução comentada corrigida.
-59. v2.36.0: Acafe 2023 a 2026 (56 questões, verão e inverno) no formato aula, publicadas no app para a
+58. v2.36.0: Acafe 2023 a 2026 (56 questões, verão e inverno) no formato aula, publicadas no app para a
     revisão do Lucas. Geradores em `a_acafe23.py` a `a_acafe26.py` (ajudantes em `lib_acafe.py`).
 
 ## Pendências
