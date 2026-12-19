@@ -1998,7 +1998,7 @@ function openPlayer(q, rot) {
    (texto, equação, gabarito); uma equação pode derivar da anterior riscando trechos (cancelar) ou
    levando trechos para a nova posição (mover), usando \marca{id}{...}. Métodos em abas. */
 /* A resolução embutida abre logo abaixo dos botões, como "Ver resolução". Se ela não couber na tela,
-   a página desce suavemente, uma vez só, até deixar os botões no alto (o aluno não perde onde estava). */
+   a página desce suavemente, uma vez só, até deixar o título da resolução no alto da tela. */
 function botaoAnim(aberto) { // atualiza o botão sem redesenhar a questão (redesenhar fazia a página pular)
   const b = document.querySelector("#viewer .anim-btn"); if (!b) return;
   b.textContent = aberto ? "Ocultar resolução animada" : "Resolução animada"; b.setAttribute("aria-expanded", aberto ? "true" : "false");
@@ -2006,8 +2006,7 @@ function botaoAnim(aberto) { // atualiza o botão sem redesenhar a questão (red
 function mostrarInteira(n) {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     const r = n.getBoundingClientRect(); if (r.bottom <= window.innerHeight) return;
-    const acoes = n.previousElementSibling || n;
-    window.scrollTo({ top: window.scrollY + acoes.getBoundingClientRect().top - 8, behavior: "smooth" });
+    window.scrollTo({ top: window.scrollY + r.top - 8, behavior: "smooth" });
   }));
 }
 function openAula(q, rot, inline = false) {
