@@ -1,0 +1,77 @@
+{
+  "id": "enem-2026-q98",
+  "formato": "aula",
+  "titulo": "A capacidade do ar-condicionado",
+  "conceitos": [
+    "Potência",
+    "Conversão de unidades"
+  ],
+  "metodos": [
+    {
+      "nome": "Potência",
+      "telas": [
+        {
+          "titulo": "O calor dissipado",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Para a temperatura ficar constante, o aparelho precisa retirar todo o calor dissipado no escritório. Primeiro, a potência de cada tipo de fonte:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{lâmpadas: } 10 \\cdot 100 = 1\\,000\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{computadores: } 20 \\cdot 150 = 3\\,000\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{geladeiras: } 2 \\cdot 500 = 1\\,000\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{pessoas: } 20 \\cdot 200 = 4\\,000\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = 9\\,000\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "Em Btu/h",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, a conversão: cada 1 Btu/h vale 0,3 W."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{9\\,000}{0,3} = 30\\,000\\ \\text{Btu/h}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Os aparelhos menores não retiram todo o calor: o mais econômico que dá conta é o de 30 000 Btu/h."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-19T02:41:00Z"
+  }
+}

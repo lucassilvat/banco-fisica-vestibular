@@ -1,0 +1,28 @@
+{
+  "id": "enem-2026-q95",
+  "banca": "ENEM",
+  "ano": 2026,
+  "numero": "95",
+  "fase": "2º dia · Caderno Azul",
+  "fonte": {
+    "descricao": "INEP, ENEM 2026, 2º dia (Ciências da Natureza e Matemática), caderno de questões aplicado, Caderno 7 Azul"
+  },
+  "enunciado": "Em uma maquete de uma sala, foram instaladas duas lâmpadas (A e B) nas paredes e duas lâmpadas (C e D) no teto, conforme a figura. Essas lâmpadas são alimentadas por duas baterias idênticas em série. Todas as lâmpadas são incandescentes e brilham igualmente quando conectadas individualmente a uma das baterias. Considere ideais todos os elementos do circuito. Os amperímetros indicam a corrente elétrica que passa no fio no qual estão inseridos.\n\n[[figura 1]]\n\nAs correntes medidas nos amperímetros serão iguais e não nulas quando a(s)\n\n(A) lâmpadas A, B, C e D estiverem ligadas.\n(B) lâmpada A estiver queimada.\n(C) lâmpada B estiver queimada.\n(D) lâmpada C estiver queimada.\n(E) lâmpada D estiver queimada.",
+  "figuras": [
+    "enem-2026-q95-1.png"
+  ],
+  "gabarito": "C",
+  "gabaritoFonte": "oficial",
+  "resolucao": "1. Seguindo os fios a partir do polo positivo: ele chega a um ponto ligado às bases das lâmpadas A e B. As roscas de A e B vão ao mesmo fio de cima, que segue para a rosca de C. Assim, A e B estão em paralelo entre esses dois pontos.\n2. A base de C vai à rosca de D, e a base de D passa pelo amperímetro de i<sub>2</sub> e chega ao polo negativo: o conjunto (A ∥ B), C e D estão em série. O amperímetro de i<sub>2</sub> mede a corrente total, e o de i<sub>1</sub> mede só a corrente da lâmpada A.\n3. Com todas ligadas, a corrente total se divide entre A e B: i<sub>1</sub> = i<sub>2</sub>/2. Com A queimada, i<sub>1</sub> = 0. Com C ou D queimada, o circuito abre e as duas correntes são nulas.\n4. Com B queimada, toda a corrente passa por A: i<sub>1</sub> = i<sub>2</sub>, e não nula (A, C e D acesas em série).\nGabarito: C.",
+  "topicos": [
+    "associacao-de-resistores",
+    "amperimetro-voltimetro-e-ponte-de-wheatstone",
+    "corrente-eletrica"
+  ],
+  "status": "publicado",
+  "criadoEm": "2026-12-18T18:20:08.000Z",
+  "atualizadoEm": "2026-12-18T19:00:00.000Z",
+  "revisao": {
+    "notas": "Gabarito oficial do INEP (caderno 7, azul, aplicação regular), lido na reprodução publicada pelo Clique Vestibular (gabarito oficial divulgado em 18/11/2026); o PDF do INEP não pôde ser baixado nesta sessão. Confere com a resolução e com o gabarito extraoficial do Vestibulando Web. Divergências aceitas: palavras com letras separadas na camada de texto do caderno (O itav as, R ev bea, P rincí pios)."
+  }
+}

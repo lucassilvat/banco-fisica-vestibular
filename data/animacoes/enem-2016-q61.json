@@ -1,0 +1,1883 @@
+{
+  "id": "enem-2016-q61",
+  "formato": "aula",
+  "titulo": "A razão entre as resistências AB e BC",
+  "conceitos": [
+    "Associação de resistores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "sorvete": [
+          {
+            "t": "caminho",
+            "d": "M70,120 C 70,30 250,30 250,120",
+            "cor": "#111111",
+            "larg": 5,
+            "preench": null
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                88.0,
+                120.0
+              ],
+              [
+                100.0,
+                129.0
+              ],
+              [
+                112.0,
+                111.0
+              ],
+              [
+                124.0,
+                129.0
+              ],
+              [
+                136.0,
+                111.0
+              ],
+              [
+                148.0,
+                129.0
+              ],
+              [
+                160.0,
+                111.0
+              ],
+              [
+                172.0,
+                129.0
+              ],
+              [
+                184.0,
+                111.0
+              ],
+              [
+                196.0,
+                129.0
+              ],
+              [
+                208.0,
+                111.0
+              ],
+              [
+                220.0,
+                129.0
+              ],
+              [
+                232.0,
+                120.0
+              ],
+              [
+                250,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                160,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                120
+              ],
+              [
+                160,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 70,
+            "y": 120,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 250,
+            "y": 120,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 330,
+            "r": 7,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 58,
+            "y": 125,
+            "txt": "A",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 262,
+            "y": 125,
+            "txt": "B",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 356,
+            "txt": "C",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 44,
+            "txt": "5 kΩ",
+            "tam": 13
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 146,
+            "txt": "20 kΩ",
+            "tam": 13
+          },
+          {
+            "t": "texto",
+            "x": 100,
+            "y": 236,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 220,
+            "y": 236,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "ancora": "start"
+          }
+        ],
+        "ab_v": [
+          {
+            "t": "caminho",
+            "d": "M70,120 C 70,30 250,30 250,120",
+            "cor": "#c8321e",
+            "larg": 9,
+            "preench": null,
+            "opac": 0.45
+          }
+        ],
+        "ab_a": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                250,
+                120
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 9,
+            "opac": 0.45
+          }
+        ],
+        "ab_g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                160,
+                330
+              ],
+              [
+                250,
+                120
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 9,
+            "opac": 0.45
+          }
+        ],
+        "ab_nos": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                70
+              ],
+              [
+                350,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590,
+                70
+              ],
+              [
+                590,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 350,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 590,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 205,
+            "txt": "A",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 602,
+            "y": 205,
+            "txt": "B",
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "ab_tv": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                90
+              ],
+              [
+                590,
+                90
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                90
+              ],
+              [
+                425.0,
+                90.0
+              ],
+              [
+                434.0,
+                99.0
+              ],
+              [
+                443.0,
+                81.0
+              ],
+              [
+                452.0,
+                99.0
+              ],
+              [
+                461.0,
+                81.0
+              ],
+              [
+                470.0,
+                99.0
+              ],
+              [
+                479.0,
+                81.0
+              ],
+              [
+                488.0,
+                99.0
+              ],
+              [
+                497.0,
+                81.0
+              ],
+              [
+                506.0,
+                99.0
+              ],
+              [
+                515.0,
+                90.0
+              ],
+              [
+                520,
+                90
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 72,
+            "txt": "5 kΩ",
+            "tam": 13,
+            "cor": "#c8321e",
+            "negrito": true
+          }
+        ],
+        "ab_ta": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                200
+              ],
+              [
+                590,
+                200
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                200
+              ],
+              [
+                425.0,
+                200.0
+              ],
+              [
+                434.0,
+                209.0
+              ],
+              [
+                443.0,
+                191.0
+              ],
+              [
+                452.0,
+                209.0
+              ],
+              [
+                461.0,
+                191.0
+              ],
+              [
+                470.0,
+                209.0
+              ],
+              [
+                479.0,
+                191.0
+              ],
+              [
+                488.0,
+                209.0
+              ],
+              [
+                497.0,
+                191.0
+              ],
+              [
+                506.0,
+                209.0
+              ],
+              [
+                515.0,
+                200.0
+              ],
+              [
+                520,
+                200
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 182,
+            "txt": "20 kΩ",
+            "tam": 13,
+            "cor": "#2a6fb0",
+            "negrito": true
+          }
+        ],
+        "ab_tg": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                310
+              ],
+              [
+                590,
+                310
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                310
+              ],
+              [
+                374.0,
+                310.0
+              ],
+              [
+                383.0,
+                319.0
+              ],
+              [
+                392.0,
+                301.0
+              ],
+              [
+                401.0,
+                319.0
+              ],
+              [
+                410.0,
+                301.0
+              ],
+              [
+                419.0,
+                319.0
+              ],
+              [
+                428.0,
+                301.0
+              ],
+              [
+                437.0,
+                319.0
+              ],
+              [
+                446.0,
+                310.0
+              ],
+              [
+                450,
+                310
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                310
+              ],
+              [
+                494.0,
+                310.0
+              ],
+              [
+                503.0,
+                319.0
+              ],
+              [
+                512.0,
+                301.0
+              ],
+              [
+                521.0,
+                319.0
+              ],
+              [
+                530.0,
+                301.0
+              ],
+              [
+                539.0,
+                319.0
+              ],
+              [
+                548.0,
+                301.0
+              ],
+              [
+                557.0,
+                319.0
+              ],
+              [
+                566.0,
+                310.0
+              ],
+              [
+                570,
+                310
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 310,
+            "r": 5,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 298,
+            "txt": "C",
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 410,
+            "y": 292,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "cor": "#1f8a3a",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 292,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "cor": "#1f8a3a",
+            "negrito": true
+          }
+        ],
+        "bc_v": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                120
+              ],
+              [
+                160,
+                330
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 9,
+            "opac": 0.45
+          }
+        ],
+        "bc_a": [
+          {
+            "t": "caminho",
+            "d": "M70,120 C 70,30 250,30 250,120",
+            "cor": "#2a6fb0",
+            "larg": 9,
+            "preench": null,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                250,
+                120
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 9,
+            "opac": 0.45
+          }
+        ],
+        "bc_g": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                120
+              ],
+              [
+                160,
+                330
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 9,
+            "opac": 0.45
+          }
+        ],
+        "bc_nos": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                80
+              ],
+              [
+                340,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                600,
+                80
+              ],
+              [
+                600,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 340,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 600,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 328,
+            "y": 205,
+            "txt": "B",
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 205,
+            "txt": "C",
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "bc_tv": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                300
+              ],
+              [
+                600,
+                300
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                300
+              ],
+              [
+                425.0,
+                300.0
+              ],
+              [
+                434.0,
+                309.0
+              ],
+              [
+                443.0,
+                291.0
+              ],
+              [
+                452.0,
+                309.0
+              ],
+              [
+                461.0,
+                291.0
+              ],
+              [
+                470.0,
+                309.0
+              ],
+              [
+                479.0,
+                291.0
+              ],
+              [
+                488.0,
+                309.0
+              ],
+              [
+                497.0,
+                291.0
+              ],
+              [
+                506.0,
+                309.0
+              ],
+              [
+                515.0,
+                300.0
+              ],
+              [
+                520,
+                300
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 282,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "cor": "#c8321e",
+            "negrito": true
+          }
+        ],
+        "bc_ta": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                130
+              ],
+              [
+                370,
+                130
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                80
+              ],
+              [
+                370,
+                180
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                80
+              ],
+              [
+                470,
+                180
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                80
+              ],
+              [
+                380.0,
+                80.0
+              ],
+              [
+                390.0,
+                89.0
+              ],
+              [
+                400.0,
+                71.0
+              ],
+              [
+                410.0,
+                89.0
+              ],
+              [
+                420.0,
+                71.0
+              ],
+              [
+                430.0,
+                89.0
+              ],
+              [
+                440.0,
+                71.0
+              ],
+              [
+                450.0,
+                89.0
+              ],
+              [
+                460.0,
+                80.0
+              ],
+              [
+                470,
+                80
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                180
+              ],
+              [
+                380.0,
+                180.0
+              ],
+              [
+                390.0,
+                189.0
+              ],
+              [
+                400.0,
+                171.0
+              ],
+              [
+                410.0,
+                189.0
+              ],
+              [
+                420.0,
+                171.0
+              ],
+              [
+                430.0,
+                189.0
+              ],
+              [
+                440.0,
+                171.0
+              ],
+              [
+                450.0,
+                189.0
+              ],
+              [
+                460.0,
+                180.0
+              ],
+              [
+                470,
+                180
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 66,
+            "txt": "5 kΩ",
+            "tam": 13,
+            "cor": "#2a6fb0",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 208,
+            "txt": "20 kΩ",
+            "tam": 13,
+            "cor": "#2a6fb0",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 130,
+            "r": 5,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 478,
+            "y": 122,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
+        ],
+        "bc_tg": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                470,
+                130
+              ],
+              [
+                490,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                130
+              ],
+              [
+                494.5,
+                130.0
+              ],
+              [
+                504.6,
+                139.0
+              ],
+              [
+                514.8,
+                121.0
+              ],
+              [
+                524.9,
+                139.0
+              ],
+              [
+                535.0,
+                121.0
+              ],
+              [
+                545.1,
+                139.0
+              ],
+              [
+                555.2,
+                121.0
+              ],
+              [
+                565.4,
+                139.0
+              ],
+              [
+                575.5,
+                130.0
+              ],
+              [
+                580,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                580,
+                130
+              ],
+              [
+                600,
+                130
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 535,
+            "y": 112,
+            "txt": "10 kΩ",
+            "tam": 13,
+            "cor": "#1f8a3a",
+            "negrito": true
+          }
+        ],
+        "bc_eq": [
+          {
+            "t": "rotulo",
+            "x": 420,
+            "y": 240,
+            "txt": "5 ∥ 20 = 4 kΩ",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 545,
+            "y": 200,
+            "txt": "+ 10 = 14 kΩ",
+            "cor": "#1f8a3a"
+          }
+        ]
+      },
+      "animacoes": {
+        "ap_ab_v": {
+          "alvo": "ab_v",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 0.5
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_ab_tv": {
+          "alvo": "ab_tv",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 1.0
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_ab_a": {
+          "alvo": "ab_a",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 2.2
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_ab_ta": {
+          "alvo": "ab_ta",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 2.7
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_ab_g": {
+          "alvo": "ab_g",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 3.9
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_ab_tg": {
+          "alvo": "ab_tg",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 4.4
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_v": {
+          "alvo": "bc_v",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 0.5
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_tv": {
+          "alvo": "bc_tv",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 1.0
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_a": {
+          "alvo": "bc_a",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 2.2
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_ta": {
+          "alvo": "bc_ta",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 2.7
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_g": {
+          "alvo": "bc_g",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 3.9
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        },
+        "ap_bc_tg": {
+          "alvo": "bc_tg",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 4.4
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.01
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 600
+            }
+          ],
+          "pausa": 0
+        }
+      },
+      "altura": 380
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Circuito redesenhado",
+      "telas": [
+        {
+          "titulo": "Os caminhos de A até B",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Ligando o ohmímetro em A e B, a corrente tem três caminhos de A até B. Vamos separá-los por cores e redesenhar o circuito do jeito tradicional:"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>vermelho</b>: o arco de 5 kΩ;"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>azul</b>: o traço de 20 kΩ;"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>verde</b>: a casquinha, de A até C e de C até B (10 kΩ + 10 kΩ, em série)."
+            },
+            {
+              "t": "texto",
+              "html": "Os três caminhos ligam os mesmos dois pontos, A e B: estão em <b>paralelo</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "ab_v",
+              "ab_a",
+              "ab_g",
+              "ab_nos",
+              "ab_tv",
+              "ab_ta",
+              "ab_tg"
+            ],
+            "animar": [
+              "ap_ab_v",
+              "ap_ab_tv",
+              "ap_ab_a",
+              "ap_ab_ta",
+              "ap_ab_g",
+              "ap_ab_tg"
+            ]
+          }
+        },
+        {
+          "titulo": "A resistência entre A e B",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O caminho verde tem 10 + 10 = 20 kΩ. A resistência equivalente dos três em paralelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{AB}} = \\dfrac{1}{5} + \\dfrac{1}{20} + \\dfrac{1}{20} = \\dfrac{4 + 1 + 1}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{AB} = \\dfrac{20}{6} = \\dfrac{10}{3}\\ \\text{k}\\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "ab_v",
+              "ab_a",
+              "ab_g",
+              "ab_nos",
+              "ab_tv",
+              "ab_ta",
+              "ab_tg"
+            ]
+          }
+        },
+        {
+          "titulo": "Os caminhos de B até C",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Agora, com o ohmímetro em B e C. De B até C, há dois caminhos:"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>vermelho</b>: direto, pelo 10 kΩ da direita;"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>azul + verde</b>: de B até A pelo arco (5 kΩ) <b>ou</b> pelo traço (20 kΩ), em paralelo (azul), e depois de A até C pelo 10 kΩ da esquerda (verde), em série."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "bc_v",
+              "bc_a",
+              "bc_g",
+              "bc_nos",
+              "bc_tv",
+              "bc_ta",
+              "bc_tg"
+            ],
+            "animar": [
+              "ap_bc_v",
+              "ap_bc_tv",
+              "ap_bc_a",
+              "ap_bc_ta",
+              "ap_bc_g",
+              "ap_bc_tg"
+            ]
+          }
+        },
+        {
+          "titulo": "A resistência entre B e C",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> No caminho de cima, primeiro o paralelo azul, depois a série com o verde:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{5 \\cdot 20}{5 + 20} = 4\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "eq",
+              "tex": "4 + 10 = 14\\ \\text{k}\\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "<b>5)</b> Os dois caminhos de B até C estão em paralelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{BC} = \\dfrac{10 \\cdot 14}{10 + 14} = \\dfrac{140}{24} = \\dfrac{35}{6}\\ \\text{k}\\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete",
+              "bc_v",
+              "bc_a",
+              "bc_g",
+              "bc_nos",
+              "bc_tv",
+              "bc_ta",
+              "bc_tg",
+              "bc_eq"
+            ]
+          }
+        },
+        {
+          "titulo": "A razão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>6)</b> Por fim, a razão:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10/3}{35/6}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10}{3} \\cdot \\dfrac{6}{35} = \\dfrac{60}{105} = \\dfrac{4}{7}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "sorvete"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "A dificuldade dessa questão está em enxergar o circuito de fato. Sugiro que, para cada resistencia equivalente (AB ou BC), você faça animações mostrando a construção de um circuito tradicional. Você pode marcar os caminhos de cores diferentes, para que o aluno consiga enxergar para onde foi cada segmento de circuito. Aí, estabelecido o circuito tradicional, você calcula a resistência equivalente.",
+    "atualizadoEm": "2026-12-19T03:27:05Z"
+  }
+}

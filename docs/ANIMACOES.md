@@ -268,6 +268,13 @@ Revisões do ENEM 2017 e 2018 (dez/2026):
 - Não usar dado que a questão não forneceu (densidade da água): trabalhar com o que pode ser calculado
   (o acréscimo de densidade), em notação científica quando for para comparar com a escala do instrumento
   (ENEM 2018 Q127).
+- Circuito difícil de enxergar (ENEM 2016 Q61): pintar cada caminho de uma cor no desenho original e
+  construir, na animação, o circuito tradicional com as mesmas cores; só depois calcular a resistência.
+- Fenômeno que o aluno precisa imaginar: animar (nanopartícula girando no campo alternado, 2016 Q64;
+  carrinhos no trilho de ar, 2016 Q69; corda vibrando no modo fundamental antes de λ = 2L, 2026 Q104;
+  antes e depois de uma reação nuclear, 2026 Q111).
+- Enunciar a lei de Ohm (U = R i) antes de i = U/R e desenhar a corrente de cada ramo, para o aluno ver
+  que os resistores estão em série (2026 Q112).
 - Sem referencial não inercial (aceleração ou força centrífuga): argumentar com a resultante centrípeta
   (ENEM 2017 Q97).
 

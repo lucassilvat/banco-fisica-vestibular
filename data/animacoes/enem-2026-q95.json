@@ -1,0 +1,1008 @@
+{
+  "id": "enem-2026-q95",
+  "formato": "aula",
+  "titulo": "Quando os amperímetros marcam o mesmo valor",
+  "conceitos": [
+    "Associação de resistores",
+    "Amperímetro"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                70
+              ],
+              [
+                540,
+                70
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                70
+              ],
+              [
+                90,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                70
+              ],
+              [
+                220,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                300,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                70
+              ],
+              [
+                540,
+                330
+              ],
+              [
+                380,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                308
+              ],
+              [
+                300,
+                352
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                318,
+                318
+              ],
+              [
+                318,
+                342
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                344,
+                308
+              ],
+              [
+                344,
+                352
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                362,
+                318
+              ],
+              [
+                362,
+                342
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                318,
+                330
+              ],
+              [
+                344,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                362,
+                330
+              ],
+              [
+                380,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 370,
+            "txt": "+",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 362,
+            "y": 370,
+            "txt": "−",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 331,
+            "y": 392,
+            "txt": "baterias",
+            "tam": 13
+          },
+          {
+            "t": "circ",
+            "x": 90,
+            "y": 150,
+            "r": 17,
+            "cor": "#fff6c8",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                140
+              ],
+              [
+                100,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                160
+              ],
+              [
+                100,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 64,
+            "y": 156,
+            "txt": "A",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 220,
+            "y": 150,
+            "r": 17,
+            "cor": "#fff6c8",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                140
+              ],
+              [
+                230,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                160
+              ],
+              [
+                230,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 194,
+            "y": 156,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 70,
+            "r": 17,
+            "cor": "#fff6c8",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                60
+              ],
+              [
+                330,
+                80
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                80
+              ],
+              [
+                330,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 342,
+            "y": 46,
+            "txt": "C",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 70,
+            "r": 17,
+            "cor": "#fff6c8",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430,
+                60
+              ],
+              [
+                450,
+                80
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430,
+                80
+              ],
+              [
+                450,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 462,
+            "y": 46,
+            "txt": "D",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 90,
+            "y": 250,
+            "r": 17,
+            "cor": "#dfe6f2",
+            "borda": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 256,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 116,
+            "y": 256,
+            "txt": "i₁",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "tam": 15,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 200,
+            "r": 17,
+            "cor": "#dfe6f2",
+            "borda": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 540,
+            "y": 206,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 566,
+            "y": 206,
+            "txt": "i₂",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "tam": 15,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 90,
+            "y": 330,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 220,
+            "y": 330,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 90,
+            "y": 70,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 220,
+            "y": 70,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "xA": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                68,
+                128
+              ],
+              [
+                112,
+                172
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                68,
+                172
+              ],
+              [
+                112,
+                128
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          }
+        ],
+        "xB": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                198,
+                128
+              ],
+              [
+                242,
+                172
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                198,
+                172
+              ],
+              [
+                242,
+                128
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          }
+        ],
+        "xC": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                298,
+                48
+              ],
+              [
+                342,
+                92
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                298,
+                92
+              ],
+              [
+                342,
+                48
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          }
+        ],
+        "xD": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                418,
+                48
+              ],
+              [
+                462,
+                92
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                418,
+                92
+              ],
+              [
+                462,
+                48
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          }
+        ],
+        "cam_todas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                90,
+                70
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                330
+              ],
+              [
+                220,
+                70
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                70
+              ],
+              [
+                540,
+                70
+              ],
+              [
+                540,
+                330
+              ],
+              [
+                380,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                300,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          }
+        ],
+        "cam_semA": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                330
+              ],
+              [
+                220,
+                70
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                70
+              ],
+              [
+                540,
+                70
+              ],
+              [
+                540,
+                330
+              ],
+              [
+                380,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                300,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          }
+        ],
+        "cam_semB": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                90,
+                70
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                70
+              ],
+              [
+                540,
+                70
+              ],
+              [
+                540,
+                330
+              ],
+              [
+                380,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                300,
+                330
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 6,
+            "opac": 0.45
+          }
+        ],
+        "r_todas": [
+          {
+            "t": "rotulo",
+            "x": 155,
+            "y": 380,
+            "txt": "i₁ = i₂ / 2",
+            "cor": "#c8321e"
+          }
+        ],
+        "r_semA": [
+          {
+            "t": "rotulo",
+            "x": 155,
+            "y": 380,
+            "txt": "i₁ = 0",
+            "cor": "#c8321e"
+          }
+        ],
+        "r_semB": [
+          {
+            "t": "rotulo",
+            "x": 155,
+            "y": 380,
+            "txt": "i₁ = i₂ ≠ 0",
+            "cor": "#1f8a3a"
+          }
+        ],
+        "r_aberto": [
+          {
+            "t": "rotulo",
+            "x": 155,
+            "y": 380,
+            "txt": "circuito aberto: i₁ = i₂ = 0",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Circuito redesenhado",
+      "telas": [
+        {
+          "titulo": "O circuito redesenhado",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Seguindo os fios a partir do polo positivo, o circuito pode ser redesenhado assim: as lâmpadas A e B ficam em <b>paralelo</b>, e esse conjunto fica em <b>série</b> com C e D."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O amperímetro de i<sub>2</sub> está no caminho de toda a corrente: mede a corrente total. O de i<sub>1</sub> está só no ramo da lâmpada A."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "lâmpadas A, B, C e D estiverem ligadas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com as quatro acesas, a corrente total se divide igualmente entre A e B (lâmpadas iguais): i<sub>1</sub> = i<sub>2</sub>/2."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "cam_todas",
+              "r_todas"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "lâmpada A estiver queimada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Sem A, não passa corrente no ramo do amperímetro de i<sub>1</sub>: i<sub>1</sub> = 0, diferente de i<sub>2</sub>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "xA",
+              "cam_semA",
+              "r_semA"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "lâmpada B estiver queimada."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Sem B, toda a corrente passa por A: i<sub>1</sub> = i<sub>2</sub>, e não nula (A, C e D acesas em série)."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "xB",
+              "cam_semB",
+              "r_semB"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "lâmpada C estiver queimada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "C está em série com tudo: queimada, ela abre o circuito, e as duas correntes são nulas."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "xC",
+              "r_aberto"
+            ]
+          }
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "lâmpada D estiver queimada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "D também está em série com tudo: o circuito abre, e as duas correntes são nulas."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "xD",
+              "r_aberto"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só com a lâmpada B queimada as correntes são iguais e não nulas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "xB",
+              "cam_semB",
+              "r_semB"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-19T02:41:00Z"
+  }
+}

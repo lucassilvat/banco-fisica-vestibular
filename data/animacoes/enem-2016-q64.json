@@ -1,0 +1,379 @@
+{
+  "id": "enem-2016-q64",
+  "formato": "aula",
+  "titulo": "Como as nanopartículas aquecem a célula",
+  "conceitos": [
+    "Ímãs e campo magnético",
+    "Energia térmica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "celula": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 200,
+            "r": 95,
+            "cor": "#fbeee6",
+            "borda": "#c9a48a",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 318,
+            "txt": "célula tumoral",
+            "tam": 13,
+            "cor": "#8a6a55"
+          }
+        ],
+        "campoD": [
+          {
+            "t": "seta",
+            "de": [
+              120,
+              50
+            ],
+            "para": [
+              520,
+              50
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              120,
+              350
+            ],
+            "para": [
+              520,
+              350
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 36,
+            "txt": "campo magnético →",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "campoE": [
+          {
+            "t": "seta",
+            "de": [
+              520,
+              50
+            ],
+            "para": [
+              120,
+              50
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              520,
+              350
+            ],
+            "para": [
+              120,
+              350
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 36,
+            "txt": "← campo magnético",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "ima": [
+          {
+            "t": "ret",
+            "x": 265,
+            "y": 183,
+            "w": 55,
+            "h": 34,
+            "cor": "#2a6fb0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 320,
+            "y": 183,
+            "w": 55,
+            "h": 34,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 293,
+            "y": 207,
+            "txt": "S",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 347,
+            "y": 207,
+            "txt": "N",
+            "negrito": true,
+            "cor": "#ffffff",
+            "tam": 18
+          }
+        ],
+        "calor": [
+          {
+            "t": "caminho",
+            "d": "M265,240 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M285,240 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M355,240 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M375,240 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M275,160 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M365,160 q 6,-8 0,-16 q -6,-8 0,-16",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "rotulo",
+            "x": 510,
+            "y": 200,
+            "txt": "atrito → calor",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "animacoes": {
+        "giro": {
+          "alvo": "ima",
+          "tipo": "rodar",
+          "centro": [
+            320,
+            200
+          ],
+          "fases": [
+            {
+              "de": 180,
+              "ate": 0,
+              "duracao": 0.8
+            },
+            {
+              "de": 0,
+              "ate": 0,
+              "duracao": 0.8
+            },
+            {
+              "de": 0,
+              "ate": 180,
+              "duracao": 0.8
+            },
+            {
+              "de": 180,
+              "ate": 180,
+              "duracao": 0.8
+            }
+          ],
+          "pausa": 0
+        },
+        "cD": {
+          "alvo": "campoD",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 1.6
+            },
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 1.6
+            }
+          ],
+          "pausa": 0
+        },
+        "cE": {
+          "alvo": "campoE",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  3000,
+                  0
+                ],
+                [
+                  3000,
+                  0
+                ]
+              ],
+              "duracao": 1.6
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 1.6
+            }
+          ],
+          "pausa": 0
+        }
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Ímãs que giram",
+      "telas": [
+        {
+          "titulo": "O ímã segue o campo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Cada nanopartícula magnética se comporta como um pequeno ímã. Num campo magnético, o ímã gira até ficar alinhado com o campo: o polo norte aponta no sentido do campo."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O campo é <b>alternado</b>: seu sentido se inverte muitas vezes por segundo. A cada inversão, a nanopartícula gira de novo para se alinhar."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "celula",
+              "campoD",
+              "campoE",
+              "ima"
+            ],
+            "animar": [
+              "giro",
+              "cD",
+              "cE"
+            ]
+          }
+        },
+        {
+          "titulo": "O atrito aquece a célula",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Esse giro de um lado para o outro, dentro da célula, provoca atrito com o meio. A energia do movimento vira energia térmica: a célula aquece."
+            },
+            {
+              "t": "texto",
+              "html": "O campo não é calor, as células não são magnéticas e um campo alternado não empurra as partículas num único sentido: é a alternativa B."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "celula",
+              "campoD",
+              "campoE",
+              "ima",
+              "calor"
+            ],
+            "animar": [
+              "giro",
+              "cD",
+              "cE"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Anime uma nanopartícula inserida em um campo magnético variável, mostrando o porquê dela girar.",
+    "atualizadoEm": "2026-12-19T03:27:05Z"
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "id": "enem-2026-q116",
+  "formato": "aula",
+  "titulo": "O tubo em U com mais líquido A",
+  "conceitos": [
+    "Teorema de Stevin",
+    "Vasos comunicantes"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "antes": [
+          {
+            "t": "ret",
+            "x": 62,
+            "y": 186,
+            "w": 30,
+            "h": 144,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 94,
+            "y": 300,
+            "w": 116,
+            "h": 28,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 212,
+            "y": 240,
+            "w": 30,
+            "h": 90,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 212,
+            "y": 160,
+            "w": 30,
+            "h": 80,
+            "cor": "#f2d21b"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                60
+              ],
+              [
+                60,
+                330
+              ],
+              [
+                244,
+                330
+              ],
+              [
+                244,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                94,
+                60
+              ],
+              [
+                94,
+                300
+              ],
+              [
+                210,
+                300
+              ],
+              [
+                210,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                50,
+                240
+              ],
+              [
+                254,
+                240
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              38,
+              186
+            ],
+            "para": [
+              38,
+              240
+            ],
+            "cor": "#2a6fb0",
+            "txt": "h_{A}",
+            "rot_em": [
+              30,
+              218.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "cota",
+            "de": [
+              266,
+              160
+            ],
+            "para": [
+              266,
+              240
+            ],
+            "cor": "#e08a1e",
+            "txt": "h_{B}",
+            "rot_em": [
+              274,
+              205.0
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 77,
+            "y": 208,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 227,
+            "y": 182,
+            "txt": "B",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 152.0,
+            "y": 380,
+            "txt": "antes",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "depois": [
+          {
+            "t": "ret",
+            "x": 342,
+            "y": 146,
+            "w": 30,
+            "h": 184,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 374,
+            "y": 300,
+            "w": 116,
+            "h": 28,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 492,
+            "y": 200,
+            "w": 30,
+            "h": 130,
+            "cor": "#3a7bd5"
+          },
+          {
+            "t": "ret",
+            "x": 492,
+            "y": 120,
+            "w": 30,
+            "h": 80,
+            "cor": "#f2d21b"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                60
+              ],
+              [
+                340,
+                330
+              ],
+              [
+                524,
+                330
+              ],
+              [
+                524,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                374,
+                60
+              ],
+              [
+                374,
+                300
+              ],
+              [
+                490,
+                300
+              ],
+              [
+                490,
+                60
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                200
+              ],
+              [
+                534,
+                200
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              318,
+              146
+            ],
+            "para": [
+              318,
+              200
+            ],
+            "cor": "#2a6fb0",
+            "txt": "h_{A}",
+            "rot_em": [
+              310,
+              178.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "cota",
+            "de": [
+              546,
+              120
+            ],
+            "para": [
+              546,
+              200
+            ],
+            "cor": "#e08a1e",
+            "txt": "h_{B}",
+            "rot_em": [
+              554,
+              165.0
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 357,
+            "y": 168,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#ffffff"
+          },
+          {
+            "t": "texto",
+            "x": 507,
+            "y": 142,
+            "txt": "B",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 432.0,
+            "y": 380,
+            "txt": "depois",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "igual": [
+          {
+            "t": "rotulo",
+            "x": 300,
+            "y": 40,
+            "txt": "tudo sobe junto: as alturas medidas não mudam",
+            "cor": "#c8321e"
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Teorema de Stevin",
+      "telas": [
+        {
+          "titulo": "Onde está cada líquido",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Pela figura, o líquido A ocupa o ramo esquerdo e a parte de baixo do tubo; o líquido B fica por cima de A, no ramo direito. A linha de separação está no ramo <b>direito</b>, e h<sub>B</sub> é a altura da própria coluna de B."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> No nível da linha de separação, os dois ramos estão no mesmo líquido (A), na mesma altura: a pressão é a mesma."
+            },
+            {
+              "t": "eq",
+              "tex": "d_{A}\\, g\\, h_{A} = d_{B}\\, g\\, h_{B}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "antes"
+            ]
+          }
+        },
+        {
+          "titulo": "Depois de acrescentar A",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Ao acrescentar líquido A, o volume de B não muda: a coluna de B continua com a mesma altura. Ela só sobe inteira, junto com a linha de separação: h<sub>B2</sub> = h<sub>B1</sub>."
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Pela igualdade das pressões, com h<sub>B</sub> igual, h<sub>A</sub> também fica igual: h<sub>A2</sub> = h<sub>A1</sub>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "antes",
+              "depois",
+              "igual"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-19T02:41:00Z"
+  }
+}

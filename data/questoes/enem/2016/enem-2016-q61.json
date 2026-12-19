@@ -1,0 +1,28 @@
+{
+  "id": "enem-2016-q61",
+  "banca": "ENEM",
+  "ano": 2016,
+  "numero": "61",
+  "fase": "1º dia · Caderno Amarelo",
+  "fonte": {
+    "descricao": "INEP, ENEM 2016, 1º dia (Ciências Humanas e Ciências da Natureza), caderno de questões aplicado, Caderno 2 Amarelo"
+  },
+  "enunciado": "Por apresentar significativa resistividade elétrica, o grafite pode ser utilizado para simular resistores elétricos em circuitos desenhados no papel, com o uso de lápis e lapiseiras. Dependendo da espessura e do comprimento das linhas desenhadas, é possível determinar a resistência elétrica de cada traçado produzido. No esquema foram utilizados três tipos de lápis diferentes (2H, HB e 6B) para efetuar três traçados distintos.\n\n[[figura 1]]\n\nMunido dessas informações, um estudante pegou uma folha de papel e fez o desenho de um sorvete de casquinha utilizando-se desses traçados. Os valores encontrados nesse experimento, para as resistências elétricas (R), medidas com o auxílio de um ohmímetro ligado nas extremidades das resistências, são mostrados na figura. Verificou-se que os resistores obedeciam à Lei de Ohm.\n\n[[figura 2]]\n\nNa sequência, conectou o ohmímetro nos terminais A e B do desenho e, em seguida, conectou-o nos terminais B e C, anotando as leituras R<sub>AB</sub> e R<sub>BC</sub>, respectivamente. Ao estabelecer a razão \\(\\dfrac{R_{AB}}{R_{BC}}\\), qual resultado o estudante obteve?\n\n(A) 1\n(B) \\(\\dfrac{4}{7}\\)\n(C) \\(\\dfrac{10}{27}\\)\n(D) \\(\\dfrac{14}{81}\\)\n(E) \\(\\dfrac{4}{81}\\)",
+  "figuras": [
+    "enem-2016-q61-1.png",
+    "enem-2016-q61-2.png"
+  ],
+  "gabarito": "B",
+  "gabaritoFonte": "resolucao-propria",
+  "resolucao": "1. Entre A e B: o arco de 5 kΩ, o traço de 20 kΩ e o caminho pela casquinha (10 kΩ + 10 kΩ = 20 kΩ) ligam os mesmos dois pontos: estão em paralelo.\n\\(\\dfrac{1}{R_{AB}} = \\dfrac{1}{5} + \\dfrac{1}{20} + \\dfrac{1}{20} = \\dfrac{4 + 1 + 1}{20} = \\dfrac{6}{20}\\), então \\(R_{AB} = \\dfrac{10}{3}\\) kΩ.\n2. Entre B e C: de um lado, o resistor de 10 kΩ (B–C); do outro, o caminho B → A → C: o paralelo de 5 kΩ com 20 kΩ (\\(\\dfrac{5 \\cdot 20}{25} = 4\\) kΩ) em série com 10 kΩ, isto é, 14 kΩ. Os dois caminhos estão em paralelo:\n\\(R_{BC} = \\dfrac{10 \\cdot 14}{10 + 14} = \\dfrac{140}{24} = \\dfrac{35}{6}\\) kΩ.\n3. Razão: \\(\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10/3}{35/6} = \\dfrac{10}{3} \\cdot \\dfrac{6}{35} = \\dfrac{4}{7}\\).\nGabarito: B.",
+  "topicos": [
+    "associacao-de-resistores",
+    "segunda-lei-de-ohm-e-resistividade"
+  ],
+  "status": "publicado",
+  "criadoEm": "2026-12-18T18:20:07.000Z",
+  "atualizadoEm": "2026-12-18T19:00:00.000Z",
+  "revisao": {
+    "notas": "Gabarito da resolução própria; confere com o gabarito oficial do caderno 2 amarelo (1º dia) reproduzido no SlideShare. Trocar para 'oficial' quando houver o PDF do INEP (2016_GB_impresso_D1_CD2.pdf)."
+  }
+}

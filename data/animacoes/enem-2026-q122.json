@@ -1,0 +1,56 @@
+{
+  "id": "enem-2026-q122",
+  "formato": "aula",
+  "titulo": "O protótipo no gráfico de eficiência",
+  "conceitos": [
+    "Energia",
+    "Conversão de unidades"
+  ],
+  "metodos": [
+    {
+      "nome": "Conversão de unidades",
+      "telas": [
+        {
+          "titulo": "O gasto do protótipo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O gráfico está em joule por metro passageiro. Primeiro, convertemos 1 kWh para joule:"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{kWh} = 1\\,000\\ \\text{W} \\cdot 3\\,600\\ \\text{s} = 3,6 \\times 10^{6}\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Esse gasto vale para 10 km = 10 000 m, com 4 passageiros:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{3,6 \\times 10^{6}}{10\\,000 \\cdot 4} = 90\\ \\text{J por metro passageiro}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Mais eficientes são os que gastam <b>menos</b> que 90: o velomóvel (18) e a bicicleta (60). A pedonalidade já gasta 132."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "No gráfico ele fala pedonalidade. Não há necessidade de rever nada exceto essa palavra.",
+    "atualizadoEm": "2026-12-19T03:27:05Z"
+  }
+}

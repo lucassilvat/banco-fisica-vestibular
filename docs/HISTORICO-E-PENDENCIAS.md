@@ -249,7 +249,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 53. v2.30.0: ENEM 2024 e 2023 (32 questões) no formato aula. Todas aprovadas pelo Lucas.
 54. v2.31.0: ENEM 2022 e 2021 (30 questões) no formato aula. Todas aprovadas pelo Lucas (7 depois de refeitas a partir dos comentários: 2021 Q93, Q105 e Q121; 2022 Q96, Q99, Q124 e Q129). ENEM 2022 Q108 com as figuras recortadas de novo.
 55. v2.32.0: ENEM 2020 e 2019 (30 questões) no formato aula. Todas aprovadas pelo Lucas (8 depois de refeitas a partir dos comentários: 2020 Q96, Q108, Q122 e Q134; 2019 Q97, Q109, Q117 e Q120).
-56. v2.33.0: ENEM 2018 (15 questões) e ENEM 2017 (14 questões) no formato aula. Todas aprovadas pelo Lucas (2017 Q127 por último, com a análise qualitativa). ENEM 2016 sem questões no banco (falta o caderno do 1º dia).
+56. v2.33.0: ENEM 2018 (15 questões) e ENEM 2017 (14 questões) no formato aula. Todas aprovadas pelo Lucas (2017 Q127 por último, com a análise qualitativa).
+57. v2.34.0: ENEM 2016 (1º dia, caderno 2 amarelo, 14 questões) e ENEM 2026 (2º dia, caderno 7 azul,
+    16 questões) importados, com resolução comentada e resolução animada no formato aula. Todas
+    aprovadas pelo Lucas (7 depois de refeitas a partir dos comentários: 2016 Q61, Q64, Q69; 2026 Q104,
+    Q111, Q112, Q122). Listas aprovadas pelo Lucas: 2016 só as 14 certas (ficaram de fora as
+    em dúvida Q65, Q83 e Q86); 2026 as 13 certas e as 3 em dúvida (Q99, Q106, Q108). Em 2016, Ciências da
+    Natureza caiu no 1º dia (numeração 46–90). Os PDFs de 2026 têm cropbox deslocada (34,8 pt): os
+    recortes de figura precisam somar esse deslocamento. ENEM 2017 Q111: resolução comentada corrigida.
 
 ## Pendências
 
@@ -275,9 +282,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 
 - **Acafe Inverno 2025 Q32**: a "Imagem ilustrativa da experiência de Joule" não está no PDF; a legenda foi mantida, sem figura. Q35: a distinção entre IV e V (condução × convecção) é discutível; anotada na resolução.
 
-- **ENEM 2016**: falta o caderno do **1º dia** (Ciências Humanas e Ciências da Natureza):
-  o arquivo enviado (`enem-2016-caderno.pdf`) é o do 2º dia, Linguagens e Matemática, e
-  não foi registrado. Antes de transcrever, mostrar a lista de questões ao Lucas.
+- **Gabaritos do ENEM 2016 e 2026**: 2016 está como `resolucao-propria` (conferido com a reprodução do
+  gabarito oficial no SlideShare) e 2026 como `oficial` lido no Clique Vestibular. Trocar/confirmar com os
+  PDFs do INEP (`2016_GB_impresso_D1_CD2.pdf`, `2026_GB_impresso_D2_CD7.pdf`) quando houver.
 - **Gabaritos oficiais do ENEM 2017–2025**: trocar `gabaritoFonte` para `oficial` com os
   PDFs do INEP (`20xx_GB_impresso_D2_CD5.pdf`) quando puderem ser baixados ou o Lucas
   enviar (registrar com `--tipo gabarito`). Prioridade: 2020 e 2017, que não foram
