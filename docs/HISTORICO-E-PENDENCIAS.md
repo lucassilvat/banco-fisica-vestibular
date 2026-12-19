@@ -251,9 +251,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 55. v2.32.0: ENEM 2020 e 2019 (30 questões) no formato aula. Todas aprovadas pelo Lucas (8 depois de refeitas a partir dos comentários: 2020 Q96, Q108, Q122 e Q134; 2019 Q97, Q109, Q117 e Q120).
 56. v2.33.0: ENEM 2018 (15 questões) e ENEM 2017 (14 questões) no formato aula. Todas aprovadas pelo Lucas (2017 Q127 por último, com a análise qualitativa).
 57. v2.34.0: ENEM 2016 (1º dia, caderno 2 amarelo, 14 questões) e ENEM 2026 (2º dia, caderno 7 azul,
-    16 questões) importados, com resolução comentada e resolução animada no formato aula. Revisão do
-    Lucas: 23 aprovadas; 7 refeitas pelos comentários e de volta à revisão dele (2016 Q61, Q64, Q69;
-    2026 Q104, Q111, Q112, Q122). Listas aprovadas pelo Lucas: 2016 só as 14 certas (ficaram de fora as
+    16 questões) importados, com resolução comentada e resolução animada no formato aula. Todas
+    aprovadas pelo Lucas (7 depois de refeitas a partir dos comentários: 2016 Q61, Q64, Q69; 2026 Q104,
+    Q111, Q112, Q122). Listas aprovadas pelo Lucas: 2016 só as 14 certas (ficaram de fora as
     em dúvida Q65, Q83 e Q86); 2026 as 13 certas e as 3 em dúvida (Q99, Q106, Q108). Em 2016, Ciências da
     Natureza caiu no 1º dia (numeração 46–90). Os PDFs de 2026 têm cropbox deslocada (34,8 pt): os
     recortes de figura precisam somar esse deslocamento. ENEM 2017 Q111: resolução comentada corrigida.
