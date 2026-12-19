@@ -4,6 +4,14 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.35.0 — 2026-12-19 (teste)
+
+- App: a resolução animada no formato aula passa a abrir **logo abaixo da questão**, em vez de numa
+  janela: o aluno rola a página e volta ao enunciado com a resolução aberta. O alternador "Abrir abaixo
+  da questão", ao lado do botão, volta para a janela (a escolha fica salva no navegador). As setas do
+  teclado trocam as telas só com o foco dentro da resolução; fora dela, continuam trocando de questão.
+  Em teste no app de revisão.
+
 ## v2.34.0 — 2026-12-18
 
 - **ENEM 2016** (1º dia, caderno 2 amarelo, Q46–Q90): 14 questões — Q46, Q51, Q54, Q56, Q59, Q61, Q64, Q69,
