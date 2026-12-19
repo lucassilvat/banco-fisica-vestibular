@@ -184,7 +184,8 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 @keyframes apIn { to { opacity: 1; transform: none; } }
 .ap-body.sem-cena { grid-template-columns: minmax(0, 1fr); }
 /* Resolução animada abaixo da questão (teste v2.35.0): o aluno rola a página e volta ao enunciado */
-.ap.inline { width: 100%; max-height: none; margin-top: 16px; box-shadow: none; border: 1px solid var(--line); scroll-margin-top: 12px; }
+.ap.inline { width: 100%; max-height: none; margin-top: 14px; box-shadow: none; border: 1px solid var(--line); animation: apAbre .35s ease; }
+@keyframes apAbre { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 .ap.inline .aula-lousa { max-height: 75vh; }
 .anim-modo { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted, #667); cursor: pointer; user-select: none; }
 .ap-body.sem-cena .ap-stage { display: none; }
@@ -647,7 +648,8 @@ function renderViewer() {
   const rot = state.anims.get(q._id);
   const modo = el("input", { type: "checkbox" }); modo.checked = state.animInline;
   modo.addEventListener("change", () => { state.animInline = modo.checked; store("bfv-anim-inline", state.animInline); if (state.aulaInline) state.aulaInline.fechar(); });
-  res.append(el("div", { class: "res-actions" }, tbtn, rot ? el("button", { class: "btn anim-btn", type: "button", text: "Resolução animada", title: "Passo a passo animado, com os conceitos físicos", onclick: () => openPlayer(q, rot) }) : null,
+  res.append(el("div", { class: "res-actions" }, tbtn, rot ? el("button", { class: "btn anim-btn", type: "button", text: state.aulaInline && state.aulaInline.id === q._id ? "Ocultar resolução animada" : "Resolução animada",
+      "aria-expanded": state.aulaInline && state.aulaInline.id === q._id ? "true" : "false", title: "Passo a passo animado, com os conceitos físicos", onclick: () => openPlayer(q, rot) }) : null,
     rot && rot.formato === "aula" ? el("label", { class: "anim-modo", title: "Mostra a resolução animada logo abaixo da questão, em vez de numa janela" }, modo, "Abrir abaixo da questão") : null,
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
   if (state.aulaInline && state.aulaInline.id === q._id) res.append(state.aulaInline.node);
@@ -665,7 +667,7 @@ function renderViewer() {
   (q.topicos || []).filter(t => TOPIC.has(t)).forEach(t => foot.append(el("span", { class: "tag" + (state.sel.has(t) ? " hit" : ""), text: TOPIC.get(t).name })));
   if (q.origem) foot.append(el("span", { class: "orig", text: "Fonte: " + q.origem }));
   box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, foot));
-  if (state.aulaInline && state.aulaInline.id !== q._id) state.aulaInline.fechar();
+  if (state.aulaInline && state.aulaInline.id !== q._id) state.aulaInline.fechar(true);
 }
 
 function toggleList(id, on) {
@@ -1922,9 +1924,9 @@ CENAS["diagrama"] = (svg, P) => {
 function openPlayer(q, rot) {
   if (rot.formato === "aula") {
     if (!state.animInline) return openAula(q, rot);
-    if (state.aulaInline && state.aulaInline.id === q._id) { rolarAte(state.aulaInline.node); return; }
-    if (state.aulaInline) state.aulaInline.fechar();
-    return openAula(q, rot, true);
+    if (state.aulaInline && state.aulaInline.id === q._id) { state.aulaInline.fechar(); return; }
+    if (state.aulaInline) state.aulaInline.fechar(true);
+    openAula(q, rot, true); botaoAnim(true); return;
   }
   const fab = CENAS[rot.cena && rot.cena.modelo];
   if (!fab) { toast("Esta resolução animada usa um modelo de cena que o app ainda não conhece."); return; }
@@ -1995,15 +1997,18 @@ function openPlayer(q, rot) {
 /* Resolução no formato "aula" (v2.15.0): cadência de professor. Cada tela mostra seus blocos um a um
    (texto, equação, gabarito); uma equação pode derivar da anterior riscando trechos (cancelar) ou
    levando trechos para a nova posição (mover), usando \marca{id}{...}. Métodos em abas. */
-/* Rola a página até o elemento depois que ele já tem altura (no celular, rolar no mesmo quadro em que
-   o elemento entra na página não funcionava). Tenta scrollIntoView e, se não mexer, window.scrollTo. */
-function rolarAte(n) {
-  const ir = () => {
-    const y = n.getBoundingClientRect().top + window.scrollY - 12;
-    try { n.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { n.scrollIntoView(true); }
-    setTimeout(() => { if (Math.abs(n.getBoundingClientRect().top - 12) > 40) window.scrollTo(0, y); }, 700);
-  };
-  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(ir, 60)));
+/* A resolução embutida abre logo abaixo dos botões, como "Ver resolução". Se ela não couber na tela,
+   a página desce suavemente, uma vez só, até deixar os botões no alto (o aluno não perde onde estava). */
+function botaoAnim(aberto) { // atualiza o botão sem redesenhar a questão (redesenhar fazia a página pular)
+  const b = document.querySelector("#viewer .anim-btn"); if (!b) return;
+  b.textContent = aberto ? "Ocultar resolução animada" : "Resolução animada"; b.setAttribute("aria-expanded", aberto ? "true" : "false");
+}
+function mostrarInteira(n) {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const r = n.getBoundingClientRect(); if (r.bottom <= window.innerHeight) return;
+    const acoes = n.previousElementSibling || n;
+    window.scrollTo({ top: window.scrollY + acoes.getBoundingClientRect().top - 8, behavior: "smooth" });
+  }));
 }
 function openAula(q, rot, inline = false) {
   const ov = inline ? null : el("div", { class: "ap-overlay" });
@@ -2084,9 +2089,9 @@ function openAula(q, rot, inline = false) {
     prev.disabled = k === 0; next.disabled = k === telas.length - 1;
   }
   const completar = () => { if (fila.length) { mostrar(cur, false); return true; } return false; };
-  const fechar = () => {
+  const fechar = (semRender = false) => {
     limpar(); if (cena) cena.stop();
-    if (inline) { dlg.remove(); state.aulaInline = null; }
+    if (inline) { dlg.remove(); state.aulaInline = null; if (!semRender) botaoAnim(false); }
     else { ov.remove(); document.removeEventListener("keydown", tecla, true); state.player = null; }
   };
   const tecla = e => {
@@ -2100,7 +2105,7 @@ function openAula(q, rot, inline = false) {
   prev.onclick = () => mostrar(cur - 1, false); next.onclick = () => { if (!completar()) mostrar(cur + 1); }; again.onclick = () => mostrar(cur, true);
   if (inline) state.aulaInline = { id: q._id, node: dlg, fechar }; else state.player = { fechar };
   mostrar(0);
-  if (inline) { next.focus({ preventScroll: true }); rolarAte(dlg); } else next.focus();
+  if (inline) { next.focus({ preventScroll: true }); mostrarInteira(dlg); } else next.focus();
 }
 
 /* Modo site estático: questões em questoes.json e download do .docx direto pelo navegador. */

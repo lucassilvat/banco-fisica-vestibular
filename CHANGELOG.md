@@ -10,8 +10,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   janela: o aluno rola a página e volta ao enunciado com a resolução aberta. O alternador "Abrir abaixo
   da questão", ao lado do botão, volta para a janela (a escolha fica salva no navegador). As setas do
   teclado trocam as telas só com o foco dentro da resolução; fora dela, continuam trocando de questão.
-  A resolução aparece logo abaixo dos botões (onde o aluno já está olhando) e a página rola até ela
-  depois que ela entra na tela (no celular, a rolagem imediata não funcionava). Em teste no app de revisão.
+  A resolução abre como sanfona, logo abaixo dos botões (como "Ver resolução"), e o botão vira "Ocultar
+  resolução animada". Se ela não couber na tela, a página desce suavemente uma única vez, deixando os botões
+  no alto; o botão é atualizado sem redesenhar a questão (redesenhar fazia a página pular). Em teste no app
+  de revisão.
 
 ## v2.34.0 — 2026-12-18
 
