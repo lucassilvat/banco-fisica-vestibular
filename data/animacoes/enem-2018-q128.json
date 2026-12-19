@@ -1,0 +1,312 @@
+{
+  "id": "enem-2018-q128",
+  "formato": "aula",
+  "titulo": "As cores no filme",
+  "conceitos": [
+    "Dispersão da luz",
+    "Reflexão"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "montagem": [
+          {
+            "t": "caminho",
+            "d": "M150.0,200.0 L200.0,90.0 L250.0,200.0 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#eef4fa"
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 190,
+            "txt": "Prisma",
+            "tam": 12
+          },
+          {
+            "t": "texto",
+            "x": 168,
+            "y": 80,
+            "txt": "Face A",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 232,
+            "y": 80,
+            "txt": "Face B",
+            "tam": 12,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              40,
+              170
+            ],
+            "para": [
+              173,
+              150
+            ],
+            "cor": "#e0a000",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                173,
+                150
+              ],
+              [
+                228,
+                150
+              ]
+            ],
+            "cor": "#e0a000",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 40,
+            "y": 195,
+            "txt": "Feixe incidente",
+            "tam": 12,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                270
+              ],
+              [
+                570,
+                270
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 420,
+            "y": 292,
+            "txt": "Espelho",
+            "tam": 13
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590,
+                60
+              ],
+              [
+                590,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "texto",
+            "x": 598,
+            "y": 70,
+            "txt": "Filme",
+            "tam": 13,
+            "ancora": "start"
+          }
+        ],
+        "raios": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                228,
+                150
+              ],
+              [
+                557.7,
+                270
+              ],
+              [
+                590,
+                258.2
+              ]
+            ],
+            "cor": "#d62020",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 590,
+            "y": 258.2,
+            "r": 6,
+            "cor": "#d62020"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 250.2,
+            "txt": "vermelha",
+            "cor": "#d62020",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                228,
+                150
+              ],
+              [
+                485.3,
+                270
+              ],
+              [
+                590,
+                221.2
+              ]
+            ],
+            "cor": "#2aa02a",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 590,
+            "y": 221.2,
+            "r": 6,
+            "cor": "#2aa02a"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 213.2,
+            "txt": "verde",
+            "cor": "#2aa02a",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                228,
+                150
+              ],
+              [
+                435.8,
+                270
+              ],
+              [
+                590,
+                181.0
+              ]
+            ],
+            "cor": "#2050d0",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 590,
+            "y": 181.0,
+            "r": 6,
+            "cor": "#2050d0"
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 173.0,
+            "txt": "azul",
+            "cor": "#2050d0",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "rotulo",
+            "x": 400,
+            "y": 40,
+            "txt": "ângulos exagerados no desenho",
+            "cor": "#8a8a8a"
+          }
+        ]
+      },
+      "altura": 330
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Dispersão e reflexão",
+      "telas": [
+        {
+          "titulo": "A dispersão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O índice de refração cresce com a frequência. A luz azul (maior frequência) é a mais desviada; a vermelha (menor frequência), a menos desviada."
+            },
+            {
+              "t": "texto",
+              "html": "Ao sair pela face B, a azul desce mais inclinada, a vermelha menos, e a verde fica entre elas."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "montagem",
+              "raios"
+            ]
+          }
+        },
+        {
+          "titulo": "A reflexão no espelho",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A vermelha, menos inclinada, atinge o espelho mais longe do prisma, mais perto do filme; a azul atinge o espelho mais perto do prisma."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Na reflexão, cada raio sobe com a mesma inclinação com que desceu. A vermelha parte mais perto do filme e sobe menos inclinada: chega ao filme mais baixo. A azul chega mais alto."
+            },
+            {
+              "t": "texto",
+              "html": "De baixo para cima: vermelha, verde, azul."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "montagem",
+              "raios"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
+}

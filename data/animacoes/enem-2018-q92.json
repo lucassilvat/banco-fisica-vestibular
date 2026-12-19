@@ -1,0 +1,131 @@
+{
+  "id": "enem-2018-q92",
+  "formato": "aula",
+  "titulo": "Por que a etiqueta RFID funciona sem pilhas",
+  "conceitos": [
+    "Indução eletromagnética (lei de Faraday)"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A bobina da etiqueta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A onda de rádio do leitor tem um campo magnético que varia no tempo. Esse campo atravessa a bobina da etiqueta, e o fluxo magnético nela varia."
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = -\\dfrac{\\Delta \\Phi}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "Pela lei de Faraday, a variação do fluxo induz uma força eletromotriz e uma corrente na bobina, que alimenta o microprocessador."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "elétrico da onda de rádio agita elétrons da bobina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Agitar elétrons não fornece a energia de forma organizada ao circuito; é a variação do fluxo magnético na bobina que induz a corrente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "elétrico da onda de rádio cria uma tensão na bobina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A bobina capta a variação do campo magnético que a atravessa: a tensão é induzida pelo fluxo magnético variável, e não criada pelo campo elétrico."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "magnético da onda de rádio induz corrente na bobina."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O campo magnético variável da onda faz o fluxo na bobina variar, e isso induz corrente (lei de Faraday): é ela que alimenta o microprocessador."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "magnético da onda de rádio aquece os fios da bobina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Aquecer os fios não fornece energia útil ao circuito."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "magnético da onda de rádio diminui a ressonância no interior da bobina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Não há o que diminuir “ressonância”: o que importa é a corrente induzida pela variação do fluxo."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa C é verdadeira."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
+}

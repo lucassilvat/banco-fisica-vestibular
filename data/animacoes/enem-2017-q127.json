@@ -1,0 +1,173 @@
+{
+  "id": "enem-2017-q127",
+  "formato": "aula",
+  "titulo": "Dobrar a tensão sem mudar a corrente de curto",
+  "conceitos": [
+    "Indução eletromagnética",
+    "Segunda lei de Ohm"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A tensão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Pela lei de Faraday, a tensão induzida depende do número de espiras e da rapidez com que o fluxo magnético varia em cada uma:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = -N\\, \\dfrac{\\Delta \\Phi}{\\Delta t}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Analisando cada grandeza:"
+            },
+            {
+              "t": "texto",
+              "html": "• <b>N</b>: com o dobro de espiras, há o dobro de espiras somando tensão: V dobra."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>B</b> e <b>A</b>: o fluxo em cada espira é B · A. Dobrando o campo ou a área, a variação do fluxo dobra: V dobra."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>f</b>: girando duas vezes mais rápido, o fluxo varia o mesmo tanto na metade do tempo: V dobra."
+            },
+            {
+              "t": "texto",
+              "html": "• <b>D</b>: a espessura do fio não muda o fluxo nem a rapidez da variação: V não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente de curto",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{V}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\rho\\, \\dfrac{L}{A_{\\text{fio}}}"
+            },
+            {
+              "t": "texto",
+              "html": "A resistência aumenta com o comprimento L do fio (número de espiras e tamanho de cada uma) e diminui com a área da seção do fio, que depende do diâmetro D."
+            },
+            {
+              "t": "texto",
+              "html": "Precisamos dobrar V sem mudar i: a resistência também tem de dobrar."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "número de espiras."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com o dobro de espiras, V dobra. O fio também fica com o dobro do comprimento, e R dobra: i = V/R não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "frequência de giro."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro da frequência, V dobra, mas o fio é o mesmo (R não muda): i dobra."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "intensidade do campo magnético."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro do campo, V dobra, mas o fio é o mesmo (R não muda): i dobra."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "área das espiras."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro da área, V dobra. O perímetro de cada espira aumenta, mas menos que a área (cerca de 1,4 vez): R não chega a dobrar, e i aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "diâmetro do fio."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Com o dobro do diâmetro, V não muda. A seção do fio fica 4 vezes maior, R fica 4 vezes menor e i quadruplica."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa A dobra V mantendo i."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-18T18:14:46Z"
+  }
+}

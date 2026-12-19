@@ -249,6 +249,28 @@ cada item antes de publicar no app para revisão.
 - Desenho só quando ajuda: questões que se resolvem pela leitura do texto ou com uma conta direta ficam só
   na lousa (ENEM 2019 Q120, 2020 Q134).
 
+Revisões do ENEM 2017 e 2018 (dez/2026):
+
+- Alternativa por alternativa só quando cada alternativa pede um argumento próprio. Se a justificativa ou a
+  leitura do gráfico já mostra a resposta, concluir e ir direto à alternativa (ENEM 2017 Q123; 2018 Q96,
+  Q127, Q133).
+- Gráficos redesenhados com as curvas digitalizadas da figura da prova: os pontos marcados têm de cair
+  sobre a curva, nos valores que o texto da questão cita (ENEM 2018 Q96).
+- Circuito confuso: redesenhar deixando claro o que está em série e o que está em paralelo (conferir cada
+  ligação contra a figura da prova: na Q111, o 30 Ω liga o nó de cima ao nó da direita), e seguir as
+  correntes e tensões resistor a resistor (a corrente conhecida dá a tensão, que dá a corrente do
+  paralelo, e assim por diante), somando as tensões no fim (ENEM 2017 Q111).
+- Fórmula que o aluno não precisa decorar: em vez de demonstrar, partir da lei geral (ex.: lei de Faraday) e
+  analisar qualitativamente o efeito de cada grandeza (dobrar N, B, A ou f dobra V; a espessura do fio não
+  muda V; dobrar N também dobra o comprimento do fio e R) (ENEM 2017 Q127).
+- Empuxo de corpo flutuando, de forma simples: E = P e o peso não muda, então o empuxo é constante; como
+  E = dVg, se d aumenta, V submerso diminui e o corpo sobe (ENEM 2018 Q127).
+- Não usar dado que a questão não forneceu (densidade da água): trabalhar com o que pode ser calculado
+  (o acréscimo de densidade), em notação científica quando for para comparar com a escala do instrumento
+  (ENEM 2018 Q127).
+- Sem referencial não inercial (aceleração ou força centrífuga): argumentar com a resultante centrípeta
+  (ENEM 2017 Q97).
+
 ### 7. Processo
 
 - Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de

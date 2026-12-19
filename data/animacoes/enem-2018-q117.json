@@ -1,0 +1,77 @@
+{
+  "id": "enem-2018-q117",
+  "formato": "aula",
+  "titulo": "A frequência do sonorizador",
+  "conceitos": [
+    "Frequência e período",
+    "Movimento uniforme"
+  ],
+  "metodos": [
+    {
+      "nome": "Frequência",
+      "telas": [
+        {
+          "titulo": "O período",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a velocidade do carro em m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "108\\ \\text{km/h} = \\dfrac{108}{3,6} = 30\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O carro recebe um solavanco a cada faixa, isto é, a cada 8 cm = 0,08 m. O período é o tempo entre duas faixas:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = \\dfrac{\\Delta s}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{\\Delta s}{v}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{0,08}{30}\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "A frequência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A frequência é o inverso do período:"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{1}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{30}{0,08} = 375\\ \\text{Hz}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
+}

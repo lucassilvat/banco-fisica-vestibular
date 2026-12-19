@@ -4,6 +4,25 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.33.0 — 2026-12-15
+
+- **ENEM 2018 e 2017 no formato aula** (29 questões: 15 de 2018 e 14 de 2017), todas aprovadas pelo Lucas.
+  O ENEM 2016 continua fora do banco (falta o caderno do 1º dia).
+- Etapas numeradas e justificadas nas contas, como pede a diretriz nova. Desenhos: picos de aceleração dos
+  cintos (Q93), perda na fibra (Q101), polianilina (Q108), ponte com fusível (Q111), trombone de Quincke
+  (Q113), absorção na epilação com a leitura de cada alternativa (Q123), energia cinética no pula-pula com
+  as cinco figuras das alternativas (Q124) e curvas da ducha (Q134).
+- Desenhos do ENEM 2018: curvas de ativação sem o pigmento “verde” (Q96), tela resistiva com o toque em A
+  (Q106), as cinco figuras de R × i (Q110), curva de energia de ligação com os pontos médios (Q122),
+  densímetro na água pura e nas soluções com as figuras das alternativas (Q127) e prisma, espelho e filme
+  (Q128).
+- Revisão do Lucas: 25 aprovadas (com as correções de 2017 Q93, Q97, Q123 e 2018 Q96, Q133); 4 refeitas e de
+  volta à revisão — 2017 Q111 (circuito redesenhado de novo: o 30 Ω fica em paralelo com o 60 Ω de cima;
+  correntes resistor a resistor no ramo de baixo), Q113 (volta à resolução original), Q127 (análise
+  qualitativa pela lei de Faraday e por R = ρL/A, sem demonstração) e 2018 Q127
+  (empuxo constante e E = dVg; acréscimo de densidade em notação científica; direto à alternativa).
+- docs/ANIMACOES.md: diretrizes novas das revisões do ENEM 2017/2018.
+
 ## v2.32.0 — 2026-12-14
 
 - **ENEM 2020 e 2019 no formato aula** (30 questões: 16 de 2020 e 14 de 2019), todas aprovadas pelo Lucas.

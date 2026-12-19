@@ -1,0 +1,131 @@
+{
+  "id": "enem-2018-q118",
+  "formato": "aula",
+  "titulo": "Onde a força potente é maior",
+  "conceitos": [
+    "Alavancas e momento de uma força"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Momentos",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em equilíbrio, os momentos das duas forças em relação ao apoio são iguais:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{\\text{p}}\\, b_{\\text{p}} = F_{\\text{r}}\\, b_{\\text{r}}"
+            },
+            {
+              "t": "texto",
+              "html": "A força potente é maior que a resistente quando o braço dela é <b>menor</b>, isto é, quando a mão age mais perto do apoio do que o objeto."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "Pinça."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na pinça, o apoio fica numa ponta, a mão aperta no meio e o objeto fica na outra ponta: o braço da força potente é menor, e ela é maior que a resistente. A pinça ganha precisão, não força."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "Alicate."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No alicate, o apoio (articulação) fica entre a mão, longe, e o objeto, perto: o braço da potente é maior, e ela é menor que a resistente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "Quebra-nozes."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No quebra-nozes, a noz fica entre o apoio e a mão: o braço da potente é maior, e ela é menor que a resistente."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "Carrinho de mão."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No carrinho de mão, a carga fica entre a roda (apoio) e as mãos: o braço da potente é maior, e ela é menor que o peso da carga."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "Abridor de garrafa."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "No abridor, a tampa fica perto do apoio e a mão longe: o braço da potente é maior, e ela é menor que a resistente."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só na pinça a força potente é maior que a resistente."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-14T21:30:00-03:00",
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-17T01:20:00Z"
+  }
+}
