@@ -404,35 +404,35 @@
           },
           {
             "t": "texto",
-            "x": 220,
-            "y": 112,
-            "txt": "40 Ω",
-            "tam": 14,
-            "ancora": "end"
-          },
-          {
-            "t": "texto",
-            "x": 380,
-            "y": 112,
+            "x": 242,
+            "y": 136,
             "txt": "40 Ω",
             "tam": 14,
             "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 210,
-            "y": 280,
+            "x": 358,
+            "y": 136,
+            "txt": "40 Ω",
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 272,
+            "y": 290,
             "txt": "R_{s}",
             "tam": 14,
-            "ancora": "end"
+            "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 390,
-            "y": 280,
+            "x": 328,
+            "y": 290,
             "txt": "20 Ω",
             "tam": 14,
-            "ancora": "start"
+            "ancora": "end"
           },
           {
             "t": "texto",
@@ -464,16 +464,112 @@
           {
             "t": "rotulo",
             "x": 300,
-            "y": 232,
+            "y": 222,
             "txt": "A: 6 V",
             "cor": "#2a6fb0"
           },
           {
             "t": "rotulo",
             "x": 300,
-            "y": 264,
+            "y": 254,
             "txt": "B: 4 V",
             "cor": "#2a6fb0"
+          }
+        ],
+        "i1": [
+          {
+            "t": "seta",
+            "de": [
+              242.6,
+              80.6
+            ],
+            "para": [
+              190.6,
+              132.6
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 202.5,
+            "y": 97.5,
+            "txt": "i₁",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "seta",
+            "de": [
+              190.6,
+              247.4
+            ],
+            "para": [
+              242.6,
+              299.4
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 202.5,
+            "y": 292.5,
+            "txt": "i₁",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "i2": [
+          {
+            "t": "seta",
+            "de": [
+              357.4,
+              80.6
+            ],
+            "para": [
+              409.4,
+              132.6
+            ],
+            "cor": "#7b3fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 397.5,
+            "y": 97.5,
+            "txt": "i₂",
+            "cor": "#7b3fb0",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "seta",
+            "de": [
+              409.4,
+              247.4
+            ],
+            "para": [
+              357.4,
+              299.4
+            ],
+            "cor": "#7b3fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 397.5,
+            "y": 292.5,
+            "txt": "i₂",
+            "cor": "#7b3fb0",
+            "negrito": true,
+            "tam": 15
           }
         ]
       },
@@ -512,27 +608,51 @@
           }
         },
         {
-          "titulo": "Os potenciais de A e B",
+          "titulo": "O ramo da esquerda",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Ramo da esquerda (40 Ω e 40 Ω):"
+              "html": "<b>3)</b> Pela lei de Ohm:"
             },
             {
               "t": "eq",
-              "tex": "i = \\dfrac{12}{80} = 0,15\\ \\text{A}"
+              "tex": "U = R\\, i"
+            },
+            {
+              "t": "texto",
+              "html": "Em cada ramo, os dois resistores são percorridos pela mesma corrente: estão em <b>série</b>, e a resistência do ramo é a soma das duas."
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Ramo da esquerda (40 Ω + 40 Ω):"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} = \\dfrac{U}{R} = \\dfrac{12}{40 + 40} = 0,15\\ \\text{A}"
             },
             {
               "t": "eq",
               "tex": "V_{A} = 40 \\cdot 0,15 = 6\\ \\text{V}"
-            },
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "rs",
+              "i1"
+            ]
+          }
+        },
+        {
+          "titulo": "O ramo da direita e a tensão entre A e B",
+          "blocos": [
             {
               "t": "texto",
-              "html": "<b>4)</b> Ramo da direita (40 Ω e 20 Ω):"
+              "html": "<b>5)</b> Ramo da direita (40 Ω + 20 Ω):"
             },
             {
               "t": "eq",
-              "tex": "i = \\dfrac{12}{60} = 0,2\\ \\text{A}"
+              "tex": "i_{2} = \\dfrac{U}{R} = \\dfrac{12}{40 + 20} = 0,2\\ \\text{A}"
             },
             {
               "t": "eq",
@@ -540,7 +660,7 @@
             },
             {
               "t": "texto",
-              "html": "<b>5)</b> Por fim, a diferença:"
+              "html": "<b>6)</b> Por fim, a diferença:"
             },
             {
               "t": "eq",
@@ -558,6 +678,8 @@
             "mostrar": [
               "circuito",
               "rs",
+              "i1",
+              "i2",
               "vab"
             ]
           }
@@ -567,5 +689,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-14T21:30:00-03:00",
-  "atualizadoEm": "2026-12-14T21:30:00-03:00"
+  "atualizadoEm": "2026-12-14T21:30:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Apresente a lei de ohm antes de i = ... e também indique a corrente para que o aluno visualize que os resistores estão em série, por isso a soma.",
+    "atualizadoEm": "2026-12-19T02:41:00Z"
+  }
 }

@@ -20,6 +20,11 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   circuito da maquete redesenhado, com cada lâmpada queimada (2026 Q95), F × t no colapso do átomo (Q97),
   diagrama de fases (Q108), ponte com o sensor (Q112), tubo em U antes e depois (Q116) e leitura do espectro
   de absorção em 650 nm (Q125).
+- Revisão do Lucas: 23 aprovadas; 7 refeitas e de volta à revisão — 2016 Q61 (circuitos tradicionais de A–B e
+  de B–C construídos na animação, com os caminhos em cores), Q64 (nanopartícula girando no campo alternado),
+  Q69 (carrinhos animados no trilho); 2026 Q104 (corda vibrando no modo fundamental, λ = 2L, λ₁ e λ₂, mesma
+  velocidade e só então f₁λ₁ = f₂λ₂), Q111 (antes e depois da fusão desenhados), Q112 (lei de Ohm antes de
+  i = U/R e as correntes de cada ramo desenhadas) e Q122 ("pedonalidade", como no gráfico).
 - ENEM 2017 Q111: resolução comentada corrigida (o 30 Ω fica em paralelo com o 60 Ω de cima, não entre os
   nós de cima e de baixo); o gabarito (D) não muda.
 - CLAUDE.md: regra 7 — erro ou possível mudança não pedida é apontada na conversa e só é feita com a
