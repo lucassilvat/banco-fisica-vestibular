@@ -183,6 +183,10 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 }
 @keyframes apIn { to { opacity: 1; transform: none; } }
 .ap-body.sem-cena { grid-template-columns: minmax(0, 1fr); }
+/* Resolução animada abaixo da questão (teste v2.35.0): o aluno rola a página e volta ao enunciado */
+.ap.inline { width: 100%; max-height: none; margin-top: 16px; box-shadow: none; border: 1px solid var(--line); scroll-margin-top: 12px; }
+.ap.inline .aula-lousa { max-height: 75vh; }
+.anim-modo { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted, #667); cursor: pointer; user-select: none; }
 .ap-body.sem-cena .ap-stage { display: none; }
 .aula-abas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .aula-aba { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: 0.86rem; }
@@ -318,7 +322,7 @@ const TOPIC = new Map();
 AREAS.forEach(([area, list]) => list.forEach(name => TOPIC.set(slug(name), { name, area })));
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const $ = id => document.getElementById(id);
-const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, rev: new Map(), revFiltro: "" };
+const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "" };
 
 function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -641,7 +645,10 @@ function renderViewer() {
   const res = el("div", { class: "res-wrap" });
   const tbtn = el("button", { class: "btn", type: "button", text: state.showRes ? "Ocultar resolução" : "Ver resolução", "aria-expanded": state.showRes ? "true" : "false", onclick: () => { state.showRes = !state.showRes; renderViewer(); } });
   const rot = state.anims.get(q._id);
+  const modo = el("input", { type: "checkbox" }); modo.checked = state.animInline;
+  modo.addEventListener("change", () => { state.animInline = modo.checked; store("bfv-anim-inline", state.animInline); if (state.aulaInline) state.aulaInline.fechar(); });
   res.append(el("div", { class: "res-actions" }, tbtn, rot ? el("button", { class: "btn anim-btn", type: "button", text: "Resolução animada", title: "Passo a passo animado, com os conceitos físicos", onclick: () => openPlayer(q, rot) }) : null,
+    rot && rot.formato === "aula" ? el("label", { class: "anim-modo", title: "Mostra a resolução animada logo abaixo da questão, em vez de numa janela" }, modo, "Abrir abaixo da questão") : null,
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
   if (REVISAO && rot) res.append(revPanel(q));
   if (state.showRes) {
@@ -657,6 +664,7 @@ function renderViewer() {
   (q.topicos || []).filter(t => TOPIC.has(t)).forEach(t => foot.append(el("span", { class: "tag" + (state.sel.has(t) ? " hit" : ""), text: TOPIC.get(t).name })));
   if (q.origem) foot.append(el("span", { class: "orig", text: "Fonte: " + q.origem }));
   box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, foot));
+  if (state.aulaInline) { if (state.aulaInline.id === q._id) box.append(state.aulaInline.node); else state.aulaInline.fechar(); }
 }
 
 function toggleList(id, on) {
@@ -1911,7 +1919,12 @@ CENAS["diagrama"] = (svg, P) => {
 
 /* Player: abre o roteiro de uma questão num painel com a cena à esquerda e o passo à direita. */
 function openPlayer(q, rot) {
-  if (rot.formato === "aula") return openAula(q, rot);
+  if (rot.formato === "aula") {
+    if (!state.animInline) return openAula(q, rot);
+    if (state.aulaInline && state.aulaInline.id === q._id) { state.aulaInline.node.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    if (state.aulaInline) state.aulaInline.fechar();
+    return openAula(q, rot, true);
+  }
   const fab = CENAS[rot.cena && rot.cena.modelo];
   if (!fab) { toast("Esta resolução animada usa um modelo de cena que o app ainda não conhece."); return; }
   const ov = el("div", { class: "ap-overlay" });
@@ -1981,9 +1994,10 @@ function openPlayer(q, rot) {
 /* Resolução no formato "aula" (v2.15.0): cadência de professor. Cada tela mostra seus blocos um a um
    (texto, equação, gabarito); uma equação pode derivar da anterior riscando trechos (cancelar) ou
    levando trechos para a nova posição (mover), usando \marca{id}{...}. Métodos em abas. */
-function openAula(q, rot) {
-  const ov = el("div", { class: "ap-overlay" });
-  const dlg = el("section", { class: "ap aula", role: "dialog", "aria-modal": "true", "aria-label": "Resolução animada" });
+function openAula(q, rot, inline = false) {
+  const ov = inline ? null : el("div", { class: "ap-overlay" });
+  const dlg = inline ? el("section", { class: "ap aula inline", role: "region", "aria-label": "Resolução animada", tabindex: "-1" })
+                     : el("section", { class: "ap aula", role: "dialog", "aria-modal": "true", "aria-label": "Resolução animada" });
   const close = el("button", { class: "btn ghost", type: "button", text: "Fechar" });
   const abas = el("div", { class: "aula-abas", role: "tablist" });
   dlg.append(el("header", {}, el("div", {}, el("h2", { text: rot.titulo }), el("div", { class: "ap-sub", text: "Resolução animada · " + label(q) }), abas), close));
@@ -1996,7 +2010,7 @@ function openAula(q, rot) {
   const again = el("button", { class: "btn ghost", type: "button", text: "↻ Repetir tela" });
   const pos = el("span", { class: "aula-pos" });
   dlg.append(el("footer", {}, pos, el("div", { class: "ap-nav" }, again, prev, next)));
-  ov.append(dlg); document.body.append(ov);
+  if (inline) $("viewer").append(dlg); else { ov.append(dlg); document.body.append(ov); }
   let cena = null;
   if (rot.cena && CENAS[rot.cena.modelo]) { try { cena = CENAS[rot.cena.modelo](svg, rot.cena.parametros || {}); Object.values(cena.el).forEach(n => n.classList.add("ae")); } catch (e) { console.warn(e); cena = null; } }
   const telas = [];
@@ -2059,17 +2073,23 @@ function openAula(q, rot) {
     prev.disabled = k === 0; next.disabled = k === telas.length - 1;
   }
   const completar = () => { if (fila.length) { mostrar(cur, false); return true; } return false; };
-  const fechar = () => { limpar(); if (cena) cena.stop(); ov.remove(); document.removeEventListener("keydown", tecla, true); state.player = null; };
+  const fechar = () => {
+    limpar(); if (cena) cena.stop();
+    if (inline) { dlg.remove(); state.aulaInline = null; }
+    else { ov.remove(); document.removeEventListener("keydown", tecla, true); state.player = null; }
+  };
   const tecla = e => {
     if (e.key === "Escape") { e.stopPropagation(); fechar(); }
     else if (e.key === "ArrowRight") { e.stopPropagation(); e.preventDefault(); if (!completar() && cur < telas.length - 1) mostrar(cur + 1); }
     else if (e.key === "ArrowLeft") { e.stopPropagation(); e.preventDefault(); if (cur > 0) mostrar(cur - 1, false); }
   };
-  document.addEventListener("keydown", tecla, true);
-  close.onclick = fechar; ov.addEventListener("click", e => { if (e.target === ov) fechar(); });
+  // embutida: as setas só valem com o foco dentro da resolução (fora dela, continuam trocando de questão)
+  if (inline) dlg.addEventListener("keydown", tecla); else document.addEventListener("keydown", tecla, true);
+  close.onclick = fechar; if (ov) ov.addEventListener("click", e => { if (e.target === ov) fechar(); });
   prev.onclick = () => mostrar(cur - 1, false); next.onclick = () => { if (!completar()) mostrar(cur + 1); }; again.onclick = () => mostrar(cur, true);
-  state.player = { fechar };
-  mostrar(0); next.focus();
+  if (inline) state.aulaInline = { id: q._id, node: dlg, fechar }; else state.player = { fechar };
+  mostrar(0);
+  if (inline) { next.focus({ preventScroll: true }); dlg.scrollIntoView({ behavior: "smooth", block: "start" }); } else next.focus();
 }
 
 /* Modo site estático: questões em questoes.json e download do .docx direto pelo navegador. */
