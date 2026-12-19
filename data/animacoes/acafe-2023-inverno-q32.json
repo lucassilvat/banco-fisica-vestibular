@@ -1,0 +1,317 @@
+{
+  "id": "acafe-2023-inverno-q32",
+  "formato": "aula",
+  "titulo": "A cabeça inclinada sobre o celular",
+  "conceitos": [
+    "Equilíbrio do corpo extenso",
+    "Momento de uma força"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "esq": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                170
+              ],
+              [
+                480,
+                170
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 170,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 396,
+            "y": 156,
+            "txt": "S",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "cota",
+            "de": [
+              80,
+              120
+            ],
+            "para": [
+              400,
+              120
+            ],
+            "cor": "#111111",
+            "txt": "8 cm",
+            "rot_em": [
+              240.0,
+              110
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              400,
+              120
+            ],
+            "para": [
+              480,
+              120
+            ],
+            "cor": "#111111",
+            "txt": "2 cm",
+            "rot_em": [
+              440.0,
+              110
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              170
+            ],
+            "para": [
+              80,
+              280
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "rot_em": [
+              92,
+              270
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 170,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              480,
+              170
+            ],
+            "para": [
+              558.0,
+              274.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "F",
+            "sub": "m",
+            "rot_em": [
+              568.0,
+              278.0
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                480,
+                170
+              ],
+              [
+                580,
+                170
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              480,
+              170
+            ],
+            "de": 0,
+            "ate": 53.13,
+            "r": 36,
+            "cor": "#2a6fb0",
+            "rotulo": "α"
+          },
+          {
+            "t": "seta",
+            "de": [
+              472.0,
+              224.0
+            ],
+            "para": [
+              400,
+              170
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3.5,
+            "rotulo": "F",
+            "sub": "c",
+            "rot_em": [
+              462.0,
+              250.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              400,
+              170
+            ],
+            "de": 0,
+            "ate": 36.87,
+            "r": 34,
+            "cor": "#1f8a3a",
+            "rotulo": "θ",
+            "dist": 16
+          }
+        ],
+        "comp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                558,
+                170
+              ],
+              [
+                558,
+                274
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "rotulo",
+            "x": 530,
+            "y": 330,
+            "txt": "Fm sen α (braço 2 cm)",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 130,
+            "y": 310,
+            "txt": "braço 8 cm",
+            "cor": "peso"
+          }
+        ]
+      },
+      "altura": 420
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Momentos em relação a S",
+      "telas": [
+        {
+          "titulo": "Os braços",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Tomando os momentos em relação a S: a força \\(\\vec{F}_{c}\\) passa por S e não gira a cabeça."
+            },
+            {
+              "t": "texto",
+              "html": "O peso <i>P</i> = 50 N age a 8 cm de S. A força muscular age na ponta, a 10 − 8 = 2 cm de S, e só a sua componente vertical tem braço de 2 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m,y} = F_{m} \\sen\\alpha"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esq",
+              "comp"
+            ]
+          }
+        },
+        {
+          "titulo": "A força muscular",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Equilíbrio de rotação: os momentos se anulam."
+            },
+            {
+              "t": "eq",
+              "tex": "P \\cdot 8 = F_{m} \\sen\\alpha \\cdot 2"
+            },
+            {
+              "t": "eq",
+              "tex": "50 \\cdot 8 = F_{m} \\cdot 0,8 \\cdot 2"
+            },
+            {
+              "t": "eq",
+              "tex": "400 = 1,6\\, F_{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = 250\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esq",
+              "comp"
+            ]
+          }
+        },
+        {
+          "titulo": "A força da coluna",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Na horizontal, as componentes se equilibram:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} \\cos\\theta = F_{m} \\cos\\alpha"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} \\cdot 0,8 = 250 \\cdot 0,6"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} = \\dfrac{150}{0,8} = 187,5\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "esq"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

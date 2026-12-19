@@ -1,0 +1,568 @@
+{
+  "id": "acafe-2025-inverno-q31",
+  "formato": "aula",
+  "titulo": "As bolhas de nitrogênio",
+  "conceitos": [
+    "Equação de Clapeyron",
+    "Gases ideais"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "tabela": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 40,
+            "txt": "Risco clínico por volume da bolha",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 60,
+            "w": 140,
+            "h": 48,
+            "cor": "#eef2f7",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 90,
+            "txt": "Volume (mL)",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 60,
+            "w": 160,
+            "h": 48,
+            "cor": "#eef2f7",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 90,
+            "txt": "Artéria cerebral",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 60,
+            "w": 160,
+            "h": 48,
+            "cor": "#eef2f7",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 90,
+            "txt": "Ventrículo direito",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 60,
+            "w": 160,
+            "h": 48,
+            "cor": "#eef2f7",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 90,
+            "txt": "Veia cava/pulmão",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 108,
+            "w": 140,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 138,
+            "txt": "até 0,5",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 108,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 138,
+            "txt": "moderado",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 108,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 138,
+            "txt": "nenhum",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 108,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 138,
+            "txt": "nenhum",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 156,
+            "w": 140,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 186,
+            "txt": "0,5 – 10",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 156,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 186,
+            "txt": "alto",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 156,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 186,
+            "txt": "baixo",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 156,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 186,
+            "txt": "nenhum",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 204,
+            "w": 140,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 234,
+            "txt": "10 – 20",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 204,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 234,
+            "txt": "grave",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 204,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 234,
+            "txt": "alto",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 204,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 234,
+            "txt": "baixo",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 252,
+            "w": 140,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 282,
+            "txt": "20 – 50",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 252,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 282,
+            "txt": "grave",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 252,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 282,
+            "txt": "grave",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 252,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 282,
+            "txt": "moderado",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 300,
+            "w": 140,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 80.0,
+            "y": 330,
+            "txt": "> 50",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 300,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 230.0,
+            "y": 330,
+            "txt": "extremo",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 310,
+            "y": 300,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 390.0,
+            "y": 330,
+            "txt": "extremo",
+            "tam": 14,
+            "negrito": false
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 300,
+            "w": 160,
+            "h": 48,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 550.0,
+            "y": 330,
+            "txt": "extremo",
+            "tam": 14,
+            "negrito": false
+          }
+        ],
+        "faixa": [
+          {
+            "t": "ret",
+            "x": 10,
+            "y": 252,
+            "w": 620,
+            "h": 48,
+            "cor": "rgba(224,138,30,0.25)",
+            "borda": "#e08a1e",
+            "larg": 3
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 378,
+            "txt": "25,4 mL está entre 20 e 50 mL",
+            "cor": "#e08a1e"
+          }
+        ],
+        "riscos": [
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 252,
+            "w": 320,
+            "h": 48,
+            "cor": "rgba(200,50,30,0.18)",
+            "borda": "#c8321e",
+            "larg": 3
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Clapeyron",
+      "telas": [
+        {
+          "titulo": "O volume de cada bolha",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Cada bolha tem um terço do gás:"
+            },
+            {
+              "t": "eq",
+              "tex": "n = \\dfrac{0,003}{3} = 0,001\\ \\text{mol}"
+            },
+            {
+              "t": "texto",
+              "html": "na superfície (<i>p</i> = 1 atm), à temperatura corporal <i>T</i> = 37 + 273 = 310 K."
+            },
+            {
+              "t": "eq",
+              "tex": "p\\, V = n\\, R\\, T"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{n\\, R\\, T}{p}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{0,001 \\cdot 0,082 \\cdot 310}{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "V \\approx 0,0254\\ \\text{L} = 25,4\\ \\text{mL}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina A e B."
+            }
+          ]
+        },
+        {
+          "titulo": "A leitura da tabela",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Na tabela, 25,4 mL está na faixa de 20 a 50 mL:"
+            },
+            {
+              "t": "texto",
+              "html": "artéria cerebral (1): <b>grave</b>; ventrículo direito (2): <b>grave</b>; veia cava/pulmão (3): moderado."
+            },
+            {
+              "t": "texto",
+              "html": "Risco grave ou extremo só nos casos (1) e (2)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "tabela",
+              "faixa",
+              "riscos"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

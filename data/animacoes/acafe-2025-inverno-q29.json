@@ -1,0 +1,126 @@
+{
+  "id": "acafe-2025-inverno-q29",
+  "formato": "aula",
+  "titulo": "Física e Matemática na Medicina",
+  "conceitos": [
+    "Gráficos de grandezas físicas",
+    "Impulso"
+  ],
+  "metodos": [
+    {
+      "nome": "Proposição por proposição",
+      "telas": [
+        {
+          "titulo": "Proposição I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "A leitura de um eletrocardiograma pode ser interpretada como um gráfico da corrente elétrica em função do tempo. A forma da curva lembra funções periódicas, e a área sob o gráfico representa a quantidade de carga elétrica que atravessa o coração, naquele intervalo de tempo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Num gráfico de corrente × tempo, a área sob a curva é a carga, pois"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = i\\, \\Delta t"
+            },
+            {
+              "t": "texto",
+              "html": "e o traçado do eletrocardiograma lembra uma função periódica. Assim a banca considerou a proposição correta."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "A curva volume-tempo, representada no gráfico de volume por tempo obtido na espirometria, corresponde a uma função constante, já que durante a respiração o volume de ar nos pulmões se mantém praticamente inalterado."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Na respiração, o volume de ar nos pulmões varia o tempo todo (inspiração e expiração): o gráfico não é constante."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "A interpretação da tomografia depende, exclusivamente, de conhecimentos em Química e Biologia, já que os gráficos gerados — como os de intensidade da radiação por posição — não exigem análise matemática ou física, por parte do profissional da saúde."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A tomografia se baseia na atenuação da radiação (Física) e na reconstrução matemática das imagens."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "A inclinação de um gráfico de impulso por velocidade revela a massa de um corpo, conceito aplicado em fisioterapia e medicina esportiva para avaliar o controle de força e desempenho muscular, por meio de plataformas de força."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O impulso é igual à variação da quantidade de movimento:"
+            },
+            {
+              "t": "eq",
+              "tex": "I = m\\, \\Delta v"
+            },
+            {
+              "t": "texto",
+              "html": "Num gráfico de impulso × velocidade, a inclinação é a massa."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "Funções periódicas são pouco úteis na Medicina, já que os ritmos biológicos, como frequência cardíaca e respiratória, apresentam variações imprevisíveis e não seguem padrões regulares."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os ritmos cardíaco e respiratório são aproximadamente periódicos e são descritos por funções periódicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Apenas as proposições I e IV estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "acafe-2025-verao-q34",
+  "formato": "aula",
+  "titulo": "A força centrípeta no ciclismo de pista",
+  "conceitos": [
+    "Movimento circular uniforme",
+    "Resultante centrípeta"
+  ],
+  "metodos": [
+    {
+      "nome": "Resultante centrípeta",
+      "telas": [
+        {
+          "titulo": "A força centrípeta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> No movimento circular uniforme, a resultante é centrípeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} = m\\, a_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "a_{c} = \\dfrac{v^{2}}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Como <i>v</i> = <i>ωR</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "a_{c} = \\dfrac{(\\omega R)^{2}}{R} = \\dfrac{\\omega^{2} R^{\\marca{a}{2}}}{\\marca{b}{R}}"
+            },
+            {
+              "t": "eq",
+              "tex": "a_{c} = \\omega^{2} R",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} = m\\, \\omega^{2} R"
+            }
+          ]
+        },
+        {
+          "titulo": "As outras alternativas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A centrípeta é a <b>resultante</b> das forças reais (normal, atrito, peso): não se soma a elas, nem é, em geral, igual só à normal. As outras alternativas misturam a resultante com uma de suas componentes."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

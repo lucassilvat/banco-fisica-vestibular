@@ -1,0 +1,126 @@
+{
+  "id": "acafe-2024-verao-q35",
+  "formato": "aula",
+  "titulo": "O “rabo quente” em 110 V",
+  "conceitos": [
+    "Potência elétrica",
+    "Calorimetria",
+    "Segunda lei de Ohm"
+  ],
+  "metodos": [
+    {
+      "nome": "Potência e resistência",
+      "telas": [
+        {
+          "titulo": "O calor necessário",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Um litro de água tem 1 000 g. Calor para ir de 25 °C a 100 °C (ebulição ao nível do mar):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 1\\,000 \\cdot 1 \\cdot 75 = 75\\,000\\ \\text{cal}"
+            },
+            {
+              "t": "texto",
+              "html": "Em joules (1 cal = 4 J):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 300\\,000\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo de aquecimento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Em 220 V, a potência é 750 W:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t_{1} = \\dfrac{300\\,000}{750} = 400\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em 110 V, com o mesmo resistor:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{U^{2}}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "Com a tensão pela metade, a potência cai para 1/4:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{2} = \\dfrac{750}{4} = 187,5\\ \\text{W}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t_{2} = \\dfrac{300\\,000}{187,5} = 1\\,600\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "O tempo <b>aumentou</b> 1 600 − 400 = 1 200 s = 20 min."
+            }
+          ]
+        },
+        {
+          "titulo": "O novo resistor",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Para voltar aos 750 W em 110 V, a nova resistência deve ser"
+            },
+            {
+              "t": "eq",
+              "tex": "R' = \\dfrac{110^{2}}{750}"
+            },
+            {
+              "t": "texto",
+              "html": "enquanto a original é <i>R</i> = 220<sup>2</sup>/750. Dividindo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{R'}{R} = \\dfrac{110^{2}}{220^{2}} = \\left(\\dfrac{1}{2}\\right)^{2} = \\dfrac{1}{4}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>5)</b> Mesmo material e mesma seção: pela segunda lei de Ohm,"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{\\rho\\, L}{A}"
+            },
+            {
+              "t": "texto",
+              "html": "a resistência é proporcional ao comprimento: <i>L</i>' = <i>L</i>/4. O comprimento <b>diminui 75%</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

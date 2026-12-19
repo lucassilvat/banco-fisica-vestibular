@@ -1,0 +1,113 @@
+{
+  "id": "acafe-2024-inverno-q31",
+  "formato": "aula",
+  "titulo": "O menino remando a canoa",
+  "conceitos": [
+    "Leis de Newton"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "O movimento da canoa pode ser explicado pela 3ª Lei de Newton, conhecida como a lei da Ação e Reação."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O remo empurra a água para trás, e a água empurra o remo (e o conjunto menino-canoa) para a frente: ação e reação."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "Como a força de reação a remada da canoa é feita sobre o menino, a sua aceleração só depende da sua massa, sendo tanto menor quanto menor for a massa do menino."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A força da água age sobre o conjunto menino + canoa: a aceleração depende da massa total, e seria <b>maior</b> (não menor) para massa menor:"
+            },
+            {
+              "t": "eq",
+              "tex": "a = \\dfrac{F}{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Desprezando qualquer tipo de atrito, caso o menino em movimento com o barco pare de remar, ele tenderá a permanecer em movimento retilíneo com velocidade constante."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Sem atrito e sem força resultante, o conjunto mantém velocidade constante em linha reta (inércia)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "Como o menino é puxado para baixo pelo seu peso, a reação ao peso do menino é provocada pela canoa sobre ele, sendo o sentido de baixo para cima."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O peso é a Terra puxando o menino; a reação é o menino puxando a <b>Terra</b>. A força da canoa sobre ele é a normal, que não forma par ação-reação com o peso."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "A dificuldade que o menino encontra de iniciar seu movimento juntamente com a canoa é explicada pela 1ª lei de Newton."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A resistência a sair do repouso é a inércia, descrita pela 1ª lei de Newton."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "São verdadeiras I, III e V: três sentenças."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

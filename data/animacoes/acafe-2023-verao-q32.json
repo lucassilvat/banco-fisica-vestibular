@@ -1,0 +1,442 @@
+{
+  "id": "acafe-2023-verao-q32",
+  "formato": "aula",
+  "titulo": "O megafone e o decibelímetro",
+  "conceitos": [
+    "Nível sonoro (decibel)",
+    "Intensidade sonora",
+    "Potência elétrica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circ": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                90
+              ],
+              [
+                60,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                200
+              ],
+              [
+                60,
+                300
+              ],
+              [
+                240,
+                300
+              ],
+              [
+                240,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                90
+              ],
+              [
+                125,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                175,
+                90
+              ],
+              [
+                240,
+                90
+              ],
+              [
+                240,
+                150
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                160
+              ],
+              [
+                60,
+                174.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                186.0
+              ],
+              [
+                60,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                44,
+                174.0
+              ],
+              [
+                76,
+                174.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                52,
+                186.0
+              ],
+              [
+                68,
+                186.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 40,
+            "y": 175,
+            "txt": "150 V",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 82,
+            "y": 172,
+            "txt": "+",
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 90,
+            "r": 22,
+            "cor": "#dfe6f2",
+            "borda": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 97,
+            "txt": "A",
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "tam": 17
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240,
+                150
+              ],
+              [
+                240.0,
+                168.0
+              ],
+              [
+                231.0,
+                172.4
+              ],
+              [
+                249.0,
+                176.8
+              ],
+              [
+                231.0,
+                181.2
+              ],
+              [
+                249.0,
+                185.6
+              ],
+              [
+                231.0,
+                190.0
+              ],
+              [
+                249.0,
+                194.4
+              ],
+              [
+                231.0,
+                198.8
+              ],
+              [
+                249.0,
+                203.2
+              ],
+              [
+                231.0,
+                207.6
+              ],
+              [
+                240.0,
+                212.0
+              ],
+              [
+                240,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 256,
+            "y": 196,
+            "txt": "R",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "start"
+          },
+          {
+            "t": "caminho",
+            "d": "M280.0,160.0 L300.0,160.0 L380.0,100.0 L380.0,280.0 L300.0,220.0 L280.0,220.0 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#e6e6e6"
+          }
+        ],
+        "onda": [
+          {
+            "t": "caminho",
+            "d": "M410,138 A60,60 0 0 1 410,242",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M435,95 A110,110 0 0 1 435,285",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M460,51 A160,160 0 0 1 460,329",
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "preench": null
+          },
+          {
+            "t": "cota",
+            "de": [
+              380,
+              190
+            ],
+            "para": [
+              590,
+              190
+            ],
+            "cor": "#111111",
+            "txt": "d = 10 m",
+            "rot_em": [
+              500,
+              180
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 120,
+            "txt": "110 dB",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "end",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "altura": 380
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Do som ao circuito",
+      "telas": [
+        {
+          "titulo": "A intensidade",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A intensidade a 10 m, pela definição do nível sonoro:"
+            },
+            {
+              "t": "eq",
+              "tex": "N = 10 \\log \\dfrac{I}{I_{0}}"
+            },
+            {
+              "t": "eq",
+              "tex": "110 = 10 \\log \\dfrac{I}{10^{-12}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\log \\dfrac{I}{10^{-12}} = 11"
+            },
+            {
+              "t": "texto",
+              "html": "O 11 é o expoente da base 10:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{I}{10^{-12}} = 10^{11}"
+            },
+            {
+              "t": "eq",
+              "tex": "I = 10^{-1}\\ \\text{W/m}^{2}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circ",
+              "onda"
+            ]
+          }
+        },
+        {
+          "titulo": "A potência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O som se espalha em todas as direções, sobre uma esfera de raio <i>d</i> = 10 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\dfrac{P}{4\\pi d^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{som}} = I \\cdot 4\\pi d^{2} = 10^{-1} \\cdot 4 \\cdot 3 \\cdot 10^{2} = 120\\ \\text{W}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Só 80% da energia do circuito vira som:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{\\text{total}} = \\dfrac{120}{0,8} = 150\\ \\text{W}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circ",
+              "onda"
+            ]
+          }
+        },
+        {
+          "titulo": "O amperímetro e a resistência",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A leitura do amperímetro:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = U\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "150 = 150\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 1,0\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>5)</b> Os outros 20% (30 W) são dissipados na resistência interna:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{d} = R\\, i^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "30 = R \\cdot 1^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = 30\\ \\Omega"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circ",
+              "onda"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

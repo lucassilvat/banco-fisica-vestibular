@@ -1,0 +1,245 @@
+{
+  "id": "acafe-2023-verao-q31",
+  "formato": "aula",
+  "titulo": "A ecografia modo-A",
+  "conceitos": [
+    "Ondas (eco)",
+    "Defeitos da visão"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "olho": [
+          {
+            "t": "circ",
+            "x": 360,
+            "y": 210,
+            "r": 130,
+            "cor": "#f6f0e6",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "caminho",
+            "d": "M232,150 Q205,210 232,270",
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "preench": null
+          },
+          {
+            "t": "texto",
+            "x": 212,
+            "y": 120,
+            "txt": "córnea",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "ret",
+            "x": 110,
+            "y": 198,
+            "w": 100,
+            "h": 24,
+            "cor": "#555555",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 250,
+            "txt": "sonda",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 210,
+            "r": 9,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 190,
+            "txt": "elemento estranho",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "cota",
+            "de": [
+              222,
+              370
+            ],
+            "para": [
+              430,
+              370
+            ],
+            "cor": "#111111",
+            "txt": "x",
+            "rot_em": [
+              326,
+              395
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                222,
+                280
+              ],
+              [
+                222,
+                360
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                430,
+                220
+              ],
+              [
+                430,
+                360
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "pulso": [
+          {
+            "t": "circ",
+            "x": 222,
+            "y": 210,
+            "r": 6,
+            "cor": "#e08a1e",
+            "borda": "#111111",
+            "larg": 1
+          }
+        ]
+      },
+      "animacoes": {
+        "eco": {
+          "alvo": "pulso",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  200,
+                  0
+                ]
+              ],
+              "duracao": 1.2
+            },
+            {
+              "pontos": [
+                [
+                  200,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 1.2
+            }
+          ],
+          "pausa": 0.8
+        }
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Eco e lacunas",
+      "telas": [
+        {
+          "titulo": "A distância",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O ultrassom vai da córnea até o elemento estranho e volta (eco): percorre 2<i>x</i> no intervalo medido."
+            },
+            {
+              "t": "eq",
+              "tex": "2x = v\\, \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "x = \\dfrac{v\\, \\Delta t}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "x = \\dfrac{1\\,500 \\cdot 0,01 \\times 10^{-3}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "x = 7,5 \\times 10^{-3}\\ \\text{m} = 7,5\\ \\text{mm}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina B e C."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "olho",
+              "pulso"
+            ],
+            "animar": [
+              "eco"
+            ]
+          }
+        },
+        {
+          "titulo": "As lacunas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Entre A e D: o astigmatismo é causado pela curvatura irregular da córnea (o alongamento do globo ocular causa a miopia) e provoca imagens distorcidas, a qualquer distância."
+            },
+            {
+              "t": "texto",
+              "html": "A sequência coerente é: 7,5 – astigmatismo – formação irregular da córnea – distorção das imagens."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}

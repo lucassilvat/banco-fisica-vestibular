@@ -1,0 +1,479 @@
+{
+  "id": "acafe-2023-verao-q35",
+  "formato": "aula",
+  "titulo": "O condutor no campo magnético",
+  "conceitos": [
+    "Força magnética sobre condutor"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "circuito": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                40
+              ],
+              [
+                490,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                40
+              ],
+              [
+                320,
+                160
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 300,
+            "y": 90,
+            "w": 40,
+            "h": 40,
+            "cor": "#dfe6f2",
+            "borda": "#2a6fb0",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 292,
+            "y": 116,
+            "txt": "dinamômetro",
+            "tam": 12,
+            "cor": "#2a6fb0",
+            "ancora": "end"
+          },
+          {
+            "t": "ret",
+            "x": 220,
+            "y": 160,
+            "w": 200,
+            "h": 22,
+            "cor": "#555555",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                171
+              ],
+              [
+                120,
+                171
+              ],
+              [
+                120,
+                360
+              ],
+              [
+                260,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                360
+              ],
+              [
+                520,
+                360
+              ],
+              [
+                520,
+                171
+              ],
+              [
+                420,
+                171
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 260,
+            "y": 344,
+            "w": 120,
+            "h": 32,
+            "cor": "#e8a33a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "ret",
+            "x": 252,
+            "y": 352,
+            "w": 8,
+            "h": 16,
+            "cor": "#bbbbbb",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 280,
+            "y": 367,
+            "txt": "+",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 396,
+            "txt": "pilha (polo + à esquerda)",
+            "tam": 12
+          }
+        ],
+        "campo": [
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 200,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 300,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 210,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 246,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 282,
+            "txt": "×",
+            "cor": "#8a8a8a",
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 540,
+            "y": 240,
+            "txt": "B (×)",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "start"
+          }
+        ],
+        "i": [
+          {
+            "t": "seta",
+            "de": [
+              120,
+              330
+            ],
+            "para": [
+              120,
+              230
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              250,
+              150
+            ],
+            "para": [
+              390,
+              150
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 146,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "middle"
+          }
+        ],
+        "F": [
+          {
+            "t": "seta",
+            "de": [
+              370,
+              160
+            ],
+            "para": [
+              370,
+              90
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "rotulo": "F",
+            "rot_em": [
+              382,
+              100
+            ]
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Regra da mão direita",
+      "telas": [
+        {
+          "titulo": "A corrente",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Sem campo magnético, a leitura do dinamômetro (5 N) é o peso do condutor."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Sentido da corrente: pela figura, o polo positivo da pilha está à esquerda. A corrente sai por ele, sobe pelo lado esquerdo e percorre o condutor da <b>esquerda para a direita</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "campo",
+              "i"
+            ]
+          }
+        },
+        {
+          "titulo": "A força magnética",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Regra da mão direita espalmada: polegar no sentido da corrente (para a direita), dedos no sentido de \\(\\vec{B}\\) (entrando no papel); a palma empurra para <b>cima</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A força magnética para cima alivia o fio: a leitura fica <b>menor</b> que 5 N. Sem valores de corrente e campo, não dá para dizer se chega a zero."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "campo",
+              "i",
+              "F"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+}
