@@ -21,6 +21,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   cabeça (Q32), pêndulo e espelho convexo (Q34), coroa e catraca (Q35).
 - Onde o gabarito oficial diverge da física ou é discutível, a resolução animada segue a comentada e avisa
   (verão 2025 Q33; inverno 2025 Q29 e Q35; verão 2026 Q29; inverno 2023 Q35).
+- Acafe Inverno 2025 Q32: incluída a figura da experiência de Joule (p. 45 do PDF da Acafe), que faltava;
+  o resto da questão não mudou.
 
 ## v2.34.0 — 2026-12-18
 
