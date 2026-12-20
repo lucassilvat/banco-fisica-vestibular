@@ -51,6 +51,12 @@ header.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: 
 .layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 24px; align-items: start; }
 .only-narrow { display: none !important; }
 @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } #filters { display: none; } #filters.open { display: block; } .only-narrow { display: inline-flex !important; } }
+/* Resolução animada aberta abaixo da questão: a coluna de filtros recolhe para a animação usar a largura toda (o botão Filtros reabre). */
+body.anim-foco .layout { grid-template-columns: minmax(0, 1fr); }
+body.anim-foco #filters:not(.open) { display: none; }
+body.anim-foco #toggleFilters { display: inline-flex !important; }
+body.anim-foco .res-wrap { max-width: none; }
+body.anim-foco .res-wrap > :not(.ap) { max-width: 75ch; }
 aside#filters { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); overflow: auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); }
 .f-head { padding: 14px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
 .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; }
@@ -2003,6 +2009,10 @@ function botaoAnim(aberto) { // atualiza o botão sem redesenhar a questão (red
   const b = document.querySelector("#viewer .anim-btn"); if (!b) return;
   b.textContent = aberto ? "Ocultar resolução animada" : "Resolução animada"; b.setAttribute("aria-expanded", aberto ? "true" : "false");
 }
+function focoAnim(on) { // recolhe (ou devolve) a coluna de filtros enquanto a resolução embutida está aberta
+  document.body.classList.toggle("anim-foco", on);
+  const f = $("filters"), b = $("toggleFilters"); f.classList.remove("open"); b.setAttribute("aria-expanded", "false");
+}
 function mostrarInteira(n) {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     const r = n.getBoundingClientRect(); if (r.bottom <= window.innerHeight) return;
@@ -2090,7 +2100,7 @@ function openAula(q, rot, inline = false) {
   const completar = () => { if (fila.length) { mostrar(cur, false); return true; } return false; };
   const fechar = (semRender = false) => {
     limpar(); if (cena) cena.stop();
-    if (inline) { dlg.remove(); state.aulaInline = null; if (!semRender) botaoAnim(false); }
+    if (inline) { dlg.remove(); state.aulaInline = null; focoAnim(false); if (!semRender) botaoAnim(false); }
     else { ov.remove(); document.removeEventListener("keydown", tecla, true); state.player = null; }
   };
   const tecla = e => {
@@ -2102,7 +2112,7 @@ function openAula(q, rot, inline = false) {
   if (inline) dlg.addEventListener("keydown", tecla); else document.addEventListener("keydown", tecla, true);
   close.onclick = fechar; if (ov) ov.addEventListener("click", e => { if (e.target === ov) fechar(); });
   prev.onclick = () => mostrar(cur - 1, false); next.onclick = () => { if (!completar()) mostrar(cur + 1); }; again.onclick = () => mostrar(cur, true);
-  if (inline) state.aulaInline = { id: q._id, node: dlg, fechar }; else state.player = { fechar };
+  if (inline) { state.aulaInline = { id: q._id, node: dlg, fechar }; focoAnim(true); } else state.player = { fechar };
   mostrar(0);
   if (inline) { next.focus({ preventScroll: true }); mostrarInteira(dlg); } else next.focus();
 }
