@@ -10,38 +10,128 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "esfera": [
+        "cordas": [
           {
-            "t": "circ",
-            "x": 320,
-            "y": 220,
-            "r": 22,
-            "cor": "#9aa7b5",
-            "borda": "#111111",
+            "t": "linha",
+            "pontos": [
+              [
+                232.5,
+                30
+              ],
+              [
+                320,
+                190
+              ]
+            ],
+            "cor": "#888888",
             "larg": 2
           },
           {
             "t": "linha",
             "pontos": [
               [
-                320,
-                10
+                597.1,
+                30
               ],
               [
                 320,
-                220
+                190
               ]
             ],
-            "cor": "#8a8a8a",
-            "larg": 1.5,
-            "tracejado": true
+            "cor": "#888888",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                30
+              ],
+              [
+                620,
+                30
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                190
+              ],
+              [
+                320,
+                358
+              ]
+            ],
+            "cor": "#888888",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 222,
+            "y": 50,
+            "txt": "1",
+            "negrito": true,
+            "tam": 14,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 570,
+            "y": 52,
+            "txt": "2",
+            "negrito": true,
+            "tam": 14,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 340,
+            "txt": "3",
+            "negrito": true,
+            "tam": 14,
+            "cor": "#666666",
+            "ancora": "end"
           },
           {
             "t": "circ",
             "x": 320,
-            "y": 220,
-            "r": 4,
+            "y": 380,
+            "r": 22,
+            "cor": "#9aa7b5",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 190,
+            "r": 6,
             "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 334,
+            "y": 212,
+            "txt": "nó",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 350,
+            "y": 386,
+            "txt": "esfera (peso P)",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "start"
           }
         ],
         "forcas": [
@@ -49,19 +139,19 @@
             "t": "seta",
             "de": [
               320,
-              220
+              190
             ],
             "para": [
-              246.4,
-              92.5
+              255.1,
+              77.5
             ],
             "cor": "#2a6fb0",
             "larg": 3.5,
             "rotulo": "T",
             "sub": "1",
             "rot_em": [
-              234.4,
-              88.5
+              243.1,
+              73.5
             ],
             "ancora": "end"
           },
@@ -69,45 +159,45 @@
             "t": "seta",
             "de": [
               320,
-              220
+              190
             ],
             "para": [
-              393.6,
-              177.5
+              384.9,
+              152.5
             ],
             "cor": "#1f8a3a",
             "larg": 3.5,
             "rotulo": "T",
             "sub": "2",
             "rot_em": [
-              405.6,
-              173.5
+              388.9,
+              140.5
             ]
           },
           {
             "t": "seta",
             "de": [
-              320,
-              220
+              328,
+              190
             ],
             "para": [
-              320,
-              390
+              328,
+              310
             ],
             "cor": "peso",
             "larg": 3.5,
             "rotulo": "T",
             "sub": "3",
             "rot_em": [
-              332,
-              384
+              340,
+              300
             ]
           },
           {
             "t": "angulo",
             "centro": [
               320,
-              220
+              190
             ],
             "de": -120,
             "ate": -90,
@@ -119,7 +209,7 @@
             "t": "angulo",
             "centro": [
               320,
-              220
+              190
             ],
             "de": -90,
             "ate": -30,
@@ -134,12 +224,12 @@
             "t": "linha",
             "pontos": [
               [
-                246.4,
-                92.5
+                255.1,
+                77.5
               ],
               [
                 320,
-                92.5
+                77.5
               ]
             ],
             "cor": "#2a6fb0",
@@ -150,12 +240,12 @@
             "t": "linha",
             "pontos": [
               [
-                393.6,
-                177.5
+                384.9,
+                152.5
               ],
               [
                 320,
-                177.5
+                152.5
               ]
             ],
             "cor": "#1f8a3a",
@@ -166,12 +256,12 @@
             "t": "linha",
             "pontos": [
               [
-                246.4,
-                92.5
+                255.1,
+                77.5
               ],
               [
-                246.4,
-                220
+                255.1,
+                190
               ]
             ],
             "cor": "#2a6fb0",
@@ -182,12 +272,12 @@
             "t": "linha",
             "pontos": [
               [
-                393.6,
-                177.5
+                384.9,
+                152.5
               ],
               [
-                393.6,
-                220
+                384.9,
+                190
               ]
             ],
             "cor": "#1f8a3a",
@@ -198,11 +288,11 @@
             "t": "seta",
             "de": [
               320,
-              220
+              190
             ],
             "para": [
-              246.4,
-              220
+              255.1,
+              190
             ],
             "cor": "#2a6fb0",
             "larg": 2.5,
@@ -212,11 +302,11 @@
             "t": "seta",
             "de": [
               320,
-              220
+              190
             ],
             "para": [
-              393.6,
-              220
+              384.9,
+              190
             ],
             "cor": "#1f8a3a",
             "larg": 2.5,
@@ -224,26 +314,28 @@
           },
           {
             "t": "texto",
-            "x": 240.4,
-            "y": 248,
+            "x": 249.1,
+            "y": 214,
             "txt": "T₁ sen 30°",
             "cor": "#2a6fb0",
             "tam": 13,
-            "negrito": true
+            "negrito": true,
+            "ancora": "end"
           },
           {
             "t": "texto",
-            "x": 399.6,
-            "y": 248,
+            "x": 390.9,
+            "y": 214,
             "txt": "T₂ sen 60°",
             "cor": "#1f8a3a",
             "tam": 13,
-            "negrito": true
+            "negrito": true,
+            "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 238.4,
-            "y": 161.3,
+            "x": 247.1,
+            "y": 138.8,
             "txt": "T₁ cos 30°",
             "cor": "#2a6fb0",
             "tam": 13,
@@ -252,13 +344,22 @@
           },
           {
             "t": "texto",
-            "x": 401.6,
-            "y": 210.8,
+            "x": 392.9,
+            "y": 183.2,
             "txt": "T₂ cos 60°",
             "cor": "#1f8a3a",
             "tam": 13,
             "negrito": true,
             "ancora": "start"
+          }
+        ],
+        "peso": [
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 330,
+            "txt": "T₃ = P",
+            "cor": "peso"
           }
         ]
       },
@@ -267,14 +368,34 @@
   },
   "metodos": [
     {
-      "nome": "Componentes",
+      "nome": "Equilíbrio do nó",
       "telas": [
+        {
+          "titulo": "O nó e o peso da esfera",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> E o peso da esfera? As cordas 1 e 2 se prendem a um <b>nó</b>, e a corda 3 desce do nó até a esfera. A esfera fica parada: a corda 3 a puxa para cima com força igual ao peso, então a tração nela é <i>T</i><sub>3</sub> = <i>P</i>."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Isolamos o nó, de massa desprezível: sobre ele só agem as três trações, e o peso da esfera chega ao nó por meio de <i>T</i><sub>3</sub>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cordas",
+              "forcas",
+              "peso"
+            ]
+          }
+        },
         {
           "titulo": "As componentes",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Os ângulos são medidos a partir da vertical. Em cada tração, o lado oposto ao ângulo é a componente horizontal, e o lado adjacente, a vertical:"
+              "html": "<b>3)</b> Os ângulos são medidos a partir da vertical. Em cada tração, o lado oposto ao ângulo é a componente horizontal, e o lado adjacente, a vertical:"
             },
             {
               "t": "eq",
@@ -287,7 +408,7 @@
           ],
           "cena": {
             "mostrar": [
-              "esfera",
+              "cordas",
               "forcas",
               "comp"
             ]
@@ -298,7 +419,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> Na horizontal, as componentes se equilibram:"
+              "html": "<b>4)</b> Na horizontal, as componentes se equilibram:"
             },
             {
               "t": "eq",
@@ -319,7 +440,7 @@
           ],
           "cena": {
             "mostrar": [
-              "esfera",
+              "cordas",
               "forcas",
               "comp"
             ]
@@ -330,7 +451,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Na vertical, as componentes para cima equilibram <i>T</i><sub>3</sub>:"
+              "html": "<b>5)</b> Na vertical, as componentes para cima equilibram <i>T</i><sub>3</sub>:"
             },
             {
               "t": "eq",
@@ -354,7 +475,7 @@
             },
             {
               "t": "texto",
-              "html": "<b>4)</b> Voltando em <i>T</i><sub>1</sub> = √3 <i>T</i><sub>2</sub>:"
+              "html": "<b>6)</b> Voltando em <i>T</i><sub>1</sub> = √3 <i>T</i><sub>2</sub>:"
             },
             {
               "t": "eq",
@@ -370,7 +491,7 @@
           ],
           "cena": {
             "mostrar": [
-              "esfera",
+              "cordas",
               "forcas",
               "comp"
             ]
@@ -381,5 +502,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Mas e o peso da bola?",
+    "atualizadoEm": "2026-12-20T15:27:06.026Z"
+  }
 }

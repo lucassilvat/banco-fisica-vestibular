@@ -520,24 +520,71 @@
         "corpo3": [
           {
             "t": "texto",
-            "x": 470,
-            "y": 320,
-            "txt": "corpo 3:",
+            "x": 506,
+            "y": 375,
+            "txt": "corpo 3 isolado",
             "negrito": true,
             "tam": 14,
-            "ancora": "end"
+            "ancora": "start"
           },
           {
-            "t": "texto",
-            "x": 478,
-            "y": 320,
-            "txt": "T₃ = P₃ = m₃ g",
-            "tam": 14,
-            "ancora": "start"
+            "t": "ret",
+            "x": 448,
+            "y": 350,
+            "w": 44,
+            "h": 40,
+            "cor": "#9aa7b5",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 470,
+            "y": 370,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              470,
+              370
+            ],
+            "para": [
+              470,
+              305
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "T",
+            "sub": "3",
+            "rot_em": [
+              482,
+              318
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              470,
+              370
+            ],
+            "para": [
+              470,
+              435
+            ],
+            "cor": "peso",
+            "larg": 3.5,
+            "rotulo": "P",
+            "sub": "3",
+            "rot_em": [
+              482,
+              428
+            ]
           }
         ]
       },
-      "altura": 400
+      "altura": 450
     }
   },
   "metodos": [
@@ -587,7 +634,11 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> Equilíbrio do corpo 3: só o fio 3 o segura."
+              "html": "<b>3)</b> Equilíbrio do corpo 3: só o fio 3 o segura, e a tração equilibra o peso."
+            },
+            {
+              "t": "eq",
+              "tex": "T_{3} = P_{3}"
             },
             {
               "t": "eq",
@@ -658,5 +709,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Faça o diagrama de corpo livre também para o corpo 3.",
+    "atualizadoEm": "2026-12-19T13:07:35.842Z"
+  }
 }

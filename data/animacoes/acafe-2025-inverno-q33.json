@@ -412,6 +412,177 @@
             ]
           }
         ],
+        "ciclo": [
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 105,
+            "r": 58,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                472,
+                105
+              ],
+              [
+                608,
+                105
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                37
+              ],
+              [
+                540,
+                173
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                105
+              ],
+              [
+                569,
+                54.8
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                105
+              ],
+              [
+                511,
+                54.8
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                511,
+                54.8
+              ],
+              [
+                569,
+                54.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                569,
+                105
+              ],
+              [
+                569,
+                54.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                511,
+                105
+              ],
+              [
+                511,
+                54.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 569,
+            "y": 54.8,
+            "r": 4,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "circ",
+            "x": 511,
+            "y": 54.8,
+            "r": 4,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              540,
+              105
+            ],
+            "de": -60,
+            "ate": 0,
+            "r": 16,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 576,
+            "y": 50,
+            "txt": "60°",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 504,
+            "y": 50,
+            "txt": "120°",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 540,
+            "y": 196,
+            "txt": "mesma altura: mesmo seno",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 12
+          }
+        ],
         "b30": [
           {
             "t": "circ",
@@ -1557,21 +1728,30 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "Para ângulos complementares, <i>θ</i> e 90° − <i>θ</i>:"
+              "html": "Para ângulos complementares, <i>θ</i> e 90° − <i>θ</i>, os dobros são 2<i>θ</i> e 180° − 2<i>θ</i>:"
             },
             {
               "t": "eq",
-              "tex": "\\sen 2(90^\\circ - \\theta) = \\sen(180^\\circ - 2\\theta) = \\sen 2\\theta"
+              "tex": "2\\,(90^\\circ - \\theta) = 180^\\circ - 2\\theta"
             },
             {
               "t": "texto",
-              "html": "O seno é o mesmo, e o alcance também (30° e 60°, por exemplo)."
+              "html": "No ciclo trigonométrico, os ângulos 2<i>θ</i> e 180° − 2<i>θ</i> são simétricos em relação ao eixo vertical: os pontos ficam na mesma altura, e o seno é essa altura (no desenho, 60° e 120°, para <i>θ</i> = 30°)."
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen(180^\\circ - 2\\theta) = \\sen 2\\theta"
+            },
+            {
+              "t": "texto",
+              "html": "Com o mesmo seno, o alcance <i>A</i> = 40 sen 2<i>θ</i> é o mesmo: os chutes de 30° e 60° caem no mesmo ponto."
             }
           ],
           "cena": {
             "mostrar": [
               "chao",
               "par",
+              "ciclo",
               "b30",
               "b60"
             ],
@@ -1691,5 +1871,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Para a afirmação II, mostre no ciclo trigonométrico que o seno de 180º - 2theta = sen2theta.",
+    "atualizadoEm": "2026-12-20T14:42:42.096Z"
+  }
 }

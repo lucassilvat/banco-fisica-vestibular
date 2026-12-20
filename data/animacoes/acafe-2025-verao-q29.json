@@ -4,8 +4,332 @@
   "titulo": "O radical livre aniônico",
   "conceitos": [
     "Força elétrica",
-    "Potencial elétrico"
+    "Potencial elétrico",
+    "Trabalho da força elétrica"
   ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "equip": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                130,
+                60
+              ],
+              [
+                130,
+                370
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                60
+              ],
+              [
+                250,
+                370
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                370,
+                60
+              ],
+              [
+                370,
+                370
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                60
+              ],
+              [
+                490,
+                370
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 130,
+            "y": 48,
+            "txt": "10 V",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 250,
+            "y": 48,
+            "txt": "20 V",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 48,
+            "txt": "30 V",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 48,
+            "txt": "40 V",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 310,
+            "y": 400,
+            "txt": "superfícies equipotenciais (valores de exemplo)",
+            "tam": 13,
+            "cor": "#8a8a8a"
+          },
+          {
+            "t": "texto",
+            "x": 130,
+            "y": 392,
+            "txt": "A",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 490,
+            "y": 392,
+            "txt": "B",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "campo": [
+          {
+            "t": "seta",
+            "de": [
+              232,
+              110
+            ],
+            "para": [
+              148,
+              110
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              232,
+              330
+            ],
+            "para": [
+              148,
+              330
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              352,
+              110
+            ],
+            "para": [
+              268,
+              110
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              352,
+              330
+            ],
+            "para": [
+              268,
+              330
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              472,
+              110
+            ],
+            "para": [
+              388,
+              110
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              472,
+              330
+            ],
+            "para": [
+              388,
+              330
+            ],
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 190,
+            "y": 100,
+            "txt": "E",
+            "cor": "#1f8a3a",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 120,
+            "txt": "E aponta para",
+            "cor": "#1f8a3a",
+            "tam": 12,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 136,
+            "txt": "o menor potencial",
+            "cor": "#1f8a3a",
+            "tam": 12,
+            "negrito": true
+          }
+        ],
+        "anion": [
+          {
+            "t": "circ",
+            "x": 130,
+            "y": 240,
+            "r": 14,
+            "cor": "#f2d6cf",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 130,
+            "y": 246,
+            "txt": "−",
+            "negrito": true,
+            "tam": 18
+          },
+          {
+            "t": "seta",
+            "de": [
+              146,
+              240
+            ],
+            "para": [
+              210,
+              240
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "rotulo": "F",
+            "rot_em": [
+              200,
+              226
+            ]
+          }
+        ]
+      },
+      "animacoes": {
+        "vai": {
+          "alvo": "anion",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.6
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  360,
+                  0
+                ]
+              ],
+              "duracao": 2.6,
+              "velocidades": [
+                0,
+                1
+              ]
+            }
+          ],
+          "pausa": 1.2
+        }
+      },
+      "altura": 420
+    }
+  },
   "metodos": [
     {
       "nome": "Alternativa por alternativa",
@@ -17,7 +341,14 @@
               "t": "texto",
               "html": "O radical é um <b>ânion</b>: tem carga negativa. Cargas de mesmo sinal se repelem; de sinais opostos se atraem."
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "equip",
+              "campo",
+              "anion"
+            ]
+          }
         },
         {
           "titulo": "Alternativa A",
@@ -83,9 +414,62 @@
             },
             {
               "t": "texto",
-              "html": "o ânion é empurrado para as regiões de <b>maior</b> potencial elétrico."
+              "html": "o ânion é empurrado para as regiões de <b>maior</b> potencial elétrico, atravessando as superfícies equipotenciais de 10 V para 40 V."
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "equip",
+              "campo",
+              "anion"
+            ],
+            "animar": [
+              "vai"
+            ]
+          }
+        },
+        {
+          "titulo": "O trabalho da força elétrica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Por que esse movimento é espontâneo? Pelo trabalho da força elétrica de A até B:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{AB} = q\\, (V_{A} - V_{B})"
+            },
+            {
+              "t": "texto",
+              "html": "No desenho, o ânion (<i>q</i> = −<i>e</i>) vai de 10 V para 40 V:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{AB} = (-e)\\,(10 - 40)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{AB} = (-e)\\,(-30) = +30\\ \\text{eV} > 0"
+            },
+            {
+              "t": "texto",
+              "html": "O trabalho é <b>positivo</b>: a força elétrica favorece o deslocamento, e o ânion vai sozinho para o maior potencial (a energia potencial elétrica diminui e a cinética aumenta)."
+            },
+            {
+              "t": "texto",
+              "html": "Com carga negativa, os dois sinais de menos se cancelam: τ > 0 sempre que <i>V</i><sub>B</sub> > <i>V</i><sub>A</sub>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "equip",
+              "campo",
+              "anion"
+            ],
+            "animar": [
+              "vai"
+            ]
+          }
         },
         {
           "titulo": "Conclusão",
@@ -108,5 +492,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "1) Crie uma animação que ajude a visualizar o movimento do ânion em uma região entre superfícies equipotenciais.\n2) Mostre que o trabalho é positivo quando a carga se movimenta para o maior potencial, e, portanto, o movimento é espontâneo.",
+    "atualizadoEm": "2026-12-20T15:01:22.086Z"
+  }
 }
