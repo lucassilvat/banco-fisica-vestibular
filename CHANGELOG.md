@@ -24,6 +24,18 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 - Acafe Inverno 2025 Q32: incluída a figura da experiência de Joule (p. 45 do PDF da Acafe), que faltava;
   o resto da questão não mudou.
 
+## v2.35.0 — 2026-12-19
+
+- App: a resolução animada no formato aula passa a abrir **logo abaixo da questão**, em vez de numa
+  janela: o aluno rola a página e volta ao enunciado com a resolução aberta. O alternador "Abrir abaixo
+  da questão", ao lado do botão, volta para a janela (a escolha fica salva no navegador). As setas do
+  teclado trocam as telas só com o foco dentro da resolução; fora dela, continuam trocando de questão.
+  A resolução abre como sanfona, logo abaixo dos botões (como "Ver resolução"), e o botão vira "Ocultar
+  resolução animada". Se ela não couber na tela, a página desce suavemente uma única vez, deixando o título da
+  resolução no alto; o botão é atualizado sem redesenhar a questão (redesenhar fazia a página pular).
+- Com a resolução aberta abaixo da questão, a coluna de filtros recolhe e a animação usa a largura toda; o
+  botão "Filtros" reabre a coluna, que volta ao fechar a resolução ou trocar de questão.
+
 ## v2.34.0 — 2026-12-18
 
 - **ENEM 2016** (1º dia, caderno 2 amarelo, Q46–Q90): 14 questões — Q46, Q51, Q54, Q56, Q59, Q61, Q64, Q69,
