@@ -1,0 +1,135 @@
+{
+  "id": "acafe-2024-inverno-q34",
+  "formato": "aula",
+  "titulo": "As ondas nos exames médicos",
+  "conceitos": [
+    "Ondas eletromagnéticas e mecânicas",
+    "Fenômenos ondulatórios"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmativa por afirmativa",
+      "telas": [
+        {
+          "titulo": "Afirmativa 1ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "1ª",
+              "html": "O raio X é classificado como uma onda eletromagnética do tipo transversal."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O raio X é onda eletromagnética, e toda onda eletromagnética é transversal."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa 2ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "2ª",
+              "html": "O fenômeno da ressonância ocorre quando uma onda apresenta uma frequência igual a frequência natural de um objeto, este fenômeno está presente também em eletrodomésticos como o forno de micro-ondas."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A definição está correta: quando a frequência da onda é igual a uma frequência natural do objeto, ele absorve energia com muita eficiência e a amplitude da oscilação cresce. É a ressonância."
+            },
+            {
+              "t": "texto",
+              "html": "No forno de micro-ondas, a ressonância aparece na <b>produção</b> das ondas (o magnétron, componente que as gera, tem cavidades ressonantes) e na <b>câmara</b> de metal, onde as ondas refletidas nas paredes formam ondas estacionárias."
+            },
+            {
+              "t": "texto",
+              "html": "Cuidado: o <b>aquecimento</b> do alimento não é ressonância da água. O forno opera em torno de 2,45 GHz, que não é uma frequência natural das moléculas de água."
+            },
+            {
+              "t": "texto",
+              "html": "O que aquece: a molécula de água é polar e tende a se alinhar com o campo elétrico da onda. Como o campo inverte de sentido bilhões de vezes por segundo, as moléculas giram sem parar, e as interações com as vizinhas transformam essa energia em agitação térmica (aquecimento dielétrico)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa 3ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "3ª",
+              "html": "O ultrassom é uma onda eletromagnética com um período superior a 5x10<sup>-5</sup> s."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O ultrassom é onda <b>mecânica</b>. Além disso, com frequência acima de 20 kHz, o período é menor que"
+            },
+            {
+              "t": "eq",
+              "tex": "T = \\dfrac{1}{2 \\times 10^{4}} = 5 \\times 10^{-5}\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "e não superior."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa 4ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "4ª",
+              "html": "As ondas de rádio, bem como as ondas sonoras, são classificadas como ondas mecânicas, por isso não se propagam no vácuo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As ondas de rádio são eletromagnéticas e se propagam no vácuo; só as sonoras são mecânicas."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa 5ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "5ª",
+              "html": "Um dos fenômenos presentes no exame de ultrassom é a reflexão ondulatória."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A ultrassonografia se baseia nos ecos: a reflexão das ondas nas interfaces entre os tecidos."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sequência, de cima para baixo: V, V, F, F, V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Elabore um pouco mais sobre a ressonância no micro-ondas. Acredito que o processo de aquecimento não seja ressonância, mas não tenho certeza. A frequência de ressonância da água não é igual à frequência do micro-ondas. Verifique isso e adicione, se for necessário, à resolução.",
+    "atualizadoEm": "2026-12-22T14:02:44.052Z"
+  }
+}

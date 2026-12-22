@@ -1,0 +1,168 @@
+{
+  "id": "acafe-2026-verao-q35",
+  "formato": "aula",
+  "titulo": "Os quatro procedimentos com o gás",
+  "conceitos": [
+    "Primeira lei da termodinâmica",
+    "Transformações gasosas"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmativa por afirmativa",
+      "telas": [
+        {
+          "titulo": "A primeira lei",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Em todas as afirmativas, usamos a primeira lei da termodinâmica:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = \\tau + \\Delta U"
+            },
+            {
+              "t": "texto",
+              "html": "com <i>τ</i> > 0 quando o gás se expande e <i>τ</i> < 0 quando é comprimido. No gás ideal, Δ<i>U</i> acompanha Δ<i>T</i>: temperatura maior, energia interna maior."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "Em P<sub>1</sub>, por ser isotérmico com gás ideal, a variação de energia interna é nula; logo, o gás realiza trabalho positivo na expansão e recebe calor."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Isotérmica: Δ<i>T</i> = 0, então Δ<i>U</i> = 0."
+            },
+            {
+              "t": "eq",
+              "tex": "Q = \\tau + 0"
+            },
+            {
+              "t": "texto",
+              "html": "Na expansão <i>τ</i> > 0, logo <i>Q</i> = <i>τ</i> > 0: o gás recebe calor."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "Em P<sub>2</sub>, por ser isocórico, o trabalho é nulo e o calor é positivo, igual ao aumento da energia interna, aumentando com isso sua pressão."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Isocórica: o volume não muda, então <i>τ</i> = 0."
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 0 + \\Delta U"
+            },
+            {
+              "t": "texto",
+              "html": "No aquecimento, <i>Q</i> > 0 é igual ao aumento da energia interna. Com <i>V</i> constante e <i>T</i> maior, pela equação"
+            },
+            {
+              "t": "eq",
+              "tex": "p\\, V = n\\, R\\, T"
+            },
+            {
+              "t": "texto",
+              "html": "a pressão aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Em P<sub>3</sub>, durante a compressão adiabática, o meio realiza trabalho sobre o gás, portanto, a energia interna diminui devido à diminuição da temperatura."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Adiabática: <i>Q</i> = 0."
+            },
+            {
+              "t": "eq",
+              "tex": "0 = \\tau + \\Delta U"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U = -\\tau"
+            },
+            {
+              "t": "texto",
+              "html": "Na compressão, <i>τ</i> < 0, então Δ<i>U</i> > 0: a energia interna e a temperatura <b>aumentam</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "Em P<sub>4</sub>, ao final do ciclo completo, a variação de energia interna é positiva; logo, a soma dos calores é maior que a soma dos trabalhos no ciclo."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Ao voltar ao estado inicial, a temperatura final é igual à inicial: no ciclo, Δ<i>U</i> = 0, e a soma dos calores é <b>igual</b> à soma dos trabalhos."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmativa V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "Em P<sub>4</sub>, como a temperatura final é igual a inicial pode-se afirmar que a temperatura não variou durante o ciclo, mantendo a energia interna constante."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Só a variação <b>total</b> da energia interna no ciclo é nula. Ao longo do ciclo, a temperatura variou: aumentou em P<sub>2</sub> e em P<sub>3</sub>, por exemplo."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Apenas as afirmativas I e II estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-20T00:18:12.872Z"
+  }
+}

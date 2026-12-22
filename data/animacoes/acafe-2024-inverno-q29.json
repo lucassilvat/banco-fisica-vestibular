@@ -1,0 +1,255 @@
+{
+  "id": "acafe-2024-inverno-q29",
+  "formato": "aula",
+  "titulo": "A velocidade média na viagem",
+  "conceitos": [
+    "Velocidade média"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "percurso": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                200
+              ],
+              [
+                580,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 60,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 580,
+            "y": 200,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 200,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 200,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 236,
+            "txt": "A",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "texto",
+            "x": 580,
+            "y": 236,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "cota",
+            "de": [
+              60,
+              150
+            ],
+            "para": [
+              260,
+              150
+            ],
+            "cor": "#111111",
+            "txt": "x",
+            "rot_em": [
+              160,
+              138
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              260,
+              150
+            ],
+            "para": [
+              460,
+              150
+            ],
+            "cor": "#111111",
+            "txt": "x",
+            "rot_em": [
+              360,
+              138
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              460,
+              150
+            ],
+            "para": [
+              580,
+              150
+            ],
+            "cor": "#111111",
+            "txt": "0,6x",
+            "rot_em": [
+              520,
+              138
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 230,
+            "txt": "30 km/h",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 230,
+            "txt": "60 km/h",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 230,
+            "txt": "20 km/h",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          }
+        ]
+      },
+      "altura": 300
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Distância e tempo totais",
+      "telas": [
+        {
+          "titulo": "A distância total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Chamando de <i>x</i> cada uma das duas primeiras partes, a terceira é 30% do que já foi percorrido (2<i>x</i>):"
+            },
+            {
+              "t": "eq",
+              "tex": "0,3 \\cdot 2x = 0,6x"
+            },
+            {
+              "t": "eq",
+              "tex": "d = x + x + 0,6x = 2,6x"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "percurso"
+            ]
+          }
+        },
+        {
+          "titulo": "O tempo total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O tempo de cada parte é Δ<i>t</i> = <i>d</i>/<i>v</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{x}{30} + \\dfrac{x}{60} + \\dfrac{0,6x}{20}"
+            },
+            {
+              "t": "texto",
+              "html": "Com o denominador comum 60:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{2x + x + 1,8x}{60} = \\dfrac{4,8x}{60} = 0,08x"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "percurso"
+            ]
+          }
+        },
+        {
+          "titulo": "A velocidade média",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A velocidade média:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{d}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{2,6\\, \\marca{a}{x}}{0,08\\, \\marca{b}{x}}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{2,6}{0,08} = 32,5\\ \\text{km/h}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "percurso"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-21T14:21:43.356Z"
+  }
+}

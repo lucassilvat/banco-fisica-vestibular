@@ -1,0 +1,390 @@
+{
+  "id": "acafe-2023-verao-q30",
+  "formato": "aula",
+  "titulo": "O potencial elétrico na membrana celular",
+  "conceitos": [
+    "Campo elétrico uniforme",
+    "Potencial elétrico"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "graf": [
+          {
+            "t": "ret",
+            "x": 254.5,
+            "y": 40,
+            "w": 141.0,
+            "h": 330,
+            "cor": "rgba(224,138,30,0.15)"
+          },
+          {
+            "t": "seta",
+            "de": [
+              90.0,
+              70.0
+            ],
+            "para": [
+              575.0,
+              70.0
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              90.0,
+              250.0
+            ],
+            "para": [
+              90.0,
+              44.0
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 570.0,
+            "y": 92.0,
+            "txt": "x",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 82.0,
+            "y": 50.0,
+            "txt": "V (mV)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 82.0,
+            "y": 215.0,
+            "txt": "−70",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 82.0,
+            "y": 75.0,
+            "txt": "0",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90.0,
+                210.0
+              ],
+              [
+                254.5,
+                210.0
+              ]
+            ],
+            "cor": "#bbbbbb",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90.0,
+                73.0
+              ],
+              [
+                254.5,
+                73.0
+              ],
+              [
+                395.5,
+                210.0
+              ],
+              [
+                560.0,
+                210.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3.5
+          },
+          {
+            "t": "texto",
+            "x": 172.2,
+            "y": 330,
+            "txt": "exterior",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 325.0,
+            "y": 330,
+            "txt": "membrana",
+            "negrito": true,
+            "tam": 14,
+            "cor": "#8a5a10"
+          },
+          {
+            "t": "texto",
+            "x": 477.8,
+            "y": 330,
+            "txt": "interior",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "cota",
+            "de": [
+              254.5,
+              360
+            ],
+            "para": [
+              395.5,
+              360
+            ],
+            "cor": "#111111",
+            "txt": "d = 80 Å",
+            "rot_em": [
+              325.0,
+              395
+            ]
+          }
+        ],
+        "campo": [
+          {
+            "t": "seta",
+            "de": [
+              266.5,
+              280
+            ],
+            "para": [
+              383.5,
+              280
+            ],
+            "cor": "#c8321e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              266.5,
+              305
+            ],
+            "para": [
+              383.5,
+              305
+            ],
+            "cor": "#c8321e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 325.0,
+            "y": 270,
+            "txt": "E",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 16
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "O campo elétrico no exterior e interior da célula é nulo."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A ddp entre dois pontos separados pela distância <i>d</i>, ao longo do campo, é:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = E\\, d"
+            },
+            {
+              "t": "texto",
+              "html": "No exterior, o potencial é o mesmo em todos os pontos: a ddp entre dois pontos quaisquer é nula. O mesmo vale para o interior."
+            },
+            {
+              "t": "eq",
+              "tex": "0 = E\\, d"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "O campo elétrico na membrana celular é constante e diferente de zero."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na membrana, o potencial varia linearmente com <i>x</i> (um segmento de reta): o campo é uniforme e diferente de zero."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf",
+              "campo"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Se a distância entre o interior e o exterior da célula é 80Å, então o campo elétrico que existe na membrana é 8,75.10<sup>6</sup> V/m."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na membrana, a ddp é <i>U</i> = 70 mV e a distância é <i>d</i> = 80 Å:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = E\\, d"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{U}{d}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{70 \\times 10^{-3}}{80 \\times 10^{-10}}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0,875 \\times 10^{7} = 8,75 \\times 10^{6}\\ \\text{V/m}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "O vetor campo elétrico na membrana é orientado do interior para o exterior da célula."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O campo aponta no sentido dos potenciais <b>decrescentes</b>: do exterior (0 mV) para o interior (−70 mV), e não o contrário."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf",
+              "campo"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "Um ânion com carga elétrica elementar(e) no interior da membrana estará submetido a uma força elétrica de módulo 1,4pN."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A força sobre uma carga elementar:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = |q|\\, E"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 1,6 \\times 10^{-19} \\cdot 8,75 \\times 10^{6} = 14 \\times 10^{-13}\\ \\text{N}"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 1,4 \\times 10^{-12}\\ \\text{N} = 1,4\\ \\text{pN}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As afirmações I, II, III e V estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "graf",
+              "campo"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Use U = Ed no lugar da fórmula apresentada logo no começo.",
+    "atualizadoEm": "2026-12-22T13:12:35.481Z"
+  }
+}

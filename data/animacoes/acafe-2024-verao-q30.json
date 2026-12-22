@@ -1,0 +1,77 @@
+{
+  "id": "acafe-2024-verao-q30",
+  "formato": "aula",
+  "titulo": "A unidade da tenacidade",
+  "conceitos": [
+    "Análise dimensional",
+    "Unidades do SI"
+  ],
+  "metodos": [
+    {
+      "nome": "Unidades fundamentais",
+      "telas": [
+        {
+          "titulo": "O joule",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O prefixo M (mega) não muda a unidade: basta analisar J/m<sup>3</sup>."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O joule é newton vezes metro, e o newton vem de <i>F</i> = <i>m a</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{J} = 1\\ \\text{N} \\cdot \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{N} = 1\\ \\text{kg} \\cdot \\text{m} \\cdot \\text{s}^{-2}"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{J} = 1\\ \\text{kg} \\cdot \\text{m}^{2} \\cdot \\text{s}^{-2}"
+            }
+          ]
+        },
+        {
+          "titulo": "Por metro cúbico",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Dividindo por m<sup>3</sup>:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\text{J}}{\\text{m}^{3}} = \\dfrac{\\text{kg} \\cdot \\text{m}^{2} \\cdot \\text{s}^{-2}}{\\text{m}^{3}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\text{J}}{\\text{m}^{3}} = \\text{kg} \\cdot \\text{m}^{-1} \\cdot \\text{s}^{-2}"
+            },
+            {
+              "t": "texto",
+              "html": "É a mesma unidade da pressão (N/m<sup>2</sup>)."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T00:45:48.138Z"
+  }
+}

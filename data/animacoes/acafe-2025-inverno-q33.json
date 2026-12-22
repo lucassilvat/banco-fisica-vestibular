@@ -1,0 +1,427 @@
+{
+  "id": "acafe-2025-inverno-q33",
+  "formato": "aula",
+  "titulo": "Os chutes das jogadoras",
+  "conceitos": [
+    "Lançamento oblíquo",
+    "Alcance horizontal"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "ciclo": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 215,
+            "r": 150,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              140,
+              215
+            ],
+            "para": [
+              510,
+              215
+            ],
+            "cor": "#111111",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              385
+            ],
+            "para": [
+              320,
+              35
+            ],
+            "cor": "#111111",
+            "larg": 1.8,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 328,
+            "y": 43,
+            "txt": "sen",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                215
+              ],
+              [
+                416.4,
+                100.1
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                215
+              ],
+              [
+                223.6,
+                100.1
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                223.6,
+                100.1
+              ],
+              [
+                416.4,
+                100.1
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                416.4,
+                215
+              ],
+              [
+                416.4,
+                100.1
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                223.6,
+                215
+              ],
+              [
+                223.6,
+                100.1
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 416.4,
+            "y": 100.1,
+            "r": 6,
+            "cor": "#2a6fb0",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 223.6,
+            "y": 100.1,
+            "r": 6,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              215
+            ],
+            "de": -50,
+            "ate": 0,
+            "r": 46,
+            "cor": "#2a6fb0",
+            "rotulo": "2α"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              215
+            ],
+            "de": -180,
+            "ate": -130,
+            "r": 46,
+            "cor": "#c8321e",
+            "rotulo": "2α"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              215
+            ],
+            "de": -130,
+            "ate": 0,
+            "r": 34,
+            "cor": "#c8321e",
+            "rotulo": "180° − 2α",
+            "dist": 40
+          },
+          {
+            "t": "texto",
+            "x": 426.4,
+            "y": 163,
+            "txt": "sen 2α",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 213.6,
+            "y": 163,
+            "txt": "sen(180° − 2α)",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "rotulo",
+            "x": 320,
+            "y": 405,
+            "txt": "mesma altura: mesmo seno",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "altura": 440
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "O alcance",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para lançamento e chegada no mesmo nível, o alcance é"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{v_{0}^{2} \\sen 2\\theta}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{20^{2} \\sen 2\\theta}{10} = 40 \\sen 2\\theta"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "Se o alcance da bola em um dos lançamentos realizados por Marta foi de 40 m, é correto afirmar que o ângulo de lançamento foi de 45º."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com alcance de 40 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "40 = 40 \\sen 2\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen 2\\theta = 1"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\theta = 90^\\circ"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta = 45^\\circ"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "Para a mesma velocidade inicial, lançamentos com ângulos complementares atingem o mesmo alcance."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Alcance para um ângulo <i>α</i> qualquer e para o complementar, 90° − <i>α</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{\\alpha} = \\dfrac{v_{0}^{2} \\sen 2\\alpha}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{90^\\circ - \\alpha} = \\dfrac{v_{0}^{2} \\sen 2(90^\\circ - \\alpha)}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{90^\\circ - \\alpha} = \\dfrac{v_{0}^{2} \\sen(180^\\circ - 2\\alpha)}{g}"
+            },
+            {
+              "t": "texto",
+              "html": "No ciclo trigonométrico, os ângulos 2<i>α</i> e 180° − 2<i>α</i> são simétricos em relação ao eixo vertical: os dois pontos ficam na mesma altura, e o seno é essa altura."
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen(180^\\circ - 2\\alpha) = \\sen 2\\alpha"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{90^\\circ - \\alpha} = A_{\\alpha}"
+            },
+            {
+              "t": "texto",
+              "html": "Os dois lançamentos têm o mesmo alcance."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "ciclo"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Para um ângulo de 60º, o alcance da bola em um chute realizado por Kerolin foi de aproximadamente 9,8 m."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Para 60°:"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 40 \\sen 120^\\circ = 40 \\cdot \\dfrac{\\sqrt{3}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 20 \\cdot 1,73 \\approx 34,6\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "e não 9,8 m."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "O movimento oblíquo pode ser analisado como a combinação de um movimento retilíneo uniforme, no eixo horizontal, e um movimento uniformemente variado no eixo vertical."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Sem resistência do ar, na horizontal não há força: movimento uniforme (MRU). Na vertical, a aceleração é <i>g</i>: movimento uniformemente variado (MUV)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "Supondo que a componente vertical da velocidade fosse de aproximadamente 14 m/s, o tempo total de voo, em um dos chutes realizados por Gabi Nunes, foi de aproximadamente 2,8 s."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na vertical, a bola sobe até <i>v</i><sub>y</sub> = 0:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{y} = v_{0y} - g\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 14 - 10\\, t_{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{s} = 1,4\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "e leva o mesmo tempo para descer:"
+            },
+            {
+              "t": "eq",
+              "tex": "t = 2 \\cdot 1,4 = 2,8\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "São verdadeiras I, II, IV e V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Para a afirmação II, não precisa desenhar a animação da bola sendo arremessada. Desenhe apenas o ciclo trigonométrico. Use a fórmula do alcance para o ângulo alfa e 90 - alfa. Mostre no ciclo trigonométrico que sen2alfa = sen(180-2alfa) para um alfa qualquer. Na afirmação iii, não precisa de desenho.",
+    "atualizadoEm": "2026-12-21T02:47:29.060Z"
+  }
+}

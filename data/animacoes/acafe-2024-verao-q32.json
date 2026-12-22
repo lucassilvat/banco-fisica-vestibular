@@ -1,0 +1,759 @@
+{
+  "id": "acafe-2024-verao-q32",
+  "formato": "aula",
+  "titulo": "A bateria ligada ao contrário",
+  "conceitos": [
+    "Geradores e receptores",
+    "Lei de Pouillet",
+    "Potência elétrica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "fios": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                90
+              ],
+              [
+                240,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240,
+                58
+              ],
+              [
+                240,
+                135
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                58
+              ],
+              [
+                400,
+                135
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                90
+              ],
+              [
+                540,
+                90
+              ],
+              [
+                540,
+                170
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240,
+                58
+              ],
+              [
+                276.0,
+                58.0
+              ],
+              [
+                284.8,
+                67.0
+              ],
+              [
+                293.6,
+                49.0
+              ],
+              [
+                302.4,
+                67.0
+              ],
+              [
+                311.2,
+                49.0
+              ],
+              [
+                320.0,
+                67.0
+              ],
+              [
+                328.8,
+                49.0
+              ],
+              [
+                337.6,
+                67.0
+              ],
+              [
+                346.4,
+                49.0
+              ],
+              [
+                355.2,
+                67.0
+              ],
+              [
+                364.0,
+                58.0
+              ],
+              [
+                400,
+                58
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240,
+                135
+              ],
+              [
+                276.0,
+                135.0
+              ],
+              [
+                284.8,
+                144.0
+              ],
+              [
+                293.6,
+                126.0
+              ],
+              [
+                302.4,
+                144.0
+              ],
+              [
+                311.2,
+                126.0
+              ],
+              [
+                320.0,
+                144.0
+              ],
+              [
+                328.8,
+                126.0
+              ],
+              [
+                337.6,
+                144.0
+              ],
+              [
+                346.4,
+                126.0
+              ],
+              [
+                355.2,
+                144.0
+              ],
+              [
+                364.0,
+                135.0
+              ],
+              [
+                400,
+                135
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                170
+              ],
+              [
+                540.0,
+                197.0
+              ],
+              [
+                531.0,
+                203.6
+              ],
+              [
+                549.0,
+                210.2
+              ],
+              [
+                531.0,
+                216.8
+              ],
+              [
+                549.0,
+                223.4
+              ],
+              [
+                531.0,
+                230.0
+              ],
+              [
+                549.0,
+                236.6
+              ],
+              [
+                531.0,
+                243.2
+              ],
+              [
+                549.0,
+                249.8
+              ],
+              [
+                531.0,
+                256.4
+              ],
+              [
+                540.0,
+                263.0
+              ],
+              [
+                540,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                290
+              ],
+              [
+                540,
+                370
+              ],
+              [
+                120,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 240,
+            "y": 90,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 90,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 30,
+            "txt": "R₁ = 6 Ω",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 170,
+            "txt": "R₂ = 3 Ω",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 556,
+            "y": 235,
+            "txt": "R₃ = 1 Ω",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                90
+              ],
+              [
+                120,
+                154.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                166.0
+              ],
+              [
+                120,
+                230
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                104,
+                154.0
+              ],
+              [
+                136,
+                154.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                112,
+                166.0
+              ],
+              [
+                128,
+                166.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 155,
+            "txt": "A",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 175,
+            "txt": "3,0 V; 0,5 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 142,
+            "y": 150,
+            "txt": "+",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start"
+          }
+        ],
+        "Bok": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                230
+              ],
+              [
+                120,
+                294.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                306.0
+              ],
+              [
+                120,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                104,
+                294.0
+              ],
+              [
+                136,
+                294.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                112,
+                306.0
+              ],
+              [
+                128,
+                306.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 295,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 315,
+            "txt": "2,0 V; 0,5 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 142,
+            "y": 290,
+            "txt": "+",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start"
+          }
+        ],
+        "Berr": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                230
+              ],
+              [
+                120,
+                294.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                306.0
+              ],
+              [
+                120,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                104,
+                306.0
+              ],
+              [
+                136,
+                306.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                112,
+                294.0
+              ],
+              [
+                128,
+                294.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 295,
+            "txt": "B",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 96,
+            "y": 315,
+            "txt": "2,0 V; 0,5 Ω",
+            "tam": 12,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 142,
+            "y": 318,
+            "txt": "+",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 210,
+            "y": 300,
+            "txt": "B invertida",
+            "cor": "#c8321e"
+          }
+        ],
+        "i_err": [
+          {
+            "t": "seta",
+            "de": [
+              562,
+              300
+            ],
+            "para": [
+              562,
+              350
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 330,
+            "txt": "i = 0,25 A",
+            "cor": "#e08a1e"
+          }
+        ],
+        "i_ok": [
+          {
+            "t": "seta",
+            "de": [
+              562,
+              300
+            ],
+            "para": [
+              562,
+              350
+            ],
+            "cor": "#e08a1e",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "rotulo",
+            "x": 500,
+            "y": 330,
+            "txt": "i = 1,25 A",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Duas situações",
+      "telas": [
+        {
+          "titulo": "A resistência do circuito",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> R<sub>1</sub> e R<sub>2</sub> estão em paralelo:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = \\dfrac{R_{1} R_{2}}{R_{1} + R_{2}} = \\dfrac{6 \\cdot 3}{6 + 3} = 2\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "Esse conjunto fica em série com R<sub>3</sub> e com as resistências internas das duas baterias:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{\\text{total}} = 2 + 1 + 0,5 + 0,5 = 4\\ \\Omega"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "fios",
+              "Bok"
+            ]
+          }
+        },
+        {
+          "titulo": "A ligação errada",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Com B invertida, as f.e.m. se opõem:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = 3,0 - 2,0 = 1,0\\ \\text{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{\\varepsilon}{R_{\\text{total}}} = \\dfrac{1,0}{4} = 0,25\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente imposta por A entra em B pelo polo positivo: B funciona como <b>receptor</b>, e a tensão nos seus terminais é maior que a f.e.m.:"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{B} = \\varepsilon_{B} + r\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "U_{B} = 2,0 + 0,5 \\cdot 0,25 = 2,125\\ \\text{V} \\approx 2,12\\ \\text{V}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina A e B."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "fios",
+              "Berr",
+              "i_err"
+            ]
+          }
+        },
+        {
+          "titulo": "A ligação correta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Ligadas corretamente, as f.e.m. se somam:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = 3,0 + 2,0 = 5,0\\ \\text{V}"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{5,0}{4} = 1,25\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Potência dissipada na resistência interna de A:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = r\\, i^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 0,5 \\cdot 1,25^{2} \\approx 0,78\\ \\text{W}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "fios",
+              "Bok",
+              "i_ok"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T01:57:58.015Z"
+  }
+}

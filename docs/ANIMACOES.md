@@ -278,6 +278,20 @@ Revisões do ENEM 2017 e 2018 (dez/2026):
 - Sem referencial não inercial (aceleração ou força centrífuga): argumentar com a resultante centrípeta
   (ENEM 2017 Q97).
 
+Revisões da Acafe 2023 a 2026 (dez/2026):
+
+- Posições medidas a partir da origem do gráfico (X<sub>0A</sub>, X<sub>0B</sub>), e não da posição inicial de um dos móveis: é
+  o que o aluno faria (Verão 2023 Q29).
+- Campo uniforme: partir de U = Ed, não de E = −ΔV/Δx (Verão 2023 Q30).
+- Raio no campo magnético: escrever F<sub>cp</sub> = mv²/R e F<sub>mag</sub> = |q|vB, igualar e só então isolar R (Inverno 2023 Q29).
+- Todo corpo cujo equilíbrio é usado ganha o seu diagrama de forças (corpo 3, Inverno 2026 Q29; condutor, Verão
+  2023 Q35). Dizer onde entra o peso quando o corpo isolado é um nó (Verão 2025 Q35).
+- Relação trigonométrica que o aluno pode não lembrar (sen(180° − 2α) = sen 2α): demonstrar no ciclo
+  trigonométrico, com ângulo genérico e sem animação ao lado (Inverno 2025 Q33).
+- Corpo em looping: gira com a pista, por dentro, mais lento no topo (Verão 2023 Q34).
+- Justificativa conceitual que basta em texto fica sem desenho nem conta extra (Verão 2025 Q29; Inverno 2023 Q34).
+- Forno de micro-ondas: o aquecimento é dielétrico, não ressonância da água (Inverno 2024 Q34).
+
 ### 7. Processo
 
 - Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de

@@ -4,6 +4,26 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.36.0 — 2026-12-19
+
+- Resoluções animadas no formato aula das 56 questões da Acafe 2023 a 2026 (verão e inverno, Q29–Q35 de
+  cada prova), todas aprovadas pelo Lucas. Questões de afirmativas (I, II, III… ou V/F) julgadas item por item,
+  com o texto literal de cada uma; questões de alternativas conceituais, alternativa por alternativa.
+- Desenhos e animações onde ajudam: esfera subindo e descendo com os trechos de 20 m e 5 m (verão 2026 Q29),
+  gota no aneurisma (Q33), circuito RC com a corrente no ramo 3 e a descarga (Q34); trações nos três corpos
+  (inverno 2026 Q29), engrenagens girando (Q32), audiograma com as leituras de cada afirmação (Q35);
+  área do impulso (verão 2025 Q30), ângulo limite (Q32), componentes das trações (Q35); tabela de risco
+  das bolhas (inverno 2025 Q31), balanço de energia de Joule (Q32), chutes de 30° e 60° (Q33); alavanca
+  do antebraço (verão 2024 Q29), baterias invertida e correta (Q32); percurso em três partes (inverno 2024
+  Q29), bolsa de soro (Q32), deflexão da carga negativa (Q35); gráfico x × t (verão 2023 Q29), potencial
+  na membrana (Q30), eco no olho (Q31), megafone (Q32), looping (Q34), condutor no campo (Q35); MCU de
+  270° e deslocamento R√2 (inverno 2023 Q29), corda com 4 ventres (Q30), seringa (Q31), momentos na
+  cabeça (Q32), pêndulo e espelho convexo (Q34), coroa e catraca (Q35).
+- Onde o gabarito oficial diverge da física ou é discutível, a resolução animada segue a comentada e avisa
+  (verão 2025 Q33; inverno 2025 Q29 e Q35; verão 2026 Q29; inverno 2023 Q35).
+- Acafe Inverno 2025 Q32: incluída a figura da experiência de Joule (p. 45 do PDF da Acafe), que faltava;
+  o resto da questão não mudou.
+
 ## v2.34.0 — 2026-12-18
 
 - **ENEM 2016** (1º dia, caderno 2 amarelo, Q46–Q90): 14 questões — Q46, Q51, Q54, Q56, Q59, Q61, Q64, Q69,

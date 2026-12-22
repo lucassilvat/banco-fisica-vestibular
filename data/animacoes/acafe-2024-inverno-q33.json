@@ -1,0 +1,93 @@
+{
+  "id": "acafe-2024-inverno-q33",
+  "formato": "aula",
+  "titulo": "A capacidade térmica do corpo com febre",
+  "conceitos": [
+    "Capacidade térmica",
+    "Calor específico"
+  ],
+  "metodos": [
+    {
+      "nome": "Calorimetria",
+      "telas": [
+        {
+          "titulo": "A capacidade térmica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A capacidade térmica é massa vezes calor específico:"
+            },
+            {
+              "t": "eq",
+              "tex": "C = m\\, c"
+            },
+            {
+              "t": "eq",
+              "tex": "C = 80 \\cdot 3,5 = 280\\ \\text{kJ/°C}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina A e B."
+            }
+          ]
+        },
+        {
+          "titulo": "A massa de água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Calor para aumentar 2 °C:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = C\\, \\Delta\\theta = 280 \\cdot 2 = 560\\ \\text{kJ}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> O calor específico da água em kJ/kg·°C:"
+            },
+            {
+              "t": "eq",
+              "tex": "c = 1\\ \\text{cal/g·°C} = 4,2\\ \\text{J/g·°C} = 4,2\\ \\text{kJ/kg·°C}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A massa de água aquecida em 2 °C com o mesmo calor:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{Q}{c\\, \\Delta\\theta}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{560}{4,2 \\cdot 2} \\approx 66,7\\ \\text{kg}"
+            },
+            {
+              "t": "texto",
+              "html": "Menor que 80 kg: a água precisa de mais calor por quilograma que o corpo."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-21T14:37:21.340Z"
+  }
+}

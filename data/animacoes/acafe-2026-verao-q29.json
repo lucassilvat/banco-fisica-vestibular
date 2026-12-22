@@ -1,0 +1,466 @@
+{
+  "id": "acafe-2026-verao-q29",
+  "formato": "aula",
+  "titulo": "A esfera de Galileu lançada para cima",
+  "conceitos": [
+    "Lançamento vertical",
+    "Velocidade escalar média"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "eixo": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                400
+              ],
+              [
+                560,
+                400
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 422,
+            "txt": "solo",
+            "tam": 13
+          },
+          {
+            "t": "seta",
+            "de": [
+              210,
+              400
+            ],
+            "para": [
+              210,
+              15.2
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 202,
+            "y": 19.2,
+            "txt": "S (m)",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                215.0
+              ],
+              [
+                216,
+                215.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 198,
+            "y": 220.0,
+            "txt": "25",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                216,
+                215.0
+              ],
+              [
+                420,
+                215.0
+              ]
+            ],
+            "cor": "#bbbbbb",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                104.0
+              ],
+              [
+                216,
+                104.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 198,
+            "y": 109.0,
+            "txt": "40",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                216,
+                104.0
+              ],
+              [
+                420,
+                104.0
+              ]
+            ],
+            "cor": "#bbbbbb",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                67.0
+              ],
+              [
+                216,
+                67.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 198,
+            "y": 72.0,
+            "txt": "45",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                216,
+                67.0
+              ],
+              [
+                420,
+                67.0
+              ]
+            ],
+            "cor": "#bbbbbb",
+            "larg": 1,
+            "tracejado": true
+          }
+        ],
+        "marcas": [
+          {
+            "t": "texto",
+            "x": 428,
+            "y": 220.0,
+            "txt": "t = 1 s",
+            "tam": 13,
+            "ancora": "start",
+            "cor": "#2a6fb0",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 428,
+            "y": 63.0,
+            "txt": "t = 3 s (v = 0)",
+            "tam": 13,
+            "ancora": "start",
+            "cor": "#2a6fb0",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 428,
+            "y": 118.0,
+            "txt": "t = 4 s",
+            "tam": 13,
+            "ancora": "start",
+            "cor": "#2a6fb0",
+            "negrito": true
+          }
+        ],
+        "sobe": [
+          {
+            "t": "cota",
+            "de": [
+              340,
+              215.0
+            ],
+            "para": [
+              340,
+              67.0
+            ],
+            "cor": "#1f8a3a",
+            "txt": "20 m",
+            "rot_em": [
+              330,
+              141.0
+            ],
+            "ancora": "end"
+          }
+        ],
+        "desce": [
+          {
+            "t": "cota",
+            "de": [
+              380,
+              67.0
+            ],
+            "para": [
+              380,
+              104.0
+            ],
+            "cor": "#c8321e",
+            "txt": "5 m",
+            "rot_em": [
+              390,
+              90.5
+            ],
+            "ancora": "start"
+          }
+        ],
+        "bola": [
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 215.0,
+            "r": 11,
+            "cor": "#9aa7b5",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ]
+      },
+      "animacoes": {
+        "voo": {
+          "alvo": "bola",
+          "tipo": "trajeto",
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 0.6
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -148.0
+                ]
+              ],
+              "duracao": 2.0,
+              "velocidades": [
+                20,
+                0
+              ]
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  -148.0
+                ],
+                [
+                  0,
+                  -111.0
+                ]
+              ],
+              "duracao": 1.0,
+              "velocidades": [
+                0,
+                10
+              ]
+            }
+          ],
+          "pausa": 1.4
+        }
+      },
+      "altura": 430
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Distância percorrida",
+      "telas": [
+        {
+          "titulo": "As funções horárias",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Orientando a trajetória para cima, a partir do solo: <i>v</i><sub>0</sub> = 30 m/s e a aceleração é <i>a</i> = −<i>g</i> = −10 m/s<sup>2</sup>."
+            },
+            {
+              "t": "eq",
+              "tex": "S = S_{0} + v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "S = 30t - 5t^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} + a\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 30 - 10t"
+            }
+          ]
+        },
+        {
+          "titulo": "A esfera muda de sentido",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A esfera para no ponto mais alto, quando <i>v</i> = 0:"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = 30 - 10t"
+            },
+            {
+              "t": "eq",
+              "tex": "t = 3\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "Ela sobe até <i>t</i> = 3 s e depois desce: entre 1 s e 4 s, a esfera <b>muda de sentido</b>. A distância percorrida é a soma da subida com a descida."
+            }
+          ]
+        },
+        {
+          "titulo": "As posições",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> As posições nos instantes que importam:"
+            },
+            {
+              "t": "eq",
+              "tex": "S(1) = 30 \\cdot 1 - 5 \\cdot 1^{2} = 25\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "S(3) = 30 \\cdot 3 - 5 \\cdot 3^{2} = 45\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "S(4) = 30 \\cdot 4 - 5 \\cdot 4^{2} = 40\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "Ela sobe de 25 m a 45 m (<b>20 m</b>) e desce de 45 m a 40 m (<b>5 m</b>):"
+            },
+            {
+              "t": "eq",
+              "tex": "d = 20 + 5 = 25\\ \\text{m}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "eixo",
+              "marcas",
+              "sobe",
+              "desce",
+              "bola"
+            ],
+            "animar": [
+              "voo"
+            ]
+          }
+        },
+        {
+          "titulo": "A velocidade escalar média",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Velocidade escalar média: distância percorrida dividida pelo intervalo de tempo."
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{d}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{25}{4 - 1} = \\dfrac{25}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} \\approx 8,3\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: a banca usou a distância percorrida. Com o deslocamento (40 − 25 = 15 m), o resultado seria 15/3 = 5,0 m/s, a alternativa B."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "eixo",
+              "marcas",
+              "sobe",
+              "desce",
+              "bola"
+            ],
+            "animar": [
+              "voo"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-19T16:56:49.671Z"
+  }
+}

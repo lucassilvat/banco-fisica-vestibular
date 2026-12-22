@@ -1,0 +1,139 @@
+{
+  "id": "acafe-2023-inverno-q34",
+  "formato": "aula",
+  "titulo": "O pêndulo do Mickey e o espelho convexo",
+  "conceitos": [
+    "Pêndulo simples",
+    "Espelhos esféricos"
+  ],
+  "metodos": [
+    {
+      "nome": "Período e imagem",
+      "telas": [
+        {
+          "titulo": "O período",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O período do pêndulo simples:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2\\pi \\sqrt{\\dfrac{L}{g}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2 \\cdot 3 \\cdot \\sqrt{\\dfrac{2,5}{10}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 6 \\cdot \\sqrt{0,25}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 6 \\cdot 0,5 = 3\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina C e D."
+            }
+          ]
+        },
+        {
+          "titulo": "A posição de Mickey em 0,75 s",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Mickey parte de A, um dos extremos, em <i>t</i> = 0. Em um período, ele vai de A até C e volta. No instante 0,75 s, passou um quarto do período:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{0,75}{3} = \\dfrac{1}{4}"
+            },
+            {
+              "t": "texto",
+              "html": "Ele está no ponto mais baixo, B. Pela figura, B fica a 5 cm do espelho: <i>p</i> = 5 cm."
+            }
+          ]
+        },
+        {
+          "titulo": "A posição da imagem",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No espelho convexo, o foco é virtual:"
+            },
+            {
+              "t": "eq",
+              "tex": "f = -\\dfrac{R}{2} = -\\dfrac{30}{2} = -15\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Pela equação de Gauss:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "-\\dfrac{1}{15} = \\dfrac{1}{5} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = -\\dfrac{1}{15} - \\dfrac{3}{15} = -\\dfrac{4}{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = -\\dfrac{15}{4} = -3,75\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "<i>p</i>' < 0: imagem virtual, atrás do espelho."
+            }
+          ]
+        },
+        {
+          "titulo": "A altura da imagem",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O aumento:"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{i}{o} = -\\dfrac{p'}{p}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = -\\dfrac{(-3,75)}{5} = 0,75"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 0,75 \\cdot 8 = 6\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "<i>A</i> > 0: imagem direita, menor que o objeto."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Não há necessidade de desenho, apenas lousa.",
+    "atualizadoEm": "2026-12-22T13:10:40.073Z"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "id": "acafe-2025-inverno-q32",
+  "formato": "aula",
+  "titulo": "A experiência de Joule",
+  "conceitos": [
+    "Conservação da energia",
+    "Calorimetria"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "barra": [
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 150,
+            "w": 560,
+            "h": 60,
+            "cor": "#eeeeee",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 134,
+            "txt": "energia mecânica inicial: 150 J",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "cin": [
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 150,
+            "w": 149.3,
+            "h": 60,
+            "cor": "rgba(42,111,176,0.35)",
+            "borda": "#2a6fb0",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 114.7,
+            "y": 186,
+            "txt": "40 J",
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 114.7,
+            "y": 238,
+            "txt": "cinética",
+            "tam": 13,
+            "cor": "#2a6fb0",
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 114.7,
+            "y": 256,
+            "txt": "(no solo)",
+            "tam": 12,
+            "cor": "#2a6fb0"
+          }
+        ],
+        "agua": [
+          {
+            "t": "ret",
+            "x": 189.3,
+            "y": 150,
+            "w": 224.0,
+            "h": 60,
+            "cor": "rgba(200,50,30,0.3)",
+            "borda": "#c8321e",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 301.3,
+            "y": 186,
+            "txt": "60 J (40%)",
+            "negrito": true,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 301.3,
+            "y": 238,
+            "txt": "calor na água",
+            "tam": 13,
+            "cor": "#c8321e",
+            "negrito": true
+          }
+        ],
+        "outras": [
+          {
+            "t": "ret",
+            "x": 413.3,
+            "y": 150,
+            "w": 186.7,
+            "h": 60,
+            "cor": "rgba(31,138,58,0.3)",
+            "borda": "#1f8a3a",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 506.7,
+            "y": 186,
+            "txt": "50 J",
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 506.7,
+            "y": 238,
+            "txt": "outras formas",
+            "tam": 13,
+            "cor": "#1f8a3a",
+            "negrito": true
+          }
+        ]
+      },
+      "altura": 300
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Balanço de energia",
+      "telas": [
+        {
+          "titulo": "A energia mecânica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Energia mecânica inicial (a massa parada a 3,0 m do solo):"
+            },
+            {
+              "t": "eq",
+              "tex": "E = m\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 5,0 \\cdot 10 \\cdot 3,0 = 150\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Ao atingir o solo, a massa ainda tem energia cinética:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = \\dfrac{m\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = \\dfrac{5,0 \\cdot 4,0^{2}}{2} = 40\\ \\text{J}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "barra",
+              "cin"
+            ]
+          }
+        },
+        {
+          "titulo": "O aquecimento da água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> 40% da energia inicial vira calor na água:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 0,4 \\cdot 150 = 60\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "Em calorias (1 cal = 4,2 J):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = \\dfrac{60}{4,2} \\approx 14,3\\ \\text{cal}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = \\dfrac{Q}{m\\, c}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = \\dfrac{14,3}{800 \\cdot 1} \\approx 0,018\\ ^\\circ\\text{C} \\approx 0,02\\ ^\\circ\\text{C}"
+            },
+            {
+              "t": "texto",
+              "html": "Isso elimina A e C."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "barra",
+              "cin",
+              "agua"
+            ]
+          }
+        },
+        {
+          "titulo": "Outras formas de energia",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O que sobra da energia inicial foi para outras formas:"
+            },
+            {
+              "t": "eq",
+              "tex": "150 - 40 - 60 = 50\\ \\text{J}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{50}{150} \\approx 0,33 = 33\\%"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "barra",
+              "cin",
+              "agua",
+              "outras"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-20T01:46:23.022Z"
+  }
+}

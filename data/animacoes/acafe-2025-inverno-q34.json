@@ -1,0 +1,123 @@
+{
+  "id": "acafe-2025-inverno-q34",
+  "formato": "aula",
+  "titulo": "Campos magnéticos",
+  "conceitos": [
+    "Campo magnético",
+    "Ímãs e materiais magnéticos"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "O vetor campo magnético em um ponto sempre tangencia as linhas de campo magnético naquele ponto, e sua direção indica o alinhamento de uma bússola ali posicionada."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O vetor campo magnético é tangente às linhas de campo em cada ponto, e a agulha da bússola se alinha com ele."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "O campo magnético criado por um fio retilíneo, percorrido por corrente elétrica, forma linhas concêntricas ao redor do fio, e sua direção pode ser determinada pela regra da mão esquerda."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "As linhas são circunferências concêntricas ao fio, mas o sentido é dado pela regra da mão <b>direita</b> (envolvente), e não da mão esquerda."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "Substâncias ferromagnéticas, como o cobalto, são fortemente atraídas por ímãs naturais, como a magnetita."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Ferro, cobalto e níquel são ferromagnéticos: são fortemente atraídos por ímãs."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "No interior de um solenoide longo, percorrido por corrente contínua, o campo magnético é praticamente uniforme e paralelo ao eixo do solenoide, com intensidade proporcional ao número de espiras por unidade de comprimento."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "No interior do solenoide longo, o campo é praticamente uniforme e paralelo ao eixo:"
+            },
+            {
+              "t": "eq",
+              "tex": "B = \\dfrac{\\mu_{0}\\, N\\, i}{L}"
+            },
+            {
+              "t": "texto",
+              "html": "proporcional ao número de espiras por unidade de comprimento, <i>N</i>/<i>L</i>."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "O polo norte geográfico da Terra coincide com seu polo norte magnético, pois é para lá que a extremidade norte da agulha da bússola aponta."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O norte da agulha é atraído por um polo <b>sul</b> magnético: perto do polo norte geográfico está o polo sul magnético da Terra. Os polos geográficos e magnéticos não coincidem."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "São verdadeiras I, III e IV."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-20T14:46:58.325Z"
+  }
+}
