@@ -294,8 +294,8 @@ Revisões da Acafe 2023 a 2026 (dez/2026):
 
 Revisões da Acafe 2021 e 2022 (dez/2026):
 
-- **Efeito Doppler**: f' = f<sub>F</sub> · (v<sub>S</sub> + v<sub>O</sub>)/(v<sub>S</sub> + v<sub>F</sub>), com um eixo imaginário que liga o observador à fonte.
-  Os sinais de v<sub>O</sub> e v<sub>F</sub> seguem o sentido desse eixo (a favor, positiva; contra, negativa). Desenhar o eixo em
+- **Efeito Doppler**: f' = f<sub>F</sub> · (v<sub>S</sub> ± v<sub>O</sub>)/(v<sub>S</sub> ± v<sub>F</sub>), com as velocidades em **módulo**. O sinal vem de um eixo
+  imaginário do observador para a fonte: quem se move a favor do eixo leva +; contra, leva −. Desenhar o eixo em
   cada situação, com as setas de velocidade em escala (Verão 2022 Q33).
 - Escala também quando há resultante: a seta de F<sub>cp</sub> tem o tamanho da diferença entre P e N. As forças ficam no
   corpo de que a questão trata (o motorista, não o carro), e o centro da curva é marcado (Inverno 2022 Q30).

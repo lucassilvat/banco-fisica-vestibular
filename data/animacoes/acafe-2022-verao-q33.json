@@ -127,7 +127,7 @@
             "t": "texto",
             "x": 320,
             "y": 96,
-            "txt": "velocidade no sentido do eixo: positiva",
+            "txt": "velocidade a favor do eixo: sinal +",
             "tam": 15,
             "negrito": true
           },
@@ -135,7 +135,7 @@
             "t": "texto",
             "x": 320,
             "y": 122,
-            "txt": "velocidade contra o eixo: negativa",
+            "txt": "velocidade contra o eixo: sinal −",
             "tam": 15,
             "negrito": true
           },
@@ -152,7 +152,7 @@
           {
             "t": "texto",
             "x": 320,
-            "y": 70,
+            "y": 62,
             "txt": "aproximação",
             "tam": 17,
             "negrito": true
@@ -224,7 +224,7 @@
             "t": "texto",
             "x": 198.0,
             "y": 160,
-            "txt": "v_{F} = −40 m/s",
+            "txt": "v_{F} = 40 m/s",
             "tam": 15,
             "negrito": true,
             "cor": "#c8321e"
@@ -247,7 +247,7 @@
             "t": "texto",
             "x": 461.0,
             "y": 160,
-            "txt": "v_{O} = +20 m/s",
+            "txt": "v_{O} = 20 m/s",
             "tam": 15,
             "negrito": true,
             "cor": "#2a6fb0"
@@ -323,13 +323,31 @@
             "txt": "F: fonte     O: observador",
             "tam": 14,
             "negrito": false
+          },
+          {
+            "t": "texto",
+            "x": 198.0,
+            "y": 138,
+            "txt": "contra o eixo: −",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 461.0,
+            "y": 138,
+            "txt": "a favor do eixo: +",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#2a6fb0"
           }
         ],
         "af": [
           {
             "t": "texto",
             "x": 320,
-            "y": 70,
+            "y": 62,
             "txt": "afastamento",
             "tam": 17,
             "negrito": true
@@ -401,7 +419,7 @@
             "t": "texto",
             "x": 462.0,
             "y": 160,
-            "txt": "v_{F} = +60 m/s",
+            "txt": "v_{F} = 60 m/s",
             "tam": 15,
             "negrito": true,
             "cor": "#c8321e"
@@ -424,7 +442,7 @@
             "t": "texto",
             "x": 197.0,
             "y": 160,
-            "txt": "v_{O} = −40 m/s",
+            "txt": "v_{O} = 40 m/s",
             "tam": 15,
             "negrito": true,
             "cor": "#2a6fb0"
@@ -500,6 +518,24 @@
             "txt": "F: fonte     O: observador",
             "tam": 14,
             "negrito": false
+          },
+          {
+            "t": "texto",
+            "x": 462.0,
+            "y": 138,
+            "txt": "a favor do eixo: +",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 197.0,
+            "y": 138,
+            "txt": "contra o eixo: −",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#2a6fb0"
           }
         ]
       },
@@ -520,19 +556,19 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> A frequência percebida pelo observador:"
+              "html": "<b>1)</b> A frequência percebida pelo observador, com todas as velocidades em <b>módulo</b>:"
             },
             {
               "t": "eq",
-              "tex": "f' = f_{F} \\cdot \\dfrac{v_{S} + v_{O}}{v_{S} + v_{F}}"
+              "tex": "f' = f_{F} \\cdot \\dfrac{v_{S} \\pm v_{O}}{v_{S} \\pm v_{F}}"
             },
             {
               "t": "texto",
-              "html": "Para os sinais de \\(v_{O}\\) e \\(v_{F}\\), imaginamos um <b>eixo que liga o observador à fonte</b>, orientado do observador para a fonte."
+              "html": "Para escolher os sinais, imaginamos um <b>eixo que liga o observador à fonte</b>, orientado do observador para a fonte."
             },
             {
               "t": "texto",
-              "html": "A velocidade no sentido do eixo é <b>positiva</b>; no sentido contrário, <b>negativa</b>. A velocidade do som, \\(v_{S}\\), entra sempre positiva."
+              "html": "Quem se move a favor do eixo leva o sinal <b>+</b>; quem se move contra o eixo leva o sinal <b>−</b>. Isso vale para o observador (em cima) e para a fonte (embaixo)."
             }
           ]
         },
@@ -546,19 +582,15 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> O observador vai no sentido do eixo; a fonte, no sentido contrário:"
+              "html": "<b>2)</b> O observador (20 m/s) vai a favor do eixo: sinal <b>+</b> em cima. A fonte (40 m/s) vai contra o eixo: sinal <b>−</b> embaixo."
             },
             {
               "t": "eq",
-              "tex": "v_{O} = +20\\ \\text{m/s}"
+              "tex": "f_{1}' = f_{F} \\cdot \\dfrac{v_{S} + v_{O}}{v_{S} - v_{F}}"
             },
             {
               "t": "eq",
-              "tex": "v_{F} = -40\\ \\text{m/s}"
-            },
-            {
-              "t": "eq",
-              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 + (-40)}"
+              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 - 40}"
             },
             {
               "t": "eq",
@@ -580,19 +612,19 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Depois do cruzamento, a fonte está do outro lado, e o eixo se inverte. Agora o observador vai contra o eixo, e a fonte, no sentido dele:"
+              "html": "<b>3)</b> Depois do cruzamento, a fonte está do outro lado, e o eixo se inverte."
+            },
+            {
+              "t": "texto",
+              "html": "Agora o observador (40 m/s) vai contra o eixo: sinal <b>−</b> em cima. A fonte (60 m/s) vai a favor: sinal <b>+</b> embaixo."
             },
             {
               "t": "eq",
-              "tex": "v_{O} = -40\\ \\text{m/s}"
+              "tex": "f_{2}' = f_{F} \\cdot \\dfrac{v_{S} - v_{O}}{v_{S} + v_{F}}"
             },
             {
               "t": "eq",
-              "tex": "v_{F} = +60\\ \\text{m/s}"
-            },
-            {
-              "t": "eq",
-              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{340 + (-40)}{340 + 60}"
+              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{340 - 40}{340 + 60}"
             },
             {
               "t": "eq",
@@ -633,10 +665,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T11:30:00-03:00",
-  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "atualizadoEm": "2026-12-22T17:50:00.000Z",
   "revisao": {
     "estado": "comentada",
-    "comentario": "[Revisão do Claude] Contas corretas, e o aviso sobre o erro da banca (450 Hz, e não 550 Hz) está claro. O que melhorar:\n\n1) Desenho: as setas de velocidade não seguem escala. A de 60 m/s tem o mesmo tamanho da de 40 m/s da fonte, e a de 40 m/s do observador tem o mesmo tamanho da de 20 m/s. Fazer comprimentos proporcionais às velocidades: a mudança de velocidade depois do cruzamento é justamente o que o aluno precisa notar.\n\n2) Telas 2 e 3: centralizar o desenho, que hoje ocupa só metade do quadro.\n\n[Revisão Lucas]\n\nQuando for utilizar a equação de Doppler, use um eixo imaginário que liga do observador para a fonte. Indique que os sinais das velocidades seguem o sentido desse eixo. Desenhe o eixo em cada um dos problemas.",
-    "atualizadoEm": "2026-12-22T17:24:08.344Z"
+    "comentario": "A equação deve conter +- enquanto as velocidades são colocadas em módulos. Assim facilita para o aluno.",
+    "atualizadoEm": "2026-12-22T17:44:02.952Z"
   }
 }
