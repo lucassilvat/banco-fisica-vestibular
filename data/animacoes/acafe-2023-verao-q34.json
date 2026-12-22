@@ -13,7 +13,7 @@
         "pista": [
           {
             "t": "circ",
-            "x": 320,
+            "x": 300,
             "y": 215,
             "r": 150,
             "cor": "none",
@@ -24,11 +24,11 @@
             "t": "linha",
             "pontos": [
               [
-                80,
+                70,
                 365
               ],
               [
-                560,
+                480,
                 365
               ]
             ],
@@ -36,389 +36,549 @@
             "larg": 4
           },
           {
-            "t": "texto",
-            "x": 320,
-            "y": 391,
-            "txt": "A",
-            "negrito": true,
-            "tam": 16
-          },
-          {
-            "t": "texto",
-            "x": 302,
-            "y": 55,
-            "txt": "B",
-            "negrito": true,
-            "tam": 16
-          },
-          {
-            "t": "cota",
-            "de": [
-              600,
-              65
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                65
+              ],
+              [
+                590,
+                65
+              ]
             ],
-            "para": [
-              600,
-              365
-            ],
-            "cor": "#111111",
-            "txt": "H = 80 cm = 2R",
-            "rot_em": [
-              590,
-              215
-            ],
-            "ancora": "end"
+            "cor": "#666666",
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "linha",
             "pontos": [
               [
-                320,
-                215
+                480,
+                365
               ],
               [
-                426.1,
-                109.0
+                590,
+                365
               ]
             ],
-            "cor": "#8a8a8a",
-            "larg": 1.5
+            "cor": "#666666",
+            "larg": 2,
+            "tracejado": true
           },
           {
             "t": "texto",
-            "x": 360,
-            "y": 165,
-            "txt": "R",
+            "x": 300,
+            "y": 391,
+            "txt": "A",
             "negrito": true,
-            "cor": "#8a8a8a"
+            "tam": 17
           },
           {
-            "t": "circ",
-            "x": 320,
-            "y": 215,
-            "r": 3,
-            "cor": "#111111"
+            "t": "texto",
+            "x": 300,
+            "y": 51,
+            "txt": "B",
+            "negrito": true,
+            "tam": 17
           }
         ],
-        "fB": [
+        "raio": [
           {
-            "t": "circ",
-            "x": 320,
-            "y": 65,
-            "r": 6,
-            "cor": "#e08a1e",
-            "borda": "#111111",
-            "larg": 1.5
-          },
-          {
-            "t": "seta",
+            "t": "cota",
             "de": [
-              314,
+              560,
               65
             ],
             "para": [
-              314,
-              170
+              560,
+              365
             ],
-            "cor": "normal",
-            "larg": 3.5,
-            "rotulo": "N",
+            "cor": "#111111",
+            "txt": "H = 80 cm",
             "rot_em": [
-              302,
-              160
+              550,
+              220
             ],
             "ancora": "end"
           },
           {
             "t": "seta",
             "de": [
-              326,
-              65
+              300,
+              215
             ],
             "para": [
-              326,
-              100
+              180.0,
+              305.0
             ],
-            "cor": "peso",
-            "larg": 3.5,
-            "rotulo": "P",
-            "rot_em": [
-              336,
-              100
-            ]
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
           },
           {
-            "t": "rotulo",
-            "x": 440,
-            "y": 135,
-            "txt": "N = 3P",
-            "cor": "normal"
+            "t": "texto",
+            "x": 238,
+            "y": 243,
+            "txt": "R",
+            "negrito": true,
+            "tam": 16,
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 215,
+            "r": 3,
+            "cor": "#111111"
+          }
+        ],
+        "carroA": [
+          {
+            "t": "caminho",
+            "d": "M279.0,357.0 L279.0,351.0 L288.0,350.0 L294.0,344.0 L306.0,344.0 L312.0,350.0 L321.0,352.0 L321.0,357.0 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#e08a1e"
+          },
+          {
+            "t": "circ",
+            "x": 288.0,
+            "y": 358.0,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
+          },
+          {
+            "t": "circ",
+            "x": 312.0,
+            "y": 358.0,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
+          }
+        ],
+        "carroB": [
+          {
+            "t": "caminho",
+            "d": "M321.0,73.0 L321.0,79.0 L312.0,80.0 L306.0,86.0 L294.0,86.0 L288.0,80.0 L279.0,78.0 L279.0,73.0 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#e08a1e"
+          },
+          {
+            "t": "circ",
+            "x": 312.0,
+            "y": 72.0,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
+          },
+          {
+            "t": "circ",
+            "x": 288.0,
+            "y": 72.0,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
           }
         ],
         "carro": [
           {
-            "t": "ret",
-            "x": 306,
-            "y": 353,
-            "w": 28,
-            "h": 12,
-            "cor": "#e08a1e",
+            "t": "caminho",
+            "d": "M279.0,357.0 L279.0,351.0 L288.0,350.0 L294.0,344.0 L306.0,344.0 L312.0,350.0 L321.0,352.0 L321.0,357.0 Z",
+            "cor": "#111111",
+            "larg": 1.5,
+            "preench": "#e08a1e"
+          },
+          {
+            "t": "circ",
+            "x": 288.0,
+            "y": 358.0,
+            "r": 5,
+            "cor": "#111111",
             "borda": "#111111",
-            "larg": 1.5
+            "larg": 1
+          },
+          {
+            "t": "circ",
+            "x": 312.0,
+            "y": 358.0,
+            "r": 5,
+            "cor": "#111111",
+            "borda": "#111111",
+            "larg": 1
+          }
+        ],
+        "fB": [
+          {
+            "t": "seta",
+            "de": [
+              300,
+              79
+            ],
+            "para": [
+              300,
+              199
+            ],
+            "cor": "normal",
+            "larg": 3.5,
+            "rotulo": "N",
+            "rot_em": [
+              286,
+              191
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              79
+            ],
+            "para": [
+              300,
+              119
+            ],
+            "cor": "peso",
+            "larg": 5,
+            "rotulo": "P",
+            "rot_em": [
+              314,
+              121
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 79,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 215,
+            "r": 3,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 310,
+            "y": 235,
+            "txt": "centro",
+            "tam": 13,
+            "ancora": "start"
+          },
+          {
+            "t": "rotulo",
+            "x": 385,
+            "y": 175,
+            "txt": "N = 3P",
+            "cor": "normal"
+          }
+        ],
+        "energia": [
+          {
+            "t": "seta",
+            "de": [
+              324,
+              351
+            ],
+            "para": [
+              409,
+              351
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "sub": "A",
+            "rot_em": [
+              352,
+              335
+            ],
+            "ancora": "middle"
+          },
+          {
+            "t": "seta",
+            "de": [
+              276,
+              79
+            ],
+            "para": [
+              216,
+              79
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "sub": "B",
+            "rot_em": [
+              230,
+              107
+            ],
+            "ancora": "middle"
+          },
+          {
+            "t": "cota",
+            "de": [
+              560,
+              65
+            ],
+            "para": [
+              560,
+              365
+            ],
+            "cor": "#111111",
+            "txt": "h = 2R",
+            "rot_em": [
+              550,
+              220
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 596,
+            "y": 389,
+            "txt": "h = 0",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
           }
         ]
       },
       "animacoes": {
         "volta": {
           "alvo": "carro",
-          "tipo": "trajeto",
-          "pontos": [
-            [
-              0.0,
-              0.0
-            ],
-            [
-              15.7,
-              -0.8
-            ],
-            [
-              31.2,
-              -3.3
-            ],
-            [
-              46.4,
-              -7.3
-            ],
-            [
-              61.0,
-              -13.0
-            ],
-            [
-              75.0,
-              -20.1
-            ],
-            [
-              88.2,
-              -28.6
-            ],
-            [
-              100.4,
-              -38.5
-            ],
-            [
-              111.5,
-              -49.6
-            ],
-            [
-              121.4,
-              -61.8
-            ],
-            [
-              129.9,
-              -75.0
-            ],
-            [
-              137.0,
-              -89.0
-            ],
-            [
-              142.7,
-              -103.6
-            ],
-            [
-              146.7,
-              -118.8
-            ],
-            [
-              149.2,
-              -134.3
-            ],
-            [
-              150.0,
-              -150.0
-            ],
-            [
-              149.2,
-              -165.7
-            ],
-            [
-              146.7,
-              -181.2
-            ],
-            [
-              142.7,
-              -196.4
-            ],
-            [
-              137.0,
-              -211.0
-            ],
-            [
-              129.9,
-              -225.0
-            ],
-            [
-              121.4,
-              -238.2
-            ],
-            [
-              111.5,
-              -250.4
-            ],
-            [
-              100.4,
-              -261.5
-            ],
-            [
-              88.2,
-              -271.4
-            ],
-            [
-              75.0,
-              -279.9
-            ],
-            [
-              61.0,
-              -287.0
-            ],
-            [
-              46.4,
-              -292.7
-            ],
-            [
-              31.2,
-              -296.7
-            ],
-            [
-              15.7,
-              -299.2
-            ],
-            [
-              0.0,
-              -300.0
-            ],
-            [
-              -15.7,
-              -299.2
-            ],
-            [
-              -31.2,
-              -296.7
-            ],
-            [
-              -46.4,
-              -292.7
-            ],
-            [
-              -61.0,
-              -287.0
-            ],
-            [
-              -75.0,
-              -279.9
-            ],
-            [
-              -88.2,
-              -271.4
-            ],
-            [
-              -100.4,
-              -261.5
-            ],
-            [
-              -111.5,
-              -250.4
-            ],
-            [
-              -121.4,
-              -238.2
-            ],
-            [
-              -129.9,
-              -225.0
-            ],
-            [
-              -137.0,
-              -211.0
-            ],
-            [
-              -142.7,
-              -196.4
-            ],
-            [
-              -146.7,
-              -181.2
-            ],
-            [
-              -149.2,
-              -165.7
-            ],
-            [
-              -150.0,
-              -150.0
-            ],
-            [
-              -149.2,
-              -134.3
-            ],
-            [
-              -146.7,
-              -118.8
-            ],
-            [
-              -142.7,
-              -103.6
-            ],
-            [
-              -137.0,
-              -89.0
-            ],
-            [
-              -129.9,
-              -75.0
-            ],
-            [
-              -121.4,
-              -61.8
-            ],
-            [
-              -111.5,
-              -49.6
-            ],
-            [
-              -100.4,
-              -38.5
-            ],
-            [
-              -88.2,
-              -28.6
-            ],
-            [
-              -75.0,
-              -20.1
-            ],
-            [
-              -61.0,
-              -13.0
-            ],
-            [
-              -46.4,
-              -7.3
-            ],
-            [
-              -31.2,
-              -3.3
-            ],
-            [
-              -15.7,
-              -0.8
-            ],
-            [
-              -0.0,
-              0.0
-            ]
+          "tipo": "rodar",
+          "centro": [
+            300,
+            215
           ],
-          "duracao": 3.0,
+          "fases": [
+            {
+              "de": 0,
+              "ate": -15,
+              "duracao": 0.1391,
+              "velocidades": [
+                5.657,
+                5.633
+              ]
+            },
+            {
+              "de": -15,
+              "ate": -30,
+              "duracao": 0.1403,
+              "velocidades": [
+                5.633,
+                5.561
+              ]
+            },
+            {
+              "de": -30,
+              "ate": -45,
+              "duracao": 0.1427,
+              "velocidades": [
+                5.561,
+                5.446
+              ]
+            },
+            {
+              "de": -45,
+              "ate": -60,
+              "duracao": 0.1463,
+              "velocidades": [
+                5.446,
+                5.292
+              ]
+            },
+            {
+              "de": -60,
+              "ate": -75,
+              "duracao": 0.1511,
+              "velocidades": [
+                5.292,
+                5.106
+              ]
+            },
+            {
+              "de": -75,
+              "ate": -90,
+              "duracao": 0.157,
+              "velocidades": [
+                5.106,
+                4.899
+              ]
+            },
+            {
+              "de": -90,
+              "ate": -105,
+              "duracao": 0.1639,
+              "velocidades": [
+                4.899,
+                4.683
+              ]
+            },
+            {
+              "de": -105,
+              "ate": -120,
+              "duracao": 0.1716,
+              "velocidades": [
+                4.683,
+                4.472
+              ]
+            },
+            {
+              "de": -120,
+              "ate": -135,
+              "duracao": 0.1794,
+              "velocidades": [
+                4.472,
+                4.283
+              ]
+            },
+            {
+              "de": -135,
+              "ate": -150,
+              "duracao": 0.1867,
+              "velocidades": [
+                4.283,
+                4.132
+              ]
+            },
+            {
+              "de": -150,
+              "ate": -165,
+              "duracao": 0.1924,
+              "velocidades": [
+                4.132,
+                4.034
+              ]
+            },
+            {
+              "de": -165,
+              "ate": -180,
+              "duracao": 0.1955,
+              "velocidades": [
+                4.034,
+                4.0
+              ]
+            },
+            {
+              "de": -180,
+              "ate": -195,
+              "duracao": 0.1955,
+              "velocidades": [
+                4.0,
+                4.034
+              ]
+            },
+            {
+              "de": -195,
+              "ate": -210,
+              "duracao": 0.1924,
+              "velocidades": [
+                4.034,
+                4.132
+              ]
+            },
+            {
+              "de": -210,
+              "ate": -225,
+              "duracao": 0.1867,
+              "velocidades": [
+                4.132,
+                4.283
+              ]
+            },
+            {
+              "de": -225,
+              "ate": -240,
+              "duracao": 0.1794,
+              "velocidades": [
+                4.283,
+                4.472
+              ]
+            },
+            {
+              "de": -240,
+              "ate": -255,
+              "duracao": 0.1716,
+              "velocidades": [
+                4.472,
+                4.683
+              ]
+            },
+            {
+              "de": -255,
+              "ate": -270,
+              "duracao": 0.1639,
+              "velocidades": [
+                4.683,
+                4.899
+              ]
+            },
+            {
+              "de": -270,
+              "ate": -285,
+              "duracao": 0.157,
+              "velocidades": [
+                4.899,
+                5.106
+              ]
+            },
+            {
+              "de": -285,
+              "ate": -300,
+              "duracao": 0.1511,
+              "velocidades": [
+                5.106,
+                5.292
+              ]
+            },
+            {
+              "de": -300,
+              "ate": -315,
+              "duracao": 0.1463,
+              "velocidades": [
+                5.292,
+                5.446
+              ]
+            },
+            {
+              "de": -315,
+              "ate": -330,
+              "duracao": 0.1427,
+              "velocidades": [
+                5.446,
+                5.561
+              ]
+            },
+            {
+              "de": -330,
+              "ate": -345,
+              "duracao": 0.1403,
+              "velocidades": [
+                5.561,
+                5.633
+              ]
+            },
+            {
+              "de": -345,
+              "ate": -360,
+              "duracao": 0.1391,
+              "velocidades": [
+                5.633,
+                5.657
+              ]
+            }
+          ],
           "pausa": 1.0
         }
       },
@@ -434,11 +594,15 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Pela figura, a altura do looping é o diâmetro:"
+              "html": "<b>1)</b> Pela figura, a altura <i>H</i> vai do ponto mais baixo (A) ao mais alto (B) da circunferência: é o diâmetro."
             },
             {
               "t": "eq",
-              "tex": "H = 2R = 0,8\\ \\text{m}"
+              "tex": "H = 2R"
+            },
+            {
+              "t": "eq",
+              "tex": "0,8 = 2R"
             },
             {
               "t": "eq",
@@ -448,10 +612,8 @@
           "cena": {
             "mostrar": [
               "pista",
-              "carro"
-            ],
-            "animar": [
-              "volta"
+              "raio",
+              "carroA"
             ]
           }
         },
@@ -460,37 +622,61 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> No topo B, a normal e o peso apontam para o centro (para baixo): juntas formam a resultante centrípeta."
+              "html": "<b>2)</b> No topo B, o carrinho está de cabeça para baixo, por dentro da pista: a normal e o peso apontam para baixo, para o centro. Juntos, formam a resultante centrípeta."
             },
             {
               "t": "eq",
-              "tex": "N + m\\, g = \\dfrac{m\\, v_{B}^{2}}{R}"
+              "tex": "F_{cp} = \\dfrac{m\\, v_{B}^{2}}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{cp} = N + P"
+            },
+            {
+              "t": "eq",
+              "tex": "N + P = \\dfrac{m\\, v_{B}^{2}}{R}"
             },
             {
               "t": "texto",
-              "html": "Com <i>N</i> = 3<i>mg</i>:"
+              "html": "A força de contato do enunciado é a normal, o <b>triplo do peso</b>:"
             },
             {
               "t": "eq",
-              "tex": "3\\marca{a}{m}\\, g + \\marca{b}{m}\\, g = \\dfrac{\\marca{c}{m}\\, v_{B}^{2}}{R}"
+              "tex": "N = 3P = 3\\, m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "3\\, m\\, g + m\\, g = \\dfrac{m\\, v_{B}^{2}}{R}"
+            },
+            {
+              "t": "eq",
+              "tex": "4\\, \\marca{a}{m}\\, g = \\dfrac{\\marca{b}{m}\\, v_{B}^{2}}{R}"
             },
             {
               "t": "eq",
               "tex": "4\\, g = \\dfrac{v_{B}^{2}}{R}",
               "cancelar": [
                 "a",
-                "b",
-                "c"
+                "b"
               ]
             },
             {
               "t": "eq",
-              "tex": "v_{B}^{2} = 4\\, g\\, R = 4 \\cdot 10 \\cdot 0,4 = 16"
+              "tex": "v_{B}^{2} = 4\\, g\\, R"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{B}^{2} = 4 \\cdot 10 \\cdot 0,4"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{B}^{2} = 16\\ \\text{m}^{2}/\\text{s}^{2}"
             }
           ],
           "cena": {
             "mostrar": [
               "pista",
+              "carroB",
               "fB"
             ]
           }
@@ -500,11 +686,19 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Sem atrito, a energia mecânica se conserva de A (base) até B (altura 2<i>R</i>):"
+              "html": "<b>3)</b> Sem atrito, a energia mecânica se conserva entre A e B:"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{\\marca{a}{m}\\, v_{A}^{2}}{2} = \\dfrac{\\marca{b}{m}\\, v_{B}^{2}}{2} + \\marca{c}{m}\\, g\\, 2R"
+              "tex": "E_{m}(A) = E_{m}(B)"
+            },
+            {
+              "t": "texto",
+              "html": "Com <i>E</i><sub>c</sub> = <i>mv</i><sup>2</sup>/2 e <i>E</i><sub>p</sub> = <i>mgh</i>, tomando A como nível de referência (<i>h</i> = 0), a altura de B é <i>h</i> = 2<i>R</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\marca{a}{m}\\, v_{A}^{2}}{2} = \\dfrac{\\marca{b}{m}\\, v_{B}^{2}}{2} + \\marca{c}{m}\\, g \\cdot 2R"
             },
             {
               "t": "eq",
@@ -516,16 +710,28 @@
               ]
             },
             {
+              "t": "texto",
+              "html": "Multiplicando todos os termos por 2:"
+            },
+            {
               "t": "eq",
               "tex": "v_{A}^{2} = v_{B}^{2} + 4\\, g\\, R"
             },
             {
               "t": "eq",
-              "tex": "v_{A}^{2} = 16 + 16 = 32"
+              "tex": "v_{A}^{2} = 16 + 4 \\cdot 10 \\cdot 0,4"
             },
             {
               "t": "eq",
-              "tex": "v_{A} = \\sqrt{32} = 4\\sqrt{2}\\ \\text{m/s}"
+              "tex": "v_{A}^{2} = 32\\ \\text{m}^{2}/\\text{s}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{A} = \\sqrt{32} = \\sqrt{16 \\cdot 2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{A} = 4\\sqrt{2}\\ \\text{m/s}"
             },
             {
               "t": "gabarito",
@@ -538,6 +744,7 @@
           "cena": {
             "mostrar": [
               "pista",
+              "energia",
               "carro"
             ],
             "animar": [
@@ -550,5 +757,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] A resolução escrita e o gabarito (A) estão corretos. O problema principal é a animação:\n\n1) Erro na animação (telas 1 e 3): o carrinho não gira com a pista. Ele fica sempre na horizontal, atravessa a linha nas laterais e, no topo, passa POR FORA do looping, apoiado em cima da pista. Nessa posição a normal seria para cima, o contrário do que a tela 2 afirma. Ele tem que andar por dentro, com as rodas na pista e de cabeça para baixo em B. Usar a animação \"rodar\" em torno do centro do looping, em vez de \"trajeto\".\n\n2) Velocidade: o carrinho anda com rapidez constante, mas a tela 3 diz que ele perde velocidade ao subir (vA ≈ 5,7 m/s e vB = 4 m/s). Fazer mais lento no topo e mais rápido na base.\n\n3) Tela 1: não precisa de animação, só da figura com H e R. Colocar as linhas tracejadas nos níveis de A e de B, como na prova, para o aluno ver que H = 2R. Hoje o carrinho ainda cobre a letra B.\n\n4) Tela 2: trocar a bolinha pelo carrinho de cabeça para baixo, do lado de dentro da pista. N⃗ e P⃗ devem sair do mesmo ponto (hoje estão deslocados, um de cada lado). O rótulo \"N = 3P\" está em cima da pista e da linha do raio; mudar de lugar.\n\n5) Tela 2: enunciar antes Fcp = m v²/R e Fcp = N + P; só depois escrever N + mg = m vB²/R. Destacar que o \"triplo do peso\" do enunciado é a força de contato: N = 3P = 3mg.\n\n6) Tela 2: separar a última linha em passagens (vB² = 4gR; vB² = 4 · 10 · 0,4; vB² = 16 m²/s²) e colocar a unidade, que está faltando. O mesmo vale para vA² = 32 m²/s² na tela 3.\n\n7) Tela 3: começar por Em(A) = Em(B), com Ec = mv²/2 e Ep = mgh, dizendo que o nível de referência é A (h = 0) e que em B a altura é h = 2R. No desenho, marcar v⃗A na base, v⃗B no topo e a altura 2R.\n\n8) Tela 3: mostrar √32 = √(16 · 2) = 4√2.",
+    "atualizadoEm": "2026-12-22T04:15:00.000Z"
+  }
 }

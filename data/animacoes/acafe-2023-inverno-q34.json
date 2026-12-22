@@ -6,209 +6,6 @@
     "Pêndulo simples",
     "Espelhos esféricos"
   ],
-  "cena": {
-    "modelo": "diagrama",
-    "parametros": {
-      "elementos": {
-        "teto": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                180,
-                40
-              ],
-              [
-                420,
-                40
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 4
-          },
-          {
-            "t": "circ",
-            "x": 300,
-            "y": 40,
-            "r": 4,
-            "cor": "#111111"
-          }
-        ],
-        "pend": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                300,
-                40
-              ],
-              [
-                300,
-                240
-              ]
-            ],
-            "cor": "#111111",
-            "larg": 2
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                300,
-                330
-              ],
-              [
-                300,
-                250
-              ]
-            ],
-            "cor": "#2a6fb0",
-            "larg": 4
-          },
-          {
-            "t": "caminho",
-            "d": "M300.0,240.0 L292.0,254.0 L308.0,254.0 Z",
-            "cor": "#2a6fb0",
-            "larg": 1,
-            "preench": "#2a6fb0"
-          },
-          {
-            "t": "texto",
-            "x": 288,
-            "y": 290,
-            "txt": "8 cm",
-            "cor": "#2a6fb0",
-            "negrito": true,
-            "tam": 13,
-            "ancora": "end"
-          }
-        ],
-        "espelho": [
-          {
-            "t": "caminho",
-            "d": "M372,180 Q342,300 372,420",
-            "cor": "#111111",
-            "larg": 4,
-            "preench": null
-          },
-          {
-            "t": "texto",
-            "x": 384,
-            "y": 190,
-            "txt": "espelho convexo",
-            "tam": 13,
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                250,
-                330
-              ],
-              [
-                470,
-                330
-              ]
-            ],
-            "cor": "#8a8a8a",
-            "larg": 1.5,
-            "tracejado": true
-          },
-          {
-            "t": "texto",
-            "x": 300,
-            "y": 352,
-            "txt": "B",
-            "negrito": true
-          }
-        ],
-        "dist": [
-          {
-            "t": "cota",
-            "de": [
-              300,
-              370
-            ],
-            "para": [
-              350,
-              370
-            ],
-            "cor": "#111111",
-            "txt": "5 cm",
-            "rot_em": [
-              325.0,
-              394
-            ]
-          }
-        ],
-        "img": [
-          {
-            "t": "linha",
-            "pontos": [
-              [
-                387.5,
-                330
-              ],
-              [
-                387.5,
-                270
-              ]
-            ],
-            "cor": "#c8321e",
-            "larg": 3,
-            "tracejado": true
-          },
-          {
-            "t": "caminho",
-            "d": "M387.5,261.0 L380.5,274.0 L394.5,274.0 Z",
-            "cor": "#c8321e",
-            "larg": 1,
-            "preench": "#c8321e"
-          },
-          {
-            "t": "rotulo",
-            "x": 470,
-            "y": 290,
-            "txt": "imagem virtual: 6 cm",
-            "cor": "#c8321e"
-          },
-          {
-            "t": "cota",
-            "de": [
-              350,
-              370
-            ],
-            "para": [
-              387.5,
-              370
-            ],
-            "cor": "#c8321e",
-            "txt": "3,75 cm",
-            "rot_em": [
-              400,
-              394
-            ],
-            "ancora": "start"
-          }
-        ]
-      },
-      "animacoes": {
-        "osc": {
-          "alvo": "pend",
-          "tipo": "oscilar",
-          "centro": [
-            300,
-            40
-          ],
-          "graus": 22,
-          "periodo": 3
-        }
-      },
-      "altura": 440
-    }
-  },
   "metodos": [
     {
       "nome": "Período e imagem",
@@ -226,7 +23,11 @@
             },
             {
               "t": "eq",
-              "tex": "T = 2 \\cdot 3 \\cdot \\sqrt{\\dfrac{2,5}{10}} = 6 \\cdot \\sqrt{0,25}"
+              "tex": "T = 2 \\cdot 3 \\cdot \\sqrt{\\dfrac{2,5}{10}}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 6 \\cdot \\sqrt{0,25}"
             },
             {
               "t": "eq",
@@ -236,36 +37,39 @@
               "t": "texto",
               "html": "Isso elimina C e D."
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "teto",
-              "pend",
-              "espelho"
-            ],
-            "animar": [
-              "osc"
-            ]
-          }
+          ]
+        },
+        {
+          "titulo": "A posição de Mickey em 0,75 s",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Mickey parte de A, um dos extremos, em <i>t</i> = 0. Em um período, ele vai de A até C e volta. No instante 0,75 s, passou um quarto do período:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{0,75}{3} = \\dfrac{1}{4}"
+            },
+            {
+              "t": "texto",
+              "html": "Ele está no ponto mais baixo, B. Pela figura, B fica a 5 cm do espelho: <i>p</i> = 5 cm."
+            }
+          ]
         },
         {
           "titulo": "A posição da imagem",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> Mickey parte de A (extremo) em <i>t</i> = 0. Em 0,75 s = <i>T</i>/4, ele está no ponto mais baixo, B: a 5 cm do espelho."
-            },
-            {
-              "t": "texto",
               "html": "<b>3)</b> No espelho convexo, o foco é virtual:"
             },
             {
               "t": "eq",
-              "tex": "f = -\\dfrac{R}{2} = -15\\ \\text{cm}"
+              "tex": "f = -\\dfrac{R}{2} = -\\dfrac{30}{2} = -15\\ \\text{cm}"
             },
             {
               "t": "texto",
-              "html": "Equação de Gauss, com <i>p</i> = 5 cm:"
+              "html": "Pela equação de Gauss:"
             },
             {
               "t": "eq",
@@ -273,25 +77,21 @@
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{1}{p'} = -\\dfrac{1}{15} - \\dfrac{1}{5} = -\\dfrac{1}{15} - \\dfrac{3}{15} = -\\dfrac{4}{15}"
+              "tex": "-\\dfrac{1}{15} = \\dfrac{1}{5} + \\dfrac{1}{p'}"
             },
             {
               "t": "eq",
-              "tex": "p' = -3,75\\ \\text{cm}"
+              "tex": "\\dfrac{1}{p'} = -\\dfrac{1}{15} - \\dfrac{3}{15} = -\\dfrac{4}{15}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = -\\dfrac{15}{4} = -3,75\\ \\text{cm}"
             },
             {
               "t": "texto",
               "html": "<i>p</i>' < 0: imagem virtual, atrás do espelho."
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "teto",
-              "pend",
-              "espelho",
-              "dist"
-            ]
-          }
+          ]
         },
         {
           "titulo": "A altura da imagem",
@@ -314,7 +114,7 @@
             },
             {
               "t": "texto",
-              "html": "A > 0: imagem direita e menor."
+              "html": "<i>A</i> > 0: imagem direita, menor que o objeto."
             },
             {
               "t": "gabarito",
@@ -323,21 +123,17 @@
             {
               "t": "fim"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "teto",
-              "pend",
-              "espelho",
-              "dist",
-              "img"
-            ]
-          }
+          ]
         }
       ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não há necessidade de desenho, apenas lousa.",
+    "atualizadoEm": "2026-12-22T03:01:35.625Z"
+  }
 }

@@ -3,7 +3,8 @@
   "formato": "aula",
   "titulo": "O condutor no campo magnético",
   "conceitos": [
-    "Força magnética sobre condutor"
+    "Força magnética sobre condutor",
+    "Equilíbrio de forças"
   ],
   "cena": {
     "modelo": "diagrama",
@@ -14,27 +15,27 @@
             "t": "linha",
             "pontos": [
               [
-                150,
-                40
+                100,
+                24
               ],
               [
-                490,
-                40
+                320,
+                24
               ]
             ],
             "cor": "#111111",
-            "larg": 4
+            "larg": 5
           },
           {
             "t": "linha",
             "pontos": [
               [
-                320,
-                40
+                210,
+                24
               ],
               [
-                320,
-                160
+                210,
+                40
               ]
             ],
             "cor": "#111111",
@@ -42,380 +43,1041 @@
           },
           {
             "t": "ret",
-            "x": 300,
-            "y": 90,
-            "w": 40,
-            "h": 40,
-            "cor": "#dfe6f2",
-            "borda": "#2a6fb0",
-            "larg": 2
-          },
-          {
-            "t": "texto",
-            "x": 292,
-            "y": 116,
-            "txt": "dinamômetro",
-            "tam": 12,
+            "x": 202,
+            "y": 38,
+            "w": 16,
+            "h": 16,
             "cor": "#2a6fb0",
-            "ancora": "end"
-          },
-          {
-            "t": "ret",
-            "x": 220,
-            "y": 160,
-            "w": 200,
-            "h": 22,
-            "cor": "#555555",
             "borda": "#111111",
             "larg": 1.5
           },
           {
+            "t": "ret",
+            "x": 200,
+            "y": 54,
+            "w": 20,
+            "h": 58,
+            "cor": "#eaf2fa",
+            "borda": "#111111",
+            "larg": 1.8
+          },
+          {
             "t": "linha",
             "pontos": [
               [
-                220,
-                171
+                204,
+                66
               ],
               [
-                120,
-                171
+                216,
+                66
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                72
               ],
               [
-                120,
-                360
+                216,
+                72
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                78
               ],
               [
-                260,
-                360
+                216,
+                78
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                84
+              ],
+              [
+                216,
+                84
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                90
+              ],
+              [
+                216,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                96
+              ],
+              [
+                216,
+                96
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                102
+              ],
+              [
+                216,
+                102
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                112
+              ],
+              [
+                210,
+                206
               ]
             ],
             "cor": "#111111",
             "larg": 2.5
           },
           {
+            "t": "texto",
+            "x": 190,
+            "y": 88,
+            "txt": "dinamômetro",
+            "tam": 13,
+            "ancora": "end"
+          },
+          {
             "t": "linha",
             "pontos": [
               [
-                380,
-                360
+                142,
+                217
               ],
               [
-                520,
-                360
+                50,
+                217
               ],
               [
-                520,
-                171
+                50,
+                365
               ],
               [
-                420,
-                171
+                146,
+                365
               ]
             ],
             "cor": "#111111",
-            "larg": 2.5
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                278,
+                217
+              ],
+              [
+                370,
+                217
+              ],
+              [
+                370,
+                365
+              ],
+              [
+                268,
+                365
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
           },
           {
             "t": "ret",
-            "x": 260,
-            "y": 344,
-            "w": 120,
-            "h": 32,
+            "x": 140,
+            "y": 205,
+            "w": 140,
+            "h": 24,
+            "cor": "#4a4a4a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "ret",
+            "x": 144,
+            "y": 358,
+            "w": 8,
+            "h": 14,
+            "cor": "#cccccc",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "ret",
+            "x": 152,
+            "y": 348,
+            "w": 38,
+            "h": 34,
             "cor": "#e8a33a",
             "borda": "#111111",
             "larg": 1.5
           },
           {
             "t": "ret",
-            "x": 252,
-            "y": 352,
-            "w": 8,
-            "h": 16,
-            "cor": "#bbbbbb",
+            "x": 190,
+            "y": 348,
+            "w": 78,
+            "h": 34,
+            "cor": "#333333",
             "borda": "#111111",
             "larg": 1.5
           },
           {
             "t": "texto",
-            "x": 280,
-            "y": 367,
+            "x": 171,
+            "y": 372,
             "txt": "+",
             "negrito": true,
-            "tam": 18
+            "tam": 20
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 396,
-            "txt": "pilha (polo + à esquerda)",
-            "tam": 12
+            "x": 210,
+            "y": 402,
+            "txt": "pilha",
+            "tam": 13
           }
         ],
         "campo": [
           {
             "t": "texto",
-            "x": 150,
-            "y": 210,
+            "x": 82,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 150,
-            "y": 246,
+            "x": 82,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 150,
-            "y": 282,
+            "x": 82,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 200,
-            "y": 210,
+            "x": 82,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 200,
-            "y": 246,
+            "x": 114,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 200,
-            "y": 282,
+            "x": 114,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 250,
-            "y": 210,
+            "x": 114,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 250,
-            "y": 246,
+            "x": 114,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 250,
-            "y": 282,
+            "x": 146,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 300,
-            "y": 210,
+            "x": 146,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 300,
-            "y": 246,
+            "x": 146,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 300,
-            "y": 282,
+            "x": 146,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 350,
-            "y": 210,
+            "x": 178,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 350,
-            "y": 246,
+            "x": 178,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 350,
-            "y": 282,
+            "x": 178,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 400,
-            "y": 210,
+            "x": 178,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 400,
-            "y": 246,
+            "x": 242,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 400,
-            "y": 282,
+            "x": 242,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 450,
-            "y": 210,
+            "x": 242,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 450,
-            "y": 246,
+            "x": 242,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 450,
-            "y": 282,
+            "x": 274,
+            "y": 147,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 500,
-            "y": 210,
+            "x": 274,
+            "y": 173,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 500,
-            "y": 246,
+            "x": 274,
+            "y": 267,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 500,
-            "y": 282,
+            "x": 274,
+            "y": 293,
             "txt": "×",
-            "cor": "#8a8a8a",
-            "tam": 16
+            "tam": 18,
+            "cor": "#666666"
           },
           {
             "t": "texto",
-            "x": 540,
-            "y": 240,
-            "txt": "B (×)",
-            "negrito": true,
-            "tam": 14,
-            "ancora": "start"
+            "x": 306,
+            "y": 147,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 306,
+            "y": 173,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 306,
+            "y": 267,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 306,
+            "y": 293,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 147,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 173,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 267,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 293,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 267,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 293,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 82,
+            "y": 199,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 82,
+            "y": 245,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 114,
+            "y": 199,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 114,
+            "y": 245,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 306,
+            "y": 199,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 306,
+            "y": 245,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 199,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "texto",
+            "x": 338,
+            "y": 245,
+            "txt": "×",
+            "tam": 18,
+            "cor": "#666666"
+          },
+          {
+            "t": "circ",
+            "x": 338,
+            "y": 146,
+            "r": 11,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "vetor",
+            "x": 364,
+            "y": 140,
+            "letra": "B",
+            "sub": null,
+            "cor": "#111111"
+          }
+        ],
+        "l5": [
+          {
+            "t": "rotulo",
+            "x": 254,
+            "y": 82,
+            "txt": "5 N",
+            "cor": "#2a6fb0"
+          }
+        ],
+        "lq": [
+          {
+            "t": "rotulo",
+            "x": 246,
+            "y": 82,
+            "txt": "?",
+            "cor": "#2a6fb0"
           }
         ],
         "i": [
           {
             "t": "seta",
             "de": [
-              120,
-              330
+              50,
+              340
             ],
             "para": [
-              120,
-              230
+              50,
+              270
             ],
             "cor": "#e08a1e",
-            "larg": 3,
+            "larg": 4,
             "vetor": false
           },
           {
             "t": "seta",
             "de": [
-              250,
-              150
+              155,
+              217
             ],
             "para": [
-              390,
-              150
+              265,
+              217
             ],
             "cor": "#e08a1e",
-            "larg": 3,
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              370,
+              270
+            ],
+            "para": [
+              370,
+              340
+            ],
+            "cor": "#e08a1e",
+            "larg": 4,
             "vetor": false
           },
           {
             "t": "texto",
-            "x": 320,
-            "y": 146,
+            "x": 34,
+            "y": 305,
             "txt": "i",
             "cor": "#e08a1e",
             "negrito": true,
-            "tam": 16,
-            "ancora": "middle"
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 207,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 18
           }
         ],
-        "F": [
+        "dcl1": [
+          {
+            "t": "ret",
+            "x": 485,
+            "y": 205,
+            "w": 90,
+            "h": 24,
+            "cor": "#4a4a4a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
           {
             "t": "seta",
             "de": [
-              370,
-              160
+              530,
+              217
             ],
             "para": [
-              370,
-              90
+              530,
+              117
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "T",
+            "rot_em": [
+              544,
+              129
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              217
+            ],
+            "para": [
+              530,
+              317
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              544,
+              311
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 530,
+            "y": 217,
+            "r": 4,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 90,
+            "txt": "forças no condutor",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 352,
+            "txt": "sem campo: T = P",
+            "tam": 14,
+            "negrito": true
+          }
+        ],
+        "mao": [
+          {
+            "t": "caminho",
+            "d": "M454.8,345.0 L469.9,323.4 L518.2,323.4 L503.1,345.0 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M462.8,324.6 L487.1,289.8 L550.1,289.8 L521.6,324.6 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M486.0,292.2 L501.1,270.6 L509.6,268.2 L514.8,270.6 L499.6,292.2 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M501.7,292.2 L521.1,264.6 L529.6,262.2 L534.7,264.6 L515.4,292.2 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M517.5,292.2 L538.5,262.2 L547.0,259.8 L552.1,262.2 L531.1,292.2 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M533.2,292.2 L551.7,265.8 L560.2,263.4 L565.4,265.8 L546.9,292.2 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "caminho",
+            "d": "M523.7,318.6 L534.6,303.0 L576.6,303.0 L584.2,307.2 L569.5,313.2 L541.3,317.4 Z",
+            "cor": "#7a4a2a",
+            "larg": 2,
+            "preench": "#f6cfb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                478.3,
+                317.4
+              ],
+              [
+                507.7,
+                305.4
+              ],
+              [
+                538.8,
+                297.0
+              ]
+            ],
+            "cor": "#7a4a2a",
+            "larg": 1.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              588.2,
+              307.2
+            ],
+            "para": [
+              624.2,
+              307.2
+            ],
+            "cor": "#e08a1e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 606.2,
+            "y": 329.2,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 17
+          },
+          {
+            "t": "seta",
+            "de": [
+              505.6,
+              308.4
+            ],
+            "para": [
+              505.6,
+              203.4
             ],
             "cor": "#c8321e",
             "larg": 4,
             "rotulo": "F",
+            "sub": "mag",
             "rot_em": [
-              382,
-              100
+              493.6,
+              216.4
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 505.6,
+            "y": 308.4,
+            "r": 4,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "circ",
+            "x": 569.0,
+            "y": 249.8,
+            "r": 10,
+            "cor": "none",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 569.0,
+            "y": 250.8,
+            "txt": "×",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "vetor",
+            "x": 592.99,
+            "y": 249.8,
+            "letra": "B",
+            "sub": null,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 515,
+            "y": 385,
+            "txt": "mão direita, palma para cima",
+            "tam": 13,
+            "negrito": true
+          }
+        ],
+        "Fc": [
+          {
+            "t": "seta",
+            "de": [
+              210,
+              217
+            ],
+            "para": [
+              210,
+              157
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "mag",
+            "rot_em": [
+              200,
+              171
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 217,
+            "r": 4,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 1.5
+          }
+        ],
+        "dcl2": [
+          {
+            "t": "ret",
+            "x": 485,
+            "y": 205,
+            "w": 90,
+            "h": 24,
+            "cor": "#4a4a4a",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              217
+            ],
+            "para": [
+              530,
+              152
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "T",
+            "rot_em": [
+              544,
+              159
             ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              217
+            ],
+            "para": [
+              530,
+              182
+            ],
+            "cor": "#c8321e",
+            "larg": 6,
+            "rotulo": "F",
+            "sub": "mag",
+            "rot_em": [
+              516,
+              191
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              217
+            ],
+            "para": [
+              530,
+              317
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              544,
+              311
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 530,
+            "y": 217,
+            "r": 4,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 90,
+            "txt": "forças no condutor",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 352,
+            "txt": "com campo: T + F_{mag} = P",
+            "tam": 14,
+            "negrito": true
           }
         ]
       },
-      "altura": 410
+      "altura": 415
     }
   },
   "metodos": [
@@ -423,35 +1085,103 @@
       "nome": "Regra da mão direita",
       "telas": [
         {
-          "titulo": "A corrente",
+          "titulo": "Sem campo magnético",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Sem campo magnético, a leitura do dinamômetro (5 N) é o peso do condutor."
+              "html": "<b>1)</b> O dinamômetro mede a tração no fio que sustenta o condutor. Na situação da figura 1, sem campo magnético, só o peso e a tração agem sobre ele. Condutor em equilíbrio:"
             },
             {
+              "t": "eq",
+              "tex": "T = P"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 5\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "l5",
+              "dcl1"
+            ]
+          }
+        },
+        {
+          "titulo": "O sentido da corrente",
+          "blocos": [
+            {
               "t": "texto",
-              "html": "<b>2)</b> Sentido da corrente: pela figura, o polo positivo da pilha está à esquerda. A corrente sai por ele, sobe pelo lado esquerdo e percorre o condutor da <b>esquerda para a direita</b>."
+              "html": "<b>2)</b> Na figura 2, o condutor está no campo. Para achar a força magnética, primeiro o sentido da corrente: ela sai do polo positivo da pilha, que está à esquerda, sobe pelo lado esquerdo e percorre o condutor da <b>esquerda para a direita</b>."
             }
           ],
           "cena": {
             "mostrar": [
               "circuito",
               "campo",
+              "lq",
               "i"
             ]
           }
         },
         {
-          "titulo": "A força magnética",
+          "titulo": "O sentido da força magnética",
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Regra da mão direita espalmada: polegar no sentido da corrente (para a direita), dedos no sentido de \\(\\vec{B}\\) (entrando no papel); a palma empurra para <b>cima</b>."
+              "html": "<b>3)</b> Regra da mão direita espalmada:"
             },
             {
               "t": "texto",
-              "html": "A força magnética para cima alivia o fio: a leitura fica <b>menor</b> que 5 N. Sem valores de corrente e campo, não dá para dizer se chega a zero."
+              "html": "polegar no sentido da corrente (para a direita);"
+            },
+            {
+              "t": "texto",
+              "html": "dedos no sentido de \\(\\vec{B}\\) (entrando no papel);"
+            },
+            {
+              "t": "texto",
+              "html": "a força sai da palma: para <b>cima</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "circuito",
+              "campo",
+              "lq",
+              "i",
+              "Fc",
+              "mao"
+            ]
+          }
+        },
+        {
+          "titulo": "Com campo magnético",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Com o campo, a força magnética ajuda a sustentar o condutor. No equilíbrio:"
+            },
+            {
+              "t": "eq",
+              "tex": "T + F_{mag} = P"
+            },
+            {
+              "t": "eq",
+              "tex": "T = P - F_{mag}"
+            },
+            {
+              "t": "eq",
+              "tex": "T < 5\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "A leitura do dinamômetro é menor que 5 N."
+            },
+            {
+              "t": "texto",
+              "html": "Ela só seria zero (alternativa D) se <i>F</i><sub>mag</sub> fosse igual ao peso, 5 N, e a questão não dá valores que permitam afirmar isso."
             },
             {
               "t": "gabarito",
@@ -465,8 +1195,9 @@
             "mostrar": [
               "circuito",
               "campo",
+              "lq",
               "i",
-              "F"
+              "dcl2"
             ]
           }
         }
@@ -475,5 +1206,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] O raciocínio e o gabarito (B) estão corretos. O desenho precisa ser refeito:\n\n1) Erro no desenho: os × do campo estão só abaixo do condutor, dentro do circuito. Do jeito que está, o condutor fica fora do campo e não sofreria força magnética. Na Figura 2 da prova, o campo envolve o condutor (acima, abaixo e dos lados). Redesenhar assim.\n\n2) Tela 1: o texto diz \"sem campo magnético\", mas o desenho já mostra o campo. Usar a Figura 1 da prova (sem campo, dinamômetro marcando 5 N) nessa parte e só depois passar para a Figura 2 (com campo, dinamômetro com \"?\").\n\n3) Trocar o quadrado azul por um dinamômetro reconhecível, com a leitura ao lado, como na prova.\n\n4) O \"i\" está em cima do fio que segura o condutor e quase não se lê, e a seta da corrente cruza esse fio. Pôr a seta e o \"i\" sobre o condutor, ou ao lado. Trocar \"B (×)\" por ⊗ B⃗.\n\n5) Fazer o diagrama de forças do condutor, que hoje não existe: P⃗ para baixo, tração T⃗ para cima e, na segunda situação, F⃗mag para cima, todas saindo do centro (hoje F⃗ sai de um ponto à direita).\n\n6) Escrever o equilíbrio nas duas situações, porque é ele que justifica a resposta. O dinamômetro mede a tração:\n– sem campo: T = P = 5 N;\n– com campo: T + Fmag = P, logo T = P − Fmag < 5 N.\nHoje o texto só diz que a força \"alivia o fio\".\n\n7) Tela 2: mostrar o desenho da mão direita espalmada (polegar na corrente, dedos entrando no papel, palma para cima). Só pelo texto é difícil de visualizar.\n\n8) Completar o motivo de não ser a D: a leitura só seria zero se Fmag fosse igual a P (5 N), e o enunciado não dá valores que permitam afirmar isso.",
+    "atualizadoEm": "2026-12-22T04:15:00.000Z"
+  }
 }

@@ -40,19 +40,64 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> Transformação isobárica:"
+              "html": "<b>2)</b> A quantidade de ar na garrafa não muda, então vale a lei geral dos gases:"
             },
             {
               "t": "eq",
-              "tex": "\\dfrac{V_{0}}{T_{0}} = \\dfrac{V}{T}"
+              "tex": "\\dfrac{p_{0}\\, V_{0}}{T_{0}} = \\dfrac{p\\, V}{T}"
+            },
+            {
+              "t": "texto",
+              "html": "A transformação é isobárica, isto é, a pressão é constante (<i>p</i> = <i>p</i><sub>0</sub>):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\marca{a}{p_{0}}\\, V_{0}}{T_{0}} = \\dfrac{\\marca{b}{p_{0}}\\, V}{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{0}}{T_{0}} = \\dfrac{V}{T}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1,4}{300} = \\dfrac{V}{280}"
             },
             {
               "t": "eq",
               "tex": "V = \\dfrac{1,4 \\cdot 280}{300} \\approx 1,307\\ \\text{L}"
+            }
+          ]
+        },
+        {
+          "titulo": "A variação de volume",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A variação de volume do ar:"
             },
             {
               "t": "eq",
-              "tex": "\\Delta V \\approx -0,093\\ \\text{L} = -9,3 \\times 10^{-5}\\ \\text{m}^{3}"
+              "tex": "\\Delta V = V - V_{0}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = 1,307 - 1,4 \\approx -0,093\\ \\text{L}"
+            },
+            {
+              "t": "texto",
+              "html": "Para o trabalho sair em joules, o volume deve estar em m<sup>3</sup>:"
+            },
+            {
+              "t": "eq",
+              "tex": "1\\ \\text{L} = 10^{-3}\\ \\text{m}^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = -0,093 \\times 10^{-3}\\ \\text{m}^{3} = -9,3 \\times 10^{-5}\\ \\text{m}^{3}"
             }
           ]
         },
@@ -61,7 +106,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Trabalho a pressão constante (1 atm ≈ 10<sup>5</sup> Pa):"
+              "html": "<b>4)</b> Trabalho a pressão constante (1 atm ≈ 10<sup>5</sup> Pa):"
             },
             {
               "t": "eq",
@@ -69,11 +114,56 @@
             },
             {
               "t": "eq",
-              "tex": "\\tau = 10^{5} \\cdot (-9,3 \\times 10^{-5}) \\approx -9,3\\ \\text{J}"
+              "tex": "\\tau = 10^{5} \\cdot (-9,3 \\times 10^{-5})"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau \\approx -9,3\\ \\text{J}"
             },
             {
               "t": "texto",
-              "html": "O sinal negativo indica trabalho realizado <b>sobre</b> o ar (compressão). Em módulo, cerca de 9,3 J ≈ 10 J."
+              "html": "O ar esfria e o seu volume diminui (a garrafa amassa): Δ<i>V</i> < 0 e, portanto, <i>τ</i> < 0. O sinal negativo indica trabalho realizado <b>sobre</b> o ar."
+            },
+            {
+              "t": "texto",
+              "html": "A questão pede o módulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "|\\tau| \\approx 9,3\\ \\text{J} \\approx 10\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A conta aproximada",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> Na hora da prova, dá para aproximar, porque as alternativas (10, 15, 25 e 30 J) são bem diferentes entre si. Simplificando a fração do volume:"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1,4 \\cdot 28\\marca{a}{0}}{30\\marca{b}{0}}"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1,4 \\cdot 28}{30} = \\dfrac{39,2}{30} \\approx 1,3\\ \\text{L}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V \\approx 1,3 - 1,4 = -0,1\\ \\text{L} = -10^{-4}\\ \\text{m}^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau \\approx 10^{5} \\cdot (-10^{-4}) = -10\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "Em módulo, 10 J: o mesmo gabarito."
             },
             {
               "t": "gabarito",
@@ -89,5 +179,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] Física, sinais e gabarito (D) corretos, e só lousa basta. Dá para deixar a conta mais próxima do que o aluno faria na prova:\n\n1) Tela 2: dizer por que se usa V₀/T₀ = V/T. Partir de p₀V₀/T₀ = pV/T e cancelar a pressão, que é constante (transformação isobárica, dada no enunciado).\n\n2) Tela 2: ΔV aparece pronto. Escrever antes ΔV = V − V₀ e substituir: 1,307 − 1,4 ≈ −0,093 L.\n\n3) Tela 2: mostrar a conversão em uma linha própria: 1 L = 10⁻³ m³, logo −0,093 L = −9,3 × 10⁻⁵ m³. É onde o aluno costuma errar a potência de 10.\n\n4) Acrescentar a versão aproximada, porque 1,4 · 280/300 é uma conta ruim sem calculadora. Cancelando: V = 1,4 · 28/30 = 39,2/30 ≈ 1,3 L. Então ΔV ≈ 1,3 − 1,4 = −0,1 L = −10⁻⁴ m³ e τ = 10⁵ · (−10⁻⁴) = −10 J, que é o valor da alternativa D. Dizer que as alternativas estão distantes (10, 15, 25 e 30 J), por isso aproximar é seguro aqui.\n\n5) Tela 3: ligar o sinal ao que aconteceu: o ar esfria, o volume diminui (a garrafa amassa), ΔV < 0 e, portanto, τ < 0. Fechar lembrando que o enunciado pede o módulo: |τ| ≈ 9,3 J ≈ 10 J.",
+    "atualizadoEm": "2026-12-22T04:15:00.000Z"
+  }
 }

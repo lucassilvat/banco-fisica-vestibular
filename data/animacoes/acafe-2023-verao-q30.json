@@ -219,15 +219,23 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "O campo está ligado à variação do potencial com a posição:"
+              "html": "A ddp entre dois pontos separados pela distância <i>d</i>, ao longo do campo, é:"
             },
             {
               "t": "eq",
-              "tex": "E = -\\dfrac{\\Delta V}{\\Delta x}"
+              "tex": "U = E\\, d"
             },
             {
               "t": "texto",
-              "html": "No exterior e no interior, o potencial é constante (Δ<i>V</i> = 0): o campo é nulo."
+              "html": "No exterior, o potencial é o mesmo em todos os pontos: a ddp entre dois pontos quaisquer é nula. O mesmo vale para o interior."
+            },
+            {
+              "t": "eq",
+              "tex": "0 = E\\, d"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 0"
             }
           ],
           "cena": {
@@ -268,7 +276,7 @@
             {
               "t": "veredito",
               "ok": true,
-              "html": "Num campo uniforme:"
+              "html": "Na membrana, a ddp é <i>U</i> = 70 mV e a distância é <i>d</i> = 80 Å:"
             },
             {
               "t": "eq",
@@ -373,5 +381,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-19T18:00:00-03:00",
-  "atualizadoEm": "2026-12-19T18:00:00-03:00"
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Use U = Ed no lugar da fórmula apresentada logo no começo.",
+    "atualizadoEm": "2026-12-22T03:17:21.740Z"
+  }
 }
