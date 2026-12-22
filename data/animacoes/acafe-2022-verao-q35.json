@@ -1,0 +1,68 @@
+{
+  "id": "acafe-2022-verao-q35",
+  "formato": "aula",
+  "titulo": "O relógio a bordo do satélite",
+  "conceitos": [
+    "Relatividade restrita",
+    "Dilatação do tempo"
+  ],
+  "metodos": [
+    {
+      "nome": "Dilatação do tempo",
+      "telas": [
+        {
+          "titulo": "O relógio em movimento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Pela Relatividade Especial, o relógio em movimento marca um intervalo de tempo menor que o relógio em repouso na Terra (dilatação do tempo):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t_{\\text{Terra}} = \\gamma \\cdot \\Delta t_{\\text{satélite}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\gamma = \\dfrac{1}{\\sqrt{1 - \\dfrac{v^{2}}{c^{2}}}} > 1"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t_{\\text{satélite}} < \\Delta t_{\\text{Terra}}"
+            },
+            {
+              "t": "texto",
+              "html": "O relógio de bordo <b>atrasa</b>. Isso elimina A e B."
+            }
+          ]
+        },
+        {
+          "titulo": "O atraso se acumula",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O efeito depende do <b>módulo</b> da velocidade, não do sentido do movimento. Como o satélite está sempre em movimento, o relógio atrasa durante a órbita toda, e não só em metade dela. Isso elimina D."
+            },
+            {
+              "t": "texto",
+              "html": "O atraso se acumula: o relógio de bordo fica <b>cada vez mais atrasado</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Observação: no GPS real, há também o efeito da gravidade (Relatividade Geral), que adianta o relógio do satélite. A questão pede só a previsão da Relatividade Especial."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

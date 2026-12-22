@@ -1,0 +1,71 @@
+{
+  "id": "acafe-2022-inverno-q34",
+  "formato": "aula",
+  "titulo": "As descargas do poraquê",
+  "conceitos": [
+    "Potência e energia elétrica"
+  ],
+  "metodos": [
+    {
+      "nome": "Energia das descargas",
+      "telas": [
+        {
+          "titulo": "Uma descarga",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A potência durante uma descarga:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = U\\, i"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 60 \\cdot 16 = 960\\ \\text{W}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A energia de uma descarga, que dura 5 ms = 5 × 10<sup>−3</sup> s:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{1} = P\\, \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{1} = 960 \\cdot 5 \\times 10^{-3} = 4,8\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia em um segundo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em cada segundo, são 75 descargas:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 75 \\cdot 4,8 = 360\\ \\text{J}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 3,60 \\cdot 10^{2}\\ \\text{J}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

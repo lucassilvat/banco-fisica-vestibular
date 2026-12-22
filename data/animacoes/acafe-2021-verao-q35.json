@@ -1,0 +1,139 @@
+{
+  "id": "acafe-2021-verao-q35",
+  "formato": "aula",
+  "titulo": "O motor com solenoide",
+  "conceitos": [
+    "Campo magnético do solenoide",
+    "Fluxo magnético"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "O campo do solenoide",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O campo magnético no interior de um solenoide é"
+            },
+            {
+              "t": "eq",
+              "tex": "B = \\dfrac{\\mu\\, N\\, i}{L}"
+            },
+            {
+              "t": "texto",
+              "html": "em que <i>N</i> é o número de espiras, <i>i</i> é a corrente e <i>L</i> é o comprimento do solenoide. Vamos usar essa relação nas afirmações."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação 1ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "1ª",
+              "html": "<i>O campo magnético gerado no interior do solenoide é diretamente proporcional ao seu número de espiras.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na expressão, <i>N</i> está no numerador: com a mesma corrente e o mesmo comprimento, dobrar o número de espiras dobra <i>B</i>."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação 2ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "2ª",
+              "html": "<i>Se invertermos os polos da bateria, a força magnética aplicada sobre o eixo de ferro, quando o circuito estiver ligado, será de repulsão.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O eixo de ferro não é um ímã: ele é magnetizado pelo próprio campo do solenoide. Se a corrente inverte, o campo inverte, e a magnetização do ferro inverte junto. A força é sempre de <b>atração</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação 3ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "3ª",
+              "html": "<i>O papel alumínio, funcionando como interruptor, faz com que, no interior do solenoide, o fluxo magnético seja variável.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com o circuito ligado, há campo; desligado, não há. O campo aparece e desaparece, então o fluxo magnético no interior do solenoide varia:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Phi = B\\, A"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação 4ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "4ª",
+              "html": "<i>O campo magnético gerado no interior do solenoide é diretamente proporcional ao comprimento do solenoide.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Na expressão, <i>L</i> está no denominador: <i>B</i> é <b>inversamente</b> proporcional ao comprimento do solenoide."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação 5ª",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "5ª",
+              "html": "<i>Se trocarmos a bateria por outra de maior ddp, o eixo de ferro será atraído com uma força magnética mais intensa.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Maior ddp produz maior corrente:"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{U}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "Com maior corrente, o campo é maior, e o ferro é atraído com mais força."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Sequência, de cima para baixo: V, F, V, F, V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

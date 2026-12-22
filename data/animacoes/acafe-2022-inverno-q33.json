@@ -1,0 +1,104 @@
+{
+  "id": "acafe-2022-inverno-q33",
+  "formato": "aula",
+  "titulo": "Conceitos de eletrostática",
+  "conceitos": [
+    "Condutores em equilíbrio",
+    "Capacitores",
+    "Potencial elétrico"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "em uma esfera metálica, eletricamente carregada, as cargas distribuem-se uniformemente, ocupando todo o volume."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Em um condutor em equilíbrio eletrostático, as cargas em excesso se repelem e ficam na <b>superfície</b> externa, não no volume."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "a capacitância de um capacitor plano, com vácuo entre as placas, aumenta quando um dielétrico é inserido preenchendo todo o espaço entre suas armaduras."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A capacitância do capacitor plano:"
+            },
+            {
+              "t": "eq",
+              "tex": "C = \\dfrac{\\varepsilon\\, A}{d}"
+            },
+            {
+              "t": "texto",
+              "html": "Trocar o vácuo por um dielétrico aumenta a permissividade <i>ε</i>. Com a mesma área e a mesma distância entre as placas, a capacitância aumenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "uma carga elétrica positiva, colocada entre cargas negativas, é repelida por ambas."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Cargas de sinais opostos se <b>atraem</b>: a carga positiva é atraída pelas duas cargas negativas."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "superfície equipotencial é a região do espaço onde todos os pontos têm a mesma potência elétrica."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Na superfície equipotencial, todos os pontos têm o mesmo <b>potencial</b> elétrico. Potência é outra grandeza: energia por tempo."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Só a alternativa B está correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

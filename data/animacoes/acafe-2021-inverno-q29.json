@@ -1,0 +1,141 @@
+{
+  "id": "acafe-2021-inverno-q29",
+  "formato": "aula",
+  "titulo": "O carro sem freios na ladeira",
+  "conceitos": [
+    "Movimento uniformemente variado"
+  ],
+  "metodos": [
+    {
+      "nome": "Funções horárias",
+      "telas": [
+        {
+          "titulo": "O deslocamento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O carro parte do repouso, a 10 m do ponto mais alto, e bate a 50 m dele:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta S = 50 - 10 = 40\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "em Δ<i>t</i> = 4 s. O ângulo de 20º não é necessário."
+            }
+          ]
+        },
+        {
+          "titulo": "Aceleração e velocidade",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Na ladeira, a aceleração é constante (MUV), com <i>v</i><sub>0</sub> = 0:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta S = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "40 = 0 + \\dfrac{a \\cdot 4^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "40 = 8a"
+            },
+            {
+              "t": "eq",
+              "tex": "a = 5\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A velocidade no impacto:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} + a\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 0 + 5 \\cdot 4 = 20\\ \\text{m/s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Velocidade média",
+      "telas": [
+        {
+          "titulo": "O deslocamento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O carro parte do repouso, a 10 m do ponto mais alto, e bate a 50 m dele:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta S = 50 - 10 = 40\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "em Δ<i>t</i> = 4 s. O ângulo de 20º não é necessário."
+            }
+          ]
+        },
+        {
+          "titulo": "Média das velocidades",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A velocidade média no percurso:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{\\Delta S}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{40}{4} = 10\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No MUV, a velocidade média é a média entre a inicial e a final:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{v_{0} + v}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "10 = \\dfrac{0 + v}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 20\\ \\text{m/s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

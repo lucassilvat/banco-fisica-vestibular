@@ -1,0 +1,335 @@
+{
+  "id": "acafe-2022-verao-q33",
+  "formato": "aula",
+  "titulo": "A fonte e o observador que se cruzam",
+  "conceitos": [
+    "Efeito Doppler"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "ap": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 68,
+            "txt": "aproximação",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                152
+              ],
+              [
+                580,
+                152
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 140,
+            "y": 130,
+            "r": 15,
+            "cor": "#f3c9b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 135,
+            "txt": "F",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 500,
+            "y": 130,
+            "r": 15,
+            "cor": "#c9dcf0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 135,
+            "txt": "O",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              158,
+              130
+            ],
+            "para": [
+              228,
+              130
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 196,
+            "y": 114,
+            "txt": "40 m/s",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "seta",
+            "de": [
+              482,
+              130
+            ],
+            "para": [
+              426,
+              130
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 114,
+            "txt": "20 m/s",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          }
+        ],
+        "af": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 238,
+            "txt": "afastamento",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                322
+              ],
+              [
+                580,
+                322
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 380,
+            "y": 300,
+            "r": 15,
+            "cor": "#f3c9b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 305,
+            "txt": "F",
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 260,
+            "y": 300,
+            "r": 15,
+            "cor": "#c9dcf0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 305,
+            "txt": "O",
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              398,
+              300
+            ],
+            "para": [
+              468,
+              300
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 436,
+            "y": 284,
+            "txt": "60 m/s",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "seta",
+            "de": [
+              242,
+              300
+            ],
+            "para": [
+              186,
+              300
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 284,
+            "txt": "40 m/s",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          }
+        ],
+        "leg": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 375,
+            "txt": "F: fonte     O: observador",
+            "tam": 14
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Efeito Doppler",
+      "telas": [
+        {
+          "titulo": "A fórmula e os sinais",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A frequência percebida pelo observador:"
+            },
+            {
+              "t": "eq",
+              "tex": "f' = f_{F} \\cdot \\dfrac{v_{S} \\pm v_{O}}{v_{S} \\mp v_{F}}"
+            },
+            {
+              "t": "texto",
+              "html": "Os sinais seguem o que acontece: quando fonte e observador se <b>aproximam</b>, a frequência percebida <b>aumenta</b>; quando se <b>afastam</b>, <b>diminui</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "ap",
+              "af",
+              "leg"
+            ]
+          }
+        },
+        {
+          "titulo": "Aproximação",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Na aproximação, a fração deve ser a maior possível: soma em cima, subtração embaixo."
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 - 40}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{360}{300} = 1\\,200\\ \\text{Hz}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "ap",
+              "leg"
+            ]
+          }
+        },
+        {
+          "titulo": "Afastamento",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No afastamento, o contrário: subtração em cima, soma embaixo, com as novas velocidades."
+            },
+            {
+              "t": "eq",
+              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{340 - 40}{340 + 60}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{300}{400} = 750\\ \\text{Hz}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "af",
+              "leg"
+            ]
+          }
+        },
+        {
+          "titulo": "O gabarito da banca",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A variação, em módulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "|\\Delta f'| = 1\\,200 - 750 = 450\\ \\text{Hz}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: 450 Hz <b>não aparece</b> entre as alternativas. O gabarito oficial é C (550 Hz): a resolução divulgada pela Acafe chega às mesmas frequências, 1 200 Hz e 750 Hz, mas erra a subtração."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

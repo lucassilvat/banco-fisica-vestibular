@@ -1,0 +1,243 @@
+{
+  "id": "acafe-2021-inverno-q33",
+  "formato": "aula",
+  "titulo": "A imagem na retina",
+  "conceitos": [
+    "Lentes esféricas",
+    "Óptica da visão"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "olho": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                30,
+                210
+              ],
+              [
+                610,
+                210
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M400,148 C430,105 510,115 510,210 C510,305 430,315 400,272",
+            "cor": "#999999",
+            "larg": 2.5,
+            "preench": "#f8f3ea"
+          },
+          {
+            "t": "caminho",
+            "d": "M400,148 Q417,210 400,272 Q383,210 400,148 Z",
+            "cor": "#2a6fb0",
+            "larg": 2.5,
+            "preench": "rgba(42,111,176,0.2)"
+          },
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 306,
+            "txt": "cristalino",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 522,
+            "y": 160,
+            "txt": "retina",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              210
+            ],
+            "para": [
+              80,
+              100
+            ],
+            "cor": "#111111",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 234,
+            "txt": "objeto",
+            "tam": 14,
+            "negrito": true
+          }
+        ],
+        "raios": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                100
+              ],
+              [
+                400,
+                210
+              ],
+              [
+                510,
+                247.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                100
+              ],
+              [
+                400,
+                165
+              ],
+              [
+                510,
+                247.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                100
+              ],
+              [
+                400,
+                252
+              ],
+              [
+                510,
+                247.8
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2
+          }
+        ],
+        "img": [
+          {
+            "t": "seta",
+            "de": [
+              510,
+              210
+            ],
+            "para": [
+              510,
+              247.8
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 522,
+            "y": 251.8,
+            "txt": "imagem",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          }
+        ]
+      },
+      "altura": 400
+    }
+  },
+  "metodos": [
+    {
+      "nome": "O tipo de lente e de imagem",
+      "telas": [
+        {
+          "titulo": "Imagem real, lente convergente",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A imagem se forma <b>sobre a retina</b>: os raios de luz realmente se encontram ali. Imagem projetada é imagem <b>real</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Para um objeto real, só a lente <b>convergente</b> forma imagem real. Isso elimina C e D."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "olho",
+              "raios",
+              "img"
+            ]
+          }
+        },
+        {
+          "titulo": "Invertida e diminuída",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Toda imagem real que uma lente forma de um objeto real é <b>invertida</b>:"
+            },
+            {
+              "t": "eq",
+              "tex": "A = -\\dfrac{p'}{p}"
+            },
+            {
+              "t": "texto",
+              "html": "com <i>p</i> > 0 e <i>p</i>' > 0, <i>A</i> < 0."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A retina fica a cerca de 2 cm do cristalino, e o objeto está bem mais longe: <i>p</i>' é muito menor que <i>p</i>, e a imagem é <b>diminuída</b>."
+            },
+            {
+              "t": "texto",
+              "html": "O cérebro é que interpreta a imagem na posição correta."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "olho",
+              "raios",
+              "img"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

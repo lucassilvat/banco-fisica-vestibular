@@ -1,0 +1,83 @@
+{
+  "id": "acafe-2022-inverno-q35",
+  "formato": "aula",
+  "titulo": "A bússola perto da linha de transmissão",
+  "conceitos": [
+    "Campo magnético de um fio"
+  ],
+  "metodos": [
+    {
+      "nome": "Campo do fio",
+      "telas": [
+        {
+          "titulo": "Igualando os campos",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O campo magnético a uma distância <i>d</i> de um fio reto e longo:"
+            },
+            {
+              "t": "eq",
+              "tex": "B = \\dfrac{\\mu_{0}\\, i}{2\\pi\\, d}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Queremos que ele tenha o mesmo módulo do campo da Terra:"
+            },
+            {
+              "t": "eq",
+              "tex": "B = B_{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\mu_{0}\\, i}{2\\pi\\, d} = B_{T}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{\\mu_{0}\\, i}{2\\pi\\, B_{T}}"
+            }
+          ]
+        },
+        {
+          "titulo": "A distância",
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{4\\marca{a}{\\pi} \\times 10^{-7} \\cdot 4\\,000}{2\\marca{b}{\\pi} \\cdot 5,0 \\times 10^{-5}}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{2 \\times 10^{-7} \\cdot 4 \\times 10^{3}}{5,0 \\times 10^{-5}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{8 \\times 10^{-4}}{5,0 \\times 10^{-5}}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = 1,6 \\cdot 10^{1}\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "A distância é de 16 m."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "acafe-2021-verao-q34",
+  "formato": "aula",
+  "titulo": "Calor e energia interna",
+  "conceitos": [
+    "Energia interna",
+    "Propagação do calor"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "<i>A energia interna de um corpo depende da sua temperatura.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Pelo gabarito, incorreta: a banca considera que a energia interna não depende só da temperatura, mas também da quantidade de partículas do corpo."
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: isso é discutível, porque a frase não diz “apenas da temperatura”. A dúvida não muda a resposta: as duas alternativas que trazem a afirmação I (A e D) também trazem a II, que é incorreta."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "<i>A energia térmica é propagada de uma extremidade para a outra de uma colher por meio da convecção térmica.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A colher é um sólido: o calor se propaga por <b>condução</b>. A convecção exige o movimento de um fluido (líquido ou gás)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "<i>Só pode ser chamado de calor a energia térmica em trânsito.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Calor é a energia térmica em trânsito, transferida de um corpo para outro por causa da diferença de temperatura."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "<i>O fluxo de energia térmica de um sistema para outro depende da diferença de temperatura entre esses sistemas.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Quanto maior a diferença de temperatura, maior o fluxo de calor. Na condução, é a lei de Fourier:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Phi = \\dfrac{k\\, A\\, \\Delta\\theta}{e}"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "<i>A agitação das moléculas de um corpo influencia no valor de sua energia interna total.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A energia interna é a soma das energias de todas as partículas. A agitação das moléculas é a parte cinética dessa soma."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Estão corretas III, IV e V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

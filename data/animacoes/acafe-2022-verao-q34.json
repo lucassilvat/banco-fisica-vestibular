@@ -1,0 +1,904 @@
+{
+  "id": "acafe-2022-verao-q34",
+  "formato": "aula",
+  "titulo": "As barras deslizando no campo",
+  "conceitos": [
+    "Lei de Lenz",
+    "Força eletromotriz induzida"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "u": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                110
+              ],
+              [
+                60,
+                330
+              ],
+              [
+                340,
+                330
+              ],
+              [
+                340,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 200.0,
+            "y": 364,
+            "txt": "circuito 1 (largura 2L)",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                110
+              ],
+              [
+                450,
+                330
+              ],
+              [
+                590,
+                330
+              ],
+              [
+                590,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 520.0,
+            "y": 364,
+            "txt": "circuito 2 (L)",
+            "negrito": true,
+            "tam": 15
+          }
+        ],
+        "b": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                34,
+                250
+              ],
+              [
+                366,
+                250
+              ]
+            ],
+            "cor": "#777777",
+            "larg": 7
+          },
+          {
+            "t": "seta",
+            "de": [
+              200.0,
+              250
+            ],
+            "para": [
+              200.0,
+              188
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              212.0,
+              198
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                424,
+                250
+              ],
+              [
+                616,
+                250
+              ]
+            ],
+            "cor": "#777777",
+            "larg": 7
+          },
+          {
+            "t": "seta",
+            "de": [
+              520.0,
+              250
+            ],
+            "para": [
+              520.0,
+              188
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              532.0,
+              198
+            ]
+          }
+        ],
+        "i1": [
+          {
+            "t": "seta",
+            "de": [
+              144.0,
+              330
+            ],
+            "para": [
+              256.0,
+              330
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 200.0,
+            "y": 318,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 18
+          }
+        ],
+        "i2": [
+          {
+            "t": "seta",
+            "de": [
+              492.0,
+              330
+            ],
+            "para": [
+              548.0,
+              330
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 520.0,
+            "y": 318,
+            "txt": "i",
+            "cor": "#e08a1e",
+            "negrito": true,
+            "tam": 18
+          }
+        ],
+        "B": [
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 30,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 370,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 475,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 565,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 60,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 100,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 140,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 180,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 220,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 612,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          }
+        ],
+        "Bin": [
+          {
+            "t": "texto",
+            "x": 85,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 260,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          },
+          {
+            "t": "texto",
+            "x": 315,
+            "y": 290,
+            "txt": "×",
+            "cor": "#666666",
+            "tam": 18
+          }
+        ],
+        "Bind1": [
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 296,
+            "r": 12,
+            "cor": "#ffffff",
+            "borda": "#1f8a3a",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 110,
+            "y": 296,
+            "r": 3.5,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 130,
+            "y": 301,
+            "txt": "B induzido",
+            "cor": "#1f8a3a",
+            "negrito": true,
+            "tam": 13,
+            "ancora": "start"
+          }
+        ],
+        "w": [
+          {
+            "t": "cota",
+            "de": [
+              60,
+              60
+            ],
+            "para": [
+              340,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "2L",
+            "rot_em": [
+              200.0,
+              48
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              450,
+              60
+            ],
+            "para": [
+              590,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "L",
+            "rot_em": [
+              520.0,
+              48
+            ]
+          }
+        ]
+      },
+      "animacoes": {
+        "sobe": {
+          "alvo": "b",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              -70
+            ]
+          ],
+          "duracao": 3,
+          "pausa": 0.8
+        }
+      },
+      "altura": 390
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "O que acontece com o fluxo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Nos dois circuitos, a barra se afasta da base do U: a área do circuito <b>aumenta</b>, e o fluxo magnético através dele também aumenta. É essa variação que induz a corrente."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "u",
+              "b"
+            ],
+            "animar": [
+              "sobe"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "O sentido do campo magnético é para dentro da página."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A corrente no circuito 1 é anti-horária. Pela regra da mão direita envolvente, ela cria, dentro do circuito, um campo que <b>sai</b> da página."
+            },
+            {
+              "t": "texto",
+              "html": "Pela lei de Lenz, o campo induzido se opõe à variação do fluxo. Como o fluxo aumenta, o campo induzido é <b>contrário</b> ao campo externo: o campo externo <b>entra</b> na página."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "u",
+              "b",
+              "i1",
+              "Bind1",
+              "B"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "O sentido da corrente induzida no circuito 2 é anti-horário."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "O circuito 2 está no mesmo campo, e a barra se move no mesmo sentido: o fluxo para dentro da página também aumenta. A corrente induzida tem o mesmo sentido, <b>anti-horário</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "u",
+              "b",
+              "i1",
+              "i2",
+              "B",
+              "Bin"
+            ]
+          }
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "A força eletromotriz (fem) induzida no circuito 1 é igual à do circuito 2."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A fem induzida em uma barra que se move no campo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon = B\\, \\ell\\, v"
+            },
+            {
+              "t": "texto",
+              "html": "em que <i>ℓ</i> é a distância entre os lados do fio."
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon_{1} = B \\cdot 2L \\cdot v = 2\\,B\\,L\\,v"
+            },
+            {
+              "t": "eq",
+              "tex": "\\varepsilon_{2} = B \\cdot L \\cdot v = B\\,L\\,v"
+            },
+            {
+              "t": "texto",
+              "html": "A fem no circuito 1 é o <b>dobro</b> da fem no circuito 2."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "u",
+              "b",
+              "w"
+            ]
+          }
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Apenas as afirmações I e II são verdadeiras."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

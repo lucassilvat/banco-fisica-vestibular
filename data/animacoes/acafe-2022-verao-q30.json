@@ -1,0 +1,199 @@
+{
+  "id": "acafe-2022-verao-q30",
+  "formato": "aula",
+  "titulo": "A gravidade em uma Terra achatada",
+  "conceitos": [
+    "Gravitação universal",
+    "Campo gravitacional"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "terra": [
+          {
+            "t": "caminho",
+            "d": "M110,205 A190,130 0 1,1 490,205 A190,130 0 1,1 110,205 Z",
+            "cor": "#111111",
+            "larg": 3,
+            "preench": "#d9e8f5"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                370
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 205,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 52,
+            "txt": "polo",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 210,
+            "txt": "equador",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              205
+            ],
+            "para": [
+              300,
+              75
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 290,
+            "y": 143,
+            "txt": "R_{polo}",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              205
+            ],
+            "para": [
+              490,
+              205
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 229,
+            "txt": "R_{equador}",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 15
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 396,
+            "txt": "achatamento muito exagerado no desenho",
+            "tam": 13,
+            "cor": "#8a8a8a"
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "g e a distância ao centro",
+      "telas": [
+        {
+          "titulo": "A expressão de g",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Igualando o peso à força gravitacional:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = F_{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, g = \\dfrac{G\\, M\\, \\marca{b}{m}}{R^{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "g = \\dfrac{G\\, M}{R^{2}}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Quanto <b>menor</b> a distância <i>R</i> ao centro da Terra, <b>maior</b> o valor de <i>g</i>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "terra"
+            ]
+          }
+        },
+        {
+          "titulo": "A ordem dos valores",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A Terra é achatada nos polos, e o raio médio fica entre os outros dois:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{\\text{polo}} < R_{\\text{médio}} < R_{\\text{equador}}"
+            },
+            {
+              "t": "texto",
+              "html": "Para <i>g</i>, a ordem se inverte:"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{\\text{polos}} > g_{\\text{médio}} > g_{\\text{equador}}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "terra"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}

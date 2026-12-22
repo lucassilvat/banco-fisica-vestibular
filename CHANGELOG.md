@@ -4,6 +4,13 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.37.0 — 2026-12-22
+
+- Resoluções animadas no formato aula das 28 questões da Acafe 2021 e 2022 (verão e inverno, Q29–Q35 de cada
+  prova), em revisão pelo Lucas. Com elas, toda a Acafe do banco (84 questões) tem resolução animada.
+- Onde o gabarito oficial diverge da física ou é discutível, a resolução faz a conta correta e avisa (verão 2022
+  Q33; inverno 2022 Q31 e Q32; verão 2021 Q34).
+
 ## v2.36.0 — 2026-12-19
 
 - Resoluções animadas no formato aula das 56 questões da Acafe 2023 a 2026 (verão e inverno, Q29–Q35 de

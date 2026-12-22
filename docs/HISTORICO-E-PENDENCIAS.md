@@ -259,6 +259,8 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     recortes de figura precisam somar esse deslocamento. ENEM 2017 Q111: resolução comentada corrigida.
 58. v2.36.0: Acafe 2023 a 2026 (56 questões, verão e inverno) no formato aula, todas aprovadas pelo
     Lucas. Geradores em `a_acafe23.py` a `a_acafe26.py` (ajudantes em `lib_acafe.py`).
+59. v2.37.0: Acafe 2021 e 2022 (28 questões, verão e inverno) no formato aula, no app para a revisão do Lucas.
+    Geradores em `a_acafe21.py` e `a_acafe22.py`. Toda a Acafe do banco tem resolução animada.
 
 ## Pendências
 

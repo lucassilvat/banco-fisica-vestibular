@@ -1,0 +1,414 @@
+{
+  "id": "acafe-2022-verao-q32",
+  "formato": "aula",
+  "titulo": "O desvio lateral na lâmina",
+  "conceitos": [
+    "Refração",
+    "Lâmina de faces paralelas"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "lamina": [
+          {
+            "t": "ret",
+            "x": 40,
+            "y": 120,
+            "w": 560,
+            "h": 180,
+            "cor": "#dfeaf5"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                120
+              ],
+              [
+                600,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                300
+              ],
+              [
+                600,
+                300
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "cota",
+            "de": [
+              70,
+              120
+            ],
+            "para": [
+              70,
+              300
+            ],
+            "cor": "#111111",
+            "txt": "e = 2 cm",
+            "rot_em": [
+              80,
+              216
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                30
+              ],
+              [
+                230,
+                300
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                333.9,
+                240
+              ],
+              [
+                333.9,
+                395
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          }
+        ],
+        "raios": [
+          {
+            "t": "seta",
+            "de": [
+              87.1,
+              37.5
+            ],
+            "para": [
+              230,
+              120
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              230,
+              120
+            ],
+            "para": [
+              333.9,
+              300
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              333.9,
+              300
+            ],
+            "para": [
+              481.1,
+              385.0
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                120
+              ],
+              [
+                515.8,
+                285.0
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 216,
+            "y": 144,
+            "txt": "A",
+            "negrito": true,
+            "tam": 17,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 321.9,
+            "y": 324,
+            "txt": "B",
+            "negrito": true,
+            "tam": 17,
+            "ancora": "end"
+          }
+        ],
+        "ang1": [
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 210,
+            "ate": 270,
+            "r": 38,
+            "cor": "#2a6fb0",
+            "rotulo": "60º"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 60,
+            "ate": 90,
+            "r": 62,
+            "cor": "#1f8a3a",
+            "rotulo": "30º",
+            "dist": 20
+          }
+        ],
+        "tri1": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                120
+              ],
+              [
+                230,
+                300
+              ],
+              [
+                333.9,
+                300
+              ],
+              [
+                230,
+                120
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4
+          }
+        ],
+        "tri2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                120
+              ],
+              [
+                385.9,
+                210.0
+              ],
+              [
+                333.9,
+                300
+              ],
+              [
+                230,
+                120
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 4
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 30,
+            "ate": 60,
+            "r": 80,
+            "cor": "#7a3fb0",
+            "rotulo": "30º",
+            "dist": 24
+          },
+          {
+            "t": "texto",
+            "x": 371.9,
+            "y": 265.0,
+            "txt": "d",
+            "cor": "#7a3fb0",
+            "negrito": true,
+            "tam": 20,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                375.5,
+                204.0
+              ],
+              [
+                369.5,
+                214.4
+              ],
+              [
+                379.9,
+                220.4
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 1.5
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Dois triângulos retângulos",
+      "telas": [
+        {
+          "titulo": "O caminho da luz",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O raio incide a 60º com a normal, refrata a 30º e sai da lâmina paralelo ao raio incidente. O desvio lateral <i>d</i> é a distância entre o raio que sai e o prolongamento do raio incidente (tracejado)."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "lamina",
+              "raios",
+              "ang1"
+            ]
+          }
+        },
+        {
+          "titulo": "O caminho dentro da lâmina",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Primeiro, o caminho AB dentro da lâmina. No triângulo verde, a espessura é o cateto adjacente ao ângulo de 30º, e AB é a hipotenusa:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\cos 30^\\circ = \\dfrac{e}{AB}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{\\sqrt{3}}{2} = \\dfrac{2}{AB}"
+            },
+            {
+              "t": "eq",
+              "tex": "AB = \\dfrac{4}{\\sqrt{3}}\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: a prova escreve cos 30º como a raiz de 3/2; o valor correto é √3 dividido por 2."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "lamina",
+              "raios",
+              "ang1",
+              "tri1"
+            ]
+          }
+        },
+        {
+          "titulo": "O desvio lateral",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No triângulo roxo, AB também é a hipotenusa. O ângulo em A é a diferença entre as direções do raio incidente e do refratado:"
+            },
+            {
+              "t": "eq",
+              "tex": "60^\\circ - 30^\\circ = 30^\\circ"
+            },
+            {
+              "t": "texto",
+              "html": "O desvio <i>d</i> é o cateto oposto a esse ângulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\sen 30^\\circ = \\dfrac{d}{AB}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = AB \\cdot \\sen 30^\\circ"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{4}{\\sqrt{3}} \\cdot \\dfrac{1}{2} = \\dfrac{2}{\\sqrt{3}}"
+            },
+            {
+              "t": "texto",
+              "html": "Racionalizando:"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{2}{\\sqrt{3}} \\cdot \\dfrac{\\sqrt{3}}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}\\ \\text{cm}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "lamina",
+              "raios",
+              "tri2"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+}
