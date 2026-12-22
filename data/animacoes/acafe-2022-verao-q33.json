@@ -9,25 +9,164 @@
     "modelo": "diagrama",
     "parametros": {
       "elementos": {
-        "ap": [
+        "geral": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                600,
+                210
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 180,
+            "y": 190,
+            "r": 17,
+            "cor": "#c9dcf0",
+            "borda": "#111111",
+            "larg": 2
+          },
           {
             "t": "texto",
-            "x": 320,
-            "y": 68,
-            "txt": "aproximação",
-            "negrito": true,
-            "tam": 15
+            "x": 180,
+            "y": 196,
+            "txt": "O",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 190,
+            "r": 17,
+            "cor": "#f3c9b8",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 196,
+            "txt": "F",
+            "tam": 17,
+            "negrito": true
           },
           {
             "t": "linha",
             "pontos": [
               [
-                60,
-                152
+                180,
+                215
               ],
               [
-                580,
-                152
+                180,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                215
+              ],
+              [
+                460,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              180,
+              262
+            ],
+            "para": [
+              486,
+              262
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 268,
+            "txt": "+",
+            "tam": 22,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 320.0,
+            "y": 290,
+            "txt": "eixo: do observador para a fonte",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 96,
+            "txt": "velocidade no sentido do eixo: positiva",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 122,
+            "txt": "velocidade contra o eixo: negativa",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 336,
+            "txt": "F: fonte     O: observador",
+            "tam": 14,
+            "negrito": false
+          }
+        ],
+        "ap": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 70,
+            "txt": "aproximação",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                210
+              ],
+              [
+                600,
+                210
               ]
             ],
             "cor": "#8a8a8a",
@@ -36,8 +175,8 @@
           {
             "t": "circ",
             "x": 140,
-            "y": 130,
-            "r": 15,
+            "y": 190,
+            "r": 17,
             "cor": "#f3c9b8",
             "borda": "#111111",
             "larg": 2
@@ -45,15 +184,16 @@
           {
             "t": "texto",
             "x": 140,
-            "y": 135,
+            "y": 196,
             "txt": "F",
+            "tam": 17,
             "negrito": true
           },
           {
             "t": "circ",
             "x": 500,
-            "y": 130,
-            "r": 15,
+            "y": 190,
+            "r": 17,
             "cor": "#c9dcf0",
             "borda": "#111111",
             "larg": 2
@@ -61,76 +201,149 @@
           {
             "t": "texto",
             "x": 500,
-            "y": 135,
+            "y": 196,
             "txt": "O",
+            "tam": 17,
             "negrito": true
           },
           {
             "t": "seta",
             "de": [
-              158,
-              130
+              160,
+              190
             ],
             "para": [
-              228,
-              130
+              236.0,
+              190
             ],
             "cor": "#c8321e",
-            "larg": 3.5,
+            "larg": 4,
             "vetor": false
           },
           {
             "t": "texto",
-            "x": 196,
-            "y": 114,
-            "txt": "40 m/s",
-            "cor": "#c8321e",
+            "x": 198.0,
+            "y": 160,
+            "txt": "v_{F} = −40 m/s",
+            "tam": 15,
             "negrito": true,
-            "tam": 14
+            "cor": "#c8321e"
           },
           {
             "t": "seta",
             "de": [
-              482,
-              130
+              480,
+              190
             ],
             "para": [
-              426,
-              130
+              442.0,
+              190
             ],
             "cor": "#2a6fb0",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 461.0,
+            "y": 160,
+            "txt": "v_{O} = +20 m/s",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                215
+              ],
+              [
+                500,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                140,
+                215
+              ],
+              [
+                140,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              500,
+              262
+            ],
+            "para": [
+              114,
+              262
+            ],
+            "cor": "#1f8a3a",
             "larg": 3.5,
             "vetor": false
           },
           {
             "t": "texto",
-            "x": 450,
-            "y": 114,
-            "txt": "20 m/s",
-            "cor": "#2a6fb0",
+            "x": 100,
+            "y": 268,
+            "txt": "+",
+            "tam": 22,
             "negrito": true,
-            "tam": 14
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 320.0,
+            "y": 290,
+            "txt": "eixo: do observador para a fonte",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 336,
+            "txt": "F: fonte     O: observador",
+            "tam": 14,
+            "negrito": false
           }
         ],
         "af": [
           {
             "t": "texto",
             "x": 320,
-            "y": 238,
+            "y": 70,
             "txt": "afastamento",
-            "negrito": true,
-            "tam": 15
+            "tam": 17,
+            "negrito": true
           },
           {
             "t": "linha",
             "pontos": [
               [
-                60,
-                322
+                40,
+                210
               ],
               [
-                580,
-                322
+                600,
+                210
               ]
             ],
             "cor": "#8a8a8a",
@@ -138,90 +351,155 @@
           },
           {
             "t": "circ",
-            "x": 380,
-            "y": 300,
-            "r": 15,
+            "x": 385,
+            "y": 190,
+            "r": 17,
             "cor": "#f3c9b8",
             "borda": "#111111",
             "larg": 2
           },
           {
             "t": "texto",
-            "x": 380,
-            "y": 305,
+            "x": 385,
+            "y": 196,
             "txt": "F",
+            "tam": 17,
             "negrito": true
           },
           {
             "t": "circ",
-            "x": 260,
-            "y": 300,
-            "r": 15,
+            "x": 255,
+            "y": 190,
+            "r": 17,
             "cor": "#c9dcf0",
             "borda": "#111111",
             "larg": 2
           },
           {
             "t": "texto",
-            "x": 260,
-            "y": 305,
+            "x": 255,
+            "y": 196,
             "txt": "O",
+            "tam": 17,
             "negrito": true
           },
           {
             "t": "seta",
             "de": [
-              398,
-              300
+              405,
+              190
             ],
             "para": [
-              468,
-              300
+              519.0,
+              190
             ],
             "cor": "#c8321e",
-            "larg": 3.5,
+            "larg": 4,
             "vetor": false
           },
           {
             "t": "texto",
-            "x": 436,
-            "y": 284,
-            "txt": "60 m/s",
-            "cor": "#c8321e",
+            "x": 462.0,
+            "y": 160,
+            "txt": "v_{F} = +60 m/s",
+            "tam": 15,
             "negrito": true,
-            "tam": 14
+            "cor": "#c8321e"
           },
           {
             "t": "seta",
             "de": [
-              242,
-              300
+              235,
+              190
             ],
             "para": [
-              186,
-              300
+              159.0,
+              190
             ],
             "cor": "#2a6fb0",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 197.0,
+            "y": 160,
+            "txt": "v_{O} = −40 m/s",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                255,
+                215
+              ],
+              [
+                255,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                385,
+                215
+              ],
+              [
+                385,
+                262
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              255,
+              262
+            ],
+            "para": [
+              411,
+              262
+            ],
+            "cor": "#1f8a3a",
             "larg": 3.5,
             "vetor": false
           },
           {
             "t": "texto",
-            "x": 210,
-            "y": 284,
-            "txt": "40 m/s",
-            "cor": "#2a6fb0",
+            "x": 425,
+            "y": 268,
+            "txt": "+",
+            "tam": 22,
             "negrito": true,
-            "tam": 14
-          }
-        ],
-        "leg": [
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 320.0,
+            "y": 290,
+            "txt": "eixo: do observador para a fonte",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
           {
             "t": "texto",
             "x": 320,
-            "y": 375,
+            "y": 336,
             "txt": "F: fonte     O: observador",
-            "tam": 14
+            "tam": 14,
+            "negrito": false
           }
         ]
       },
@@ -234,6 +512,11 @@
       "telas": [
         {
           "titulo": "A fórmula e os sinais",
+          "cena": {
+            "mostrar": [
+              "geral"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
@@ -241,66 +524,85 @@
             },
             {
               "t": "eq",
-              "tex": "f' = f_{F} \\cdot \\dfrac{v_{S} \\pm v_{O}}{v_{S} \\mp v_{F}}"
+              "tex": "f' = f_{F} \\cdot \\dfrac{v_{S} + v_{O}}{v_{S} + v_{F}}"
             },
             {
               "t": "texto",
-              "html": "Os sinais seguem o que acontece: quando fonte e observador se <b>aproximam</b>, a frequência percebida <b>aumenta</b>; quando se <b>afastam</b>, <b>diminui</b>."
+              "html": "Para os sinais de \\(v_{O}\\) e \\(v_{F}\\), imaginamos um <b>eixo que liga o observador à fonte</b>, orientado do observador para a fonte."
+            },
+            {
+              "t": "texto",
+              "html": "A velocidade no sentido do eixo é <b>positiva</b>; no sentido contrário, <b>negativa</b>. A velocidade do som, \\(v_{S}\\), entra sempre positiva."
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "ap",
-              "af",
-              "leg"
-            ]
-          }
+          ]
         },
         {
           "titulo": "Aproximação",
+          "cena": {
+            "mostrar": [
+              "ap"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>2)</b> Na aproximação, a fração deve ser a maior possível: soma em cima, subtração embaixo."
+              "html": "<b>2)</b> O observador vai no sentido do eixo; a fonte, no sentido contrário:"
             },
             {
               "t": "eq",
-              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 - 40}"
+              "tex": "v_{O} = +20\\ \\text{m/s}"
             },
             {
               "t": "eq",
-              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{360}{300} = 1\\,200\\ \\text{Hz}"
+              "tex": "v_{F} = -40\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 + (-40)}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}' = 1\\,000 \\cdot \\dfrac{360}{300}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{1}' = 1\\,200\\ \\text{Hz}"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "ap",
-              "leg"
-            ]
-          }
+          ]
         },
         {
           "titulo": "Afastamento",
+          "cena": {
+            "mostrar": [
+              "af"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> No afastamento, o contrário: subtração em cima, soma embaixo, com as novas velocidades."
+              "html": "<b>3)</b> Depois do cruzamento, a fonte está do outro lado, e o eixo se inverte. Agora o observador vai contra o eixo, e a fonte, no sentido dele:"
             },
             {
               "t": "eq",
-              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{340 - 40}{340 + 60}"
+              "tex": "v_{O} = -40\\ \\text{m/s}"
             },
             {
               "t": "eq",
-              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{300}{400} = 750\\ \\text{Hz}"
+              "tex": "v_{F} = +60\\ \\text{m/s}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{340 + (-40)}{340 + 60}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{2}' = 1\\,000 \\cdot \\dfrac{300}{400}"
+            },
+            {
+              "t": "eq",
+              "tex": "f_{2}' = 750\\ \\text{Hz}"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "af",
-              "leg"
-            ]
-          }
+          ]
         },
         {
           "titulo": "O gabarito da banca",
@@ -331,5 +633,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T11:30:00-03:00",
-  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] Contas corretas, e o aviso sobre o erro da banca (450 Hz, e não 550 Hz) está claro. O que melhorar:\n\n1) Desenho: as setas de velocidade não seguem escala. A de 60 m/s tem o mesmo tamanho da de 40 m/s da fonte, e a de 40 m/s do observador tem o mesmo tamanho da de 20 m/s. Fazer comprimentos proporcionais às velocidades: a mudança de velocidade depois do cruzamento é justamente o que o aluno precisa notar.\n\n2) Telas 2 e 3: centralizar o desenho, que hoje ocupa só metade do quadro.\n\n[Revisão Lucas]\n\nQuando for utilizar a equação de Doppler, use um eixo imaginário que liga do observador para a fonte. Indique que os sinais das velocidades seguem o sentido desse eixo. Desenhe o eixo em cada um dos problemas.",
+    "atualizadoEm": "2026-12-22T17:24:08.344Z"
+  }
 }

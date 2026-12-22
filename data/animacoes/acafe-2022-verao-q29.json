@@ -556,8 +556,8 @@
                 90
               ],
               [
-                379.6,
-                165.2
+                279.5,
+                227.8
               ]
             ],
             "cor": "#8a8a8a",
@@ -565,13 +565,52 @@
             "tracejado": true
           },
           {
-            "t": "texto",
-            "x": 430,
-            "y": 116,
+            "t": "cota",
+            "de": [
+              482.0,
+              61.2
+            ],
+            "para": [
+              261.5,
+              199.0
+            ],
+            "cor": "#111111",
             "txt": "R = 120 m",
-            "tam": 14,
-            "negrito": true,
+            "rot_em": [
+              392,
+              88
+            ],
             "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                500,
+                90
+              ],
+              [
+                478.3,
+                55.2
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                279.5,
+                227.8
+              ],
+              [
+                257.8,
+                193.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1
           }
         ],
         "carro": [
@@ -645,10 +684,10 @@
             "rotulo": "F",
             "sub": "at",
             "rot_em": [
-              340.1,
-              163.1
+              384,
+              186
             ],
-            "ancora": "end"
+            "ancora": "start"
           },
           {
             "t": "circ",
@@ -656,6 +695,174 @@
             "y": 227.8,
             "r": 4,
             "cor": "#111111"
+          }
+        ],
+        "tras": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40,
+                290
+              ],
+              [
+                600,
+                290
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "ret",
+            "x": 352,
+            "y": 262,
+            "w": 26,
+            "h": 28,
+            "cor": "#333333",
+            "rx": 4
+          },
+          {
+            "t": "ret",
+            "x": 482,
+            "y": 262,
+            "w": 26,
+            "h": 28,
+            "cor": "#333333",
+            "rx": 4
+          },
+          {
+            "t": "caminho",
+            "d": "M344,272 L344,212 L362,200 L378,148 L482,148 L498,200 L516,212 L516,272 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#c5d0db"
+          },
+          {
+            "t": "caminho",
+            "d": "M378,196 L389,158 L471,158 L482,196 Z",
+            "cor": "#6b7b8c",
+            "larg": 1.5,
+            "preench": "#eef3f8"
+          },
+          {
+            "t": "ret",
+            "x": 350,
+            "y": 220,
+            "w": 20,
+            "h": 12,
+            "cor": "#c8321e",
+            "rx": 2
+          },
+          {
+            "t": "ret",
+            "x": 490,
+            "y": 220,
+            "w": 20,
+            "h": 12,
+            "cor": "#c8321e",
+            "rx": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                205
+              ],
+              [
+                338,
+                205
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 80,
+            "y": 205,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 189,
+            "txt": "centro da curva",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              430,
+              205
+            ],
+            "para": [
+              430,
+              85
+            ],
+            "cor": "normal",
+            "larg": 4.5,
+            "rotulo": "N",
+            "rot_em": [
+              443,
+              97
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              430,
+              205
+            ],
+            "para": [
+              430,
+              325
+            ],
+            "cor": "peso",
+            "larg": 4.5,
+            "rotulo": "P",
+            "rot_em": [
+              443,
+              323
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              430,
+              205
+            ],
+            "para": [
+              340,
+              205
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "rotulo": "F",
+            "sub": "at",
+            "rot_em": [
+              306,
+              191
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 430,
+            "y": 205,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 430,
+            "y": 372,
+            "txt": "carro visto de trás",
+            "tam": 14,
+            "negrito": true
           }
         ]
       },
@@ -684,10 +891,6 @@
             {
               "t": "eq",
               "tex": "F_{cp} = \\dfrac{m\\, v^{2}}{R}"
-            },
-            {
-              "t": "eq",
-              "tex": "F_{at} = \\mu\\, N"
             }
           ],
           "cena": {
@@ -699,15 +902,54 @@
           }
         },
         {
-          "titulo": "O coeficiente de atrito",
+          "titulo": "As forças na vertical",
+          "cena": {
+            "mostrar": [
+              "tras"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> Na vertical, a normal equilibra o peso: <i>N</i> = <i>m g</i>. No limite para não derrapar:"
+              "html": "<b>3)</b> Na vertical, a normal equilibra o peso:"
             },
             {
               "t": "eq",
-              "tex": "F_{at} = F_{cp}"
+              "tex": "N = P"
+            },
+            {
+              "t": "eq",
+              "tex": "N = m\\, g"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O atrito pode crescer só até um valor máximo:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at}^{\\text{máx}} = \\mu\\, N"
+            },
+            {
+              "t": "texto",
+              "html": "O carro não derrapa enquanto o atrito necessário para a curva não passa desse máximo."
+            }
+          ]
+        },
+        {
+          "titulo": "O coeficiente de atrito",
+          "cena": {
+            "mostrar": [
+              "tras"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> No limite para não derrapar, o atrito máximo é igual à resultante centrípeta:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{at}^{\\text{máx}} = F_{cp}"
             },
             {
               "t": "eq",
@@ -734,25 +976,27 @@
               "tex": "\\mu = 0,75"
             },
             {
+              "t": "texto",
+              "html": "Esse é o <b>menor</b> coeficiente que mantém o carro na curva sem derrapar."
+            },
+            {
               "t": "gabarito",
               "letra": "B"
             },
             {
               "t": "fim"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "pista",
-              "carro",
-              "vet"
-            ]
-          }
+          ]
         }
       ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T11:30:00-03:00",
-  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] Contas e gabarito (B) corretos; a vista de cima está boa. O que melhorar:\n\n1) Tela 2: a lousa usa N = mg, mas o desenho (vista de cima) não mostra N⃗ nem P⃗. Acrescentar a vista de trás do carro, com P⃗ e N⃗ na vertical, de mesmo tamanho, e F⃗at na horizontal, apontando para o centro da curva.\n\n2) Telas 1 e 2: Fat = μN vale só para o atrito máximo. Escrever Fat(máx) = μN e explicar o \"limite\": o carro não derrapa enquanto o atrito necessário para a curva não passa do máximo; por isso, 0,75 é o MENOR coeficiente que serve.\n\n3) Desenho: o tracejado do raio começa na ponta da seta de F⃗at, e parece que R vai do centro até a seta. Levar o tracejado até o carro.",
+    "atualizadoEm": "2026-12-22T14:26:00.000Z"
+  }
 }

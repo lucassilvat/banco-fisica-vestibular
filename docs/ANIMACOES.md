@@ -292,6 +292,23 @@ Revisões da Acafe 2023 a 2026 (dez/2026):
 - Justificativa conceitual que basta em texto fica sem desenho nem conta extra (Verão 2025 Q29; Inverno 2023 Q34).
 - Forno de micro-ondas: o aquecimento é dielétrico, não ressonância da água (Inverno 2024 Q34).
 
+Revisões da Acafe 2021 e 2022 (dez/2026):
+
+- **Efeito Doppler**: f' = f<sub>F</sub> · (v<sub>S</sub> + v<sub>O</sub>)/(v<sub>S</sub> + v<sub>F</sub>), com um eixo imaginário que liga o observador à fonte.
+  Os sinais de v<sub>O</sub> e v<sub>F</sub> seguem o sentido desse eixo (a favor, positiva; contra, negativa). Desenhar o eixo em
+  cada situação, com as setas de velocidade em escala (Verão 2022 Q33).
+- Escala também quando há resultante: a seta de F<sub>cp</sub> tem o tamanho da diferença entre P e N. As forças ficam no
+  corpo de que a questão trata (o motorista, não o carro), e o centro da curva é marcado (Inverno 2022 Q30).
+- F<sub>at</sub> = μN vale para o atrito máximo: escrever F<sub>at</sub><sup>máx</sup> e explicar o limite. Se a lousa usa N = mg, a vista tem
+  de mostrar N e P (Verão 2022 Q29).
+- Momentos: na tela da conta, destacar o polo, os braços e os sentidos de giro (Inverno 2021 Q31).
+- Questão de lacunas: transcrever a frase com a lacuna antes de preenchê-la (Verão 2021 Q32).
+- Afirmativa fisicamente correta leva o selo Verdadeira, mesmo que a banca a julgue incorreta; a posição da banca vai
+  numa observação (Verão 2021 Q34).
+- O que se quer descobrir não aparece no desenho antes da conclusão (sentido do campo externo, Verão 2022 Q34).
+  Corrente induzida com setas em todo o circuito.
+- Dado do enunciado incompatível com os outros: resolver pelo caminho do gabarito e avisar (Inverno 2021 Q29).
+
 ### 7. Processo
 
 - Os geradores reescrevem os roteiros sem o campo `revisao`: depois de rodar um gerador, importar de

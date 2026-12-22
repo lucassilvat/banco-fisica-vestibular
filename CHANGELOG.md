@@ -10,6 +10,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   prova), em revisão pelo Lucas. Com elas, toda a Acafe do banco (84 questões) tem resolução animada.
 - Onde o gabarito oficial diverge da física ou é discutível, a resolução faz a conta correta e avisa (verão 2022
   Q33; inverno 2022 Q31 e Q32; verão 2021 Q34).
+- Dez resoluções refeitas a partir dos comentários da revisão (2021 inverno Q29 e Q31, verão Q32 e Q34; 2022 inverno
+  Q30, verão Q29, Q30, Q32, Q33 e Q34): vetores em escala, forças no motorista, vista de trás do carro na curva,
+  raio médio da Terra, desvio lateral cotado, corrente em todo o circuito, efeito Doppler com o eixo do observador
+  para a fonte. Na verão 2021 Q34, a afirmação I passa a Verdadeira (o gabarito não muda).
 
 ## v2.36.0 — 2026-12-19
 

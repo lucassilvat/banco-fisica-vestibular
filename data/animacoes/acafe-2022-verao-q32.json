@@ -136,8 +136,8 @@
               300
             ],
             "para": [
-              481.1,
-              385.0
+              554.7,
+              427.5
             ],
             "cor": "#c8321e",
             "larg": 3.5,
@@ -151,8 +151,8 @@
                 120
               ],
               [
-                515.8,
-                285.0
+                598.1,
+                332.5
               ]
             ],
             "cor": "#e08a1e",
@@ -296,9 +296,111 @@
             "cor": "#7a3fb0",
             "larg": 1.5
           }
+        ],
+        "desvio": [
+          {
+            "t": "cota",
+            "de": [
+              563.4,
+              312.5
+            ],
+            "para": [
+              511.4,
+              402.5
+            ],
+            "cor": "#7a3fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                563.4,
+                312.5
+              ],
+              [
+                511.4,
+                402.5
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                553.0,
+                306.5
+              ],
+              [
+                547.0,
+                316.9
+              ],
+              [
+                557.4,
+                322.9
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 551.4,
+            "y": 367.5,
+            "txt": "d",
+            "tam": 20,
+            "negrito": true,
+            "cor": "#7a3fb0",
+            "ancora": "start"
+          }
+        ],
+        "ang2": [
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 30,
+            "ate": 90,
+            "r": 112,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 60,
+            "ate": 90,
+            "r": 62,
+            "cor": "#1f8a3a",
+            "rotulo": "30º",
+            "dist": 20
+          },
+          {
+            "t": "rotulo",
+            "x": 331.1,
+            "y": 211.0,
+            "txt": "60º"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              230,
+              120
+            ],
+            "de": 210,
+            "ate": 270,
+            "r": 38,
+            "cor": "#2a6fb0",
+            "rotulo": "60º"
+          }
         ]
       },
-      "altura": 410
+      "altura": 460
     }
   },
   "metodos": [
@@ -317,7 +419,8 @@
             "mostrar": [
               "lamina",
               "raios",
-              "ang1"
+              "ang1",
+              "desvio"
             ]
           }
         },
@@ -342,7 +445,7 @@
             },
             {
               "t": "texto",
-              "html": "Atenção: a prova escreve cos 30º como a raiz de 3/2; o valor correto é √3 dividido por 2."
+              "html": "Atenção: a prova escreve \\(\\cos 30^\\circ = \\sqrt{\\dfrac{3}{2}}\\), mas o valor correto é \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\)."
             }
           ],
           "cena": {
@@ -355,19 +458,42 @@
           }
         },
         {
-          "titulo": "O desvio lateral",
+          "titulo": "O ângulo entre os raios",
+          "cena": {
+            "mostrar": [
+              "lamina",
+              "raios",
+              "ang2"
+            ]
+          },
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>3)</b> No triângulo roxo, AB também é a hipotenusa. O ângulo em A é a diferença entre as direções do raio incidente e do refratado:"
+              "html": "<b>3)</b> Dentro da lâmina, o prolongamento do raio incidente (tracejado) também faz 60º com a normal: são ângulos <b>opostos pelo vértice</b>."
+            },
+            {
+              "t": "texto",
+              "html": "O raio refratado AB faz 30º com a normal. O ângulo entre AB e o tracejado é o que sobra:"
             },
             {
               "t": "eq",
               "tex": "60^\\circ - 30^\\circ = 30^\\circ"
-            },
+            }
+          ]
+        },
+        {
+          "titulo": "O desvio lateral",
+          "cena": {
+            "mostrar": [
+              "lamina",
+              "raios",
+              "tri2"
+            ]
+          },
+          "blocos": [
             {
               "t": "texto",
-              "html": "O desvio <i>d</i> é o cateto oposto a esse ângulo:"
+              "html": "<b>4)</b> No triângulo roxo, AB também é a hipotenusa, e o desvio <i>d</i> é o cateto oposto ao ângulo de 30º:"
             },
             {
               "t": "eq",
@@ -396,19 +522,17 @@
             {
               "t": "fim"
             }
-          ],
-          "cena": {
-            "mostrar": [
-              "lamina",
-              "raios",
-              "tri2"
-            ]
-          }
+          ]
         }
       ]
     }
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T11:30:00-03:00",
-  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] Resolução muito boa, com os dois triângulos bem escolhidos; ângulos do desenho e gabarito (B) corretos. Ajustes:\n\n1) Tela 1: o texto define o desvio d, mas ele não aparece no desenho. Prolongar o tracejado para fora da lâmina e marcar d entre ele e o raio que sai, com o símbolo de ângulo reto, como na figura da prova (\"Desvio?\").\n\n2) Tela 3: mostrar de onde vem 60º − 30º. O prolongamento do raio incidente também faz 60º com a normal dentro da lâmina (ângulos opostos pelo vértice). Marcar no desenho os 60º entre a normal e o tracejado e os 30º entre a normal e AB; o que sobra é o ângulo do triângulo roxo.\n\n3) Tela 2: no aviso sobre a prova, escrever os dois valores como fórmula, lado a lado: \\(\\sqrt{\\dfrac{3}{2}}\\) (como está na prova) e \\(\\dfrac{\\sqrt{3}}{2}\\) (correto). Por extenso, a diferença é difícil de perceber.",
+    "atualizadoEm": "2026-12-22T14:26:00.000Z"
+  }
 }

@@ -42,24 +42,6 @@
             "cor": "#111111"
           },
           {
-            "t": "texto",
-            "x": 308,
-            "y": 52,
-            "txt": "polo",
-            "tam": 14,
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
-            "t": "texto",
-            "x": 500,
-            "y": 210,
-            "txt": "equador",
-            "tam": 14,
-            "negrito": true,
-            "ancora": "start"
-          },
-          {
             "t": "seta",
             "de": [
               300,
@@ -114,6 +96,89 @@
             "tam": 13,
             "cor": "#8a8a8a"
           }
+        ],
+        "nomes": [
+          {
+            "t": "texto",
+            "x": 308,
+            "y": 52,
+            "txt": "polo",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 500,
+            "y": 210,
+            "txt": "equador",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "medio": [
+          {
+            "t": "caminho",
+            "d": "M140,205 A160,160 0 1,1 460,205 A160,160 0 1,1 140,205 Z",
+            "cor": "#1f8a3a",
+            "larg": 2.5,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              300,
+              205
+            ],
+            "para": [
+              422.6,
+              102.2
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 392,
+            "y": 168,
+            "txt": "R_{médio}",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a",
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 318,
+            "y": 32,
+            "txt": "polo: menor R, maior g",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 498,
+            "y": 202,
+            "txt": "equador:",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 498,
+            "y": 222,
+            "txt": "maior R, menor g",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
         ]
       },
       "altura": 410
@@ -153,7 +218,8 @@
           ],
           "cena": {
             "mostrar": [
-              "terra"
+              "terra",
+              "nomes"
             ]
           }
         },
@@ -186,7 +252,8 @@
           ],
           "cena": {
             "mostrar": [
-              "terra"
+              "terra",
+              "medio"
             ]
           }
         }
@@ -195,5 +262,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T11:30:00-03:00",
-  "atualizadoEm": "2026-12-22T11:30:00-03:00"
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "[Revisão do Claude] Resolução e gabarito (D) corretos. Uma sugestão para o desenho:\n\n1) Tela 2: a lousa compara três raios, mas o desenho só mostra dois. Acrescentar uma circunferência tracejada com o raio médio (R médio): ela passa por fora da superfície nos polos e por dentro no equador. Assim o aluno vê a ordem R(polo) < R(médio) < R(equador).\n\n2) Tela 2: escrever, ao lado do polo, \"menor R, maior g\" e, ao lado do equador, \"maior R, menor g\", para a figura acompanhar a conclusão.",
+    "atualizadoEm": "2026-12-22T14:26:00.000Z"
+  }
 }

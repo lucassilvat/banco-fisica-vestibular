@@ -261,6 +261,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     Lucas. Geradores em `a_acafe23.py` a `a_acafe26.py` (ajudantes em `lib_acafe.py`).
 59. v2.37.0: Acafe 2021 e 2022 (28 questões, verão e inverno) no formato aula, no app para a revisão do Lucas.
     Geradores em `a_acafe21.py` e `a_acafe22.py`. Toda a Acafe do banco tem resolução animada.
+    18 aprovadas na primeira revisão; 10 refeitas a partir dos comentários e de volta à revisão: 2021 inverno Q29 e
+    Q31, 2021 verão Q32 e Q34, 2022 inverno Q30, 2022 verão Q29, Q30, Q32, Q33 e Q34. As 10 foram editadas direto
+    em `data/animacoes/`, sem passar pelos geradores: rodar os geradores de novo desfaz as correções.
 
 ## Pendências
 
