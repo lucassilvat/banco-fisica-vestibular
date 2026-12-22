@@ -1,0 +1,106 @@
+{
+  "id": "acafe-2022-inverno-q31",
+  "formato": "aula",
+  "titulo": "Do gelo a −15 ºC à água a 25 ºC",
+  "conceitos": [
+    "Calor sensível",
+    "Calor latente"
+  ],
+  "metodos": [
+    {
+      "nome": "Três etapas",
+      "telas": [
+        {
+          "titulo": "Aquecimento do gelo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O processo tem três etapas: aquecer o gelo até 0 ºC, derreter o gelo a 0 ºC e aquecer a água até 25 ºC."
+            },
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Gelo de −15 ºC a 0 ºC (calor sensível):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{1} = m\\, c_{\\text{gelo}}\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{1} = 50 \\cdot 0,5 \\cdot [0 - (-15)]"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{1} = 375\\ \\text{cal}"
+            }
+          ]
+        },
+        {
+          "titulo": "Fusão e aquecimento da água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Fusão a 0 ºC (calor latente):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{2} = m\\, L"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{2} = 50 \\cdot 80 = 4\\,000\\ \\text{cal}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Água de 0 ºC a 25 ºC (calor sensível):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{3} = m\\, c_{\\text{água}}\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "Q_{3} = 50 \\cdot 1 \\cdot (25 - 0) = 1\\,250\\ \\text{cal}"
+            }
+          ]
+        },
+        {
+          "titulo": "O calor total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O calor total:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = Q_{1} + Q_{2} + Q_{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 375 + 4\\,000 + 1\\,250 = 5\\,625\\ \\text{cal}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: os dados estão em calorias, então o resultado é 5 625 <b>cal</b>. As alternativas trazem “J”, um erro de unidade da prova. O gabarito oficial é D."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:45:36.866Z"
+  }
+}

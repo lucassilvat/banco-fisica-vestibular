@@ -1,0 +1,753 @@
+{
+  "id": "acafe-2021-inverno-q31",
+  "formato": "aula",
+  "titulo": "A força do maqueiro",
+  "conceitos": [
+    "Momento de uma força",
+    "Equilíbrio do corpo extenso"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "maca": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80,
+                230
+              ],
+              [
+                560,
+                230
+              ]
+            ],
+            "cor": "#8a6a4a",
+            "larg": 8
+          },
+          {
+            "t": "ret",
+            "x": 181.0,
+            "y": 206,
+            "w": 240,
+            "h": 20,
+            "cor": "#c9d6e2",
+            "borda": "#111111",
+            "larg": 1.5,
+            "rx": 8
+          },
+          {
+            "t": "circ",
+            "x": 164.0,
+            "y": 214,
+            "r": 13,
+            "cor": "#f1d9c6",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "texto",
+            "x": 100,
+            "y": 264,
+            "txt": "maqueiro 1",
+            "tam": 14,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 540,
+            "y": 264,
+            "txt": "maqueiro 2",
+            "tam": 14,
+            "negrito": true
+          }
+        ],
+        "f1": [
+          {
+            "t": "seta",
+            "de": [
+              100,
+              230
+            ],
+            "para": [
+              100,
+              134
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "1",
+            "rot_em": [
+              112,
+              146
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 100,
+            "y": 230,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "f2": [
+          {
+            "t": "seta",
+            "de": [
+              540,
+              230
+            ],
+            "para": [
+              540,
+              166
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "2",
+            "rot_em": [
+              552,
+              178
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 230,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "f2-apagada": [
+          {
+            "t": "seta",
+            "de": [
+              540,
+              230
+            ],
+            "para": [
+              540,
+              166
+            ],
+            "cor": "#b9b9b9",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "2",
+            "rot_em": [
+              552,
+              178
+            ]
+          }
+        ],
+        "p": [
+          {
+            "t": "seta",
+            "de": [
+              276.0,
+              216
+            ],
+            "para": [
+              276.0,
+              376
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              288,
+              352
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 276.0,
+            "y": 216,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "cotas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                274
+              ],
+              [
+                100,
+                412
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                276.0,
+                380
+              ],
+              [
+                276.0,
+                412
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                274
+              ],
+              [
+                540,
+                412
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              100,
+              404
+            ],
+            "para": [
+              276.0,
+              404
+            ],
+            "cor": "#111111",
+            "txt": "0,8 m",
+            "rot_em": [
+              188,
+              426
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              276.0,
+              404
+            ],
+            "para": [
+              540,
+              404
+            ],
+            "cor": "#111111",
+            "txt": "1,2 m",
+            "rot_em": [
+              408,
+              426
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                60
+              ],
+              [
+                100,
+                130
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                60
+              ],
+              [
+                540,
+                162
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              100,
+              68
+            ],
+            "para": [
+              540,
+              68
+            ],
+            "cor": "#111111",
+            "txt": "2 m",
+            "rot_em": [
+              320,
+              56
+            ]
+          }
+        ],
+        "bracos": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                276.0,
+                380
+              ],
+              [
+                276.0,
+                412
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                274
+              ],
+              [
+                540,
+                412
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                100,
+                60
+              ],
+              [
+                100,
+                130
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                540,
+                60
+              ],
+              [
+                540,
+                162
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              100,
+              68
+            ],
+            "para": [
+              540,
+              68
+            ],
+            "cor": "#2a6fb0",
+            "txt": "braço de F_{1} = 2 m",
+            "rot_em": [
+              320,
+              56
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              276.0,
+              404
+            ],
+            "para": [
+              540,
+              404
+            ],
+            "cor": "peso",
+            "txt": "braço de P = 1,2 m",
+            "rot_em": [
+              408,
+              428
+            ]
+          }
+        ],
+        "polo": [
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 230,
+            "r": 11,
+            "cor": "#ffffff",
+            "borda": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 540,
+            "y": 230,
+            "r": 4.5,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 570,
+            "y": 236,
+            "txt": "polo",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          }
+        ],
+        "giros": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                449.4,
+                214.0
+              ],
+              [
+                450.0,
+                211.1
+              ],
+              [
+                450.6,
+                208.1
+              ],
+              [
+                451.4,
+                205.2
+              ],
+              [
+                452.3,
+                202.3
+              ],
+              [
+                453.2,
+                199.5
+              ],
+              [
+                454.3,
+                196.7
+              ],
+              [
+                455.4,
+                193.9
+              ],
+              [
+                456.6,
+                191.1
+              ],
+              [
+                457.9,
+                188.4
+              ],
+              [
+                459.3,
+                185.7
+              ],
+              [
+                460.8,
+                183.1
+              ],
+              [
+                462.4,
+                180.6
+              ],
+              [
+                464.1,
+                178.1
+              ],
+              [
+                465.8,
+                175.6
+              ],
+              [
+                467.6,
+                173.2
+              ],
+              [
+                469.5,
+                170.9
+              ],
+              [
+                471.5,
+                168.6
+              ],
+              [
+                473.5,
+                166.4
+              ],
+              [
+                475.7,
+                164.2
+              ],
+              [
+                477.8,
+                162.2
+              ],
+              [
+                480.1,
+                160.2
+              ],
+              [
+                482.4,
+                158.3
+              ],
+              [
+                484.8,
+                156.4
+              ],
+              [
+                487.2,
+                154.6
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5
+          },
+          {
+            "t": "caminho",
+            "d": "M491.8,161.2 L482.6,148.1 L500.2,147.1 Z",
+            "cor": "#2a6fb0",
+            "larg": 1,
+            "preench": "#2a6fb0"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                449.4,
+                246.0
+              ],
+              [
+                450.0,
+                248.9
+              ],
+              [
+                450.6,
+                251.9
+              ],
+              [
+                451.4,
+                254.8
+              ],
+              [
+                452.3,
+                257.7
+              ],
+              [
+                453.2,
+                260.5
+              ],
+              [
+                454.3,
+                263.3
+              ],
+              [
+                455.4,
+                266.1
+              ],
+              [
+                456.6,
+                268.9
+              ],
+              [
+                457.9,
+                271.6
+              ],
+              [
+                459.3,
+                274.3
+              ],
+              [
+                460.8,
+                276.9
+              ],
+              [
+                462.4,
+                279.4
+              ],
+              [
+                464.1,
+                281.9
+              ],
+              [
+                465.8,
+                284.4
+              ],
+              [
+                467.6,
+                286.8
+              ],
+              [
+                469.5,
+                289.1
+              ],
+              [
+                471.5,
+                291.4
+              ],
+              [
+                473.5,
+                293.6
+              ],
+              [
+                475.7,
+                295.8
+              ],
+              [
+                477.8,
+                297.8
+              ],
+              [
+                480.1,
+                299.8
+              ],
+              [
+                482.4,
+                301.7
+              ],
+              [
+                484.8,
+                303.6
+              ],
+              [
+                487.2,
+                305.4
+              ]
+            ],
+            "cor": "peso",
+            "larg": 3.5
+          },
+          {
+            "t": "caminho",
+            "d": "M491.8,298.8 L482.6,311.9 L500.2,312.9 Z",
+            "cor": "peso",
+            "larg": 1,
+            "preench": "peso"
+          }
+        ]
+      },
+      "altura": 440
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Momentos",
+      "telas": [
+        {
+          "titulo": "As forças na maca",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O peso do jogador age no centro de massa, a 0,8 m do maqueiro 1 (o mais próximo) e a 2 − 0,8 = 1,2 m do maqueiro 2."
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 80 \\cdot 10 = 800\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "maca",
+              "f1",
+              "f2",
+              "p",
+              "cotas"
+            ]
+          }
+        },
+        {
+          "titulo": "O equilíbrio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Queremos <i>F</i><sub>1</sub>. Tomando os momentos em relação ao ponto em que o maqueiro 2 segura a maca, <i>F</i><sub>2</sub> tem braço nulo e sai da conta."
+            },
+            {
+              "t": "eq",
+              "tex": "M = F \\cdot d"
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{1}\\) gira a maca no sentido horário (braço de 2 m) e \\(\\vec{P}\\), no anti-horário (braço de 1,2 m). No equilíbrio:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{1} \\cdot 2 = P \\cdot 1,2"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{1} \\cdot 2 = 800 \\cdot 1,2"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{1} = \\dfrac{960}{2} = 480\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "maca",
+              "f1",
+              "f2-apagada",
+              "p",
+              "bracos",
+              "polo",
+              "giros"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "[Revisão do Claude] Resolução e gabarito (D) corretos. Ajustes no desenho:\n\n1) Escala das forças: F⃗1 e F⃗2 estão na proporção certa entre si (480 N e 320 N), mas P⃗ está curto. Como F1 + F2 = P, a seta de P⃗ (800 N) deve ter o comprimento das outras duas somadas. Hoje ela é quase igual à de F⃗1.\n\n2) Tela 2: o desenho é o mesmo da tela 1. Ele deve acompanhar a lousa: destacar o ponto do maqueiro 2 como polo, apagar um pouco F⃗2 (braço nulo), destacar os braços de 2 m (F⃗1) e de 1,2 m (P⃗) e mostrar com setas curvas o giro horário de F⃗1 e o anti-horário de P⃗.",
+    "atualizadoEm": "2026-12-22T17:37:30.696Z"
+  }
+}

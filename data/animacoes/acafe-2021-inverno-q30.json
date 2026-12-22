@@ -1,0 +1,125 @@
+{
+  "id": "acafe-2021-inverno-q30",
+  "formato": "aula",
+  "titulo": "A criança que boia e inspira",
+  "conceitos": [
+    "Empuxo",
+    "Densidade"
+  ],
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "O equilíbrio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A criança boia em equilíbrio, antes e depois de inspirar: o empuxo é igual ao peso."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P"
+            },
+            {
+              "t": "texto",
+              "html": "A massa do ar inspirado é desprezível: o peso da criança praticamente não muda."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "aumento do peso da água deslocada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "O peso da água deslocada é o próprio empuxo, que continua igual ao peso da criança: <b>não aumenta</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "aumento do empuxo da água da piscina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Como <i>E</i> = <i>P</i> e o peso não muda, o empuxo é o mesmo."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "diminuição da densidade média da criança."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Com o ar nos pulmões, o volume do corpo aumenta, e a massa é praticamente a mesma:"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{m}{V}"
+            },
+            {
+              "t": "texto",
+              "html": "A densidade média diminui. Para o mesmo empuxo, o volume submerso é o mesmo; como o corpo ficou mais volumoso, sobra mais corpo fora da água: a criança se eleva."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "diminuição da densidade da água da piscina."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A densidade da água não muda porque a criança respirou."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O fenômeno é explicado pela diminuição da densidade média da criança."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:30:43.252Z"
+  }
+}

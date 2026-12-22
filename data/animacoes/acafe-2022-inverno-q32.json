@@ -1,0 +1,106 @@
+{
+  "id": "acafe-2022-inverno-q32",
+  "formato": "aula",
+  "titulo": "A bolha que sobe no lago",
+  "conceitos": [
+    "Lei geral dos gases",
+    "Pressão hidrostática"
+  ],
+  "metodos": [
+    {
+      "nome": "Lei geral dos gases",
+      "telas": [
+        {
+          "titulo": "Pressões e temperaturas",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A pressão no fundo: cada 10 m de água acrescentam cerca de 1 atm. A 20 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "p_{1} = 1 + 2 = 3\\ \\text{atm}"
+            },
+            {
+              "t": "texto",
+              "html": "Na superfície, <i>p</i><sub>2</sub> = 1 atm."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> As temperaturas em kelvin:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{1} = 7 + 273 = 280\\ \\text{K}"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{2} = 17 + 273 = 290\\ \\text{K}"
+            }
+          ]
+        },
+        {
+          "titulo": "O volume na superfície",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A quantidade de ar na bolha não muda:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{p_{1}\\, V_{1}}{T_{1}} = \\dfrac{p_{2}\\, V_{2}}{T_{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{3 \\cdot 4}{280} = \\dfrac{1 \\cdot V_{2}}{290}"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{2} = \\dfrac{12 \\cdot 290}{280} \\approx 12,4\\ \\text{cm}^{3}"
+            },
+            {
+              "t": "texto",
+              "html": "A bolha sobe para uma região de pressão três vezes menor e se expande. Esse valor <b>não aparece</b> entre as alternativas."
+            }
+          ]
+        },
+        {
+          "titulo": "O gabarito da banca",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O gabarito oficial é C (4,142 mL). Esse valor aparece quando se leva em conta só a mudança de temperatura, como se a pressão fosse a mesma no fundo e na superfície:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{1}}{T_{1}} = \\dfrac{V_{2}}{T_{2}}"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{2} = \\dfrac{4 \\cdot 290}{280} \\approx 4,14\\ \\text{cm}^{3} = 4,14\\ \\text{mL}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: a 20 m de profundidade, a pressão não pode ser desprezada. Pela física da situação, o volume é de cerca de 12,4 cm<sup>3</sup>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:48:22.898Z"
+  }
+}

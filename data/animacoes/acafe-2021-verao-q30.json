@@ -1,0 +1,88 @@
+{
+  "id": "acafe-2021-verao-q30",
+  "formato": "aula",
+  "titulo": "A pedra lançada na Terra e na Lua",
+  "conceitos": [
+    "Lançamento vertical"
+  ],
+  "metodos": [
+    {
+      "nome": "Tempo de subida",
+      "telas": [
+        {
+          "titulo": "O tempo de subida",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Orientando a trajetória para cima, a aceleração da pedra é −<i>g</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "v = v_{0} - g\\, t"
+            },
+            {
+              "t": "texto",
+              "html": "No ponto mais alto, <i>v</i> = 0:"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = v_{0} - g\\, t"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{0} = g\\, t"
+            }
+          ]
+        },
+        {
+          "titulo": "Terra e Lua",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A velocidade inicial é a mesma na Terra e na Lua. Então:"
+            },
+            {
+              "t": "eq",
+              "tex": "g_{Terra} \\cdot t_{Terra} = g_{Lua} \\cdot t_{Lua}"
+            },
+            {
+              "t": "texto",
+              "html": "No formulário da prova, os dois valores vêm com o índice <i>T</i>; o da Lua é 1,6 m/s<sup>2</sup>."
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\cdot t_{Terra} = 1,6 \\cdot t_{Lua}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{Terra} = \\dfrac{1,6}{10} \\cdot t_{Lua}"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{Terra} = 0,16 \\cdot t_{Lua}"
+            },
+            {
+              "t": "texto",
+              "html": "A massa da pedra e a altura de 5 m não são necessárias."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:35:45.211Z"
+  }
+}

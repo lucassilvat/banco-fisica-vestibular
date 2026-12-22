@@ -1,0 +1,428 @@
+{
+  "id": "acafe-2021-verao-q33",
+  "formato": "aula",
+  "titulo": "A massa do cubo sem balança",
+  "conceitos": [
+    "Empuxo",
+    "Flutuação"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "s1": [
+          {
+            "t": "ret",
+            "x": 20,
+            "y": 230,
+            "w": 280,
+            "h": 130,
+            "cor": "#cfe3f3"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                170
+              ],
+              [
+                20,
+                360
+              ],
+              [
+                300,
+                360
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                230
+              ],
+              [
+                300,
+                230
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 60,
+            "y": 204.0,
+            "w": 200,
+            "h": 46,
+            "cor": "#b98a55",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                260,
+                250.0
+              ],
+              [
+                292,
+                250.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "cota",
+            "de": [
+              278,
+              230
+            ],
+            "para": [
+              278,
+              250.0
+            ],
+            "cor": "#111111",
+            "txt": "1,0 cm",
+            "rot_em": [
+              265,
+              270.0
+            ],
+            "ancora": "middle"
+          },
+          {
+            "t": "seta",
+            "de": [
+              160,
+              227.0
+            ],
+            "para": [
+              160,
+              302.0
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              172,
+              301.0
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              160,
+              227.0
+            ],
+            "para": [
+              160,
+              152.0
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "E",
+            "rot_em": [
+              172,
+              165.0
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 160,
+            "y": 227.0,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 396,
+            "txt": "só a tábua",
+            "tam": 14,
+            "negrito": true
+          }
+        ],
+        "s2": [
+          {
+            "t": "ret",
+            "x": 340,
+            "y": 230,
+            "w": 280,
+            "h": 130,
+            "cor": "#cfe3f3"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                170
+              ],
+              [
+                340,
+                360
+              ],
+              [
+                620,
+                360
+              ],
+              [
+                620,
+                170
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                230
+              ],
+              [
+                620,
+                230
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 380,
+            "y": 216.0,
+            "w": 200,
+            "h": 46,
+            "cor": "#b98a55",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 454,
+            "y": 164.0,
+            "w": 52,
+            "h": 52,
+            "cor": "#444444",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 192.0,
+            "txt": "cubo (m)",
+            "tam": 13,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                580,
+                262.0
+              ],
+              [
+                612,
+                262.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.2
+          },
+          {
+            "t": "cota",
+            "de": [
+              598,
+              230
+            ],
+            "para": [
+              598,
+              262.0
+            ],
+            "cor": "#111111",
+            "txt": "1,6 cm",
+            "rot_em": [
+              585,
+              282.0
+            ],
+            "ancora": "middle"
+          },
+          {
+            "t": "seta",
+            "de": [
+              480,
+              239.0
+            ],
+            "para": [
+              480,
+              359.0
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "sub": "total",
+            "rot_em": [
+              492,
+              351.0
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              480,
+              239.0
+            ],
+            "para": [
+              480,
+              119.0
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "E'",
+            "rot_em": [
+              492,
+              131.0
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 480,
+            "y": 239.0,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 396,
+            "txt": "tábua com o cubo",
+            "tam": 14,
+            "negrito": true
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Equilíbrio na água",
+      "telas": [
+        {
+          "titulo": "Só a tábua",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A tábua flutua em equilíbrio: o empuxo é igual ao peso. O volume imerso é a área <i>A</i> vezes a profundidade imersa."
+            },
+            {
+              "t": "eq",
+              "tex": "E = P"
+            },
+            {
+              "t": "eq",
+              "tex": "d\\, V_{im}\\, g = M\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "d \\cdot A \\cdot 1,0 \\cdot \\marca{a}{g} = 10 \\cdot \\marca{b}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "d \\cdot A \\cdot 1,0 = 10",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "d \\cdot A = 10\\ \\text{kg/cm}"
+            },
+            {
+              "t": "texto",
+              "html": "Ou seja: cada 1 cm imerso sustenta 10 kg."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "s1"
+            ]
+          }
+        },
+        {
+          "titulo": "A tábua com o cubo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Com o cubo em cima, a massa sustentada é 10 + <i>m</i>, e a parte imersa passa a 1,6 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "E' = P_{total}"
+            },
+            {
+              "t": "eq",
+              "tex": "d \\cdot A \\cdot 1,6 \\cdot \\marca{a}{g} = (10 + m) \\cdot \\marca{b}{g}"
+            },
+            {
+              "t": "eq",
+              "tex": "d \\cdot A \\cdot 1,6 = 10 + m",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\cdot 1,6 = 10 + m"
+            },
+            {
+              "t": "eq",
+              "tex": "16 = 10 + m"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 6,0\\ \\text{kg}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "s1",
+              "s2"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:39:00.036Z"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "acafe-2021-verao-q34",
+  "formato": "aula",
+  "titulo": "Calor e energia interna",
+  "conceitos": [
+    "Energia interna",
+    "Propagação do calor"
+  ],
+  "metodos": [
+    {
+      "nome": "Afirmação por afirmação",
+      "telas": [
+        {
+          "titulo": "Afirmação I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "<i>A energia interna de um corpo depende da sua temperatura.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Quanto maior a temperatura, maior a agitação das partículas e maior a <b>energia interna</b> do corpo (para a mesma quantidade de matéria, sem mudança de fase)."
+            },
+            {
+              "t": "texto",
+              "html": "Observação: a Acafe considerou esta afirmação incorreta, porque a energia interna também depende da quantidade de partículas. Mas a frase não diz “apenas da temperatura”, e isso não altera a resposta."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "<i>A energia térmica é propagada de uma extremidade para a outra de uma colher por meio da convecção térmica.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A colher é um sólido: o calor se propaga por <b>condução</b>. A convecção exige o movimento de um fluido (líquido ou gás)."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "<i>Só pode ser chamado de calor a energia térmica em trânsito.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Calor é a energia térmica em trânsito, transferida de um corpo para outro por causa da diferença de temperatura."
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "<i>O fluxo de energia térmica de um sistema para outro depende da diferença de temperatura entre esses sistemas.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Quanto maior a diferença de temperatura, maior o fluxo de calor. Na condução, é a lei de Fourier:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Phi = \\dfrac{k\\, A\\, \\Delta\\theta}{e}"
+            }
+          ]
+        },
+        {
+          "titulo": "Afirmação V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "<i>A agitação das moléculas de um corpo influencia no valor de sua energia interna total.</i>"
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A energia interna é a soma das energias de todas as partículas. A agitação das moléculas é a parte cinética dessa soma."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A única afirmação falsa é a II, que aparece em A, C e D."
+            },
+            {
+              "t": "texto",
+              "html": "A opção que contém <b>apenas</b> afirmações corretas é a B: III, IV e V."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T18:00:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "[Revisão do Claude] Gabarito (B) correto, mas a afirmação I deve ser revista:\n\n1) Afirmação I: está com o selo \"Falsa\", mas a frase é verdadeira: a energia interna de um corpo depende, sim, da sua temperatura. Depender também da quantidade de partículas não torna a frase errada, porque ela não diz \"apenas\". O aluno sai daqui achando que errou um conceito que sabe. A própria afirmação V, julgada verdadeira, diz quase a mesma coisa.\n\n2) Não é preciso marcar a I como falsa para chegar ao gabarito. O enunciado pede \"a opção contendo apenas afirmações corretas\", e não a que contém todas as corretas. Com I, III, IV e V verdadeiras, a única opção sem afirmação errada é a B (III, IV e V); A, C e D trazem a II, que é falsa.\n\n3) Sugestão: na tela da I, usar o selo \"Verdadeira\" e justificar: maior temperatura, maior agitação das partículas, maior energia interna (para a mesma quantidade de matéria e sem mudança de fase). Se quiser registrar a posição da banca, uma linha curta basta: \"a Acafe considerou esta afirmação incorreta, o que não altera a resposta\".\n\n4) Conclusão: trocar \"Estão corretas III, IV e V\" por: \"A única falsa é a II, que aparece em A, C e D. A opção que traz apenas afirmações corretas é a B.\"\n\n5) Para o Lucas decidir: a resolução comentada também diz que a banca considera a I incorreta; vale alinhar as duas quando ela for revista.",
+    "atualizadoEm": "2026-12-22T17:39:36.936Z"
+  }
+}

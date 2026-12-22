@@ -1,0 +1,468 @@
+{
+  "id": "acafe-2021-verao-q29",
+  "formato": "aula",
+  "titulo": "O carrinho em movimento circular",
+  "conceitos": [
+    "Movimento circular uniforme"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "pista": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 205,
+            "r": 140,
+            "cor": "none",
+            "borda": "#666666",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 205,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 310,
+            "y": 227,
+            "txt": "centro",
+            "tam": 13
+          }
+        ],
+        "carro": [
+          {
+            "t": "seta",
+            "de": [
+              460,
+              205
+            ],
+            "para": [
+              460,
+              110
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              460,
+              205
+            ],
+            "para": [
+              390,
+              205
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "ret",
+            "x": 451,
+            "y": 189,
+            "w": 18,
+            "h": 32,
+            "cor": "#e08a1e",
+            "borda": "#111111",
+            "larg": 1.5,
+            "rx": 4
+          }
+        ],
+        "leg": [
+          {
+            "t": "rotulo",
+            "x": 80,
+            "y": 40,
+            "txt": "velocidade",
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "rotulo",
+            "x": 84,
+            "y": 78,
+            "txt": "aceleração",
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 40,
+            "txt": "sentido anti-horário",
+            "tam": 13,
+            "negrito": true
+          }
+        ],
+        "figs": [
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 115,
+            "r": 62,
+            "cor": "none",
+            "borda": "#666666",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 115,
+            "r": 3,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 39,
+            "txt": "(a)",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "seta",
+            "de": [
+              212,
+              115
+            ],
+            "para": [
+              212,
+              45
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              222,
+              53
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              220,
+              115
+            ],
+            "para": [
+              220,
+              79
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "rotulo": "a",
+            "rot_em": [
+              230,
+              85
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 212,
+            "y": 115,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 115,
+            "r": 62,
+            "cor": "none",
+            "borda": "#666666",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 115,
+            "r": 3,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 39,
+            "txt": "(b)",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "seta",
+            "de": [
+              502,
+              115
+            ],
+            "para": [
+              502,
+              45
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              512,
+              53
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              502,
+              115
+            ],
+            "para": [
+              547,
+              115
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "rotulo": "a",
+            "rot_em": [
+              557,
+              103
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 502,
+            "y": 115,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 325,
+            "r": 62,
+            "cor": "none",
+            "borda": "#666666",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 325,
+            "r": 3,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 150,
+            "y": 249,
+            "txt": "(c)",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "seta",
+            "de": [
+              212,
+              325
+            ],
+            "para": [
+              212,
+              255
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              222,
+              263
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              212,
+              325
+            ],
+            "para": [
+              167,
+              325
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "rotulo": "a",
+            "rot_em": [
+              165,
+              313
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 212,
+            "y": 325,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 325,
+            "r": 62,
+            "cor": "none",
+            "borda": "#666666",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 440,
+            "y": 325,
+            "r": 3,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 440,
+            "y": 249,
+            "txt": "(d)",
+            "negrito": true,
+            "tam": 16
+          },
+          {
+            "t": "seta",
+            "de": [
+              502,
+              325
+            ],
+            "para": [
+              422,
+              325
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3.5,
+            "rotulo": "v",
+            "rot_em": [
+              430,
+              313
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              502,
+              325
+            ],
+            "para": [
+              502,
+              285
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "rotulo": "a",
+            "rot_em": [
+              512,
+              291
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 502,
+            "y": 325,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "certo": [
+          {
+            "t": "ret",
+            "x": 62,
+            "y": 232,
+            "w": 220,
+            "h": 170,
+            "cor": "none",
+            "borda": "#1f8a3a",
+            "larg": 4,
+            "rx": 8
+          }
+        ]
+      },
+      "animacoes": {
+        "gira": {
+          "alvo": "carro",
+          "tipo": "girar",
+          "centro": [
+            320,
+            205
+          ],
+          "graus_por_s": -50
+        }
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Velocidade e aceleração",
+      "telas": [
+        {
+          "titulo": "O movimento circular uniforme",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A velocidade é sempre <b>tangente</b> à trajetória, no sentido do movimento."
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O módulo da velocidade é constante, então não há aceleração tangencial. A direção da velocidade muda, então há aceleração centrípeta: ela aponta para o <b>centro</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "pista",
+              "carro",
+              "leg"
+            ],
+            "animar": [
+              "gira"
+            ]
+          }
+        },
+        {
+          "titulo": "A figura correta",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Nas quatro figuras, o carrinho está no ponto mais à direita do círculo. Girando no sentido anti-horário, ali ele sobe: a velocidade é vertical, <b>para cima</b>."
+            },
+            {
+              "t": "texto",
+              "html": "A aceleração aponta para o centro: horizontal, <b>para a esquerda</b>."
+            },
+            {
+              "t": "texto",
+              "html": "É a figura (c), alternativa A."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "figs",
+              "certo"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:34:56.210Z"
+  }
+}

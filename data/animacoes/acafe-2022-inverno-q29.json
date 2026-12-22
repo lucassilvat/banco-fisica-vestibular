@@ -1,0 +1,93 @@
+{
+  "id": "acafe-2022-inverno-q29",
+  "formato": "aula",
+  "titulo": "O carrinho na montanha-russa",
+  "conceitos": [
+    "Conservação da energia mecânica"
+  ],
+  "metodos": [
+    {
+      "nome": "Conservação da energia",
+      "telas": [
+        {
+          "titulo": "A energia mecânica",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A questão não menciona atrito: a energia mecânica se conserva entre os pontos 1 e 2."
+            },
+            {
+              "t": "eq",
+              "tex": "E_{m1} = E_{m2}"
+            },
+            {
+              "t": "texto",
+              "html": "Com <i>E</i><sub>p</sub> = <i>mgh</i> e <i>E</i><sub>c</sub> = <i>mv</i><sup>2</sup>/2. No ponto 1, o carrinho está em repouso: só há energia potencial."
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, g\\, h_{1} = \\marca{b}{m}\\, g\\, h_{2} + \\dfrac{\\marca{c}{m}\\, v_{2}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "g\\, h_{1} = g\\, h_{2} + \\dfrac{v_{2}^{2}}{2}",
+              "cancelar": [
+                "a",
+                "b",
+                "c"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "A massa não interfere."
+            }
+          ]
+        },
+        {
+          "titulo": "A velocidade no ponto 2",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Substituindo os valores:"
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\cdot 40 = 10 \\cdot 36,8 + \\dfrac{v_{2}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "400 = 368 + \\dfrac{v_{2}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{v_{2}^{2}}{2} = 32"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{2}^{2} = 64\\ \\text{m}^{2}/\\text{s}^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{2} = 8\\ \\text{m/s}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:44:26.180Z"
+  }
+}

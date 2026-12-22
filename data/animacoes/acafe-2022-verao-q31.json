@@ -1,0 +1,100 @@
+{
+  "id": "acafe-2022-verao-q31",
+  "formato": "aula",
+  "titulo": "A forma de esterilização que esfria",
+  "conceitos": [
+    "Dilatação superficial"
+  ],
+  "metodos": [
+    {
+      "nome": "Dilatação superficial",
+      "telas": [
+        {
+          "titulo": "Os dados",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A área inicial da forma:"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{0} = 20 \\cdot 40 = 800\\ \\text{cm}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "O coeficiente de dilatação superficial é o dobro do linear:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\beta = 2\\alpha"
+            },
+            {
+              "t": "eq",
+              "tex": "\\beta = 2 \\cdot 10 \\times 10^{-6} = 20 \\times 10^{-6}\\ ^\\circ\\text{C}^{-1}"
+            },
+            {
+              "t": "texto",
+              "html": "A temperatura vai de 90 ºC para 10 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = 10 - 90 = -80\\ ^\\circ\\text{C}"
+            }
+          ]
+        },
+        {
+          "titulo": "A área final",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A variação de área:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta A = A_{0}\\, \\beta\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta A = 800 \\cdot 20 \\times 10^{-6} \\cdot (-80)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta A = -1\\,280\\,000 \\times 10^{-6} = -1,28\\ \\text{cm}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica contração: a forma esfriou."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A área final:"
+            },
+            {
+              "t": "eq",
+              "tex": "A = A_{0} + \\Delta A"
+            },
+            {
+              "t": "eq",
+              "tex": "A = 800 - 1,28 = 798,72\\ \\text{cm}^{2}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T15:45:41.266Z"
+  }
+}

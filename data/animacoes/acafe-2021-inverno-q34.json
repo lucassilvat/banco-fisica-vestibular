@@ -1,0 +1,81 @@
+{
+  "id": "acafe-2021-inverno-q34",
+  "formato": "aula",
+  "titulo": "O custo mensal do banho",
+  "conceitos": [
+    "Energia elétrica",
+    "Potência elétrica"
+  ],
+  "metodos": [
+    {
+      "nome": "Energia em kWh",
+      "telas": [
+        {
+          "titulo": "Potência e tempo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Como a tarifa é por kWh, a potência deve estar em kW e o tempo em horas."
+            },
+            {
+              "t": "eq",
+              "tex": "P = 5\\,400\\ \\text{W} = 5,4\\ \\text{kW}"
+            },
+            {
+              "t": "texto",
+              "html": "Em 30 dias, com 20 minutos por dia:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 30 \\cdot 20 = 600\\ \\text{min} = 10\\ \\text{h}"
+            }
+          ]
+        },
+        {
+          "titulo": "Energia e custo",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A energia consumida no mês:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P \\cdot \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 5,4 \\cdot 10 = 54\\ \\text{kWh}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Cada kWh custa R$ 0,30:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\text{custo} = 54 \\cdot 0,30 = 16,20"
+            },
+            {
+              "t": "texto",
+              "html": "O custo é de R$ 16,20. A tensão de 220 V não é necessária."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:32:18.925Z"
+  }
+}

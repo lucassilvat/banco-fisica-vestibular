@@ -1,0 +1,84 @@
+{
+  "id": "acafe-2021-verao-q31",
+  "formato": "aula",
+  "titulo": "A força do cinto de segurança",
+  "conceitos": [
+    "Impulso e quantidade de movimento"
+  ],
+  "metodos": [
+    {
+      "nome": "Teorema do impulso",
+      "telas": [
+        {
+          "titulo": "As velocidades",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, a velocidade inicial do boneco em m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{0} = \\dfrac{90}{3,6} = 25\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "No fim da colisão, ele está parado: <i>v</i> = 0."
+            }
+          ]
+        },
+        {
+          "titulo": "A força média",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O impulso da força do cinto é igual à variação da quantidade de movimento do boneco:"
+            },
+            {
+              "t": "eq",
+              "tex": "I = \\Delta Q"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} \\cdot \\Delta t = m\\, v - m\\, v_{0}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} \\cdot 0,10 = 80 \\cdot 0 - 80 \\cdot 25"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} \\cdot 0,10 = -2\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = -\\dfrac{2\\,000}{0,10} = -20\\,000\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica que a força é contrária ao movimento: o cinto freia o boneco. A questão pede o módulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "|F_{m}| = 20\\,000\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T11:30:00-03:00",
+  "atualizadoEm": "2026-12-22T11:30:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T14:36:47.665Z"
+  }
+}
