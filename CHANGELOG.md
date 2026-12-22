@@ -7,7 +7,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 ## v2.36.0 — 2026-12-19
 
 - Resoluções animadas no formato aula das 56 questões da Acafe 2023 a 2026 (verão e inverno, Q29–Q35 de
-  cada prova). 55 aprovadas pelo Lucas; a Inverno 2024 Q34 espera nova revisão e não vai para o site dos alunos. Questões de afirmativas (I, II, III… ou V/F) julgadas item por item,
+  cada prova), todas aprovadas pelo Lucas. Questões de afirmativas (I, II, III… ou V/F) julgadas item por item,
   com o texto literal de cada uma; questões de alternativas conceituais, alternativa por alternativa.
 - Desenhos e animações onde ajudam: esfera subindo e descendo com os trechos de 20 m e 5 m (verão 2026 Q29),
   gota no aneurisma (Q33), circuito RC com a corrente no ramo 3 e a descarga (Q34); trações nos três corpos
