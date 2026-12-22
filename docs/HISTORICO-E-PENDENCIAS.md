@@ -265,7 +265,8 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     Q31, 2021 verão Q32 e Q34, 2022 inverno Q30, 2022 verão Q29, Q30, Q32, Q33 e Q34. As 10 foram editadas direto
     em `data/animacoes/`, sem passar pelos geradores: rodar os geradores de novo desfaz as correções.
 60. v2.38.0: Einstein 2023 a 2027 (30 questões, Provas I e II) no formato aula, no app para a revisão do Lucas. A fonte
-    da verdade são os roteiros em `data/animacoes/`.
+    da verdade são os roteiros em `data/animacoes/`. Na primeira revisão, 15 receberam comentários, já corrigidos
+    e de volta à revisão do Lucas; as outras 15 seguem não revisadas.
 
 ## Pendências
 

@@ -72,17 +72,71 @@
             "txt": "15 ºC",
             "tam": 17,
             "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 222,
+            "y": 215,
+            "txt": "V_{0} = A · h_{0}",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
           }
         ],
-        "p35": [
+        "agua35": [
+          {
+            "t": "ret",
+            "x": 400,
+            "y": 160,
+            "w": 190,
+            "h": 140,
+            "cor": "#bfe0f5"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                160
+              ],
+              [
+                590,
+                160
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 1.5,
+            "tracejado": true
+          }
+        ],
+        "faixa": [
           {
             "t": "ret",
             "x": 400,
             "y": 130,
             "w": 190,
-            "h": 170,
-            "cor": "#bfe0f5"
-          },
+            "h": 30,
+            "cor": "#f3b27a"
+          }
+        ],
+        "nivel": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                130
+              ],
+              [
+                590,
+                130
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          }
+        ],
+        "p35": [
           {
             "t": "linha",
             "pontos": [
@@ -115,27 +169,21 @@
             "larg": 4
           },
           {
-            "t": "linha",
-            "pontos": [
-              [
-                400,
-                130
-              ],
-              [
-                590,
-                130
-              ]
-            ],
-            "cor": "#2a6fb0",
-            "larg": 2.5
-          },
-          {
             "t": "texto",
             "x": 495,
             "y": 100,
             "txt": "35 ºC",
             "tam": 17,
             "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 495,
+            "y": 151,
+            "txt": "ΔV = A · 0,01",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#8a3a08"
           }
         ],
         "cotas": [
@@ -257,6 +305,62 @@
             "cor": "#8a8a8a"
           }
         ]
+      },
+      "animacoes": {
+        "enche": {
+          "alvo": "faixa",
+          "tipo": "esticar",
+          "centro": [
+            495,
+            160
+          ],
+          "pausa": 2,
+          "fases": [
+            {
+              "de": 0.001,
+              "ate": 0.001,
+              "duracao": 0.8
+            },
+            {
+              "de": 0.001,
+              "ate": 1,
+              "duracao": 2.5
+            }
+          ]
+        },
+        "sobe": {
+          "alvo": "nivel",
+          "tipo": "trajeto",
+          "pausa": 2,
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  30
+                ],
+                [
+                  0,
+                  30
+                ]
+              ],
+              "duracao": 0.8
+            },
+            {
+              "pontos": [
+                [
+                  0,
+                  30
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "duracao": 2.5
+            }
+          ]
+        }
       }
     }
   },
@@ -269,8 +373,15 @@
           "cena": {
             "mostrar": [
               "p15",
+              "agua35",
+              "faixa",
+              "nivel",
               "p35",
               "cotas"
+            ],
+            "animar": [
+              "enche",
+              "sobe"
             ]
           },
           "blocos": [
@@ -289,6 +400,10 @@
             {
               "t": "eq",
               "tex": "\\Delta V = A \\cdot 0,01"
+            },
+            {
+              "t": "texto",
+              "html": "Estamos desprezando a dilatação da própria piscina: a área <i>A</i> do fundo é a mesma nas duas temperaturas."
             }
           ]
         },
@@ -297,8 +412,15 @@
           "cena": {
             "mostrar": [
               "p15",
+              "agua35",
+              "faixa",
+              "nivel",
               "p35",
               "cotas"
+            ],
+            "animar": [
+              "enche",
+              "sobe"
             ]
           },
           "blocos": [
@@ -345,6 +467,9 @@
           "cena": {
             "mostrar": [
               "p15",
+              "agua35",
+              "faixa",
+              "nivel",
               "p35",
               "cotas"
             ]
@@ -376,5 +501,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "O ΔV usado na conta não aparece no desenho. Sugestão: na piscina a 35 ºC, pintar em outra cor a faixa de 1 cm e rotular ΔV = A · 0,01; na piscina a 15 ºC, rotular V₀ = A · h₀. Vale também animar o nível da água subindo até a borda. Na tela 1, avisar que a dilatação da própria piscina está sendo desprezada.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

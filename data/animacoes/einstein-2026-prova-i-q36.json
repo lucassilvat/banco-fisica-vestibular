@@ -505,17 +505,7 @@
           {
             "t": "ret",
             "x": 174,
-            "y": 144,
-            "w": 52,
-            "h": 52,
-            "cor": "#a79bd0",
-            "borda": "#111111",
-            "larg": 2
-          },
-          {
-            "t": "ret",
-            "x": 394,
-            "y": 224,
+            "y": 134,
             "w": 52,
             "h": 52,
             "cor": "#a79bd0",
@@ -525,28 +515,40 @@
           {
             "t": "texto",
             "x": 158,
-            "y": 176,
+            "y": 166,
             "txt": "A",
             "tam": 18,
-            "negrito": true
+            "negrito": true,
+            "cor": "#111111"
+          },
+          {
+            "t": "ret",
+            "x": 394,
+            "y": 184,
+            "w": 52,
+            "h": 52,
+            "cor": "#a79bd0",
+            "borda": "#111111",
+            "larg": 2
           },
           {
             "t": "texto",
             "x": 378,
-            "y": 256,
+            "y": 216,
             "txt": "B",
             "tam": 18,
-            "negrito": true
+            "negrito": true,
+            "cor": "#111111"
           },
           {
             "t": "seta",
             "de": [
               200,
-              170
+              160
             ],
             "para": [
               200,
-              260.0
+              370.0
             ],
             "cor": "peso",
             "larg": 4.5,
@@ -554,32 +556,39 @@
             "sub": "A",
             "rot_em": [
               212,
-              254.0
+              364.0
             ]
           },
           {
             "t": "seta",
             "de": [
               200,
-              170
+              160
             ],
             "para": [
               200,
-              125.0
+              55.0
             ],
             "cor": "#1f8a3a",
             "larg": 4.5,
             "rotulo": "T",
             "rot_em": [
               212,
-              133.0
+              65.0
             ]
+          },
+          {
+            "t": "circ",
+            "x": 200,
+            "y": 160,
+            "r": 4,
+            "cor": "#111111"
           },
           {
             "t": "seta",
             "de": [
               420,
-              250
+              210
             ],
             "para": [
               420,
@@ -591,38 +600,31 @@
             "sub": "B",
             "rot_em": [
               432,
-              296.0
+              274.0
             ]
           },
           {
             "t": "seta",
             "de": [
               420,
-              250
+              210
             ],
             "para": [
               420,
-              205.0
+              105.0
             ],
             "cor": "#1f8a3a",
             "larg": 4.5,
             "rotulo": "T",
             "rot_em": [
               432,
-              213.0
+              115.0
             ]
           },
           {
             "t": "circ",
-            "x": 200,
-            "y": 170,
-            "r": 4,
-            "cor": "#111111"
-          },
-          {
-            "t": "circ",
             "x": 420,
-            "y": 250,
+            "y": 210,
             "r": 4,
             "cor": "#111111"
           },
@@ -630,11 +632,11 @@
             "t": "seta",
             "de": [
               290,
-              140
+              125
             ],
             "para": [
               290,
-              210
+              195
             ],
             "cor": "#7a3fb0",
             "larg": 4,
@@ -643,7 +645,7 @@
           {
             "t": "texto",
             "x": 302,
-            "y": 180,
+            "y": 165,
             "txt": "a",
             "tam": 18,
             "negrito": true,
@@ -654,11 +656,11 @@
             "t": "seta",
             "de": [
               510,
-              280
+              245
             ],
             "para": [
               510,
-              210
+              175
             ],
             "cor": "#7a3fb0",
             "larg": 4,
@@ -667,7 +669,7 @@
           {
             "t": "texto",
             "x": 522,
-            "y": 250,
+            "y": 215,
             "txt": "a",
             "tam": 18,
             "negrito": true,
@@ -970,11 +972,19 @@
             },
             {
               "t": "texto",
-              "html": "Somando as duas equações, a tração se cancela:"
+              "html": "Somando as duas equações, membro a membro, a tração se cancela:"
             },
             {
               "t": "eq",
-              "tex": "P_{A} - P_{B} = (m_{A} + m_{B})\\, a"
+              "tex": "P_{A} - \\marca{a}{T} + \\marca{b}{T} - P_{B} = m_{A}\\, a + m_{B}\\, a"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{A} - P_{B} = (m_{A} + m_{B})\\, a",
+              "cancelar": [
+                "a",
+                "b"
+              ]
             },
             {
               "t": "eq",
@@ -1036,5 +1046,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Método 2, tela 2: 1) \"Somando as duas equações, a tração se cancela\" está só no texto. Escrever a soma, P_A − T + T − P_B = m_A a + m_B a, e animar o cancelamento do T. 2) Os vetores estão pequenos: o peso de B quase não sai do bloco. Aumentar a escala das forças, mantendo a proporção (60 N, 30 N e 20 N).",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

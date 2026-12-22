@@ -10,7 +10,7 @@
   "cena": {
     "modelo": "diagrama",
     "parametros": {
-      "altura": 425,
+      "altura": 450,
       "elementos": {
         "teto": [
           {
@@ -504,7 +504,7 @@
             ],
             "para": [
               400,
-              190
+              148.0
             ],
             "cor": "#1f8a3a",
             "larg": 5,
@@ -512,7 +512,7 @@
             "sub": "tr",
             "rot_em": [
               414,
-              208
+              172
             ]
           },
           {
@@ -523,14 +523,14 @@
             ],
             "para": [
               400,
-              406
+              436.0
             ],
             "cor": "peso",
             "larg": 5,
             "rotulo": "P",
             "rot_em": [
               414,
-              390
+              425
             ]
           },
           {
@@ -541,32 +541,24 @@
             "cor": "#111111"
           },
           {
-            "t": "seta",
-            "de": [
-              530,
-              316
-            ],
-            "para": [
-              530,
-              280
-            ],
-            "cor": "#7a3fb0",
-            "larg": 5,
-            "rotulo": "F",
-            "sub": "cp",
-            "rot_em": [
-              544,
-              302
-            ]
+            "t": "texto",
+            "x": 446,
+            "y": 172,
+            "txt": "840 N",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a",
+            "ancora": "start"
           },
           {
             "t": "texto",
-            "x": 530,
-            "y": 338,
-            "txt": "para o centro",
-            "tam": 14,
+            "x": 438,
+            "y": 425,
+            "txt": "600 N",
+            "tam": 15,
             "negrito": true,
-            "cor": "#7a3fb0"
+            "cor": "peso",
+            "ancora": "start"
           }
         ],
         "v": [
@@ -592,6 +584,81 @@
             "tam": 18,
             "negrito": true,
             "cor": "#2a6fb0"
+          }
+        ],
+        "fres": [
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              400,
+              148.0
+            ],
+            "cor": "#a5cfb0",
+            "larg": 5,
+            "rotulo": "F",
+            "sub": "tr",
+            "rot_em": [
+              414,
+              172
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              400,
+              436.0
+            ],
+            "cor": "#f3c4b5",
+            "larg": 5,
+            "rotulo": "P",
+            "rot_em": [
+              414,
+              425
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              400,
+              268.0
+            ],
+            "cor": "#7a3fb0",
+            "larg": 9,
+            "rotulo": "F",
+            "sub": "cp",
+            "rot_em": [
+              416,
+              294
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 416,
+            "y": 262,
+            "txt": "resultante: 240 N",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#7a3fb0",
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 316,
+            "r": 5,
+            "cor": "#111111"
           }
         ]
       },
@@ -726,15 +793,7 @@
           ]
         },
         {
-          "titulo": "Item b: a velocidade em B",
-          "cena": {
-            "mostrar": [
-              "teto",
-              "pB",
-              "AB",
-              "f"
-            ]
-          },
+          "titulo": "Item b: as forças em B",
           "blocos": [
             {
               "t": "alternativa",
@@ -743,19 +802,56 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> Em B, a pessoa está em movimento circular de raio 64 m. A resultante da tração \\(\\vec{F}_{tr}\\) e do peso aponta para o centro:"
+              "html": "<b>3)</b> Em B, duas forças agem na pessoa: a tração \\(\\vec{F}_{\\text{tr}}\\), para cima, e o peso \\(\\vec{P}\\), para baixo."
             },
             {
               "t": "eq",
-              "tex": "F_{tr} - P = F_{cp}"
+              "tex": "F_{\\text{tr}} = 840\\ \\text{N}"
             },
             {
               "t": "eq",
-              "tex": "F_{tr} - m\\, g = \\dfrac{m\\, v^{2}}{L}"
+              "tex": "P = m\\, g"
             },
             {
               "t": "eq",
-              "tex": "840 - 60 \\cdot 10 = \\dfrac{60 \\cdot v^{2}}{64}"
+              "tex": "P = 60 \\cdot 10 = 600\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "teto",
+              "pB",
+              "AB",
+              "f"
+            ]
+          }
+        },
+        {
+          "titulo": "Item b: a velocidade em B",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A <b>resultante</b> é a soma das duas forças. Como elas têm sentidos opostos, subtraímos as intensidades:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = F_{\\text{tr}} - P"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = 840 - 600 = 240\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Ela aponta para cima, para o centro da circunferência de raio <i>L</i> = 64 m: é a resultante centrípeta."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = F_{cp}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = \\dfrac{m\\, v^{2}}{L}"
             },
             {
               "t": "eq",
@@ -773,7 +869,15 @@
               "t": "eq",
               "tex": "v = 16\\ \\text{m/s}"
             }
-          ]
+          ],
+          "cena": {
+            "mostrar": [
+              "teto",
+              "pB",
+              "AB",
+              "fres"
+            ]
+          }
         },
         {
           "titulo": "Item b: a altura h",
@@ -791,7 +895,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>4)</b> Sem resistência do ar, a energia mecânica se conserva de A até B. Em A, a pessoa está em repouso; em B, tomamos altura zero:"
+              "html": "<b>5)</b> Sem resistência do ar, a energia mecânica se conserva de A até B. Em A, a pessoa está em repouso; em B, tomamos altura zero:"
             },
             {
               "t": "eq",
@@ -831,5 +935,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Tela 3: o vetor da resultante centrípeta está solto, ao lado do desenho, e pode parecer uma terceira força. Sugestão: mostrar primeiro a tração e o peso saindo da pessoa e depois, no mesmo ponto, a resultante para cima, com o rótulo \"resultante\", deixando claro que ela é a soma das duas (840 − 600 = 240 N).",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

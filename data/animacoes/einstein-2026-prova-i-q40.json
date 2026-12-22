@@ -756,6 +756,99 @@
             "negrito": true,
             "cor": "#2a6fb0"
           }
+        ],
+        "l3y": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                376,
+                190
+              ],
+              [
+                401,
+                190
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                449,
+                190
+              ],
+              [
+                474,
+                190
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 425,
+            "y": 190,
+            "r": 24,
+            "cor": "#fff6d6",
+            "borda": "#1f8a3a",
+            "larg": 3.5
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 196,
+            "txt": "L_{3}",
+            "tam": 16,
+            "negrito": true
+          }
+        ],
+        "uy3": [
+          {
+            "t": "cota",
+            "de": [
+              182,
+              222
+            ],
+            "para": [
+              238,
+              222
+            ],
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 210,
+            "y": 243,
+            "txt": "40 V",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "cota",
+            "de": [
+              401,
+              222
+            ],
+            "para": [
+              449,
+              222
+            ],
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 425,
+            "y": 243,
+            "txt": "20 V",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          }
         ]
       }
     }
@@ -801,11 +894,15 @@
             {
               "t": "texto",
               "html": "<b>2)</b> O ramo Z não tem resistor. A lâmpada recebe os 60 V inteiros: é a <b>L<sub>2</sub></b> (60 V – 10 W)."
+            },
+            {
+              "t": "texto",
+              "html": "<b>Dica para a prova:</b> só a alternativa B coloca L<sub>2</sub> em Z. A resposta já está definida aqui; o resto é conferência."
             }
           ]
         },
         {
-          "titulo": "A corrente nominal de L1 e L3",
+          "titulo": "A corrente nominal de L₁ e L₃",
           "cena": {
             "mostrar": [
               "fios",
@@ -885,9 +982,46 @@
             },
             {
               "t": "texto",
-              "html": "É a corrente de que L<sub>1</sub> precisa. L<sub>1</sub> vai em <b>Y</b>."
+              "html": "É a corrente de que L<sub>1</sub> precisa: ela pode ficar em Y."
             }
           ]
+        },
+        {
+          "titulo": "Por que L₃ não serve em Y",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> E L<sub>3</sub>, serviria em Y? Se a lâmpada fica com 20 V, sobram 60 − 20 = 40 V para o resistor de 90 Ω:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "40 = 90 \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{40}{90} \\approx 0,44\\ \\text{A}"
+            },
+            {
+              "t": "texto",
+              "html": "L<sub>3</sub> precisa de 0,5 A: ela <b>não serve</b> em Y. Portanto, L<sub>1</sub> vai em <b>Y</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "fios",
+              "nX",
+              "nY",
+              "nZ",
+              "l2",
+              "l3y",
+              "uy3",
+              "eX"
+            ]
+          }
         },
         {
           "titulo": "O contato X",
@@ -906,7 +1040,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>5)</b> Conferindo L<sub>3</sub> em X: se a lâmpada fica com 20 V, sobram 60 − 20 = 40 V para os dois resistores em série, 40 + 40 = 80 Ω:"
+              "html": "<b>6)</b> Conferindo L<sub>3</sub> em X: se a lâmpada fica com 20 V, sobram 60 − 20 = 40 V para os dois resistores em série, 40 + 40 = 80 Ω:"
             },
             {
               "t": "eq",
@@ -958,5 +1092,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "1) A tela 4 testa só L₁ em Y e não diz por que L₃ não serve ali. Incluir o teste: com L₃ em Y, sobrariam 40 V no resistor de 90 Ω e a corrente seria 40/90 ≈ 0,44 A, diferente do 0,5 A de que ela precisa. 2) Dica para a prova: só a alternativa B coloca L₂ em Z, então a tela 2 já define a resposta e o resto é conferência. 3) No título da tela 3, L1 e L3 estão sem índice.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

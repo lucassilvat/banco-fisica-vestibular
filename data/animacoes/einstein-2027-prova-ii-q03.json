@@ -438,7 +438,15 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> Sem resistência do ar, a energia mecânica se conserva. No início, só há energia potencial em relação à água:"
+              "html": "<b>3)</b> Sem resistência do ar, a energia mecânica se conserva. No início, a pedra está em repouso e só há energia potencial gravitacional:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = m\\, g\\, h"
+            },
+            {
+              "t": "texto",
+              "html": "A altura <i>h</i> é medida a partir da superfície da água. No início, <i>h</i> = 30 m:"
             },
             {
               "t": "eq",
@@ -476,11 +484,23 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>4)</b> Igualando a energia mecânica do início à do instante pedido, com <i>E</i><sub>c</sub> = <i>m v</i>²/2:"
+              "html": "<b>4)</b> Igualando a energia mecânica do início à do instante pedido:"
             },
             {
               "t": "eq",
               "tex": "m\\, g \\cdot 30 = \\dfrac{3}{2} \\cdot E_{c}"
+            },
+            {
+              "t": "texto",
+              "html": "A energia cinética é:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = \\dfrac{m\\, v^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Substituindo:"
             },
             {
               "t": "eq",
@@ -520,5 +540,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Tela 3: a energia mecânica inicial já aparece com o valor substituído (m g · 30). Enunciar antes a fórmula da energia potencial, Ep = m g h, dizer que h é medido a partir da água e só então substituir h = 30 m. Na tela 4, colocar Ec = m v²/2 em uma linha própria da lousa, em vez de no meio do texto.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

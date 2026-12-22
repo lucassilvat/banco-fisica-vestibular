@@ -9,7 +9,7 @@
   "cena": {
     "modelo": "diagrama",
     "parametros": {
-      "altura": 350,
+      "altura": 410,
       "elementos": {
         "cima": [
           {
@@ -395,6 +395,40 @@
         ],
         "fb": [
           {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                50
+              ],
+              [
+                350,
+                185
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              350,
+              190
+            ],
+            "para": [
+              350,
+              77.8
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "F",
+            "sub": "tr1",
+            "rot_em": [
+              364,
+              98
+            ]
+          },
+          {
             "t": "seta",
             "de": [
               230,
@@ -460,16 +494,95 @@
             "ancora": "start"
           }
         ],
-        "fc": [
+        "cima3": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                14
+              ],
+              [
+                150,
+                240
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 70,
+            "y": 240,
+            "w": 280,
+            "h": 10,
+            "cor": "#b9bfc6",
+            "borda": "#111111"
+          },
+          {
+            "t": "cota",
+            "de": [
+              70,
+              223
+            ],
+            "para": [
+              150,
+              223
+            ],
+            "cor": "#111111",
+            "txt": "20 cm",
+            "rot_em": [
+              106,
+              213
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              223
+            ],
+            "para": [
+              350,
+              223
+            ],
+            "cor": "#111111",
+            "txt": "50 cm",
+            "rot_em": [
+              250,
+              213
+            ]
+          }
+        ],
+        "f3": [
+          {
+            "t": "seta",
+            "de": [
+              150,
+              245
+            ],
+            "para": [
+              150,
+              45.5
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "F",
+            "sub": "tr2",
+            "rot_em": [
+              164,
+              62
+            ]
+          },
           {
             "t": "seta",
             "de": [
               70,
-              95
+              250
             ],
             "para": [
               70,
-              309.5
+              392.5
             ],
             "cor": "#c8321e",
             "larg": 4.5,
@@ -477,31 +590,31 @@
             "sub": "T",
             "rot_em": [
               82,
-              300
+              380
             ]
           },
           {
             "t": "seta",
             "de": [
               350,
-              95
+              250
             ],
             "para": [
               350,
-              180.8
+              307.0
             ],
             "cor": "#7a3fb0",
             "larg": 4.5,
             "rotulo": "F",
             "rot_em": [
               362,
-              176
+              298
             ]
           },
           {
             "t": "circ",
             "x": 150,
-            "y": 90,
+            "y": 245,
             "r": 9,
             "cor": "#ffffff",
             "borda": "#c8321e",
@@ -510,14 +623,14 @@
           {
             "t": "circ",
             "x": 150,
-            "y": 90,
+            "y": 245,
             "r": 3.5,
             "cor": "#c8321e"
           },
           {
             "t": "texto",
             "x": 164,
-            "y": 118,
+            "y": 273,
             "txt": "polo",
             "tam": 15,
             "negrito": true,
@@ -571,7 +684,11 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "<b>1)</b> Polo no ponto em que o fio segura a haste. O peso do Sol tem braço de 30 cm, e o da Lua, de 60 cm:"
+              "html": "<b>1)</b> Polo no ponto em que o fio segura a haste. A tração \\(\\vec{F}_{\\text{tr1}}\\) desse fio está aplicada no próprio polo: o braço é zero e ela <b>não produz momento</b>. É por isso que escolhemos esse ponto."
+            },
+            {
+              "t": "texto",
+              "html": "O peso do Sol tem braço de 30 cm, e o da Lua, de 60 cm:"
             },
             {
               "t": "eq",
@@ -599,9 +716,8 @@
           "titulo": "A haste de cima",
           "cena": {
             "mostrar": [
-              "cima",
-              "mc",
-              "fc"
+              "cima3",
+              "f3"
             ]
           },
           "blocos": [
@@ -623,7 +739,7 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> Momentos em relação ao ponto de suspensão:"
+              "html": "<b>3)</b> Polo no ponto de suspensão: a tração \\(\\vec{F}_{\\text{tr2}}\\) do fio de cima tem braço zero e também não entra na conta. Os momentos dos dois lados são iguais:"
             },
             {
               "t": "eq",
@@ -659,5 +775,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Nas telas 2 e 3, falta a tração do fio que segura cada haste: ela não está no desenho nem no texto. Desenhar a força para cima no polo e explicar por que ela não entra na conta: está aplicada no próprio polo, tem braço zero e não produz momento. É também o motivo de escolhermos esse ponto como polo.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

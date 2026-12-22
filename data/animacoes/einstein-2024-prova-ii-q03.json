@@ -300,12 +300,11 @@
           },
           {
             "t": "texto",
-            "x": 427.4,
-            "y": 66,
+            "x": 413.4,
+            "y": 26,
             "txt": "ponto T",
             "tam": 15,
-            "negrito": true,
-            "ancora": "start"
+            "negrito": true
           }
         ],
         "pn": [
@@ -421,12 +420,13 @@
             ],
             "cor": "#1f8a3a",
             "larg": 4.5,
-            "rotulo": "T",
+            "rotulo": "F",
             "rot_em": [
               300.59999999999997,
               123.80000000000001
             ],
-            "ancora": "end"
+            "ancora": "end",
+            "sub": "tr"
           }
         ],
         "tb": [
@@ -442,12 +442,13 @@
             ],
             "cor": "#1f8a3a",
             "larg": 4.5,
-            "rotulo": "T",
+            "rotulo": "F",
             "rot_em": [
               351.40000000000003,
               200
             ],
-            "ancora": "end"
+            "ancora": "end",
+            "sub": "tr"
           },
           {
             "t": "seta",
@@ -461,11 +462,12 @@
             ],
             "cor": "#1f8a3a",
             "larg": 4.5,
-            "rotulo": "T",
+            "rotulo": "F",
             "rot_em": [
               425.40000000000003,
               200
-            ]
+            ],
+            "sub": "tr"
           },
           {
             "t": "seta",
@@ -505,6 +507,44 @@
               425.40000000000003,
               104
             ]
+          }
+        ],
+        "tt": [
+          {
+            "t": "seta",
+            "de": [
+              413.4,
+              40
+            ],
+            "para": [
+              413.4,
+              100
+            ],
+            "cor": "#7a3fb0",
+            "larg": 5,
+            "rotulo": "F",
+            "sub": "tr",
+            "rot_em": [
+              427,
+              90
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 427,
+            "y": 118,
+            "txt": "60 N",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#7a3fb0",
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 413.4,
+            "y": 40,
+            "r": 5,
+            "cor": "#111111"
           }
         ]
       },
@@ -630,7 +670,8 @@
               "prancha",
               "caixa",
               "sistema",
-              "tb"
+              "tb",
+              "tt"
             ]
           },
           "blocos": [
@@ -641,27 +682,27 @@
             },
             {
               "t": "texto",
-              "html": "<b>3)</b> Começamos pela polia que sustenta o bloco B. O fio é um só e é ideal: a tração <i>T</i> é a mesma em toda a sua extensão, e a polia é puxada para cima pelos dois lados."
+              "html": "<b>3)</b> Começamos pela polia que sustenta o bloco B. O fio é um só e é ideal: a tração \\(\\vec{F}_{\\text{tr}}\\) é a mesma em toda a sua extensão, e a polia é puxada para cima pelos dois lados."
             },
             {
               "t": "eq",
-              "tex": "2\\, T = P_{B}"
+              "tex": "2\\, F_{\\text{tr}} = P_{B}"
             },
             {
               "t": "eq",
-              "tex": "2\\, T = m_{B}\\, g"
+              "tex": "2\\, F_{\\text{tr}} = m_{B}\\, g"
             },
             {
               "t": "eq",
-              "tex": "2\\, T = 12 \\cdot 10"
+              "tex": "2\\, F_{\\text{tr}} = 12 \\cdot 10"
             },
             {
               "t": "eq",
-              "tex": "T = 60\\ \\text{N}"
+              "tex": "F_{\\text{tr}} = 60\\ \\text{N}"
             },
             {
               "t": "texto",
-              "html": "Essa é também a força que o fio exerce no ponto T do teto."
+              "html": "O fio puxa o teto com essa mesma intensidade: no <b>ponto T</b>, a força é vertical, para baixo, de <b>60 N</b>."
             }
           ]
         },
@@ -675,7 +716,8 @@
               "pn",
               "px",
               "decomp",
-              "ta"
+              "ta",
+              "tt"
             ]
           },
           "blocos": [
@@ -685,11 +727,11 @@
             },
             {
               "t": "eq",
-              "tex": "T = P_{x}"
+              "tex": "F_{\\text{tr}} = P_{x}"
             },
             {
               "t": "eq",
-              "tex": "T = m_{A}\\, g\\, \\sen \\theta"
+              "tex": "F_{\\text{tr}} = m_{A}\\, g\\, \\sen \\theta"
             },
             {
               "t": "eq",
@@ -705,7 +747,7 @@
             },
             {
               "t": "texto",
-              "html": "<b>Resposta do item b: <i>m</i><sub>A</sub> = 10 kg e <i>T</i> = 60 N.</b>"
+              "html": "<b>Resposta do item b: <i>m</i><sub>A</sub> = 10 kg e força de 60 N no ponto T.</b>"
             },
             {
               "t": "fim"
@@ -717,5 +759,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "1) A letra T aparece com dois sentidos: o ponto T do teto (nome dado na prova) e a tração T. Trocar a tração por F com índice tr, como na questão 3 da Prova II de 2025. 2) O item b pede a força que o fio exerce no ponto T, e ela só aparece em uma frase no fim da tela 3. Desenhar essa força no teto, saindo do ponto T e apontando para baixo, com 60 N, já que é a grandeza pedida.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

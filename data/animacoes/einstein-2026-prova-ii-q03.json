@@ -615,7 +615,7 @@
             "t": "texto",
             "x": 286,
             "y": 300.0,
-            "txt": "v_{J}",
+            "txt": "v_{João}",
             "tam": 17,
             "negrito": true,
             "cor": "#2a6fb0",
@@ -724,27 +724,27 @@
             },
             {
               "t": "texto",
-              "html": "<b>2)</b> Primeiro, a velocidade <i>v</i><sub>J</sub> ao passar por João. De João até José, o vaso percorre 11,25 m em 0,5 s, com aceleração <i>g</i>:"
+              "html": "<b>2)</b> Primeiro, a velocidade <i>v</i><sub>João</sub> ao passar por João. De João até José, o vaso percorre 11,25 m em 0,5 s, com aceleração <i>g</i>:"
             },
             {
               "t": "eq",
-              "tex": "\\Delta s = v_{J}\\, t + \\dfrac{g\\, t^{2}}{2}"
+              "tex": "\\Delta s = v_{\\text{João}}\\, t + \\dfrac{g\\, t^{2}}{2}"
             },
             {
               "t": "eq",
-              "tex": "11,25 = v_{J} \\cdot 0,5 + \\dfrac{10 \\cdot 0,5^{2}}{2}"
+              "tex": "11,25 = v_{\\text{João}} \\cdot 0,5 + \\dfrac{10 \\cdot 0,5^{2}}{2}"
             },
             {
               "t": "eq",
-              "tex": "11,25 = 0,5\\, v_{J} + 1,25"
+              "tex": "11,25 = 0,5\\, v_{\\text{João}} + 1,25"
             },
             {
               "t": "eq",
-              "tex": "0,5\\, v_{J} = 10"
+              "tex": "0,5\\, v_{\\text{João}} = 10"
             },
             {
               "t": "eq",
-              "tex": "v_{J} = 20\\ \\text{m/s}"
+              "tex": "v_{\\text{João}} = 20\\ \\text{m/s}"
             }
           ]
         },
@@ -767,7 +767,7 @@
             },
             {
               "t": "eq",
-              "tex": "v^{2} = v_{0}^{2} + 2\\, g\\, h"
+              "tex": "v_{\\text{João}}^{2} = v_{0}^{2} + 2\\, g\\, h"
             },
             {
               "t": "eq",
@@ -795,5 +795,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "O símbolo v com índice J é ambíguo: João e José começam com J. Escrever o nome no índice (v João) nas equações e no desenho das telas 2 e 3.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

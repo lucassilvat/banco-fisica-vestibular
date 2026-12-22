@@ -531,9 +531,9 @@
             "x": 14,
             "y": 410,
             "txt": "figura fora de escala",
-            "tam": 13,
-            "negrito": false,
-            "cor": "#8a8a8a",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#111111",
             "ancora": "start"
           }
         ]
@@ -571,6 +571,10 @@
             {
               "t": "texto",
               "html": "<i>i</i> > 24º: a luz sofre <b>reflexão total</b>."
+            },
+            {
+              "t": "texto",
+              "html": "<b>Atenção:</b> a figura está fora de escala. Não compare α, β e δ pela aparência (β até parece maior que δ), e sim pelo que acontece com cada raio ao chegar à face: sai, sai rente à face ou volta."
             }
           ]
         },
@@ -684,5 +688,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "No desenho, como na figura da prova, β parece maior que δ, mas a resposta é β < 24º e δ = 24º. O aluno que comparar os ângulos pelo desenho vai estranhar, e o aviso \"figura fora de escala\" está discreto. Sugestão: dizer na tela 1 que não se deve comparar os ângulos pela aparência, e sim pelo que acontece com cada raio ao chegar à face (sai, sai rente à face ou volta).",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }

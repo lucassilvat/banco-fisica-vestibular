@@ -403,12 +403,24 @@
               "tex": "v_{1} = v_{2}"
             },
             {
-              "t": "eq",
-              "tex": "\\marca{a}{2\\pi}\\, f_{1} R_{1} = \\marca{b}{2\\pi}\\, f_{2} R_{2}"
+              "t": "texto",
+              "html": "No movimento circular uniforme, a velocidade linear é:"
             },
             {
               "t": "eq",
-              "tex": "f_{1} R_{1} = f_{2} R_{2}",
+              "tex": "v = 2\\pi R f"
+            },
+            {
+              "t": "texto",
+              "html": "Substituindo nos dois lados:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{2\\pi}\\, R_{1} f_{1} = \\marca{b}{2\\pi}\\, R_{2} f_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{1} f_{1} = R_{2} f_{2}",
               "cancelar": [
                 "a",
                 "b"
@@ -420,11 +432,11 @@
             },
             {
               "t": "eq",
-              "tex": "f_{1} N_{1} = f_{2} N_{2}"
+              "tex": "N_{1} f_{1} = N_{2} f_{2}"
             },
             {
               "t": "eq",
-              "tex": "75 \\cdot 56 = f_{2} \\cdot 14"
+              "tex": "56 \\cdot 75 = 14 \\cdot f_{2}"
             },
             {
               "t": "eq",
@@ -470,15 +482,23 @@
             },
             {
               "t": "texto",
-              "html": "A engrenagem 3 toca a 4:"
+              "html": "A engrenagem 3 toca a 4. Vale a mesma relação da tela 1: no contato, as velocidades lineares são iguais."
             },
             {
               "t": "eq",
-              "tex": "f_{3} N_{3} = f_{4} N_{4}"
+              "tex": "v_{3} = v_{4}"
+            },
+            {
+              "t": "texto",
+              "html": "Logo, também aqui:"
             },
             {
               "t": "eq",
-              "tex": "300 \\cdot 28 = f_{4} \\cdot 14"
+              "tex": "N_{3} f_{3} = N_{4} f_{4}"
+            },
+            {
+              "t": "eq",
+              "tex": "28 \\cdot 300 = 14 \\cdot f_{4}"
             },
             {
               "t": "eq",
@@ -548,5 +568,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Tela 1: a passagem de v₁ = v₂ para 2π f₁R₁ = 2π f₂R₂ é direta demais. Enunciar antes a fórmula da velocidade no MCU, v = 2πRf, e só depois substituir nos dois lados. Tela 2: em \"A engrenagem 3 toca a 4\", lembrar que vale a mesma relação da tela 1 (velocidades lineares iguais no contato), antes de escrever f₃N₃ = f₄N₄.",
+    "atualizadoEm": "2026-12-22T18:45:00.000Z"
+  }
 }
