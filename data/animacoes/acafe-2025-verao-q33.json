@@ -1,0 +1,98 @@
+{
+  "id": "acafe-2025-verao-q33",
+  "formato": "aula",
+  "titulo": "A gordura queimada no burpee",
+  "conceitos": [
+    "Energia potencial gravitacional",
+    "Conversão de unidades"
+  ],
+  "metodos": [
+    {
+      "nome": "Energia do exercício",
+      "telas": [
+        {
+          "titulo": "A energia do exercício",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Em cada repetição, a criança eleva o centro de massa em 0,5 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = m\\, g\\, h"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 30 \\cdot 10 \\cdot 0,5 = 150\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>2)</b> São 3 séries de 10 repetições, 30 ao todo:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{\\text{total}} = 30 \\cdot 150 = 4\\,500\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A gordura",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em calorias, com 1 cal = 4 J, dado na prova:"
+            },
+            {
+              "t": "eq",
+              "tex": "E = \\dfrac{4\\,500}{4} = 1\\,125\\ \\text{cal} = 1,125\\ \\text{kcal}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Cada 1 g de gordura corresponde a 9 kcal:"
+            },
+            {
+              "t": "eq",
+              "tex": "m = \\dfrac{1,125}{9} = 0,125\\ \\text{g} = 125\\ \\text{mg}"
+            },
+            {
+              "t": "texto",
+              "html": "Esse valor <b>não aparece</b> entre as alternativas."
+            }
+          ]
+        },
+        {
+          "titulo": "O gabarito da banca",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> O gabarito oficial é D. A banca dividiu os 4 500 J por 9 000 cal (calorias por grama de gordura), sem converter joules em calorias:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{4\\,500}{9\\,000} = 0,5\\ \\text{g} = 500\\ \\text{mg}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: com a conversão dada na própria prova (1 cal = 4 J), o resultado é 125 mg."
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-20T15:16:33.145Z"
+  }
+}

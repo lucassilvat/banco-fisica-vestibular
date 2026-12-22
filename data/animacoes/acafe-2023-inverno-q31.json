@@ -1,0 +1,242 @@
+{
+  "id": "acafe-2023-inverno-q31",
+  "formato": "aula",
+  "titulo": "A seringa de toxina botulínica",
+  "conceitos": [
+    "Princípio de Pascal",
+    "Pressão"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "seringa": [
+          {
+            "t": "ret",
+            "x": 220,
+            "y": 150,
+            "w": 280,
+            "h": 70,
+            "cor": "#eef2f7",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 470,
+            "y": 155,
+            "w": 12,
+            "h": 60,
+            "cor": "#555555"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                482,
+                185
+              ],
+              [
+                560,
+                185
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                560,
+                160
+              ],
+              [
+                560,
+                210
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                220,
+                185
+              ],
+              [
+                90,
+                185
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 178,
+            "w": 70,
+            "h": 14,
+            "cor": "#dddddd",
+            "borda": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              640,
+              185
+            ],
+            "para": [
+              575,
+              185
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 170,
+            "txt": "60 N",
+            "cor": "#c8321e",
+            "negrito": true,
+            "tam": 14
+          },
+          {
+            "t": "texto",
+            "x": 470,
+            "y": 130,
+            "txt": "êmbolo: 0,04 dm²",
+            "negrito": true,
+            "tam": 13,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 90,
+            "y": 160,
+            "txt": "agulha: 2 mm²",
+            "negrito": true,
+            "tam": 13,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              90,
+              185
+            ],
+            "para": [
+              40,
+              185
+            ],
+            "cor": "#1f8a3a",
+            "larg": 3.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 215,
+            "txt": "F = ?",
+            "cor": "#1f8a3a",
+            "negrito": true,
+            "tam": 14
+          }
+        ],
+        "p": [
+          {
+            "t": "rotulo",
+            "x": 350,
+            "y": 270,
+            "txt": "a mesma pressão em todos os pontos",
+            "cor": "#e08a1e"
+          }
+        ]
+      },
+      "altura": 320
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Princípio de Pascal",
+      "telas": [
+        {
+          "titulo": "Pascal",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Pelo princípio de Pascal, o acréscimo de pressão é transmitido <b>integralmente</b> a todos os pontos do fluido: é o mesmo no êmbolo e na agulha. Isso descarta B, C e D."
+            },
+            {
+              "t": "eq",
+              "tex": "p_{1} = p_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{F_{1}}{A_{1}} = \\dfrac{F_{2}}{A_{2}}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "seringa",
+              "p"
+            ]
+          }
+        },
+        {
+          "titulo": "A força na agulha",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> As áreas na mesma unidade (1 dm = 100 mm, então 1 dm<sup>2</sup> = 10<sup>4</sup> mm<sup>2</sup>):"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{\\text{êmbolo}} = 0,04\\ \\text{dm}^{2} = 400\\ \\text{mm}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Como as áreas aparecem numa razão, mm<sup>2</sup> com mm<sup>2</sup>, não é preciso passar para m<sup>2</sup>."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{2} = F_{1} \\cdot \\dfrac{A_{2}}{A_{1}}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{2} = 60 \\cdot \\dfrac{2}{400} = 0,3\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "seringa",
+              "p"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T00:40:02.334Z"
+  }
+}

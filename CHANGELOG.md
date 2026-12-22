@@ -4,7 +4,27 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
-## v2.35.0 — 2026-12-19 (teste)
+## v2.36.0 — 2026-12-19
+
+- Resoluções animadas no formato aula das 56 questões da Acafe 2023 a 2026 (verão e inverno, Q29–Q35 de
+  cada prova). 55 aprovadas pelo Lucas; a Inverno 2024 Q34 espera nova revisão e não vai para o site dos alunos. Questões de afirmativas (I, II, III… ou V/F) julgadas item por item,
+  com o texto literal de cada uma; questões de alternativas conceituais, alternativa por alternativa.
+- Desenhos e animações onde ajudam: esfera subindo e descendo com os trechos de 20 m e 5 m (verão 2026 Q29),
+  gota no aneurisma (Q33), circuito RC com a corrente no ramo 3 e a descarga (Q34); trações nos três corpos
+  (inverno 2026 Q29), engrenagens girando (Q32), audiograma com as leituras de cada afirmação (Q35);
+  área do impulso (verão 2025 Q30), ângulo limite (Q32), componentes das trações (Q35); tabela de risco
+  das bolhas (inverno 2025 Q31), balanço de energia de Joule (Q32), chutes de 30° e 60° (Q33); alavanca
+  do antebraço (verão 2024 Q29), baterias invertida e correta (Q32); percurso em três partes (inverno 2024
+  Q29), bolsa de soro (Q32), deflexão da carga negativa (Q35); gráfico x × t (verão 2023 Q29), potencial
+  na membrana (Q30), eco no olho (Q31), megafone (Q32), looping (Q34), condutor no campo (Q35); MCU de
+  270° e deslocamento R√2 (inverno 2023 Q29), corda com 4 ventres (Q30), seringa (Q31), momentos na
+  cabeça (Q32), pêndulo e espelho convexo (Q34), coroa e catraca (Q35).
+- Onde o gabarito oficial diverge da física ou é discutível, a resolução animada segue a comentada e avisa
+  (verão 2025 Q33; inverno 2025 Q29 e Q35; verão 2026 Q29; inverno 2023 Q35).
+- Acafe Inverno 2025 Q32: incluída a figura da experiência de Joule (p. 45 do PDF da Acafe), que faltava;
+  o resto da questão não mudou.
+
+## v2.35.0 — 2026-12-19
 
 - App: a resolução animada no formato aula passa a abrir **logo abaixo da questão**, em vez de numa
   janela: o aluno rola a página e volta ao enunciado com a resolução aberta. O alternador "Abrir abaixo
@@ -12,8 +32,9 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   teclado trocam as telas só com o foco dentro da resolução; fora dela, continuam trocando de questão.
   A resolução abre como sanfona, logo abaixo dos botões (como "Ver resolução"), e o botão vira "Ocultar
   resolução animada". Se ela não couber na tela, a página desce suavemente uma única vez, deixando o título da
-  resolução no alto; o botão é atualizado sem redesenhar a questão (redesenhar fazia a página pular). Em teste no app
-  de revisão.
+  resolução no alto; o botão é atualizado sem redesenhar a questão (redesenhar fazia a página pular).
+- Com a resolução aberta abaixo da questão, a coluna de filtros recolhe e a animação usa a largura toda; o
+  botão "Filtros" reabre a coluna, que volta ao fechar a resolução ou trocar de questão.
 
 ## v2.34.0 — 2026-12-18
 

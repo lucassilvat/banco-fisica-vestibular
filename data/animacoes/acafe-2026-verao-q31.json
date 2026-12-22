@@ -1,0 +1,142 @@
+{
+  "id": "acafe-2026-verao-q31",
+  "formato": "aula",
+  "titulo": "Lupa, microscópio e lunetas",
+  "conceitos": [
+    "Instrumentos ópticos",
+    "Lentes esféricas"
+  ],
+  "metodos": [
+    {
+      "nome": "Proposição por proposição",
+      "telas": [
+        {
+          "titulo": "Proposição I",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "I",
+              "html": "A lupa é formada por uma lente convergente, e a imagem formada é virtual, direita e maior que o objeto."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na lupa, o objeto fica entre o foco e a lente convergente: a imagem é <b>virtual, direita e maior</b> que o objeto."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição II",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "II",
+              "html": "No microscópio composto, a objetiva forma uma imagem real e invertida, que é ampliada novamente pela ocular, gerando uma imagem final virtual e invertida."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "A objetiva forma uma imagem real e invertida, que serve de objeto para a ocular. A ocular funciona como lupa: a imagem final é virtual, ampliada e invertida em relação ao objeto."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição III",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "III",
+              "html": "A luneta astronômica tradicional utiliza duas lentes convergentes (objetiva e ocular), resultando em uma imagem final real, invertida e ampliada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Na luneta astronômica, a ocular também funciona como lupa: a imagem final é <b>virtual</b> (e invertida), não real."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição IV",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "IV",
+              "html": "A distância focal da objetiva de um microscópio composto costuma ser menor que a da ocular, enquanto na luneta astronômica ocorre o contrário — a objetiva tem distância focal maior que a ocular."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "No microscópio, a objetiva tem distância focal pequena, menor que a da ocular. Na luneta, a objetiva tem distância focal grande, maior que a da ocular; o aumento é"
+            },
+            {
+              "t": "eq",
+              "tex": "A = \\dfrac{f_{\\text{obj}}}{f_{\\text{oc}}}"
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição V",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "V",
+              "html": "A luneta terrestre (como a de Galileu) utiliza uma ocular divergente, o que proporciona uma imagem direita, ao contrário das lunetas astronômicas e do microscópio composto, que utilizam oculares convergentes e produzem imagens invertidas."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Na luneta de Galileu, a ocular é divergente e a imagem final é direita. Na luneta astronômica e no microscópio composto, as oculares são convergentes e a imagem final é invertida."
+            }
+          ]
+        },
+        {
+          "titulo": "Proposição VI",
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "VI",
+              "html": "A vergência da ocular de uma luneta terrestre é positiva, enquanto a da luneta astronômica é negativa, o que permite identificar o tipo de instrumento óptico, observando a natureza da lente utilizada."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "Os sinais estão trocados. A vergência é"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1}{f}"
+            },
+            {
+              "t": "texto",
+              "html": "A ocular divergente (luneta terrestre, de Galileu) tem <i>f</i> < 0 e vergência <b>negativa</b>; a ocular convergente (luneta astronômica) tem vergência <b>positiva</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "As proposições I, II, IV e V estão corretas."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-19T17:08:20.307Z"
+  }
+}

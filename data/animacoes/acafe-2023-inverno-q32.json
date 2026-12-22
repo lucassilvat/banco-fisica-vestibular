@@ -1,0 +1,604 @@
+{
+  "id": "acafe-2023-inverno-q32",
+  "formato": "aula",
+  "titulo": "A cabeça inclinada sobre o celular",
+  "conceitos": [
+    "Equilíbrio do corpo extenso",
+    "Momento de uma força"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "elementos": {
+        "cabeca": [
+          {
+            "t": "caminho",
+            "d": "M437.0,120.0 C433.3,113.8 422.8,93.0 415.0,83.0 C407.2,73.0 399.5,67.5 390.0,60.0 C380.5,52.5 369.7,42.8 358.0,38.0 C346.3,33.2 341.3,32.7 320.0,31.0 C298.7,29.3 253.3,27.0 230.0,28.0 C206.7,29.0 196.7,30.8 180.0,37.0 C163.3,43.2 145.0,53.3 130.0,65.0 C115.0,76.7 100.5,92.0 90.0,107.0 C79.5,122.0 71.3,141.7 67.0,155.0 C62.7,168.3 61.8,175.7 64.0,187.0 C66.2,198.3 73.7,211.3 80.0,223.0 C86.3,234.7 96.7,246.3 102.0,257.0 C107.3,267.7 111.0,276.5 112.0,287.0 C113.0,297.5 103.3,313.3 108.0,320.0 C112.7,326.7 132.7,324.0 140.0,327.0 C147.3,330.0 146.7,335.8 152.0,338.0 C157.3,340.2 169.3,337.5 172.0,340.0 C174.7,342.5 166.0,348.8 168.0,353.0 C170.0,357.2 181.7,360.3 184.0,365.0 C186.3,369.7 180.0,375.7 182.0,381.0 C184.0,386.3 190.0,394.7 196.0,397.0 C202.0,399.3 209.0,398.7 218.0,395.0 C227.0,391.3 238.0,379.7 250.0,375.0 C262.0,370.3 273.8,365.7 290.0,367.0 C306.2,368.3 337.5,380.3 347.0,383.0",
+            "cor": "#777777",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M347.0,265.0 C345.8,270.0 346.2,284.7 340.0,295.0 C333.8,305.3 320.8,315.8 310.0,327.0 C299.2,338.2 280.8,356.2 275.0,362.0",
+            "cor": "#777777",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "caminho",
+            "d": "M390.0,214.0 C392.7,212.3 399.3,204.7 406.0,204.0 C412.7,203.3 424.7,206.7 430.0,210.0 C435.3,213.3 439.3,219.7 438.0,224.0 C436.7,228.3 428.7,234.3 422.0,236.0 C415.3,237.7 403.3,237.7 398.0,234.0 C392.7,230.3 391.3,217.3 390.0,214.0",
+            "cor": "#999999",
+            "larg": 2,
+            "preench": "#eeeeee"
+          },
+          {
+            "t": "caminho",
+            "d": "M424.0,248.0 C426.7,246.3 433.3,238.7 440.0,238.0 C446.7,237.3 458.7,240.7 464.0,244.0 C469.3,247.3 473.3,253.7 472.0,258.0 C470.7,262.3 462.7,268.3 456.0,270.0 C449.3,271.7 437.3,271.7 432.0,268.0 C426.7,264.3 425.3,251.3 424.0,248.0",
+            "cor": "#999999",
+            "larg": 2,
+            "preench": "#eeeeee"
+          },
+          {
+            "t": "caminho",
+            "d": "M460.0,282.0 C462.7,280.3 469.3,272.7 476.0,272.0 C482.7,271.3 494.7,274.7 500.0,278.0 C505.3,281.3 509.3,287.7 508.0,292.0 C506.7,296.3 498.7,302.3 492.0,304.0 C485.3,305.7 473.3,305.7 468.0,302.0 C462.7,298.3 461.3,285.3 460.0,282.0",
+            "cor": "#999999",
+            "larg": 2,
+            "preench": "#eeeeee"
+          }
+        ],
+        "forcas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                358,
+                171
+              ],
+              [
+                487.2,
+                171
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              230,
+              206
+            ],
+            "para": [
+              230,
+              256
+            ],
+            "cor": "peso",
+            "larg": 4,
+            "rotulo": "P",
+            "rot_em": [
+              244,
+              254
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 206,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              390,
+              60
+            ],
+            "para": [
+              473.2,
+              171.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "m",
+            "rot_em": [
+              483.2,
+              195.0
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 390,
+            "y": 60,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              441.2,
+              233.4
+            ],
+            "para": [
+              358,
+              171
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4,
+            "rotulo": "F",
+            "sub": "c",
+            "rot_em": [
+              411.2,
+              255.4
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 358,
+            "y": 171,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 346,
+            "y": 195,
+            "txt": "S",
+            "negrito": true,
+            "tam": 17,
+            "ancora": "end"
+          }
+        ],
+        "angs": [
+          {
+            "t": "angulo",
+            "centro": [
+              473.2,
+              171
+            ],
+            "de": 180,
+            "ate": 233.13,
+            "r": 24,
+            "cor": "#2a6fb0",
+            "rotulo": "α",
+            "dist": 16
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              358,
+              171
+            ],
+            "de": 0,
+            "ate": 36.87,
+            "r": 32,
+            "cor": "#1f8a3a",
+            "rotulo": "θ",
+            "dist": 18
+          }
+        ],
+        "cotas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                60
+              ],
+              [
+                230,
+                206
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                358,
+                171
+              ],
+              [
+                358,
+                128
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                60
+              ],
+              [
+                390,
+                171
+              ]
+            ],
+            "cor": "#666666",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              230,
+              60
+            ],
+            "para": [
+              390,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "10 cm",
+            "rot_em": [
+              300,
+              52
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              230,
+              171
+            ],
+            "para": [
+              358,
+              171
+            ],
+            "cor": "#111111",
+            "txt": "8 cm",
+            "rot_em": [
+              290,
+              162
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              358,
+              136
+            ],
+            "para": [
+              390,
+              136
+            ],
+            "cor": "#111111",
+            "txt": "2 cm",
+            "rot_em": [
+              352,
+              134
+            ],
+            "ancora": "end"
+          }
+        ],
+        "giros": [
+          {
+            "t": "caminho",
+            "d": "M153.1,200.9 A17,17 0 1,0 123.0,190.0",
+            "cor": "peso",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "seta",
+            "de": [
+              123,
+              188
+            ],
+            "para": [
+              126,
+              205
+            ],
+            "cor": "peso",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 140,
+            "y": 228,
+            "txt": "anti-horário",
+            "cor": "peso",
+            "negrito": true,
+            "tam": 13
+          },
+          {
+            "t": "caminho",
+            "d": "M546.9,90.9 A17,17 0 1,1 577.0,80.0",
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "preench": null
+          },
+          {
+            "t": "seta",
+            "de": [
+              577,
+              78
+            ],
+            "para": [
+              574,
+              95
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 118,
+            "txt": "horário",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 13
+          }
+        ],
+        "comp": [
+          {
+            "t": "seta",
+            "de": [
+              390,
+              60
+            ],
+            "para": [
+              390,
+              171.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false,
+            "tracejado": true
+          },
+          {
+            "t": "seta",
+            "de": [
+              390,
+              60
+            ],
+            "para": [
+              473.2,
+              60
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3,
+            "vetor": false,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 382,
+            "y": 98,
+            "txt": "F_{m} sen α",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 435,
+            "y": 48,
+            "txt": "F_{m} cos α",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 14
+          }
+        ],
+        "horiz": [
+          {
+            "t": "seta",
+            "de": [
+              390,
+              60
+            ],
+            "para": [
+              473.2,
+              60
+            ],
+            "cor": "#2a6fb0",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 483.2,
+            "y": 65,
+            "txt": "F_{m} cos α",
+            "cor": "#2a6fb0",
+            "negrito": true,
+            "tam": 15,
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              358,
+              171
+            ],
+            "para": [
+              274.8,
+              171
+            ],
+            "cor": "#1f8a3a",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 313,
+            "y": 157,
+            "txt": "F_{c} cos θ",
+            "cor": "#1f8a3a",
+            "negrito": true,
+            "tam": 15
+          }
+        ]
+      },
+      "altura": 410
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Momentos em relação a S",
+      "telas": [
+        {
+          "titulo": "Os braços",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A cabeça está em equilíbrio, então a soma dos momentos em relação ao ponto S é nula. O momento de uma força é"
+            },
+            {
+              "t": "eq",
+              "tex": "M = F \\cdot d"
+            },
+            {
+              "t": "texto",
+              "html": "em que <i>d</i> é o braço: a distância, na perpendicular, de S à linha de ação da força."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{c}\\) passa por S: braço nulo, não gira a cabeça."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{P}\\) tem braço de 8 cm e gira a cabeça no sentido <b>anti-horário</b>."
+            },
+            {
+              "t": "texto",
+              "html": "\\(\\vec{F}_{m}\\) é aplicada a 10 cm da linha do peso, isto é, a 10 − 8 = 2 cm de S na horizontal, e gira a cabeça no sentido <b>horário</b>."
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cabeca",
+              "cotas",
+              "forcas",
+              "giros"
+            ]
+          }
+        },
+        {
+          "titulo": "A força muscular",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Decompondo \\(\\vec{F}_{m}\\), a componente vertical é o cateto oposto a <i>α</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m,y} = F_{m} \\sen\\alpha"
+            },
+            {
+              "t": "texto",
+              "html": "e o braço dela é de 2 cm. A banca considera só o momento dessa componente (como \\(\\vec{F}_{m}\\) é aplicada acima de S, a horizontal também teria momento, mas a figura não dá essa altura)."
+            },
+            {
+              "t": "texto",
+              "html": "Momento anti-horário = momento horário:"
+            },
+            {
+              "t": "eq",
+              "tex": "P \\cdot 8 = F_{m} \\sen\\alpha \\cdot 2"
+            },
+            {
+              "t": "eq",
+              "tex": "50 \\cdot 8 = F_{m} \\cdot 0,8 \\cdot 2"
+            },
+            {
+              "t": "texto",
+              "html": "Escrevendo 8 = 10 · 0,8:"
+            },
+            {
+              "t": "eq",
+              "tex": "50 \\cdot 10 \\cdot \\marca{a}{0,8} = F_{m} \\cdot \\marca{b}{0,8} \\cdot 2"
+            },
+            {
+              "t": "eq",
+              "tex": "500 = 2\\, F_{m}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "F_{m} = 250\\ \\text{N}"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cabeca",
+              "cotas",
+              "forcas",
+              "angs",
+              "comp"
+            ]
+          }
+        },
+        {
+          "titulo": "A força da coluna",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A cabeça também não se desloca: na horizontal, a componente de \\(\\vec{F}_{c}\\) para a esquerda equilibra a de \\(\\vec{F}_{m}\\) para a direita."
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} \\cos\\theta = F_{m} \\cos\\alpha"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} \\cdot 0,8 = 250 \\cdot 0,6"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{c} = \\dfrac{150}{0,8} = 187,5\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Atenção: os dados da questão não fecham na vertical (<i>F</i><sub>c</sub> sen <i>θ</i> = 112,5 N para cima, contra 50 + 200 = 250 N para baixo). O caminho da banca é este: momentos em S e equilíbrio na horizontal."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ],
+          "cena": {
+            "mostrar": [
+              "cabeca",
+              "forcas",
+              "angs",
+              "horiz"
+            ],
+            "destacar": [
+              "horiz"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "[Revisão do Claude] As contas e o gabarito (C) batem com a justificativa da Acafe. O que melhorar:\n\n1) Desenho (todas as telas): não corresponde à Figura 4. Na prova, F⃗m é aplicada na parte de trás da cabeça, ACIMA de S, e a cota de 10 cm vai da linha do peso até esse ponto. Aqui virou uma barra reta, com F⃗m na mesma altura de S, e os 10 cm não aparecem. Refazer com o contorno da cabeça, o ponto S, a cota de 8 cm (P⃗ até S), a de 10 cm (P⃗ até a aplicação de F⃗m) e, a partir delas, os 2 cm.\n\n2) Tela 1: enunciar M = F · d (d = braço, distância perpendicular do ponto S à linha de ação da força) antes de usar. Mostrar o sentido de giro de cada força com setas curvas: P⃗ gira a cabeça no sentido anti-horário e a componente vertical de F⃗m, no horário.\n\n3) Tela 1: a frase \"só a sua componente vertical tem braço de 2 cm\" esconde uma simplificação. Como F⃗m é aplicada acima de S, a componente horizontal também teria momento. Dizer que a banca considera só a componente vertical.\n\n4) Tela 1: decompor F⃗m no próprio desenho, com as duas componentes saindo do ponto de aplicação (Fm sen α e Fm cos α). Tirar os rótulos soltos \"braço 8 cm\" e \"Fm sen α (braço 2 cm)\", que repetem as cotas; no segundo, o \"m\" nem está como índice.\n\n5) Tela 2: usar cancelamento no lugar de 400 = 1,6 Fm. Escrever 8 = 10 · 0,8: 50 · 10 · 0,8 = Fm · 0,8 · 2, cancelar o 0,8 e chegar a Fm = 500/2 = 250 N.\n\n6) Tela 3: a lousa trata das componentes horizontais, mas o desenho não as mostra. Destacar Fc cos θ (para a esquerda) e Fm cos α (para a direita), com o mesmo tamanho, e apagar o resto.\n\n7) Os dados da questão não fecham na vertical. Fc sen θ = 187,5 · 0,6 = 112,5 N para cima, contra P + Fm sen α = 50 + 200 = 250 N para baixo. Um aluno que tentar pela vertical não chega ao gabarito. Sugiro uma observação curta no fim, avisando que o caminho da banca é momentos em S + equilíbrio horizontal.",
+    "atualizadoEm": "2026-12-22T13:09:36.308Z"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "acafe-2025-inverno-q30",
+  "formato": "aula",
+  "titulo": "O alívio do peso na hidroterapia",
+  "conceitos": [
+    "Empuxo",
+    "Princípio de Arquimedes"
+  ],
+  "metodos": [
+    {
+      "nome": "Empuxo",
+      "telas": [
+        {
+          "titulo": "O princípio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A força para cima, causada pela diferença de pressão entre as partes submersas, é o <b>empuxo</b>: princípio de Arquimedes. Isso elimina B e C."
+            }
+          ]
+        },
+        {
+          "titulo": "A porcentagem de alívio",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O volume submerso em m<sup>3</sup> (1 m<sup>3</sup> = 10<sup>6</sup> cm<sup>3</sup>):"
+            },
+            {
+              "t": "eq",
+              "tex": "V = 1,875 \\times 10^{4}\\ \\text{cm}^{3} = 1,875 \\times 10^{-2}\\ \\text{m}^{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = d\\, g\\, V"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 10^{3} \\cdot 10 \\cdot 1,875 \\times 10^{-2} = 187,5\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> O peso do paciente:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g = 75 \\cdot 10 = 750\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A fração do peso aliviada pelo empuxo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{E}{P} = \\dfrac{187,5}{750} = 0,25 = 25\\%"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-19T18:00:00-03:00",
+  "atualizadoEm": "2026-12-19T18:00:00-03:00",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-20T00:25:36.751Z"
+  }
+}
