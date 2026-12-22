@@ -1,0 +1,577 @@
+{
+  "id": "einstein-2023-prova-i-q40",
+  "formato": "aula",
+  "titulo": "A pilha em curto-circuito",
+  "conceitos": [
+    "Gerador elétrico real",
+    "Efeito Joule"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 350,
+      "elementos": {
+        "pilha": [
+          {
+            "t": "ret",
+            "x": 150,
+            "y": 210,
+            "w": 340,
+            "h": 120,
+            "cor": "#f6efe2",
+            "borda": "#8a8a8a",
+            "rx": 12
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 318,
+            "txt": "pilha real",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#8a8a8a"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                250
+              ],
+              [
+                224,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                228
+              ],
+              [
+                230,
+                272
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                242,
+                238
+              ],
+              [
+                242,
+                262
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 236,
+            "y": 306,
+            "txt": "ε",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                244,
+                250
+              ],
+              [
+                340,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                340,
+                250
+              ],
+              [
+                346.7,
+                242.0
+              ],
+              [
+                360.0,
+                258.0
+              ],
+              [
+                373.3,
+                242.0
+              ],
+              [
+                386.7,
+                258.0
+              ],
+              [
+                400.0,
+                242.0
+              ],
+              [
+                413.3,
+                258.0
+              ],
+              [
+                420,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                420,
+                250
+              ],
+              [
+                490,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 285,
+            "txt": "r",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 250,
+            "r": 7,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 490,
+            "y": 250,
+            "r": 7,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 132,
+            "y": 275,
+            "txt": "+",
+            "tam": 20,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 508,
+            "y": 275,
+            "txt": "−",
+            "tam": 20,
+            "negrito": true
+          }
+        ],
+        "aberta": [
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 120,
+            "txt": "polos sem ligação: i = 0",
+            "tam": 16,
+            "negrito": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              170
+            ],
+            "para": [
+              490,
+              170
+            ],
+            "cor": "#2a6fb0",
+            "txt": "U = ε",
+            "rot_em": [
+              320,
+              160
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                176
+              ],
+              [
+                150,
+                242
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                176
+              ],
+              [
+                490,
+                242
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          }
+        ],
+        "clip": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                250
+              ],
+              [
+                110,
+                250
+              ],
+              [
+                110,
+                110
+              ],
+              [
+                530,
+                110
+              ],
+              [
+                530,
+                250
+              ],
+              [
+                490,
+                250
+              ]
+            ],
+            "cor": "#7c8791",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 96,
+            "txt": "clip: R ≈ 0",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#5b6670"
+          },
+          {
+            "t": "seta",
+            "de": [
+              250,
+              110
+            ],
+            "para": [
+              330,
+              110
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 345,
+            "y": 136,
+            "txt": "i",
+            "tam": 19,
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              170
+            ],
+            "para": [
+              490,
+              170
+            ],
+            "cor": "#2a6fb0",
+            "txt": "U = 0",
+            "rot_em": [
+              320,
+              160
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                176
+              ],
+              [
+                150,
+                242
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490,
+                176
+              ],
+              [
+                490,
+                242
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          }
+        ],
+        "calor": [
+          {
+            "t": "texto",
+            "x": 380,
+            "y": 232,
+            "txt": "calor",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Alternativa por alternativa",
+      "telas": [
+        {
+          "titulo": "A pilha real",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "aberta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Uma pilha tem força eletromotriz ε e resistência interna <i>r</i>. A diferença de potencial entre os seus polos é:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = \\varepsilon - r \\cdot i"
+            },
+            {
+              "t": "texto",
+              "html": "Com os polos sem ligação, <i>i</i> = 0 e <i>U</i> = ε."
+            }
+          ]
+        },
+        {
+          "titulo": "A pilha com o clip",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "clip",
+              "calor"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O clip liga os polos com resistência desprezível. Pela lei de Ohm, a diferença de potencial entre os extremos dele, que são os polos da pilha, é:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "U = 0"
+            },
+            {
+              "t": "texto",
+              "html": "Levando à equação da pilha:"
+            },
+            {
+              "t": "eq",
+              "tex": "0 = \\varepsilon - r \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = \\dfrac{\\varepsilon}{r}"
+            },
+            {
+              "t": "texto",
+              "html": "Essa é a <b>corrente de curto-circuito</b>, a maior possível. Toda a energia é dissipada na resistência interna: a pilha esquenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa A",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "aberta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "A",
+              "html": "igualou a diferença de potencial entre os extremos da pilha à sua força eletromotriz."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "<i>U</i> = ε só acontece com <i>i</i> = 0, isto é, sem nada ligado aos polos. Com o clip, a corrente é máxima."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa B",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "clip"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "B",
+              "html": "inverteu as polaridades da pilha, transformando-a em um receptor elétrico."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A corrente continua saindo pelo polo positivo. A pilha segue funcionando como <b>gerador</b>, com as mesmas polaridades."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa C",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "clip"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "C",
+              "html": "tornou nula a diferença de potencial entre os extremos da pilha."
+            },
+            {
+              "t": "veredito",
+              "ok": true,
+              "html": "Como a resistência do clip é desprezível, a diferença de potencial entre os extremos da pilha é <b>nula</b>, e a corrente é ε/<i>r</i>."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa D",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "clip",
+              "calor"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "D",
+              "html": "diminuiu a resistência interna da pilha a um valor desprezível."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A resistência interna é uma característica da pilha, e o clip não a altera. É nela que a energia é dissipada, por isso a pilha esquenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Alternativa E",
+          "cena": {
+            "mostrar": [
+              "pilha",
+              "clip"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "E",
+              "html": "elevou a força eletromotriz da pilha."
+            },
+            {
+              "t": "veredito",
+              "ok": false,
+              "html": "A força eletromotriz também é uma característica da pilha e não depende do que se liga aos polos."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O clip tornou nula a diferença de potencial entre os extremos da pilha."
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

@@ -60,6 +60,8 @@ A resolução é dada como um professor faria na lousa:
 - **Resolução aprovada não se altera direto**: sugerir ao Lucas e esperar o aval; depois da mudança,
   ela volta à revisão.
 - Exemplo completo: `data/animacoes/unesp-2026-q81.json` (dois métodos, cancelamento e mover).
+- **Questões discursivas** (v2.38.0, Einstein Prova II): cada item começa com o seu texto literal (bloco `alternativa`,
+  letra `a` ou `b`) e termina com "Resposta do item a: ..." em negrito; sem bloco `gabarito`, só o `fim`.
 
 ## Diretrizes das revisões do Lucas
 

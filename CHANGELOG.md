@@ -4,6 +4,16 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.38.0 — 2026-12-22
+
+- Resoluções animadas no formato aula das 30 questões do Einstein 2023 a 2027 (Prova I, Q36–Q40, e Prova II, Q3, de
+  cada ano), em revisão pelo Lucas. São as primeiras questões discursivas com resolução animada: cada item abre com
+  o seu texto literal e fecha com a resposta.
+- Animações onde ajudam: corda vibrando em 3 fusos (2023 Q39), veículo na rodovia (2023 Prova II), engrenagens do
+  afiador (2024 Q36), caixa descendo a prancha (2024 Prova II), ponto da corda oscilando (2025 Q39), pêndulo (2025
+  Prova II), blocos na polia (2026 Q36), vaso em queda (2026 Prova II), luz na fibra óptica (2027 Q38), pedra em
+  queda (2027 Prova II). Dois métodos em 2025 Q40 e 2026 Q36.
+
 ## v2.37.0 — 2026-12-22
 
 - Resoluções animadas no formato aula das 28 questões da Acafe 2021 e 2022 (verão e inverno, Q29–Q35 de cada

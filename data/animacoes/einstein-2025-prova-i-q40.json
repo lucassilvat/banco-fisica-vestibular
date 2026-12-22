@@ -1,0 +1,877 @@
+{
+  "id": "einstein-2025-prova-i-q40",
+  "formato": "aula",
+  "titulo": "O fio cortado em três",
+  "conceitos": [
+    "Segunda lei de Ohm",
+    "Associação de resistores"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 370,
+      "elementos": {
+        "f1": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                110
+              ],
+              [
+                90,
+                260
+              ],
+              [
+                180,
+                260
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                460,
+                260
+              ],
+              [
+                550,
+                260
+              ],
+              [
+                550,
+                110
+              ],
+              [
+                420,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                110
+              ],
+              [
+                246,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                234,
+                110
+              ],
+              [
+                90,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                234,
+                100
+              ],
+              [
+                234,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246,
+                90
+              ],
+              [
+                246,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 240,
+            "y": 78,
+            "txt": "U",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 180,
+            "y": 251,
+            "w": 280,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 240,
+            "txt": "R",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 110,
+            "r": 20,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 116,
+            "txt": "A",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 74,
+            "txt": "i_{1}",
+            "tam": 17,
+            "negrito": true,
+            "cor": "#e08a1e"
+          }
+        ],
+        "cotas": [
+          {
+            "t": "cota",
+            "de": [
+              180,
+              300
+            ],
+            "para": [
+              460,
+              300
+            ],
+            "cor": "#111111",
+            "txt": "L",
+            "rot_em": [
+              320,
+              324
+            ]
+          }
+        ],
+        "pedacos": [
+          {
+            "t": "ret",
+            "x": 95,
+            "y": 201,
+            "w": 130,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 255,
+            "y": 201,
+            "w": 130,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 415,
+            "y": 201,
+            "w": 130,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "cota",
+            "de": [
+              95,
+              246
+            ],
+            "para": [
+              225,
+              246
+            ],
+            "cor": "#111111",
+            "txt": "L/3",
+            "rot_em": [
+              160,
+              270
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              255,
+              246
+            ],
+            "para": [
+              385,
+              246
+            ],
+            "cor": "#111111",
+            "txt": "L/3",
+            "rot_em": [
+              320,
+              270
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              415,
+              246
+            ],
+            "para": [
+              545,
+              246
+            ],
+            "cor": "#111111",
+            "txt": "L/3",
+            "rot_em": [
+              480,
+              270
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 160,
+            "y": 190,
+            "txt": "R′",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 190,
+            "txt": "R′",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 480,
+            "y": 190,
+            "txt": "R′",
+            "tam": 18,
+            "negrito": true
+          }
+        ],
+        "inteiro": [
+          {
+            "t": "ret",
+            "x": 110,
+            "y": 91,
+            "w": 420,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "cota",
+            "de": [
+              110,
+              130
+            ],
+            "para": [
+              530,
+              130
+            ],
+            "cor": "#111111",
+            "txt": "L",
+            "rot_em": [
+              320,
+              152
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 80,
+            "txt": "R",
+            "tam": 18,
+            "negrito": true
+          }
+        ],
+        "f2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                110
+              ],
+              [
+                90,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                550,
+                110
+              ],
+              [
+                550,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                550,
+                110
+              ],
+              [
+                420,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                380,
+                110
+              ],
+              [
+                246,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                234,
+                110
+              ],
+              [
+                90,
+                110
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                200
+              ],
+              [
+                550,
+                200
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                265
+              ],
+              [
+                550,
+                265
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                90,
+                330
+              ],
+              [
+                550,
+                330
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                234,
+                100
+              ],
+              [
+                234,
+                120
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246,
+                90
+              ],
+              [
+                246,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 240,
+            "y": 78,
+            "txt": "U",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 191,
+            "w": 140,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 256,
+            "w": 140,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 321,
+            "w": 140,
+            "h": 18,
+            "cor": "#d08a4e",
+            "borda": "#111111",
+            "rx": 6
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 181,
+            "txt": "R/3",
+            "tam": 16,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 246,
+            "txt": "R/3",
+            "tam": 16,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 311,
+            "txt": "R/3",
+            "tam": 16,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 110,
+            "r": 20,
+            "cor": "#ffffff",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 116,
+            "txt": "A",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 400,
+            "y": 74,
+            "txt": "i_{2}",
+            "tam": 17,
+            "negrito": true,
+            "cor": "#e08a1e"
+          }
+        ],
+        "ir": [
+          {
+            "t": "seta",
+            "de": [
+              510,
+              200
+            ],
+            "para": [
+              460,
+              200
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              510,
+              265
+            ],
+            "para": [
+              460,
+              265
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              510,
+              330
+            ],
+            "para": [
+              460,
+              330
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 485,
+            "y": 186,
+            "txt": "3i_{1}",
+            "tam": 16,
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 485,
+            "y": 251,
+            "txt": "3i_{1}",
+            "tam": 16,
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 485,
+            "y": 316,
+            "txt": "3i_{1}",
+            "tam": 16,
+            "negrito": true,
+            "cor": "#e08a1e"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Resistência equivalente",
+      "telas": [
+        {
+          "titulo": "A resistência de cada pedaço",
+          "cena": {
+            "mostrar": [
+              "inteiro",
+              "pedacos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A resistência de um fio é proporcional ao seu comprimento (segunda lei de Ohm):"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{\\rho \\cdot L}{A}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada pedaço tem um terço do comprimento, com o mesmo material e a mesma espessura:"
+            },
+            {
+              "t": "eq",
+              "tex": "R' = \\dfrac{\\rho \\cdot \\frac{L}{3}}{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "R' = \\dfrac{R}{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "Os pedaços em paralelo",
+          "cena": {
+            "mostrar": [
+              "f2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Na figura 2, os três pedaços estão ligados aos mesmos dois pontos: estão em <b>paralelo</b>. Com três resistores iguais, a resistência equivalente é um terço da de cada um:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{eq} = \\dfrac{R'}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{eq} = \\dfrac{1}{3} \\cdot \\dfrac{R}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{eq} = \\dfrac{R}{9}"
+            }
+          ]
+        },
+        {
+          "titulo": "O primeiro circuito",
+          "cena": {
+            "mostrar": [
+              "f1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> O gerador é ideal: a tensão <i>U</i> é a mesma nos dois circuitos. No primeiro:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R \\cdot i_{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} = \\dfrac{U}{R}"
+            }
+          ]
+        },
+        {
+          "titulo": "O segundo circuito",
+          "cena": {
+            "mostrar": [
+              "f2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> No segundo, com a mesma tensão <i>U</i>:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R_{eq} \\cdot i_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "U = \\dfrac{R}{9} \\cdot i_{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{2} = 9 \\cdot \\dfrac{U}{R}"
+            },
+            {
+              "t": "texto",
+              "html": "Como <i>U</i>/<i>R</i> = <i>i</i><sub>1</sub>:"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{2} = 9\\, i_{1}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Corrente em cada ramo",
+      "telas": [
+        {
+          "titulo": "A resistência de cada pedaço",
+          "cena": {
+            "mostrar": [
+              "inteiro",
+              "pedacos"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A resistência de um fio é proporcional ao seu comprimento (segunda lei de Ohm):"
+            },
+            {
+              "t": "eq",
+              "tex": "R = \\dfrac{\\rho \\cdot L}{A}"
+            },
+            {
+              "t": "texto",
+              "html": "Cada pedaço tem um terço do comprimento, com o mesmo material e a mesma espessura:"
+            },
+            {
+              "t": "eq",
+              "tex": "R' = \\dfrac{\\rho \\cdot \\frac{L}{3}}{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "R' = \\dfrac{R}{3}"
+            }
+          ]
+        },
+        {
+          "titulo": "O primeiro circuito",
+          "cena": {
+            "mostrar": [
+              "f1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O gerador é ideal: a tensão <i>U</i> é a mesma nos dois circuitos. No primeiro:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R \\cdot i_{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{1} = \\dfrac{U}{R}"
+            }
+          ]
+        },
+        {
+          "titulo": "Os três ramos",
+          "cena": {
+            "mostrar": [
+              "f2",
+              "ir"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> No segundo circuito, cada pedaço está ligado diretamente ao gerador e recebe a tensão <i>U</i>. Com um terço da resistência, a corrente em cada um é três vezes maior:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = \\dfrac{R}{3} \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 3 \\cdot \\dfrac{U}{R} = 3\\, i_{1}"
+            },
+            {
+              "t": "texto",
+              "html": "O amperímetro mede a soma das correntes dos três ramos:"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{2} = 3\\, i_{1} + 3\\, i_{1} + 3\\, i_{1}"
+            },
+            {
+              "t": "eq",
+              "tex": "i_{2} = 9\\, i_{1}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

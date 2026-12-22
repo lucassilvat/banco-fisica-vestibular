@@ -1,0 +1,522 @@
+{
+  "id": "einstein-2027-prova-i-q38",
+  "formato": "aula",
+  "titulo": "A luz presa na fibra óptica",
+  "conceitos": [
+    "Reflexão total",
+    "Índice de refração"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 410,
+      "elementos": {
+        "fibra": [
+          {
+            "t": "ret",
+            "x": 204,
+            "y": 30,
+            "w": 46,
+            "h": 370,
+            "cor": "#8ed3f3"
+          },
+          {
+            "t": "ret",
+            "x": 390,
+            "y": 30,
+            "w": 46,
+            "h": 370,
+            "cor": "#8ed3f3"
+          },
+          {
+            "t": "ret",
+            "x": 250,
+            "y": 30,
+            "w": 140,
+            "h": 370,
+            "cor": "#e6e8eb"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                30
+              ],
+              [
+                250,
+                400
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                30
+              ],
+              [
+                390,
+                400
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                30
+              ],
+              [
+                204,
+                400
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                436,
+                30
+              ],
+              [
+                436,
+                400
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          }
+        ],
+        "nomes": [
+          {
+            "t": "texto",
+            "x": 365,
+            "y": 240,
+            "txt": "N",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 120,
+            "y": 330,
+            "txt": "N: núcleo",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 120,
+            "y": 352,
+            "txt": "C: casca",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 227,
+            "y": 222,
+            "txt": "C",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 413,
+            "y": 222,
+            "txt": "C",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 120,
+            "y": 222,
+            "txt": "ar",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 520,
+            "y": 222,
+            "txt": "ar",
+            "tam": 18,
+            "negrito": true
+          }
+        ],
+        "raio": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                400
+              ],
+              [
+                390,
+                335
+              ],
+              [
+                250,
+                205
+              ],
+              [
+                390,
+                75
+              ],
+              [
+                350,
+                38
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 4
+          },
+          {
+            "t": "seta",
+            "de": [
+              349.4,
+              372.7
+            ],
+            "para": [
+              360.6,
+              362.3
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              331.2,
+              280.4
+            ],
+            "para": [
+              308.8,
+              259.6
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              308.8,
+              150.4
+            ],
+            "para": [
+              331.2,
+              129.6
+            ],
+            "cor": "#c8321e",
+            "larg": 4,
+            "vetor": false
+          }
+        ],
+        "luz": [
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 400,
+            "r": 8,
+            "cor": "#ffd23f",
+            "borda": "#c8321e",
+            "larg": 2.5
+          }
+        ],
+        "normal": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                170,
+                205
+              ],
+              [
+                350,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.8,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              250,
+              205
+            ],
+            "de": 0,
+            "ate": 42.9,
+            "r": 40,
+            "cor": "#e08a1e",
+            "rotulo": "i",
+            "dist": 16
+          }
+        ],
+        "nc": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                30
+              ],
+              [
+                250,
+                400
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                390,
+                30
+              ],
+              [
+                390,
+                400
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 60,
+            "txt": "núcleo–casca",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 82,
+            "txt": "n_{N} > n_{C}",
+            "tam": 17,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "ca": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                30
+              ],
+              [
+                204,
+                400
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                436,
+                30
+              ],
+              [
+                436,
+                400
+              ]
+            ],
+            "cor": "#7a3fb0",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 545,
+            "y": 60,
+            "txt": "casca–ar",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#7a3fb0"
+          },
+          {
+            "t": "texto",
+            "x": 545,
+            "y": 82,
+            "txt": "n_{C} > n_{Ar}",
+            "tam": 17,
+            "negrito": true,
+            "cor": "#7a3fb0"
+          }
+        ]
+      },
+      "animacoes": {
+        "anda": {
+          "alvo": "luz",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              70,
+              -65
+            ],
+            [
+              -70,
+              -195
+            ],
+            [
+              70,
+              -325
+            ],
+            [
+              30,
+              -362
+            ]
+          ],
+          "duracao": 3,
+          "pausa": 0.4
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Fronteira por fronteira",
+      "telas": [
+        {
+          "titulo": "A reflexão total",
+          "cena": {
+            "mostrar": [
+              "fibra",
+              "nomes",
+              "raio",
+              "luz",
+              "normal"
+            ],
+            "animar": [
+              "anda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "A luz sofre reflexão total quando duas condições acontecem juntas:"
+            },
+            {
+              "t": "texto",
+              "html": "ela vai de um meio de <b>maior</b> índice de refração para um de <b>menor</b> índice;"
+            },
+            {
+              "t": "texto",
+              "html": "o ângulo de incidência <i>i</i> é <b>maior</b> que o ângulo limite."
+            }
+          ]
+        },
+        {
+          "titulo": "Do núcleo para a casca",
+          "cena": {
+            "mostrar": [
+              "fibra",
+              "nomes",
+              "raio",
+              "luz",
+              "nc"
+            ],
+            "animar": [
+              "anda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Na figura, a luz se reflete na fronteira entre o núcleo e a casca e fica presa no núcleo. Ela tenta passar do núcleo para a casca; portanto:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{N} > n_{C}"
+            }
+          ]
+        },
+        {
+          "titulo": "Da casca para o ar",
+          "cena": {
+            "mostrar": [
+              "fibra",
+              "nomes",
+              "raio",
+              "luz",
+              "ca"
+            ],
+            "animar": [
+              "anda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A casca é feita de um material transparente, como o vidro. O índice de refração do ar é praticamente 1, menor que o de qualquer material desse tipo:"
+            },
+            {
+              "t": "eq",
+              "tex": "n_{C} > n_{Ar}"
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "fibra",
+              "nomes",
+              "raio",
+              "luz",
+              "nc",
+              "ca"
+            ],
+            "animar": [
+              "anda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "eq",
+              "tex": "n_{N} > n_{C} > n_{Ar}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

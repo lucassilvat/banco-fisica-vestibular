@@ -1,0 +1,721 @@
+{
+  "id": "einstein-2024-prova-ii-q03",
+  "formato": "aula",
+  "titulo": "A caixa na prancha",
+  "conceitos": [
+    "Plano inclinado",
+    "Polias e fios ideais"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 455,
+      "elementos": {
+        "prancha": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                30,
+                352
+              ],
+              [
+                345,
+                352
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                350
+              ],
+              [
+                332.0,
+                146.0
+              ]
+            ],
+            "cor": "#8a4b2a",
+            "larg": 8
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                314.4,
+                352
+              ],
+              [
+                314.4,
+                159.2
+              ]
+            ],
+            "cor": "#8a4b2a",
+            "larg": 7
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              60,
+              350
+            ],
+            "de": 323.1,
+            "ate": 360,
+            "r": 46,
+            "cor": "#e08a1e",
+            "rotulo": "θ",
+            "dist": 16
+          },
+          {
+            "t": "texto",
+            "x": 54,
+            "y": 376,
+            "txt": "S",
+            "tam": 15,
+            "negrito": true
+          }
+        ],
+        "cota": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                350
+              ],
+              [
+                13.2,
+                287.6
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                224.4,
+                169.2
+              ],
+              [
+                205.2,
+                143.6
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              18.0,
+              294.0
+            ],
+            "para": [
+              210.0,
+              150.0
+            ],
+            "cor": "#111111",
+            "txt": "6,75 m",
+            "rot_em": [
+              104.4,
+              209.2
+            ],
+            "ancora": "end"
+          }
+        ],
+        "caixa": [
+          {
+            "t": "caminho",
+            "d": "M252.0,206.0 L288.8,178.4 L261.2,141.6 L224.4,169.2 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#a9d8ab"
+          },
+          {
+            "t": "texto",
+            "x": 256.6,
+            "y": 179.8,
+            "txt": "A",
+            "tam": 17,
+            "negrito": true
+          }
+        ],
+        "caixav": [
+          {
+            "t": "caminho",
+            "d": "M252.0,206.0 L288.8,178.4 L261.2,141.6 L224.4,169.2 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#a9d8ab"
+          }
+        ],
+        "sistema": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                275.0,
+                160.0
+              ],
+              [
+                332.6,
+                116.8
+              ]
+            ],
+            "cor": "#333333",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                361.4,
+                131.2
+              ],
+              [
+                361.4,
+                250
+              ]
+            ],
+            "cor": "#333333",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                413.4,
+                250
+              ],
+              [
+                413.4,
+                40
+              ]
+            ],
+            "cor": "#333333",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                387.4,
+                250
+              ],
+              [
+                387.4,
+                306
+              ]
+            ],
+            "cor": "#333333",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                332.0,
+                146.0
+              ],
+              [
+                343.4,
+                131.2
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "circ",
+            "x": 343.4,
+            "y": 131.2,
+            "r": 18,
+            "cor": "#cfcbe6",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 343.4,
+            "y": 131.2,
+            "r": 5,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "circ",
+            "x": 387.4,
+            "y": 250,
+            "r": 26,
+            "cor": "#cfcbe6",
+            "borda": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 387.4,
+            "y": 250,
+            "r": 6,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "ret",
+            "x": 365.4,
+            "y": 306,
+            "w": 44,
+            "h": 42,
+            "cor": "#a9d8ab",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 375.4,
+            "y": 333,
+            "txt": "B",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                373.4,
+                40
+              ],
+              [
+                453.4,
+                40
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 427.4,
+            "y": 66,
+            "txt": "ponto T",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "pn": [
+          {
+            "t": "seta",
+            "de": [
+              256.6,
+              173.8
+            ],
+            "para": [
+              256.6,
+              273.8
+            ],
+            "cor": "peso",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "A",
+            "rot_em": [
+              268.59999999999997,
+              271.8
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              256.6,
+              173.8
+            ],
+            "para": [
+              208.6,
+              109.8
+            ],
+            "cor": "normal",
+            "larg": 4.5,
+            "rotulo": "N",
+            "rot_em": [
+              196.59999999999997,
+              117.80000000000001
+            ],
+            "ancora": "end"
+          }
+        ],
+        "px": [
+          {
+            "t": "seta",
+            "de": [
+              256.6,
+              173.8
+            ],
+            "para": [
+              208.6,
+              209.8
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "x",
+            "rot_em": [
+              198.59999999999997,
+              201.8
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 256.6,
+            "y": 173.8,
+            "r": 4,
+            "cor": "#111111"
+          }
+        ],
+        "decomp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                208.6,
+                209.8
+              ],
+              [
+                256.6,
+                273.8
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              256.6,
+              273.8
+            ],
+            "de": 233.1,
+            "ate": 270,
+            "r": 26,
+            "cor": "#e08a1e",
+            "rotulo": "θ",
+            "dist": 17
+          }
+        ],
+        "ta": [
+          {
+            "t": "seta",
+            "de": [
+              256.6,
+              173.8
+            ],
+            "para": [
+              304.6,
+              137.8
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              300.59999999999997,
+              123.80000000000001
+            ],
+            "ancora": "end"
+          }
+        ],
+        "tb": [
+          {
+            "t": "seta",
+            "de": [
+              361.4,
+              250
+            ],
+            "para": [
+              361.4,
+              190
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              351.40000000000003,
+              200
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              413.4,
+              250
+            ],
+            "para": [
+              413.4,
+              190
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              425.40000000000003,
+              200
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              387.4,
+              327
+            ],
+            "para": [
+              387.4,
+              447
+            ],
+            "cor": "peso",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "B",
+            "rot_em": [
+              399.40000000000003,
+              440
+            ]
+          }
+        ],
+        "teto": [
+          {
+            "t": "seta",
+            "de": [
+              413.4,
+              40
+            ],
+            "para": [
+              413.4,
+              100
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              425.40000000000003,
+              104
+            ]
+          }
+        ]
+      },
+      "animacoes": {
+        "desce": {
+          "alvo": "caixav",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              -192.0,
+              144.0
+            ]
+          ],
+          "duracao": 1.5,
+          "acelerado": true,
+          "pausa": 1.2
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Item a e item b",
+      "telas": [
+        {
+          "titulo": "Item a: a aceleração da caixa",
+          "cena": {
+            "mostrar": [
+              "prancha",
+              "caixav",
+              "pn",
+              "px",
+              "decomp"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "a",
+              "html": "o intervalo de tempo necessário, em segundos, para que a caixa A chegue ao ponto S, considerando que o fio que prende essa caixa se rompa."
+            },
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Sem o fio e sem atrito, só a componente do peso ao longo da prancha acelera a caixa:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{x} = P_{A} \\cdot \\sen \\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{R} = P_{x}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m_{A}}\\, a = \\marca{b}{m_{A}}\\, g\\, \\sen \\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "a = g\\, \\sen \\theta",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "a = 10 \\cdot 0,6 = 6\\ \\text{m/s}^{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item a: o tempo de descida",
+          "cena": {
+            "mostrar": [
+              "prancha",
+              "cota",
+              "caixav"
+            ],
+            "animar": [
+              "desce"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A caixa parte do repouso e percorre 6,75 m com aceleração constante:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "6,75 = 0 + \\dfrac{6\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "6,75 = 3\\, t^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "t^{2} = 2,25"
+            },
+            {
+              "t": "eq",
+              "tex": "t = 1,5\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item a: 1,5 s.</b>"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a tração no fio",
+          "cena": {
+            "mostrar": [
+              "prancha",
+              "caixa",
+              "sistema",
+              "tb"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "b",
+              "html": "a massa da caixa A, em kg, e a intensidade da força de tração, em N, que o fio ligado a essa caixa exerce no ponto em que ele está preso no teto (ponto T), na situação de equilíbrio mostrada na figura."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Começamos pela polia que sustenta o bloco B. O fio é um só e é ideal: a tração <i>T</i> é a mesma em toda a sua extensão, e a polia é puxada para cima pelos dois lados."
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T = P_{B}"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T = m_{B}\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T = 12 \\cdot 10"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 60\\ \\text{N}"
+            },
+            {
+              "t": "texto",
+              "html": "Essa é também a força que o fio exerce no ponto T do teto."
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a massa da caixa A",
+          "cena": {
+            "mostrar": [
+              "prancha",
+              "caixav",
+              "sistema",
+              "pn",
+              "px",
+              "decomp",
+              "ta"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Ao longo da prancha, a tração equilibra a componente do peso da caixa:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = P_{x}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = m_{A}\\, g\\, \\sen \\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "60 = m_{A} \\cdot 10 \\cdot 0,6"
+            },
+            {
+              "t": "eq",
+              "tex": "60 = 6\\, m_{A}"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{A} = 10\\ \\text{kg}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item b: <i>m</i><sub>A</sub> = 10 kg e <i>T</i> = 60 N.</b>"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

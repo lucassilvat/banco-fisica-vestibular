@@ -1,0 +1,109 @@
+{
+  "id": "einstein-2026-prova-i-q37",
+  "formato": "aula",
+  "titulo": "A água no micro-ondas",
+  "conceitos": [
+    "Potência e rendimento",
+    "Calor sensível"
+  ],
+  "metodos": [
+    {
+      "nome": "Da potência à temperatura",
+      "telas": [
+        {
+          "titulo": "A potência que aquece a água",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Só 50% da energia consumida aquecem a água. A potência útil é:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{u} = 50\\% \\cdot 1\\,200"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{u} = 600\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "O calor recebido",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O forno funciona por 1 min 40 s = 100 s. O calor que a água recebe nesse tempo é:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{u} = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = P_{u} \\cdot \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 600 \\cdot 100"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 60\\,000\\ \\text{J}"
+            }
+          ]
+        },
+        {
+          "titulo": "A temperatura final",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Esse calor aumenta a temperatura da água (calor sensível):"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "60\\,000 = 0,2 \\cdot 4\\,000 \\cdot \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "60\\,000 = 800 \\cdot \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta\\theta = 75\\ ^\\circ\\text{C}"
+            },
+            {
+              "t": "texto",
+              "html": "A água estava a 20 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta = 20 + 75"
+            },
+            {
+              "t": "eq",
+              "tex": "\\theta = 95\\ ^\\circ\\text{C}"
+            },
+            {
+              "t": "texto",
+              "html": "No nível do mar, a água ferve a 100 ºC. A 95 ºC, a vaporização ainda não foi iniciada."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

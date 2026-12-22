@@ -1,0 +1,1077 @@
+{
+  "id": "einstein-2023-prova-ii-q03",
+  "formato": "aula",
+  "titulo": "O veículo na rodovia",
+  "conceitos": [
+    "Gráfico v × t",
+    "Teorema da energia cinética"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 390,
+      "elementos": {
+        "estrada": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                138.4,
+                341.6
+              ],
+              [
+                152.4,
+                317.6
+              ],
+              [
+                217.4,
+                205.0
+              ],
+              [
+                217.4,
+                205.0
+              ],
+              [
+                222.2,
+                197.3
+              ],
+              [
+                227.6,
+                190.0
+              ],
+              [
+                233.4,
+                183.0
+              ],
+              [
+                239.7,
+                176.5
+              ],
+              [
+                246.4,
+                170.4
+              ],
+              [
+                253.6,
+                164.8
+              ],
+              [
+                261.1,
+                159.8
+              ],
+              [
+                269.0,
+                155.2
+              ],
+              [
+                277.1,
+                151.2
+              ],
+              [
+                285.5,
+                147.8
+              ],
+              [
+                294.2,
+                145.0
+              ],
+              [
+                303.0,
+                142.8
+              ],
+              [
+                311.9,
+                141.3
+              ],
+              [
+                320.9,
+                140.3
+              ],
+              [
+                330.0,
+                140.0
+              ],
+              [
+                330,
+                140
+              ],
+              [
+                460,
+                140
+              ],
+              [
+                490,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "circ",
+            "x": 152.4,
+            "y": 317.6,
+            "r": 6,
+            "cor": "#f2c500",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 132.4,
+            "y": 321.6,
+            "txt": "A",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 217.4,
+            "y": 205.0,
+            "r": 6,
+            "cor": "#f2c500",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 201.4,
+            "y": 195.0,
+            "txt": "B",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 330,
+            "y": 140,
+            "r": 6,
+            "cor": "#f2c500",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 330,
+            "y": 124,
+            "txt": "C",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "circ",
+            "x": 460,
+            "y": 140,
+            "r": 6,
+            "cor": "#f2c500",
+            "borda": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 460,
+            "y": 124,
+            "txt": "D",
+            "tam": 17,
+            "negrito": true
+          }
+        ],
+        "L": [
+          {
+            "t": "cota",
+            "de": [
+              126.4,
+              302.6
+            ],
+            "para": [
+              191.4,
+              190.0
+            ],
+            "cor": "#111111",
+            "txt": "L",
+            "rot_em": [
+              140.92000000000002,
+              247.28999999999996
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              330,
+              112
+            ],
+            "para": [
+              460,
+              112
+            ],
+            "cor": "#111111",
+            "txt": "L",
+            "rot_em": [
+              395,
+              102
+            ]
+          }
+        ],
+        "arco": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                270
+              ],
+              [
+                217.4,
+                205.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                330,
+                270
+              ],
+              [
+                330,
+                140
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "circ",
+            "x": 330,
+            "y": 270,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              330,
+              270
+            ],
+            "de": 210,
+            "ate": 270,
+            "r": 36,
+            "cor": "#c8321e",
+            "rotulo": "60º",
+            "dist": 22
+          },
+          {
+            "t": "texto",
+            "x": 342,
+            "y": 215,
+            "txt": "R",
+            "tam": 17,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                217.4,
+                205.0
+              ],
+              [
+                222.2,
+                197.3
+              ],
+              [
+                227.6,
+                190.0
+              ],
+              [
+                233.4,
+                183.0
+              ],
+              [
+                239.7,
+                176.5
+              ],
+              [
+                246.4,
+                170.4
+              ],
+              [
+                253.6,
+                164.8
+              ],
+              [
+                261.1,
+                159.8
+              ],
+              [
+                269.0,
+                155.2
+              ],
+              [
+                277.1,
+                151.2
+              ],
+              [
+                285.5,
+                147.8
+              ],
+              [
+                294.2,
+                145.0
+              ],
+              [
+                303.0,
+                142.8
+              ],
+              [
+                311.9,
+                141.3
+              ],
+              [
+                320.9,
+                140.3
+              ],
+              [
+                330.0,
+                140.0
+              ],
+              [
+                330,
+                140
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 236,
+            "y": 146,
+            "txt": "arco BC",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "end"
+          }
+        ],
+        "carro": [
+          {
+            "t": "circ",
+            "x": 152.4,
+            "y": 317.6,
+            "r": 9,
+            "cor": "#2a6fb0",
+            "borda": "#111111"
+          }
+        ],
+        "aab": [
+          {
+            "t": "caminho",
+            "d": "M80.0,330.0 L80.0,110.0 L191.0,110.0 L191.0,330.0 Z",
+            "cor": "#2a6fb0",
+            "larg": 1.5,
+            "preench": "#cfe0f2"
+          },
+          {
+            "t": "texto",
+            "x": 135.5,
+            "y": 240,
+            "txt": "L",
+            "tam": 18,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          }
+        ],
+        "acd": [
+          {
+            "t": "caminho",
+            "d": "M339.0,330.0 L339.0,220.0 L561.0,220.0 L561.0,330.0 Z",
+            "cor": "#1f8a3a",
+            "larg": 1.5,
+            "preench": "#d3ecd9"
+          },
+          {
+            "t": "texto",
+            "x": 450.0,
+            "y": 282,
+            "txt": "L",
+            "tam": 18,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "abc": [
+          {
+            "t": "caminho",
+            "d": "M191.0,330.0 L191.0,220.0 L339.0,220.0 L339.0,330.0 Z",
+            "cor": "#e08a1e",
+            "larg": 1.5,
+            "preench": "#fbe6c8"
+          },
+          {
+            "t": "caminho",
+            "d": "M191.0,220.0 L191.0,110.0 L339.0,220.0 Z",
+            "cor": "#7a3fb0",
+            "larg": 1.5,
+            "preench": "#e5d8f1"
+          },
+          {
+            "t": "texto",
+            "x": 265.0,
+            "y": 282,
+            "txt": "80 m",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#e08a1e"
+          },
+          {
+            "t": "texto",
+            "x": 239.1,
+            "y": 206,
+            "txt": "40 m",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#7a3fb0"
+          }
+        ],
+        "graf": [
+          {
+            "t": "seta",
+            "de": [
+              80,
+              330
+            ],
+            "para": [
+              80,
+              60
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              80,
+              330
+            ],
+            "para": [
+              600,
+              330
+            ],
+            "cor": "#111111",
+            "larg": 2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 46,
+            "txt": "v (m/s)",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 604,
+            "y": 356,
+            "txt": "t (s)",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 68,
+            "y": 336,
+            "txt": "0",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 68,
+            "y": 115,
+            "txt": "20",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 68,
+            "y": 225,
+            "txt": "10",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80.0,
+                110
+              ],
+              [
+                191.0,
+                110
+              ],
+              [
+                339.0,
+                220
+              ],
+              [
+                561.0,
+                220
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                80.0,
+                220
+              ],
+              [
+                339.0,
+                220
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                191.0,
+                330
+              ],
+              [
+                191.0,
+                110
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                339.0,
+                330
+              ],
+              [
+                339.0,
+                220
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                561.0,
+                330
+              ],
+              [
+                561.0,
+                220
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "texto",
+            "x": 191.0,
+            "y": 352,
+            "txt": "6",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 339.0,
+            "y": 352,
+            "txt": "14",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 94.0,
+            "y": 100,
+            "txt": "A",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 191.0,
+            "y": 100,
+            "txt": "B",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 345.0,
+            "y": 210,
+            "txt": "C",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 561.0,
+            "y": 206,
+            "txt": "D",
+            "tam": 15,
+            "negrito": true
+          }
+        ],
+        "td": [
+          {
+            "t": "texto",
+            "x": 561.0,
+            "y": 352,
+            "txt": "t_{D}",
+            "tam": 15,
+            "negrito": true
+          }
+        ],
+        "td26": [
+          {
+            "t": "texto",
+            "x": 561.0,
+            "y": 352,
+            "txt": "26",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "bc": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                191.0,
+                110
+              ],
+              [
+                339.0,
+                220
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 7
+          }
+        ],
+        "ad": [
+          {
+            "t": "circ",
+            "x": 80.0,
+            "y": 110,
+            "r": 7,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "circ",
+            "x": 561.0,
+            "y": 220,
+            "r": 7,
+            "cor": "#2a6fb0"
+          }
+        ]
+      },
+      "animacoes": {
+        "anda": {
+          "alvo": "carro",
+          "tipo": "trajeto",
+          "pausa": 1,
+          "fases": [
+            {
+              "pontos": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  65.0,
+                  -112.6
+                ]
+              ],
+              "duracao": 1.5
+            },
+            {
+              "pontos": [
+                [
+                  65.0,
+                  -112.6
+                ],
+                [
+                  69.8,
+                  -120.3
+                ],
+                [
+                  75.1,
+                  -127.6
+                ],
+                [
+                  81.0,
+                  -134.6
+                ],
+                [
+                  87.3,
+                  -141.1
+                ],
+                [
+                  94.0,
+                  -147.2
+                ],
+                [
+                  101.2,
+                  -152.8
+                ],
+                [
+                  108.7,
+                  -157.8
+                ],
+                [
+                  116.5,
+                  -162.4
+                ],
+                [
+                  124.7,
+                  -166.3
+                ],
+                [
+                  133.1,
+                  -169.7
+                ],
+                [
+                  141.7,
+                  -172.5
+                ],
+                [
+                  150.6,
+                  -174.7
+                ],
+                [
+                  159.5,
+                  -176.3
+                ],
+                [
+                  168.5,
+                  -177.3
+                ],
+                [
+                  177.6,
+                  -177.6
+                ],
+                [
+                  177.6,
+                  -177.6
+                ]
+              ],
+              "duracao": 2,
+              "velocidades": [
+                20,
+                10
+              ]
+            },
+            {
+              "pontos": [
+                [
+                  177.6,
+                  -177.6
+                ],
+                [
+                  307.6,
+                  -177.6
+                ]
+              ],
+              "duracao": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Item a e item b",
+      "telas": [
+        {
+          "titulo": "O movimento",
+          "cena": {
+            "mostrar": [
+              "estrada",
+              "L",
+              "carro"
+            ],
+            "animar": [
+              "anda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Pelo gráfico, o veículo passa por três etapas:"
+            },
+            {
+              "t": "texto",
+              "html": "<b>AB</b>: velocidade constante de 20 m/s, em linha reta."
+            },
+            {
+              "t": "texto",
+              "html": "<b>BC</b>: a velocidade diminui de 20 m/s para 10 m/s, na curva."
+            },
+            {
+              "t": "texto",
+              "html": "<b>CD</b>: velocidade constante de 10 m/s, em linha reta."
+            }
+          ]
+        },
+        {
+          "titulo": "Item a: a aceleração em BC",
+          "cena": {
+            "mostrar": [
+              "graf",
+              "td",
+              "bc"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "a",
+              "html": "Calcule a intensidade da aceleração escalar do veículo, em m/s<sup>2</sup>, no trecho BC. Em seguida, calcule o trabalho, em joules, realizado pela resultante das forças que atuaram sobre o veículo entre os pontos A e D."
+            },
+            {
+              "t": "texto",
+              "html": "<b>1)</b> No trecho BC, entre 6 s e 14 s, a velocidade vai de 20 m/s a 10 m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "a = \\dfrac{\\Delta v}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "a = \\dfrac{10 - 20}{14 - 6}"
+            },
+            {
+              "t": "eq",
+              "tex": "a = -\\dfrac{10}{8} = -1,25\\ \\text{m/s}^{2}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica que o veículo freia. <b>Intensidade: 1,25 m/s².</b>"
+            }
+          ]
+        },
+        {
+          "titulo": "Item a: o trabalho da resultante",
+          "cena": {
+            "mostrar": [
+              "graf",
+              "td",
+              "ad"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Pelo teorema da energia cinética, o trabalho da resultante é a variação da energia cinética entre A (20 m/s) e D (10 m/s):"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\Delta E_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{m\\, v_{D}^{2}}{2} - \\dfrac{m\\, v_{A}^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = \\dfrac{1\\,000 \\cdot 10^{2}}{2} - \\dfrac{1\\,000 \\cdot 20^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = 50\\,000 - 200\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "\\tau_{R} = -150\\,000\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item a: 1,25 m/s² e −1,5 × 10<sup>5</sup> J.</b>"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: o comprimento L",
+          "cena": {
+            "mostrar": [
+              "aab",
+              "graf",
+              "td"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "b",
+              "html": "Calcule o instante t<sub>D</sub>, em segundos, em que o veículo passou pelo ponto D. Em seguida, adotando π = 3, calcule o raio de curvatura R, em metros, do trecho BC."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A área sob o gráfico <i>v</i> × <i>t</i> é a distância percorrida. De A até B, temos um retângulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "L = 20 \\cdot 6"
+            },
+            {
+              "t": "eq",
+              "tex": "L = 120\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: o instante em D",
+          "cena": {
+            "mostrar": [
+              "acd",
+              "graf",
+              "td26"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> O trecho CD também mede <i>L</i> = 120 m, percorrido a 10 m/s:"
+            },
+            {
+              "t": "eq",
+              "tex": "L = 10 \\cdot \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "120 = 10 \\cdot \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 12\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "O trecho CD começa em 14 s:"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{D} = 14 + 12"
+            },
+            {
+              "t": "eq",
+              "tex": "t_{D} = 26\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: o comprimento do arco BC",
+          "cena": {
+            "mostrar": [
+              "abc",
+              "graf",
+              "td26"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> De B até C, a área é um retângulo mais um triângulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{1} = 8 \\cdot 10 = 80\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "A_{2} = \\dfrac{8 \\cdot 10}{2} = 40\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "s_{BC} = 80 + 40"
+            },
+            {
+              "t": "eq",
+              "tex": "s_{BC} = 120\\ \\text{m}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: o raio R",
+          "cena": {
+            "mostrar": [
+              "estrada",
+              "arco"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>6)</b> O arco BC corresponde a 60º, que é 1/6 da volta completa (360º):"
+            },
+            {
+              "t": "eq",
+              "tex": "s_{BC} = \\dfrac{2 \\pi R}{6}"
+            },
+            {
+              "t": "eq",
+              "tex": "120 = \\dfrac{2 \\cdot 3 \\cdot R}{6}"
+            },
+            {
+              "t": "eq",
+              "tex": "120 = \\dfrac{\\marca{a}{6}\\, R}{\\marca{b}{6}}"
+            },
+            {
+              "t": "eq",
+              "tex": "R = 120\\ \\text{m}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item b: <i>t</i><sub>D</sub> = 26 s e <i>R</i> = 120 m.</b>"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

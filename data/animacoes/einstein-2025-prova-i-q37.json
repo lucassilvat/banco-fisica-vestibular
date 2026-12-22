@@ -1,0 +1,967 @@
+{
+  "id": "einstein-2025-prova-i-q37",
+  "formato": "aula",
+  "titulo": "O gás do ar-condicionado",
+  "conceitos": [
+    "Primeira lei da Termodinâmica",
+    "Transformações gasosas"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 405,
+      "elementos": {
+        "eixos": [
+          {
+            "t": "seta",
+            "de": [
+              70,
+              360
+            ],
+            "para": [
+              70,
+              30
+            ],
+            "cor": "#111111",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              70,
+              360
+            ],
+            "para": [
+              600,
+              360
+            ],
+            "cor": "#111111",
+            "larg": 2.2,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 80,
+            "y": 30,
+            "txt": "pressão",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 600,
+            "y": 386,
+            "txt": "volume",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "ciclo": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490.0,
+                290.0
+              ],
+              [
+                485.5,
+                284.6
+              ],
+              [
+                481.2,
+                279.2
+              ],
+              [
+                477.0,
+                273.7
+              ],
+              [
+                472.9,
+                268.1
+              ],
+              [
+                468.9,
+                262.5
+              ],
+              [
+                465.0,
+                256.8
+              ],
+              [
+                461.3,
+                251.0
+              ],
+              [
+                457.7,
+                245.2
+              ],
+              [
+                454.2,
+                239.3
+              ],
+              [
+                450.9,
+                233.3
+              ],
+              [
+                447.7,
+                227.3
+              ],
+              [
+                444.6,
+                221.2
+              ],
+              [
+                441.6,
+                215.0
+              ],
+              [
+                438.7,
+                208.8
+              ],
+              [
+                436.0,
+                202.5
+              ],
+              [
+                433.4,
+                196.1
+              ],
+              [
+                430.9,
+                189.7
+              ],
+              [
+                428.6,
+                183.2
+              ],
+              [
+                426.3,
+                176.6
+              ],
+              [
+                424.2,
+                170.0
+              ],
+              [
+                422.2,
+                163.3
+              ],
+              [
+                420.4,
+                156.5
+              ],
+              [
+                418.6,
+                149.7
+              ],
+              [
+                417.0,
+                142.8
+              ],
+              [
+                415.6,
+                135.8
+              ],
+              [
+                414.2,
+                128.8
+              ],
+              [
+                413.0,
+                121.7
+              ],
+              [
+                411.8,
+                114.5
+              ],
+              [
+                410.9,
+                107.3
+              ],
+              [
+                410.0,
+                100.0
+              ]
+            ],
+            "cor": "#c4c4c4",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                100
+              ],
+              [
+                150,
+                100
+              ]
+            ],
+            "cor": "#c4c4c4",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150.0,
+                100.0
+              ],
+              [
+                151.1,
+                107.6
+              ],
+              [
+                152.3,
+                115.2
+              ],
+              [
+                153.7,
+                122.6
+              ],
+              [
+                155.1,
+                130.0
+              ],
+              [
+                156.7,
+                137.2
+              ],
+              [
+                158.3,
+                144.4
+              ],
+              [
+                160.1,
+                151.5
+              ],
+              [
+                161.9,
+                158.5
+              ],
+              [
+                163.9,
+                165.4
+              ],
+              [
+                166.0,
+                172.2
+              ],
+              [
+                168.2,
+                179.0
+              ],
+              [
+                170.5,
+                185.6
+              ],
+              [
+                172.9,
+                192.2
+              ],
+              [
+                175.4,
+                198.6
+              ],
+              [
+                178.0,
+                205.0
+              ],
+              [
+                180.7,
+                211.3
+              ],
+              [
+                183.5,
+                217.5
+              ],
+              [
+                186.5,
+                223.6
+              ],
+              [
+                189.5,
+                229.6
+              ],
+              [
+                192.7,
+                235.6
+              ],
+              [
+                195.9,
+                241.4
+              ],
+              [
+                199.3,
+                247.2
+              ],
+              [
+                202.7,
+                252.8
+              ],
+              [
+                206.3,
+                258.4
+              ],
+              [
+                210.0,
+                263.9
+              ],
+              [
+                213.8,
+                269.3
+              ],
+              [
+                217.7,
+                274.6
+              ],
+              [
+                221.7,
+                279.8
+              ],
+              [
+                225.8,
+                285.0
+              ],
+              [
+                230.0,
+                290.0
+              ]
+            ],
+            "cor": "#c4c4c4",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                290
+              ],
+              [
+                490,
+                290
+              ]
+            ],
+            "cor": "#c4c4c4",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 506,
+            "y": 296,
+            "txt": "A",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 424,
+            "y": 94,
+            "txt": "B",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 136,
+            "y": 96,
+            "txt": "C",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 212,
+            "y": 298,
+            "txt": "D",
+            "tam": 18,
+            "negrito": true
+          }
+        ],
+        "ab": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                490.0,
+                290.0
+              ],
+              [
+                485.5,
+                284.6
+              ],
+              [
+                481.2,
+                279.2
+              ],
+              [
+                477.0,
+                273.7
+              ],
+              [
+                472.9,
+                268.1
+              ],
+              [
+                468.9,
+                262.5
+              ],
+              [
+                465.0,
+                256.8
+              ],
+              [
+                461.3,
+                251.0
+              ],
+              [
+                457.7,
+                245.2
+              ],
+              [
+                454.2,
+                239.3
+              ],
+              [
+                450.9,
+                233.3
+              ],
+              [
+                447.7,
+                227.3
+              ],
+              [
+                444.6,
+                221.2
+              ],
+              [
+                441.6,
+                215.0
+              ],
+              [
+                438.7,
+                208.8
+              ],
+              [
+                436.0,
+                202.5
+              ],
+              [
+                433.4,
+                196.1
+              ],
+              [
+                430.9,
+                189.7
+              ],
+              [
+                428.6,
+                183.2
+              ],
+              [
+                426.3,
+                176.6
+              ],
+              [
+                424.2,
+                170.0
+              ],
+              [
+                422.2,
+                163.3
+              ],
+              [
+                420.4,
+                156.5
+              ],
+              [
+                418.6,
+                149.7
+              ],
+              [
+                417.0,
+                142.8
+              ],
+              [
+                415.6,
+                135.8
+              ],
+              [
+                414.2,
+                128.8
+              ],
+              [
+                413.0,
+                121.7
+              ],
+              [
+                411.8,
+                114.5
+              ],
+              [
+                410.9,
+                107.3
+              ],
+              [
+                410.0,
+                100.0
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "seta",
+            "de": [
+              444.6,
+              221.2
+            ],
+            "para": [
+              426.3,
+              176.6
+            ],
+            "cor": "#c8321e",
+            "larg": 5,
+            "vetor": false
+          }
+        ],
+        "bc": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                410,
+                100
+              ],
+              [
+                150,
+                100
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 5
+          },
+          {
+            "t": "seta",
+            "de": [
+              306.0,
+              100
+            ],
+            "para": [
+              254.0,
+              100
+            ],
+            "cor": "#2a6fb0",
+            "larg": 5,
+            "vetor": false
+          }
+        ],
+        "cd": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150.0,
+                100.0
+              ],
+              [
+                151.1,
+                107.6
+              ],
+              [
+                152.3,
+                115.2
+              ],
+              [
+                153.7,
+                122.6
+              ],
+              [
+                155.1,
+                130.0
+              ],
+              [
+                156.7,
+                137.2
+              ],
+              [
+                158.3,
+                144.4
+              ],
+              [
+                160.1,
+                151.5
+              ],
+              [
+                161.9,
+                158.5
+              ],
+              [
+                163.9,
+                165.4
+              ],
+              [
+                166.0,
+                172.2
+              ],
+              [
+                168.2,
+                179.0
+              ],
+              [
+                170.5,
+                185.6
+              ],
+              [
+                172.9,
+                192.2
+              ],
+              [
+                175.4,
+                198.6
+              ],
+              [
+                178.0,
+                205.0
+              ],
+              [
+                180.7,
+                211.3
+              ],
+              [
+                183.5,
+                217.5
+              ],
+              [
+                186.5,
+                223.6
+              ],
+              [
+                189.5,
+                229.6
+              ],
+              [
+                192.7,
+                235.6
+              ],
+              [
+                195.9,
+                241.4
+              ],
+              [
+                199.3,
+                247.2
+              ],
+              [
+                202.7,
+                252.8
+              ],
+              [
+                206.3,
+                258.4
+              ],
+              [
+                210.0,
+                263.9
+              ],
+              [
+                213.8,
+                269.3
+              ],
+              [
+                217.7,
+                274.6
+              ],
+              [
+                221.7,
+                279.8
+              ],
+              [
+                225.8,
+                285.0
+              ],
+              [
+                230.0,
+                290.0
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 5
+          },
+          {
+            "t": "seta",
+            "de": [
+              170.5,
+              185.6
+            ],
+            "para": [
+              189.5,
+              229.6
+            ],
+            "cor": "#2a6fb0",
+            "larg": 5,
+            "vetor": false
+          }
+        ],
+        "da": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                290
+              ],
+              [
+                490,
+                290
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 5
+          },
+          {
+            "t": "seta",
+            "de": [
+              334.0,
+              290
+            ],
+            "para": [
+              386.0,
+              290
+            ],
+            "cor": "#c8321e",
+            "larg": 5,
+            "vetor": false
+          }
+        ],
+        "tab": [
+          {
+            "t": "texto",
+            "x": 505,
+            "y": 196,
+            "txt": "aquece",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e"
+          }
+        ],
+        "tbc": [
+          {
+            "t": "texto",
+            "x": 280,
+            "y": 84,
+            "txt": "resfria",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          }
+        ],
+        "tcd": [
+          {
+            "t": "texto",
+            "x": 158,
+            "y": 212,
+            "txt": "resfria",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "end"
+          }
+        ],
+        "tda": [
+          {
+            "t": "texto",
+            "x": 360,
+            "y": 316,
+            "txt": "aquece",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Transformação por transformação",
+      "telas": [
+        {
+          "titulo": "Quando o gás aquece",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "Para um gás ideal, a energia interna só depende da temperatura: se Δ<i>U</i> > 0, o gás <b>aquece</b>; se Δ<i>U</i> < 0, <b>resfria</b>."
+            },
+            {
+              "t": "texto",
+              "html": "Pela primeira lei da Termodinâmica:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U = Q - \\tau"
+            },
+            {
+              "t": "texto",
+              "html": "Vamos analisar cada etapa do ciclo."
+            }
+          ]
+        },
+        {
+          "titulo": "AB: compressão adiabática",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo",
+              "ab",
+              "tab"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Adiabática: não há troca de calor, <i>Q</i> = 0. O volume diminui, então o trabalho do gás é negativo, τ < 0."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U = 0 - \\tau"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U > 0"
+            },
+            {
+              "t": "texto",
+              "html": "Em AB, o gás <b>aquece</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "BC: compressão isobárica",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo",
+              "bc",
+              "tbc"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A pressão é constante. Pela lei dos gases, volume e temperatura absoluta são proporcionais:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{B}}{T_{B}} = \\dfrac{V_{C}}{T_{C}}"
+            },
+            {
+              "t": "texto",
+              "html": "O volume diminui; logo, a temperatura também diminui. Em BC, o gás <b>resfria</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "CD: expansão adiabática",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo",
+              "cd",
+              "tcd"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> De novo, <i>Q</i> = 0. Agora o volume aumenta: o gás realiza trabalho, τ > 0."
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U = 0 - \\tau"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta U < 0"
+            },
+            {
+              "t": "texto",
+              "html": "Em CD, o gás <b>resfria</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "DA: expansão isobárica",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo",
+              "da",
+              "tda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> A pressão é constante e o volume aumenta; logo, a temperatura também aumenta:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{V_{D}}{T_{D}} = \\dfrac{V_{A}}{T_{A}}"
+            },
+            {
+              "t": "texto",
+              "html": "Em DA, o gás <b>aquece</b>."
+            }
+          ]
+        },
+        {
+          "titulo": "Conclusão",
+          "cena": {
+            "mostrar": [
+              "eixos",
+              "ciclo",
+              "ab",
+              "bc",
+              "cd",
+              "da",
+              "tab",
+              "tbc",
+              "tcd",
+              "tda"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O gás sofre aquecimento em <b>AB</b> e <b>DA</b>."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

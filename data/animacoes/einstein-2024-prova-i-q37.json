@@ -1,0 +1,663 @@
+{
+  "id": "einstein-2024-prova-i-q37",
+  "formato": "aula",
+  "titulo": "O móbile em equilíbrio",
+  "conceitos": [
+    "Momento de uma força",
+    "Equilíbrio do corpo extenso"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 350,
+      "elementos": {
+        "cima": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                40
+              ],
+              [
+                150,
+                85
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 70,
+            "y": 85,
+            "w": 280,
+            "h": 10,
+            "cor": "#b9bfc6",
+            "borda": "#111111"
+          }
+        ],
+        "terra": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                70,
+                95
+              ],
+              [
+                70,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 70,
+            "y": 232,
+            "r": 27,
+            "cor": "#5a9bd4",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "caminho",
+            "d": "M56,222 q10,-14 22,-6 q4,10 -8,16 q-10,4 -14,-10 Z",
+            "cor": "#1f8a3a",
+            "larg": 1,
+            "preench": "#6dbb63"
+          },
+          {
+            "t": "texto",
+            "x": 36,
+            "y": 214,
+            "txt": "m_{T}",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "baixo": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                350,
+                95
+              ],
+              [
+                350,
+                185
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 230,
+            "y": 185,
+            "w": 360,
+            "h": 10,
+            "cor": "#b9bfc6",
+            "borda": "#111111"
+          }
+        ],
+        "astros": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                195
+              ],
+              [
+                230,
+                250
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590,
+                195
+              ],
+              [
+                590,
+                256
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 276,
+            "r": 24,
+            "cor": "#f2c230",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                258.0,
+                276.0
+              ],
+              [
+                266.0,
+                276.0
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                252.7,
+                292.5
+              ],
+              [
+                259.1,
+                297.2
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                238.7,
+                302.6
+              ],
+              [
+                241.1,
+                310.2
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                221.3,
+                302.6
+              ],
+              [
+                218.9,
+                310.2
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                207.3,
+                292.5
+              ],
+              [
+                200.9,
+                297.2
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                202.0,
+                276.0
+              ],
+              [
+                194.0,
+                276.0
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                207.3,
+                259.5
+              ],
+              [
+                200.9,
+                254.8
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                221.3,
+                249.4
+              ],
+              [
+                218.9,
+                241.8
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                238.7,
+                249.4
+              ],
+              [
+                241.1,
+                241.8
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                252.7,
+                259.5
+              ],
+              [
+                259.1,
+                254.8
+              ]
+            ],
+            "cor": "#e0a010",
+            "larg": 3
+          },
+          {
+            "t": "caminho",
+            "d": "M594,254 A24,24 0 1,0 612,292 A20,20 0 1,1 594,254 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#f3d877"
+          },
+          {
+            "t": "texto",
+            "x": 188,
+            "y": 282,
+            "txt": "m_{S}",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 560,
+            "y": 282,
+            "txt": "m_{L}",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "mc": [
+          {
+            "t": "cota",
+            "de": [
+              70,
+              68
+            ],
+            "para": [
+              150,
+              68
+            ],
+            "cor": "#111111",
+            "txt": "20 cm",
+            "rot_em": [
+              110.0,
+              58
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              68
+            ],
+            "para": [
+              350,
+              68
+            ],
+            "cor": "#111111",
+            "txt": "50 cm",
+            "rot_em": [
+              250.0,
+              58
+            ]
+          }
+        ],
+        "mb": [
+          {
+            "t": "cota",
+            "de": [
+              230,
+              168
+            ],
+            "para": [
+              350,
+              168
+            ],
+            "cor": "#111111",
+            "txt": "30 cm",
+            "rot_em": [
+              290.0,
+              158
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              350,
+              168
+            ],
+            "para": [
+              590,
+              168
+            ],
+            "cor": "#111111",
+            "txt": "60 cm",
+            "rot_em": [
+              470.0,
+              158
+            ]
+          }
+        ],
+        "fb": [
+          {
+            "t": "seta",
+            "de": [
+              230,
+              195
+            ],
+            "para": [
+              230,
+              269.8
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "S",
+            "rot_em": [
+              242,
+              240
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              590,
+              195
+            ],
+            "para": [
+              590,
+              232.4
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "L",
+            "rot_em": [
+              576,
+              226
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "circ",
+            "x": 350,
+            "y": 190,
+            "r": 9,
+            "cor": "#ffffff",
+            "borda": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 350,
+            "y": 190,
+            "r": 3.5,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 364,
+            "y": 218,
+            "txt": "polo",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          }
+        ],
+        "fc": [
+          {
+            "t": "seta",
+            "de": [
+              70,
+              95
+            ],
+            "para": [
+              70,
+              309.5
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "rotulo": "P",
+            "sub": "T",
+            "rot_em": [
+              82,
+              300
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              350,
+              95
+            ],
+            "para": [
+              350,
+              180.8
+            ],
+            "cor": "#7a3fb0",
+            "larg": 4.5,
+            "rotulo": "F",
+            "rot_em": [
+              362,
+              176
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 90,
+            "r": 9,
+            "cor": "#ffffff",
+            "borda": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 90,
+            "r": 3.5,
+            "cor": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 164,
+            "y": 118,
+            "txt": "polo",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Uma haste de cada vez",
+      "telas": [
+        {
+          "titulo": "O móbile",
+          "cena": {
+            "mostrar": [
+              "cima",
+              "terra",
+              "baixo",
+              "astros",
+              "mc",
+              "mb"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "O móbile tem duas hastes em equilíbrio. Vamos resolver <b>de baixo para cima</b>: primeiro a haste que sustenta o Sol e a Lua; depois, a de cima."
+            },
+            {
+              "t": "texto",
+              "html": "Em cada haste, o momento que gira para um lado é igual ao que gira para o outro:"
+            },
+            {
+              "t": "eq",
+              "tex": "M = F \\cdot d"
+            }
+          ]
+        },
+        {
+          "titulo": "A haste de baixo",
+          "cena": {
+            "mostrar": [
+              "baixo",
+              "mb",
+              "fb"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Polo no ponto em que o fio segura a haste. O peso do Sol tem braço de 30 cm, e o da Lua, de 60 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{S} \\cdot 30 = P_{L} \\cdot 60"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{S}\\, \\marca{a}{g} \\cdot 30 = m_{L}\\, \\marca{b}{g} \\cdot 60"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{S} \\cdot 30 = m_{L} \\cdot 60",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "m_{S} = 2\\, m_{L}"
+            }
+          ]
+        },
+        {
+          "titulo": "A haste de cima",
+          "cena": {
+            "mostrar": [
+              "cima",
+              "mc",
+              "fc"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O fio da direita sustenta o Sol e a Lua. Ele puxa a haste de cima com a força:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = P_{S} + P_{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 2\\, m_{L}\\, g + m_{L}\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "F = 3\\, m_{L}\\, g"
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Momentos em relação ao ponto de suspensão:"
+            },
+            {
+              "t": "eq",
+              "tex": "P_{T} \\cdot 20 = F \\cdot 50"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{T}\\, \\marca{c}{g} \\cdot 20 = 3\\, m_{L}\\, \\marca{d}{g} \\cdot 50"
+            },
+            {
+              "t": "eq",
+              "tex": "m_{T} \\cdot 20 = 150\\, m_{L}",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{m_{T}}{m_{L}} = \\dfrac{150}{20} = 7,5"
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

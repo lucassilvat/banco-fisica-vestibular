@@ -1,0 +1,835 @@
+{
+  "id": "einstein-2025-prova-ii-q03",
+  "formato": "aula",
+  "titulo": "O pêndulo humano",
+  "conceitos": [
+    "Pêndulo simples",
+    "Resultante centrípeta",
+    "Conservação da energia"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 425,
+      "elementos": {
+        "teto": [
+          {
+            "t": "ret",
+            "x": 360,
+            "y": 32,
+            "w": 80,
+            "h": 14,
+            "cor": "#9aa7b3",
+            "borda": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                46
+              ],
+              [
+                400,
+                330
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                238.0,
+                262.0
+              ],
+              [
+                245.0,
+                267.1
+              ],
+              [
+                252.2,
+                272.0
+              ],
+              [
+                259.6,
+                276.6
+              ],
+              [
+                267.1,
+                281.0
+              ],
+              [
+                274.7,
+                285.2
+              ],
+              [
+                282.4,
+                289.1
+              ],
+              [
+                290.3,
+                292.7
+              ],
+              [
+                298.3,
+                296.1
+              ],
+              [
+                306.4,
+                299.3
+              ],
+              [
+                314.6,
+                302.1
+              ],
+              [
+                322.9,
+                304.8
+              ],
+              [
+                331.3,
+                307.1
+              ],
+              [
+                339.7,
+                309.2
+              ],
+              [
+                348.2,
+                311.0
+              ],
+              [
+                356.8,
+                312.5
+              ],
+              [
+                365.3,
+                313.8
+              ],
+              [
+                374.0,
+                314.7
+              ],
+              [
+                382.6,
+                315.4
+              ],
+              [
+                391.3,
+                315.9
+              ],
+              [
+                400.0,
+                316.0
+              ],
+              [
+                408.7,
+                315.9
+              ],
+              [
+                417.4,
+                315.4
+              ],
+              [
+                426.0,
+                314.7
+              ],
+              [
+                434.7,
+                313.8
+              ],
+              [
+                443.2,
+                312.5
+              ],
+              [
+                451.8,
+                311.0
+              ],
+              [
+                460.3,
+                309.2
+              ],
+              [
+                468.7,
+                307.1
+              ],
+              [
+                477.1,
+                304.8
+              ],
+              [
+                485.4,
+                302.1
+              ],
+              [
+                493.6,
+                299.3
+              ],
+              [
+                501.7,
+                296.1
+              ],
+              [
+                509.7,
+                292.7
+              ],
+              [
+                517.6,
+                289.1
+              ],
+              [
+                525.3,
+                285.2
+              ],
+              [
+                532.9,
+                281.0
+              ],
+              [
+                540.4,
+                276.6
+              ],
+              [
+                547.8,
+                272.0
+              ],
+              [
+                555.0,
+                267.1
+              ],
+              [
+                562.0,
+                262.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          }
+        ],
+        "solo": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250,
+                408
+              ],
+              [
+                600,
+                408
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 590,
+            "y": 398,
+            "txt": "solo",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "pend": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                46
+              ],
+              [
+                400,
+                316
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 316,
+            "r": 10,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
+        "pA": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                46
+              ],
+              [
+                238.0,
+                262.0
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 238.0,
+            "y": 262.0,
+            "r": 10,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 307.0,
+            "y": 144.0,
+            "txt": "64 m",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "AB": [
+          {
+            "t": "texto",
+            "x": 218.0,
+            "y": 248.0,
+            "txt": "A",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 422,
+            "y": 338,
+            "txt": "B",
+            "tam": 18,
+            "negrito": true
+          }
+        ],
+        "h": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                262.0
+              ],
+              [
+                226.0,
+                262.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                316
+              ],
+              [
+                388,
+                316
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              165,
+              262.0
+            ],
+            "para": [
+              165,
+              316
+            ],
+            "cor": "#111111",
+            "txt": "h",
+            "rot_em": [
+              146,
+              294.0
+            ]
+          }
+        ],
+        "quarto": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                238.0,
+                262.0
+              ],
+              [
+                245.0,
+                267.1
+              ],
+              [
+                252.2,
+                272.0
+              ],
+              [
+                259.6,
+                276.6
+              ],
+              [
+                267.1,
+                281.0
+              ],
+              [
+                274.7,
+                285.2
+              ],
+              [
+                282.4,
+                289.1
+              ],
+              [
+                290.3,
+                292.7
+              ],
+              [
+                298.3,
+                296.1
+              ],
+              [
+                306.4,
+                299.3
+              ],
+              [
+                314.6,
+                302.1
+              ],
+              [
+                322.9,
+                304.8
+              ],
+              [
+                331.3,
+                307.1
+              ],
+              [
+                339.7,
+                309.2
+              ],
+              [
+                348.2,
+                311.0
+              ],
+              [
+                356.8,
+                312.5
+              ],
+              [
+                365.3,
+                313.8
+              ],
+              [
+                374.0,
+                314.7
+              ],
+              [
+                382.6,
+                315.4
+              ],
+              [
+                391.3,
+                315.9
+              ],
+              [
+                400.0,
+                316.0
+              ]
+            ],
+            "cor": "#1f8a3a",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 272,
+            "y": 318,
+            "txt": "T/4",
+            "tam": 17,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "pB": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                46
+              ],
+              [
+                400,
+                316
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 316,
+            "r": 10,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
+        "f": [
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              400,
+              190
+            ],
+            "cor": "#1f8a3a",
+            "larg": 5,
+            "rotulo": "F",
+            "sub": "tr",
+            "rot_em": [
+              414,
+              208
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              400,
+              406
+            ],
+            "cor": "peso",
+            "larg": 5,
+            "rotulo": "P",
+            "rot_em": [
+              414,
+              390
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 400,
+            "y": 316,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "seta",
+            "de": [
+              530,
+              316
+            ],
+            "para": [
+              530,
+              280
+            ],
+            "cor": "#7a3fb0",
+            "larg": 5,
+            "rotulo": "F",
+            "sub": "cp",
+            "rot_em": [
+              544,
+              302
+            ]
+          },
+          {
+            "t": "texto",
+            "x": 530,
+            "y": 338,
+            "txt": "para o centro",
+            "tam": 14,
+            "negrito": true,
+            "cor": "#7a3fb0"
+          }
+        ],
+        "v": [
+          {
+            "t": "seta",
+            "de": [
+              400,
+              316
+            ],
+            "para": [
+              480,
+              316
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 488,
+            "y": 336,
+            "txt": "v",
+            "tam": 18,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          }
+        ]
+      },
+      "animacoes": {
+        "bal": {
+          "alvo": "pend",
+          "tipo": "rodar",
+          "centro": [
+            400,
+            46
+          ],
+          "pausa": 0,
+          "fases": [
+            {
+              "de": 36.86989764584401,
+              "ate": 0,
+              "duracao": 1,
+              "velocidades": [
+                0,
+                1
+              ]
+            },
+            {
+              "de": 0,
+              "ate": -36.86989764584401,
+              "duracao": 1,
+              "velocidades": [
+                1,
+                0
+              ]
+            },
+            {
+              "de": -36.86989764584401,
+              "ate": 0,
+              "duracao": 1,
+              "velocidades": [
+                0,
+                1
+              ]
+            },
+            {
+              "de": 0,
+              "ate": 36.86989764584401,
+              "duracao": 1,
+              "velocidades": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Item a e item b",
+      "telas": [
+        {
+          "titulo": "Item a: o período do pêndulo",
+          "cena": {
+            "mostrar": [
+              "teto",
+              "solo",
+              "AB",
+              "pend"
+            ],
+            "animar": [
+              "bal"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "a",
+              "html": "o intervalo de tempo, em segundos, para que essa pessoa, partindo do ponto A, atinja o ponto B pela primeira vez."
+            },
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O período <i>T</i> é o tempo de uma oscilação completa (ida e volta). Pela expressão dada:"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2,04 \\cdot \\sqrt{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2,04 \\cdot \\sqrt{64}"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 2,04 \\cdot 8"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 16,32\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item a: de A até B",
+          "cena": {
+            "mostrar": [
+              "teto",
+              "solo",
+              "quarto",
+              "AB",
+              "pA"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A oscilação completa tem quatro trechos iguais em tempo: de A até B, de B até o outro extremo, e a volta por B até A. De A até B passa <b>um quarto</b> do período:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{T}{4}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = \\dfrac{16,32}{4}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 4,08\\ \\text{s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item a: 4,08 s.</b>"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a velocidade em B",
+          "cena": {
+            "mostrar": [
+              "teto",
+              "pB",
+              "AB",
+              "f"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "b",
+              "html": "o valor da altura h, em metros."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Em B, a pessoa está em movimento circular de raio 64 m. A resultante da tração \\(\\vec{F}_{tr}\\) e do peso aponta para o centro:"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{tr} - P = F_{cp}"
+            },
+            {
+              "t": "eq",
+              "tex": "F_{tr} - m\\, g = \\dfrac{m\\, v^{2}}{L}"
+            },
+            {
+              "t": "eq",
+              "tex": "840 - 60 \\cdot 10 = \\dfrac{60 \\cdot v^{2}}{64}"
+            },
+            {
+              "t": "eq",
+              "tex": "240 = \\dfrac{60 \\cdot v^{2}}{64}"
+            },
+            {
+              "t": "eq",
+              "tex": "4 = \\dfrac{v^{2}}{64}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 256"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 16\\ \\text{m/s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a altura h",
+          "cena": {
+            "mostrar": [
+              "teto",
+              "solo",
+              "pA",
+              "pB",
+              "AB",
+              "h",
+              "v"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Sem resistência do ar, a energia mecânica se conserva de A até B. Em A, a pessoa está em repouso; em B, tomamos altura zero:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{m}(A) = E_{m}(B)"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m}\\, g\\, h = \\dfrac{\\marca{b}{m}\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "g\\, h = \\dfrac{v^{2}}{2}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\cdot h = \\dfrac{256}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "h = 12,8\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item b: 12,8 m.</b>"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

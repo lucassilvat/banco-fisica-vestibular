@@ -1,0 +1,380 @@
+{
+  "id": "einstein-2023-prova-i-q37",
+  "formato": "aula",
+  "titulo": "A piscina que enche com o calor",
+  "conceitos": [
+    "Dilatação volumétrica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 370,
+      "elementos": {
+        "p15": [
+          {
+            "t": "ret",
+            "x": 92,
+            "y": 160,
+            "w": 190,
+            "h": 140,
+            "cor": "#bfe0f5"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                66,
+                130
+              ],
+              [
+                92,
+                130
+              ],
+              [
+                92,
+                300
+              ],
+              [
+                282,
+                300
+              ],
+              [
+                282,
+                130
+              ],
+              [
+                308,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                92,
+                160
+              ],
+              [
+                282,
+                160
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 187,
+            "y": 100,
+            "txt": "15 ºC",
+            "tam": 17,
+            "negrito": true
+          }
+        ],
+        "p35": [
+          {
+            "t": "ret",
+            "x": 400,
+            "y": 130,
+            "w": 190,
+            "h": 170,
+            "cor": "#bfe0f5"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                374,
+                130
+              ],
+              [
+                400,
+                130
+              ],
+              [
+                400,
+                300
+              ],
+              [
+                590,
+                300
+              ],
+              [
+                590,
+                130
+              ],
+              [
+                616,
+                130
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                400,
+                130
+              ],
+              [
+                590,
+                130
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 2.5
+          },
+          {
+            "t": "texto",
+            "x": 495,
+            "y": 100,
+            "txt": "35 ºC",
+            "tam": 17,
+            "negrito": true
+          }
+        ],
+        "cotas": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                286,
+                160
+              ],
+              [
+                330,
+                160
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                310,
+                130
+              ],
+              [
+                330,
+                130
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                322,
+                130
+              ],
+              [
+                322,
+                160
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3
+          },
+          {
+            "t": "texto",
+            "x": 332,
+            "y": 151,
+            "txt": "1 cm",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          },
+          {
+            "t": "cota",
+            "de": [
+              66,
+              130
+            ],
+            "para": [
+              66,
+              300
+            ],
+            "cor": "#111111",
+            "txt": "H",
+            "rot_em": [
+              46,
+              221
+            ]
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                56,
+                300
+              ],
+              [
+                90,
+                300
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              140,
+              160
+            ],
+            "para": [
+              140,
+              300
+            ],
+            "cor": "#2a6fb0",
+            "txt": "h_{0}",
+            "rot_em": [
+              158,
+              236
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 340,
+            "txt": "desenho fora de escala",
+            "tam": 13,
+            "negrito": false,
+            "cor": "#8a8a8a"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Dilatação da água",
+      "telas": [
+        {
+          "titulo": "O volume que falta",
+          "cena": {
+            "mostrar": [
+              "p15",
+              "p35",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Seja <i>A</i> a área do fundo e <i>h</i><sub>0</sub> a profundidade inicial da água. O volume inicial é:"
+            },
+            {
+              "t": "eq",
+              "tex": "V_{0} = A \\cdot h_{0}"
+            },
+            {
+              "t": "texto",
+              "html": "Ao dilatar, a água preenche a faixa de 1 cm (0,01 m) que faltava até a borda:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = A \\cdot 0,01"
+            }
+          ]
+        },
+        {
+          "titulo": "A dilatação",
+          "cena": {
+            "mostrar": [
+              "p15",
+              "p35",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O enunciado descreve a dilatação volumétrica:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta V = V_{0} \\cdot \\gamma \\cdot \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{A} \\cdot 0,01 = \\marca{b}{A} \\cdot h_{0} \\cdot 2 \\times 10^{-4} \\cdot (35 - 15)"
+            },
+            {
+              "t": "eq",
+              "tex": "0,01 = h_{0} \\cdot 2 \\times 10^{-4} \\cdot 20",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "10 \\times 10^{-3} = h_{0} \\cdot 4 \\times 10^{-3}"
+            },
+            {
+              "t": "eq",
+              "tex": "h_{0} = \\dfrac{10 \\times \\marca{c}{10^{-3}}}{4 \\times \\marca{d}{10^{-3}}}"
+            },
+            {
+              "t": "eq",
+              "tex": "h_{0} = 2,5\\ \\text{m}",
+              "cancelar": [
+                "c",
+                "d"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "A profundidade da piscina",
+          "cena": {
+            "mostrar": [
+              "p15",
+              "p35",
+              "cotas"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A profundidade <i>H</i> é a da água inicial mais 1 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "H = h_{0} + 0,01"
+            },
+            {
+              "t": "eq",
+              "tex": "H = 2,51\\ \\text{m} \\approx 2,5\\ \\text{m}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "C"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "einstein-2023-prova-i-q36",
+  "formato": "aula",
+  "titulo": "O arroz que repõe a energia",
+  "conceitos": [
+    "Potência e energia"
+  ],
+  "metodos": [
+    {
+      "nome": "Potência e regra de três",
+      "telas": [
+        {
+          "titulo": "A potência total",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Primeiro, somamos as potências das cinco estruturas da tabela:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 20 + 10 + 25 + 7 + 18"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 80\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "A energia gasta em 10 h",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Agora, a energia gasta nesse intervalo de tempo, que precisa estar em segundos:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 10 \\cdot 3\\,600 = 36\\,000\\ \\text{s}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{E}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "E = P \\cdot \\Delta t"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 80 \\cdot 36\\,000"
+            },
+            {
+              "t": "eq",
+              "tex": "E = 2\\,880\\,000\\ \\text{J} = 2\\,880\\ \\text{kJ}"
+            }
+          ]
+        },
+        {
+          "titulo": "A quantidade de arroz",
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Por fim, uma regra de três: 50 g de arroz fornecem 700 kJ, e queremos a massa <i>m</i> que fornece 2 880 kJ."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{m}{50} = \\dfrac{2\\,880}{700}"
+            },
+            {
+              "t": "eq",
+              "tex": "m = 50 \\cdot \\dfrac{2\\,880}{700}"
+            },
+            {
+              "t": "texto",
+              "html": "A questão pede um valor aproximado. Como 2 880 está perto de 2 800 = 4 · 700:"
+            },
+            {
+              "t": "eq",
+              "tex": "m \\approx 50 \\cdot \\dfrac{4 \\cdot \\marca{a}{700}}{\\marca{b}{700}}"
+            },
+            {
+              "t": "eq",
+              "tex": "m \\approx 50 \\cdot 4 = 200\\ \\text{g}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "texto",
+              "html": "Sem aproximar, seriam cerca de 206 g: a alternativa mais próxima é a mesma."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}

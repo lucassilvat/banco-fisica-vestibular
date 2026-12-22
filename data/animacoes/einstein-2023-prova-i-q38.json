@@ -1,0 +1,789 @@
+{
+  "id": "einstein-2023-prova-i-q38",
+  "formato": "aula",
+  "titulo": "O espelho côncavo em duas posições",
+  "conceitos": [
+    "Espelhos esféricos",
+    "Equação de Gauss"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 395,
+      "elementos": {
+        "espelho": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                210
+              ],
+              [
+                625,
+                210
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                254.8,
+                337.4
+              ],
+              [
+                250.5,
+                326.3
+              ],
+              [
+                246.6,
+                315.1
+              ],
+              [
+                243.2,
+                303.7
+              ],
+              [
+                240.1,
+                292.3
+              ],
+              [
+                237.4,
+                280.7
+              ],
+              [
+                235.2,
+                269.0
+              ],
+              [
+                233.3,
+                257.3
+              ],
+              [
+                231.9,
+                245.5
+              ],
+              [
+                230.8,
+                233.7
+              ],
+              [
+                230.2,
+                221.9
+              ],
+              [
+                230.0,
+                210.0
+              ],
+              [
+                230.2,
+                198.1
+              ],
+              [
+                230.8,
+                186.3
+              ],
+              [
+                231.9,
+                174.5
+              ],
+              [
+                233.3,
+                162.7
+              ],
+              [
+                235.2,
+                151.0
+              ],
+              [
+                237.4,
+                139.3
+              ],
+              [
+                240.1,
+                127.7
+              ],
+              [
+                243.2,
+                116.3
+              ],
+              [
+                246.6,
+                104.9
+              ],
+              [
+                250.5,
+                93.7
+              ],
+              [
+                254.8,
+                82.6
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 4
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                254.8,
+                337.4
+              ],
+              [
+                245.8,
+                346.4
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250.5,
+                326.3
+              ],
+              [
+                241.5,
+                335.3
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246.6,
+                315.1
+              ],
+              [
+                237.6,
+                324.1
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                243.2,
+                303.7
+              ],
+              [
+                234.2,
+                312.7
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240.1,
+                292.3
+              ],
+              [
+                231.1,
+                301.3
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                237.4,
+                280.7
+              ],
+              [
+                228.4,
+                289.7
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                237.4,
+                139.3
+              ],
+              [
+                228.4,
+                130.3
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                240.1,
+                127.7
+              ],
+              [
+                231.1,
+                118.7
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                243.2,
+                116.3
+              ],
+              [
+                234.2,
+                107.3
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                246.6,
+                104.9
+              ],
+              [
+                237.6,
+                95.9
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                250.5,
+                93.7
+              ],
+              [
+                241.5,
+                84.7
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                254.8,
+                82.6
+              ],
+              [
+                245.8,
+                73.6
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 1.5
+          },
+          {
+            "t": "circ",
+            "x": 230,
+            "y": 210,
+            "r": 4,
+            "cor": "#111111"
+          },
+          {
+            "t": "texto",
+            "x": 220,
+            "y": 230,
+            "txt": "V",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "foco": [
+          {
+            "t": "circ",
+            "x": 400.0,
+            "y": 210,
+            "r": 4.5,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 400.0,
+            "y": 232,
+            "txt": "F",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "obj1": [
+          {
+            "t": "seta",
+            "de": [
+              570.0,
+              210
+            ],
+            "para": [
+              570.0,
+              135
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 578.0,
+            "y": 130,
+            "txt": "objeto",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              570.0,
+              210
+            ],
+            "para": [
+              570.0,
+              285
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 578.0,
+            "y": 308,
+            "txt": "imagem",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "end"
+          }
+        ],
+        "cota1": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                220
+              ],
+              [
+                230,
+                362
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                570.0,
+                314
+              ],
+              [
+                570.0,
+                362
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              230,
+              352
+            ],
+            "para": [
+              570.0,
+              352
+            ],
+            "cor": "#111111",
+            "txt": "p = p′ = 40 cm",
+            "rot_em": [
+              400.0,
+              342
+            ]
+          }
+        ],
+        "cotaf": [
+          {
+            "t": "cota",
+            "de": [
+              230,
+              260
+            ],
+            "para": [
+              400.0,
+              260
+            ],
+            "cor": "#1f8a3a",
+            "txt": "f = 20 cm",
+            "rot_em": [
+              315.0,
+              280
+            ]
+          }
+        ],
+        "obj2": [
+          {
+            "t": "seta",
+            "de": [
+              315,
+              210
+            ],
+            "para": [
+              315,
+              165
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 323,
+            "y": 180,
+            "txt": "objeto",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
+        ],
+        "img2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                210
+              ],
+              [
+                60,
+                126
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 3.5,
+            "tracejado": true
+          },
+          {
+            "t": "caminho",
+            "d": "M52.0,130.0 L68.0,130.0 L60.0,116.0 Z",
+            "cor": "#c8321e",
+            "larg": 1,
+            "preench": "#c8321e"
+          },
+          {
+            "t": "texto",
+            "x": 60,
+            "y": 106,
+            "txt": "imagem virtual",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e"
+          }
+        ],
+        "raios2": [
+          {
+            "t": "seta",
+            "de": [
+              315,
+              165
+            ],
+            "para": [
+              234,
+              165
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              234,
+              165
+            ],
+            "para": [
+              514,
+              239.1
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                315,
+                165
+              ],
+              [
+                236,
+                151
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                165
+              ],
+              [
+                60,
+                120
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                150
+              ],
+              [
+                60,
+                120
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2,
+            "tracejado": true
+          }
+        ],
+        "cota2": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                230,
+                220
+              ],
+              [
+                230,
+                368
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                315,
+                216
+              ],
+              [
+                315,
+                368
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                216
+              ],
+              [
+                60,
+                368
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              230,
+              360
+            ],
+            "para": [
+              315,
+              360
+            ],
+            "cor": "#2a6fb0",
+            "txt": "p = 10 cm",
+            "rot_em": [
+              272,
+              382
+            ]
+          },
+          {
+            "t": "cota",
+            "de": [
+              60,
+              360
+            ],
+            "para": [
+              230,
+              360
+            ],
+            "cor": "#c8321e",
+            "txt": "20 cm",
+            "rot_em": [
+              145,
+              382
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Equação de Gauss",
+      "telas": [
+        {
+          "titulo": "A distância focal",
+          "cena": {
+            "mostrar": [
+              "espelho",
+              "foco",
+              "obj1",
+              "cota1",
+              "cotaf"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Na primeira situação, a imagem é invertida: é uma imagem <b>real</b>, na frente do espelho, e <i>p</i>′ > 0."
+            },
+            {
+              "t": "eq",
+              "tex": "p = 40\\ \\text{cm}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = 40\\ \\text{cm}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{1}{40} + \\dfrac{1}{40}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{2}{40} = \\dfrac{1}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = 20\\ \\text{cm}"
+            }
+          ]
+        },
+        {
+          "titulo": "A nova posição",
+          "cena": {
+            "mostrar": [
+              "espelho",
+              "foco",
+              "obj2",
+              "raios2",
+              "img2",
+              "cota2"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> O espelho é o mesmo, então <i>f</i> = 20 cm. Agora <i>p</i> = 10 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{20} = \\marca{a}{\\dfrac{1}{10}} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{1}{20} - \\marca{a}{\\dfrac{1}{10}}",
+              "mover": [
+                "a"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{1 - 2}{20} = -\\dfrac{1}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = -20\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica imagem <b>virtual</b>, atrás do espelho, a 20 cm dele."
+            },
+            {
+              "t": "gabarito",
+              "letra": "E"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+}
