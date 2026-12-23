@@ -10,7 +10,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   data, hora e quem escreveu; um comentário novo não apaga mais o anterior. Preparado para vários professores.
 - Dados: coleção nova `comentarios` no banco do app, um documento por comentário (`docs/ANIMACOES.md`). A coleção
   `revisoes` continua com a situação de cada animação e uma cópia do último comentário; o pipeline não muda.
-- Comentários existentes levados para o histórico (188, dos quais 14 já tinham sido sobrescritos no app e foram
+- Comentários existentes levados para o histórico (189, dos quais 15 já tinham sido sobrescritos no app e foram
   recuperados das versões do repositório). Os que não têm horário exato aparecem como "por volta de" uma data.
 - O site dos alunos não muda: os comentários só aparecem no app de revisão.
 
