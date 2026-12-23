@@ -226,17 +226,6 @@
             "vetor": false
           }
         ],
-        "luz": [
-          {
-            "t": "circ",
-            "x": 320,
-            "y": 400,
-            "r": 8,
-            "cor": "#ffd23f",
-            "borda": "#c8321e",
-            "larg": 2.5
-          }
-        ],
         "normal": [
           {
             "t": "linha",
@@ -368,36 +357,6 @@
             "cor": "#7a3fb0"
           }
         ]
-      },
-      "animacoes": {
-        "anda": {
-          "alvo": "luz",
-          "tipo": "trajeto",
-          "pontos": [
-            [
-              0,
-              0
-            ],
-            [
-              70,
-              -65
-            ],
-            [
-              -70,
-              -195
-            ],
-            [
-              70,
-              -325
-            ],
-            [
-              30,
-              -362
-            ]
-          ],
-          "duracao": 3,
-          "pausa": 0.4
-        }
       }
     }
   },
@@ -412,11 +371,7 @@
               "fibra",
               "nomes",
               "raio",
-              "luz",
               "normal"
-            ],
-            "animar": [
-              "anda"
             ]
           },
           "blocos": [
@@ -441,11 +396,7 @@
               "fibra",
               "nomes",
               "raio",
-              "luz",
               "nc"
-            ],
-            "animar": [
-              "anda"
             ]
           },
           "blocos": [
@@ -466,11 +417,7 @@
               "fibra",
               "nomes",
               "raio",
-              "luz",
               "ca"
-            ],
-            "animar": [
-              "anda"
             ]
           },
           "blocos": [
@@ -491,12 +438,8 @@
               "fibra",
               "nomes",
               "raio",
-              "luz",
               "nc",
               "ca"
-            ],
-            "animar": [
-              "anda"
             ]
           },
           "blocos": [
@@ -518,5 +461,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-12-22T18:30:00.000Z",
-  "atualizadoEm": "2026-12-22T18:30:00.000Z"
+  "atualizadoEm": "2026-12-23T01:30:00.000Z",
+  "revisao": {
+    "estado": "comentada",
+    "comentario": "Não há necessidade de colocar uma \"bolinha\" representando a luz. A refração pode ser explicada apenas com raios. Alguns alunos podem se confundir com essa representação.",
+    "atualizadoEm": "2026-12-22T22:45:37.585Z"
+  }
 }

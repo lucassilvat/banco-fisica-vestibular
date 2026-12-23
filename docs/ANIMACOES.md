@@ -319,7 +319,11 @@ Revisões do Einstein 2023 a 2027 (dez/2026):
   posição, invertida: objeto em C, f = R/2 (2023 Q38).
 - Momentos: desenhar também a força aplicada no polo e dizer que ela tem braço zero (2024 Q37).
 - Tração é F<sub>tr</sub> quando T já nomeia outra coisa. A força pedida é desenhada no corpo em que age (2024 Prova II).
-- Passagem de sinal em linha própria: ΔU = 0 − τ, ΔU = −τ, sinal de τ, sinal de ΔU (2025 Q37).
+- Passagem de sinal em linha própria: ΔU = 0 − τ, ΔU = −τ, sinal de τ, sinal de ΔU. Dizer que as grandezas têm sinais
+  opostos e concluir; não usar a expressão "menos com menos dá mais" (2025 Q37).
+- Informação tirada do enunciado: parafrasear o trecho, para o aluno saber onde ela está ("O enunciado informa que AB e
+  CD têm o mesmo comprimento L") (2023 Prova II).
+- Luz se representa só com raios, sem uma "bolinha" andando pelo raio (2027 Q38).
 - Resultante: primeiro as forças, depois a resultante no mesmo ponto, com rótulo (2025 Prova II).
 - Somar equações na lousa, com o cancelamento animado, e não só no texto (2026 Q36).
 - Imagem em espelho plano: o objeto sai refletido, inclusive os ponteiros de um relógio (2026 Q38).

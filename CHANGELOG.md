@@ -11,10 +11,10 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
   o seu texto literal e fecha com a resposta.
 - Animações onde ajudam: corda vibrando em 3 fusos (2023 Q39), veículo na rodovia (2023 Prova II), engrenagens do
   afiador (2024 Q36), caixa descendo a prancha (2024 Prova II), ponto da corda oscilando (2025 Q39), pêndulo (2025
-  Prova II), blocos na polia (2026 Q36), vaso em queda (2026 Prova II), luz na fibra óptica (2027 Q38), pedra em
-  queda (2027 Prova II). Dois métodos em 2025 Q40 e 2026 Q36.
+  Prova II), blocos na polia (2026 Q36), vaso em queda (2026 Prova II), pedra em queda (2027 Prova II). Dois métodos em 2025 Q40 e 2026 Q36.
 - Quinze resoluções corrigidas a partir dos comentários da revisão: 2023 Q37 e Q38; 2024 Q36, Q37 e Prova II; 2025
-  Q37, Q38 e Prova II; 2026 Q36, Q38, Q40 e Prova II; 2027 Q36, Q40 e Prova II.
+  Q37, Q38 e Prova II; 2026 Q36, Q38, Q40 e Prova II; 2027 Q36, Q40 e Prova II. Segunda rodada: 2023 Prova II, 2025
+  Q37 e 2027 Q38.
 
 ## v2.37.0 — 2026-12-22
 
