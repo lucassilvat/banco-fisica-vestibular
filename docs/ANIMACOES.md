@@ -1,7 +1,8 @@
 # Resoluções animadas
 
 > **Em revisão (v2.14.0).** No app do Claude (só o Lucas acessa), cada animação tem a seleção
-> Não revisada / Comentada / Aprovada e um comentário, gravados na coleção `revisoes`. O site
+> Não revisada / Comentada / Aprovada, gravada na coleção `revisoes`, e um histórico de comentários
+> (coleção `comentarios`, ver "Histórico de comentários", abaixo). O site
 > público (GitHub Pages) só recebe as **aprovadas**: `python -m pipeline site` filtra pelo campo
 > `revisao.estado` do roteiro; `python -m pipeline site <pasta> --revisao` gera a versão com todas,
 > que é a publicada no app do Claude. Antes de cada pull request, exportar a coleção `revisoes`
@@ -16,6 +17,25 @@ Piloto (v2.8.0): Unesp 2025 Q78 (plano inclinado), ENEM 2023 Q98 (circuito) e Un
 Q58 (gráfico v × t). Desde a v2.9.0 o trabalho segue por vestibular, ano a ano, começando pela
 Unesp: 2026 completa (Q76–Q82) e 2025 completa (Q48, Q76–Q82, Q84, Q90).
 
+
+## Histórico de comentários (v2.39.0)
+
+Coleção `comentarios` do banco do app, um documento por comentário (nada é sobrescrito):
+
+| Campo | Conteúdo |
+|---|---|
+| `questao` | id da questão |
+| `autor` | id do usuário no artefato (nunca o nome, que o app busca na hora de mostrar) ou `"claude"` |
+| `texto` | texto puro, com quebras de linha |
+| `criadoEm` | data e hora em ISO 8601, UTC |
+| `dataAproximada` | `true` só nos comentários anteriores à v2.39.0 sem horário exato |
+
+- Para ler o que o Lucas pediu, consultar `comentarios` filtrando por `questao`, em ordem de `criadoEm`: vale o
+  histórico inteiro, não só o último.
+- Quando o Claude comenta uma resolução, cria um documento novo em `comentarios` com `autor: "claude"`, sem o
+  prefixo "[Revisão do Claude]", e nunca edita nem apaga os existentes.
+- O campo `comentario` de `revisoes` é uma cópia do último comentário feito no app, usada pela importação do
+  pipeline.
 
 ## Formato "aula" (v2.15.0) — o estilo pedido pelo Lucas
 

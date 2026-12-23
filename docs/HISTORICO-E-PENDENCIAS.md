@@ -267,13 +267,15 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 60. v2.38.0: Einstein 2023 a 2027 (30 questões, Provas I e II) no formato aula, aprovadas pelo Lucas. A fonte
     da verdade são os roteiros em `data/animacoes/`. Na primeira revisão, 15 receberam comentários, já corrigidos.
     Na segunda, 27 aprovadas e 3 corrigidas de novo (2023 Prova II, 2025 Q37 e 2027 Q38). Todas as 30 aprovadas.
+61. v2.39.0: histórico de comentários no app de revisão, a pedido do Lucas (coleção `comentarios`, com autor e data;
+    `docs/ANIMACOES.md`). Ele prevê vários professores comentando no futuro.
 
 ## Pendências
 
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025
   aprovada (item 38); 17 no site público. Unesp 2024 e 2023 aprovadas (item 39): 34 no site público. Unesp 2022 e 2021 aprovadas (item 40):
   49 no site público. Unesp 2020 e 2019 aprovadas (item 41): 70 no site público. Unesp 2018 a 2016 aprovadas (itens 43 e 48), e Unesp 2027 aprovada (item 44): 101 no site público; a Unesp (2016 a 2027) está toda no formato aula. Unicamp 2027 a 2022 refeitas e aprovadas (itens 45 e 46): 145 no site público; Unicamp 2021 a 2019 refeitas e aprovadas (item 47) e Unesp 2016 Q83 aprovada: 184 no site público; Unicamp 2018 a 2016 refeitas e aprovadas (item 48): 218 no site público; Fuvest 2027 a 2024 refeitas e aprovadas (item 49): 262 no site público; Fuvest 2023 a 2020 refeitas e em revisão (item 50); seguem as demais provas da Unicamp e a Fuvest, conforme o Lucas pedir. Seguir prova a prova conforme o Lucas pedir. Em revisão pelo Lucas no app do Claude (item 36). Só as aprovadas vão
-  para o site público. As comentadas esperam ajustes: ler os comentários da coleção `revisoes`,
+  para o site público. As comentadas esperam ajustes: ler os comentários da coleção `comentarios`,
   corrigir os roteiros e republicar no app. Não produzir animações novas sem novo pedido.
 
 - **Fórmulas**: todas as provas do banco foram conferidas (v2.1.0 a v2.7.0). Única ressalva:

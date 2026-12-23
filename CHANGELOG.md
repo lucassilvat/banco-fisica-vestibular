@@ -4,6 +4,16 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v2.39.0 — 2026-12-22
+
+- App de revisão: **histórico de comentários**. Cada comentário sobre uma resolução animada fica guardado, com
+  data, hora e quem escreveu; um comentário novo não apaga mais o anterior. Preparado para vários professores.
+- Dados: coleção nova `comentarios` no banco do app, um documento por comentário (`docs/ANIMACOES.md`). A coleção
+  `revisoes` continua com a situação de cada animação e uma cópia do último comentário; o pipeline não muda.
+- Comentários existentes levados para o histórico (189, dos quais 15 já tinham sido sobrescritos no app e foram
+  recuperados das versões do repositório). Os que não têm horário exato aparecem como "por volta de" uma data.
+- O site dos alunos não muda: os comentários só aparecem no app de revisão.
+
 ## v2.38.0 — 2026-12-22
 
 - Resoluções animadas no formato aula das 30 questões do Einstein 2023 a 2027 (Prova I, Q36–Q40, e Prova II, Q3, de
