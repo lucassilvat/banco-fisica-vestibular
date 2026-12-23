@@ -269,17 +269,18 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     Na segunda, 27 aprovadas e 3 corrigidas de novo (2023 Prova II, 2025 Q37 e 2027 Q38). Todas as 30 aprovadas.
 61. v2.39.0: histórico de comentários no app de revisão, a pedido do Lucas (coleção `comentarios`, com autor e data;
     `docs/ANIMACOES.md`). Ele prevê vários professores comentando no futuro.
-62. v3.0.0: nova árvore de conteúdos definida pelo Lucas (8 grandes áreas, até 5 níveis) no lugar dos 151 tópicos em 15
+62. v3.0.0: nova árvore de conteúdos definida pelo Lucas (9 grandes áreas, até 5 níveis) no lugar dos 151 tópicos em 15
     áreas. As 646 questões foram reclassificadas do zero, uma a uma, sem usar a classificação anterior (regras e
     convenções em `docs/CRITERIOS.md`). No app de revisão ele acrescenta e exclui classificações e cria classificadores
-    em qualquer ponto da árvore; o pipeline importa (`classificacao importar`). A árvore foi seguida como ele escreveu:
-    Medidores, Geradores, Receptores e Kirchhoff estão dentro de "Associação de resistores", e as leis da
-    Termodinâmica e as máquinas térmicas, dentro de "Trabalho numa transformação".
+    em qualquer ponto da árvore; o pipeline importa (`classificacao importar`). Ajustes dele no mesmo dia: Medidores,
+    Geradores, Receptores e Kirchhoff direto em Eletrodinâmica; leis da Termodinâmica e máquinas térmicas direto em
+    Termodinâmica; Força Elástica em Dinâmica; Tensão Superficial em Fluidos; grande área Fundamentos, com Análise
+    Dimensional e Vetores.
 
 ## Pendências
 
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
-  a decidir por ele: lei de Hooke, análise dimensional, energia do fóton, cores, tensão superficial.
+  a decidir por ele: energia do fóton e cores.
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025
   aprovada (item 38); 17 no site público. Unesp 2024 e 2023 aprovadas (item 39): 34 no site público. Unesp 2022 e 2021 aprovadas (item 40):
   49 no site público. Unesp 2020 e 2019 aprovadas (item 41): 70 no site público. Unesp 2018 a 2016 aprovadas (itens 43 e 48), e Unesp 2027 aprovada (item 44): 101 no site público; a Unesp (2016 a 2027) está toda no formato aula. Unicamp 2027 a 2022 refeitas e aprovadas (itens 45 e 46): 145 no site público; Unicamp 2021 a 2019 refeitas e aprovadas (item 47) e Unesp 2016 Q83 aprovada: 184 no site público; Unicamp 2018 a 2016 refeitas e aprovadas (item 48): 218 no site público; Fuvest 2027 a 2024 refeitas e aprovadas (item 49): 262 no site público; Fuvest 2023 a 2020 refeitas e em revisão (item 50); seguem as demais provas da Unicamp e a Fuvest, conforme o Lucas pedir. Seguir prova a prova conforme o Lucas pedir. Em revisão pelo Lucas no app do Claude (item 36). Só as aprovadas vão

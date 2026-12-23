@@ -17,7 +17,7 @@ Todas passam na verificação automática.
 app/index.html            app publicado como artefato do Claude (consulta, filtros, lista .docx)
 data/questoes/            uma questão por arquivo JSON: a fonte da verdade
 data/figuras/             figuras recortadas dos cadernos (PNG, 200 dpi)
-data/taxonomia.json       árvore de conteúdos (8 grandes áreas)
+data/taxonomia.json       árvore de conteúdos (9 grandes áreas)
 data/fontes/manifesto.json  PDFs oficiais usados (com sha256)
 data/figuras-publicadas.json figura -> id no armazenamento do app
 pipeline/                 ferramentas de importação (python -m pipeline -h)

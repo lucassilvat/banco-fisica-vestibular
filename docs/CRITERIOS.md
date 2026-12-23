@@ -101,8 +101,12 @@ Convenções usadas na classificação de dezembro de 2026:
 - c = λf → Equação fundamental da ondulatória e, se for luz ou rádio, também Ondas Eletromagnéticas.
 - Decibel, altura, intensidade e timbre → Qualidades fisiológicas do som.
 - Órbita circular com a gravidade como resultante centrípeta → Dinâmica do Movimento Circular e Força (ou Campo) gravitacional.
-- Sem lugar na árvore, no nível mais próximo: lei de Hooke → Dinâmica; energia do fóton (E = hf) → Moderna; cor de
-  objetos → Ótica › Reflexão; tensão superficial → Fluidos. Análise dimensional e o que não cabe em nenhuma área → Outros.
+- Força Elástica: quando a lei de Hooke é usada. Se só entra a energia armazenada, → Energia potencial elástica.
+- Vetores (Fundamentos): quando é preciso somar ou decompor vetores (forças, velocidades, campos, quantidades de movimento)
+  ou achar o ângulo entre eles. Não entra só por equilibrar forças numa reta (T = P) nem só pela regra da mão direita.
+- Análise Dimensional (Fundamentos): quando se pede a unidade ou a dimensão de uma grandeza. Converter unidades não conta.
+- Sem lugar na árvore, no nível mais próximo: energia do fóton (E = hf) → Moderna; cor de objetos → Ótica › Reflexão.
+  O que não cabe em nenhuma área → Outros.
 
 ## Resolução
 

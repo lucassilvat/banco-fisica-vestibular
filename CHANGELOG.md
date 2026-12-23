@@ -6,8 +6,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
 ## v3.0.0 — 2026-12-23
 
-- **Nova árvore de conteúdos**, definida pelo Lucas: 8 grandes áreas (Mecânica, Eletricidade, Magnetismo/Eletromagnetismo,
-  Termologia, Ótica, Ondulatória, Moderna e Outros), 189 classificadores em até 5 níveis. Substitui os 151 tópicos.
+- **Nova árvore de conteúdos**, definida pelo Lucas: 9 grandes áreas (Fundamentos, Mecânica, Eletricidade, Magnetismo/Eletromagnetismo,
+  Termologia, Ótica, Ondulatória, Moderna e Outros), 194 classificadores em até 5 níveis. Substitui os 151 tópicos.
 - **As 646 questões foram reclassificadas do zero**, uma a uma, com o conceito necessário para resolver e no nível mais
   baixo da árvore que se aplica. Enunciados, gabaritos, resoluções e animações não mudaram.
 - App e site: filtro em árvore, que abre e fecha por nível; marcar um item traz também tudo o que está abaixo dele.

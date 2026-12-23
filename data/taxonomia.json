@@ -2,6 +2,20 @@
   "versao": 2,
   "arvore": [
     {
+      "id": "fundamentos",
+      "nome": "Fundamentos",
+      "filhos": [
+        {
+          "id": "fundamentos.analise-dimensional",
+          "nome": "Análise Dimensional"
+        },
+        {
+          "id": "fundamentos.vetores",
+          "nome": "Vetores"
+        }
+      ]
+    },
+    {
       "id": "mecanica",
       "nome": "Mecânica",
       "filhos": [
@@ -75,6 +89,10 @@
           "id": "mecanica.dinamica",
           "nome": "Dinâmica",
           "filhos": [
+            {
+              "id": "mecanica.dinamica.forca-elastica",
+              "nome": "Força Elástica"
+            },
             {
               "id": "mecanica.dinamica.graficos",
               "nome": "Gráficos"
@@ -241,6 +259,10 @@
           "id": "mecanica.fluidos",
           "nome": "Fluidos",
           "filhos": [
+            {
+              "id": "mecanica.fluidos.tensao-superficial",
+              "nome": "Tensão Superficial"
+            },
             {
               "id": "mecanica.fluidos.hidrostatica",
               "nome": "Hidrostática",
@@ -418,24 +440,24 @@
                 {
                   "id": "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
                   "nome": "Paralelo"
-                },
-                {
-                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.medidores-eletricos",
-                  "nome": "Medidores Elétricos"
-                },
-                {
-                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.geradores-eletricos",
-                  "nome": "Geradores Elétricos"
-                },
-                {
-                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.receptores-eletricos",
-                  "nome": "Receptores Elétricos"
-                },
-                {
-                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.leis-de-kirchhoff",
-                  "nome": "Leis de Kirchhoff"
                 }
               ]
+            },
+            {
+              "id": "eletricidade.eletrodinamica.medidores-eletricos",
+              "nome": "Medidores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.geradores-eletricos",
+              "nome": "Geradores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.receptores-eletricos",
+              "nome": "Receptores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.leis-de-kirchhoff",
+              "nome": "Leis de Kirchhoff"
             }
           ]
         }
@@ -585,25 +607,23 @@
             },
             {
               "id": "termologia.termodinamica.trabalho-numa-transformacao",
-              "nome": "Trabalho numa transformação",
+              "nome": "Trabalho numa transformação"
+            },
+            {
+              "id": "termologia.termodinamica.primeira-lei-da-termodinamica",
+              "nome": "Primeira Lei da Termodinâmica"
+            },
+            {
+              "id": "termologia.termodinamica.segunda-lei-da-termodinamica",
+              "nome": "Segunda Lei da Termodinâmica"
+            },
+            {
+              "id": "termologia.termodinamica.maquinas-termicas-e-frigorificas",
+              "nome": "Máquinas térmicas e frigoríficas",
               "filhos": [
                 {
-                  "id": "termologia.termodinamica.trabalho-numa-transformacao.primeira-lei-da-termodinamica",
-                  "nome": "Primeira Lei da Termodinâmica"
-                },
-                {
-                  "id": "termologia.termodinamica.trabalho-numa-transformacao.segunda-lei-da-termodinamica",
-                  "nome": "Segunda Lei da Termodinâmica"
-                },
-                {
-                  "id": "termologia.termodinamica.trabalho-numa-transformacao.maquinas-termicas-e-frigorificas",
-                  "nome": "Máquinas térmicas e frigoríficas",
-                  "filhos": [
-                    {
-                      "id": "termologia.termodinamica.trabalho-numa-transformacao.maquinas-termicas-e-frigorificas.ciclo-de-carnot",
-                      "nome": "Ciclo de Carnot"
-                    }
-                  ]
+                  "id": "termologia.termodinamica.maquinas-termicas-e-frigorificas.ciclo-de-carnot",
+                  "nome": "Ciclo de Carnot"
                 }
               ]
             },
