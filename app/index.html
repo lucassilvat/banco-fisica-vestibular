@@ -149,8 +149,14 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .rev-opt[aria-checked="true"].comentada { background: var(--mark); color: #fff; border-color: var(--mark); }
 .rev-opt[aria-checked="true"].aprovada { background: var(--ok); color: #fff; border-color: var(--ok); }
 .rev-panel textarea { width: 100%; border: 1px solid var(--line); border-radius: var(--r); background: var(--paper); padding: 8px; resize: vertical; }
+.rev-hist { display: grid; gap: 8px; }
+.rev-hist .rev-tit, .rev-hist .note { margin: 0; }
+.rev-com { border: 1px solid var(--line); border-left: 3px solid var(--mark); border-radius: var(--r); background: var(--paper); padding: 8px 10px; }
+.rev-com.claude { border-left-color: var(--accent); }
+.rev-com-cab { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 0.82rem; color: var(--muted); }
+.rev-com-cab b { color: var(--ink); }
+.rev-com p { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .rev-acoes { display: flex; align-items: center; gap: 10px; }
-.rev-ok { color: var(--ok); font-weight: 600; font-size: 0.85rem; }
 .btn.anim-btn::before { content: "▶"; font-size: 0.75em; margin-right: 7px; }
 .ap-overlay { position: fixed; inset: 0; background: rgba(10, 14, 20, .6); z-index: 30; display: flex; align-items: center; justify-content: center; padding: 12px; }
 .ap { background: var(--paper); color: var(--ink); width: min(1180px, 100%); max-height: 100%; border-radius: 10px; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
@@ -303,8 +309,11 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 <script>
 /* Resoluções animadas (v2.14.0): o site público (GitHub Pages) só recebe em animacoes.json as
    aprovadas pelo Lucas; no app do Claude (modo revisão, só o dono) aparecem todas, com a
-   seleção Não revisada / Comentada / Aprovada e um comentário, gravados na coleção "revisoes". */
-let REVISAO = false, revDb = null;
+   seleção Não revisada / Comentada / Aprovada (coleção "revisoes") e o histórico de comentários
+   (coleção "comentarios", v2.38.0: um documento por comentário, com questao, autor, texto e
+   criadoEm). O autor é o id do usuário no artefato, nunca o nome, ou "claude". O campo
+   "comentario" de "revisoes" repete só o último, para a importação do pipeline. */
+let REVISAO = false, revDb = null, revUser = null;
 const REV_ESTADOS = [["nao-revisada", "Não revisada"], ["comentada", "Comentada"], ["aprovada", "Aprovada"]];
 const revEstado = id => (state.rev.get(id) || {}).estado || "nao-revisada";
 const AREAS = [
@@ -329,7 +338,7 @@ const TOPIC = new Map();
 AREAS.forEach(([area, list]) => list.forEach(name => TOPIC.set(slug(name), { name, area })));
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const $ = id => document.getElementById(id);
-const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "" };
+const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null };
 
 function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -607,20 +616,60 @@ function revSalvar(id, mudanca) {
   return Promise.resolve(false);
 }
 
+// Histórico de comentários: um documento por comentário, para que vários professores possam
+// comentar a mesma resolução sem um apagar o texto do outro.
+async function revComentar(id, texto) {
+  const novo = { questao: id, autor: state.eu || "", texto, criadoEm: new Date().toISOString() };
+  try { await revDb.collection("comentarios").add(novo); }
+  catch (e) { toast("Não consegui salvar o comentário."); return false; }
+  const mud = { comentario: texto };
+  if (revEstado(id) === "nao-revisada") mud.estado = "comentada";
+  await revSalvar(id, mud);
+  return true;
+}
+const revAutor = a => a === "claude" ? "Claude" : state.nomes.get(a) || (a && a === state.eu ? "Você" : "Autor não identificado");
+function revData(c) {
+  const d = new Date(c.criadoEm); if (isNaN(d)) return "sem data";
+  const dia = d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
+  // dataAproximada: comentários anteriores à v2.38.0 cujo horário exato não ficou registrado.
+  return c.dataAproximada ? "por volta de " + dia : dia + ", " + d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+}
+function revHist(id) {
+  const lista = state.coment.get(id) || [];
+  return el("div", { class: "rev-hist", id: "revHist" },
+    el("div", { class: "rev-tit", text: lista.length ? `Comentários (${lista.length})` : "Comentários" }),
+    lista.length ? lista.map(c => el("article", { class: "rev-com" + (c.autor === "claude" ? " claude" : "") },
+      el("div", { class: "rev-com-cab" }, el("b", { text: revAutor(c.autor) }), el("time", { datetime: c.criadoEm, text: revData(c) })),
+      el("p", { text: c.texto }))) : el("p", { class: "note", text: "Nenhum comentário ainda." }));
+}
+// Só a lista é trocada: o texto que está sendo digitado e a animação aberta não são tocados.
+function revAtualizarHist() { const h = $("revHist"); if (h && state.cur) h.replaceWith(revHist(state.cur)); }
+function revReceber(docs) {
+  const m = new Map();
+  docs.forEach(d => { const c = d.data(); if (!m.has(c.questao)) m.set(c.questao, []); m.get(c.questao).push(c); });
+  m.forEach(l => l.sort((a, b) => String(a.criadoEm).localeCompare(String(b.criadoEm))));
+  state.coment = m; revAtualizarHist();
+  // Os nomes são resolvidos a cada leitura; no banco fica só o id.
+  const ids = [...new Set([...m.values()].flat().map(c => c.autor))].filter(a => a && a !== "claude" && !state.nomes.has(a));
+  if (revUser) for (let i = 0; i < ids.length; i += 50) revUser.profiles(ids.slice(i, i + 50)).then(ps => {
+    ids.forEach(a => { if (ps[a] && ps[a].name) state.nomes.set(a, ps[a].name); }); revAtualizarHist(); }, () => {});
+}
+
 function revPanel(q) {
-  const id = q._id, r = state.rev.get(id) || {};
+  const id = q._id;
   const box = el("div", { class: "rev-panel" });
   const grupo = el("div", { class: "rev-opts", role: "radiogroup", "aria-label": "Situação da resolução animada" });
   REV_ESTADOS.forEach(([k, t]) => grupo.append(el("button", { type: "button", role: "radio", class: "rev-opt " + k, "aria-checked": revEstado(id) === k ? "true" : "false", text: t,
     onclick: () => { revSalvar(id, { estado: k }); renderViewer(); } })));
-  const ta = el("textarea", { rows: "3", placeholder: "Comentário sobre a animação (o que ajustar, o que está confuso…)", "aria-label": "Comentário sobre a resolução animada" });
-  ta.value = r.comentario || "";
-  const ok = el("span", { class: "rev-ok", text: "" });
-  const salvar = el("button", { class: "btn", type: "button", text: "Salvar comentário", onclick: async () => {
-    const mud = { comentario: ta.value.trim() };
-    if (mud.comentario && revEstado(id) === "nao-revisada") mud.estado = "comentada";
-    const feito = await revSalvar(id, mud); ok.textContent = feito ? "Salvo" : ""; if (mud.estado) renderViewer(); } });
-  box.append(el("div", { class: "rev-tit", text: "Revisão da resolução animada" }), grupo, ta, el("div", { class: "rev-acoes" }, salvar, ok));
+  const ta = el("textarea", { rows: "3", placeholder: "Novo comentário sobre a animação (o que ajustar, o que está confuso…)", "aria-label": "Novo comentário sobre a resolução animada" });
+  ta.value = state.rascunho.get(id) || "";
+  ta.addEventListener("input", () => state.rascunho.set(id, ta.value));
+  const salvar = el("button", { class: "btn", type: "button", text: "Adicionar comentário", onclick: async () => {
+    const texto = ta.value.trim(); if (!texto) { ta.focus(); return; }
+    salvar.disabled = true;
+    if (await revComentar(id, texto)) { state.rascunho.delete(id); ta.value = ""; toast("Comentário adicionado."); renderViewer(); }
+    salvar.disabled = false; } });
+  box.append(el("div", { class: "rev-tit", text: "Revisão da resolução animada" }), grupo, revHist(id), ta, el("div", { class: "rev-acoes" }, salvar));
   return box;
 }
 
@@ -2172,7 +2221,10 @@ renderAll();
   fetch("animacoes.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).then(j => { animArq = Object.entries(j || {}); juntar(); }).catch(() => {});
   db.collection("animacoes").onSnapshot(snap => { animDb = snap.docs.map(d => [d.id, d.data()]); juntar(); }, () => {});
   // Modo revisão: o app no Claude é só do Lucas; as revisões ficam na coleção "revisoes".
+  // Os comentários ficam na coleção "comentarios", com o id de quem escreveu.
   REVISAO = true; revDb = db;
+  db.collection("comentarios").onSnapshot(snap => revReceber(snap.docs), () => toast("Não consegui carregar os comentários."));
+  c.use("user").then(async u => { if (!u) return; revUser = u; state.eu = await u.id(); revReceber([...state.coment.values()].flat().map(x => ({ data: () => x }))); }).catch(() => {});
   db.collection("revisoes").onSnapshot(snap => { state.rev = new Map(snap.docs.map(d => [d.id, d.data()])); if (state.ready && !/TEXTAREA/.test(document.activeElement.tagName)) renderViewer(); }, () => {});
 })();
 </script>
