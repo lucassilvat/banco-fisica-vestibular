@@ -1,0 +1,549 @@
+{
+  "id": "einstein-2027-prova-ii-q03",
+  "formato": "aula",
+  "titulo": "A pedra solta da ponte",
+  "conceitos": [
+    "Queda livre",
+    "Conservação da energia mecânica"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 410,
+      "elementos": {
+        "ponte": [
+          {
+            "t": "ret",
+            "x": 20,
+            "y": 360.0,
+            "w": 440,
+            "h": 46,
+            "cor": "#a9d4ee"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                20,
+                360.0
+              ],
+              [
+                460,
+                360.0
+              ]
+            ],
+            "cor": "#2a6fb0",
+            "larg": 3
+          },
+          {
+            "t": "caminho",
+            "d": "M20,150 Q240,96 460,150 L460,172 Q240,118 20,172 Z",
+            "cor": "#111111",
+            "larg": 2.5,
+            "preench": "#e3ddd2"
+          },
+          {
+            "t": "ret",
+            "x": 70,
+            "y": 150,
+            "w": 26,
+            "h": 224.0,
+            "cor": "#e3ddd2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "ret",
+            "x": 384,
+            "y": 150,
+            "w": 26,
+            "h": 224.0,
+            "cor": "#e3ddd2",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 40,
+            "y": 390.0,
+            "txt": "rio",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
+        ],
+        "h30": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                196,
+                48
+              ],
+              [
+                288,
+                48
+              ]
+            ],
+            "cor": "#c8321e",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              206,
+              48
+            ],
+            "para": [
+              206,
+              360.0
+            ],
+            "cor": "#c8321e",
+            "txt": "30 m",
+            "rot_em": [
+              196,
+              254.0
+            ],
+            "ancora": "end"
+          }
+        ],
+        "pedra": [
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 48,
+            "r": 9,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          }
+        ],
+        "p0": [
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 48,
+            "r": 9,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 316,
+            "y": 53,
+            "txt": "v_{0} = 0",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "d20": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                48
+              ],
+              [
+                374,
+                48
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                290,
+                256.0
+              ],
+              [
+                374,
+                256.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              362,
+              48
+            ],
+            "para": [
+              362,
+              256.0
+            ],
+            "cor": "#2a6fb0",
+            "txt": "20 m",
+            "rot_em": [
+              354,
+              209.0
+            ],
+            "ancora": "end"
+          }
+        ],
+        "ph": [
+          {
+            "t": "circ",
+            "x": 300,
+            "y": 256.0,
+            "r": 9,
+            "cor": "#c8321e",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              252.0
+            ],
+            "para": [
+              320,
+              302.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 332,
+            "y": 298.0,
+            "txt": "v",
+            "tam": 18,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
+        ],
+        "b0": [
+          {
+            "t": "ret",
+            "x": 500,
+            "y": 38,
+            "w": 44,
+            "h": 156,
+            "cor": "#8fc3a0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 522,
+            "y": 120,
+            "txt": "E_{p}",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 554,
+            "y": 120,
+            "txt": "início",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "b1": [
+          {
+            "t": "ret",
+            "x": 500,
+            "y": 228,
+            "w": 44,
+            "h": 104,
+            "cor": "#f0b27a",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 522,
+            "y": 286,
+            "txt": "E_{c}",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 500,
+            "y": 332,
+            "w": 44,
+            "h": 52,
+            "cor": "#8fc3a0",
+            "borda": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "texto",
+            "x": 522,
+            "y": 363,
+            "txt": "E_{p}",
+            "tam": 17,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 554,
+            "y": 300,
+            "txt": "instante",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "texto",
+            "x": 554,
+            "y": 318,
+            "txt": "pedido",
+            "tam": 14,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ]
+      },
+      "animacoes": {
+        "cai": {
+          "alvo": "pedra",
+          "tipo": "trajeto",
+          "pontos": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              208.0
+            ]
+          ],
+          "duracao": 2,
+          "acelerado": true,
+          "pausa": 1
+        }
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Item a e item b",
+      "telas": [
+        {
+          "titulo": "Item a: o tempo de queda",
+          "cena": {
+            "mostrar": [
+              "ponte",
+              "h30",
+              "d20",
+              "pedra"
+            ],
+            "animar": [
+              "cai"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "a",
+              "html": "a velocidade escalar média dessa pedra nos primeiros 20 m de sua queda."
+            },
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A pedra parte do repouso e cai com aceleração <i>g</i>. Para os primeiros 20 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta s = v_{0}\\, t + \\dfrac{g\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "20 = 0 + \\dfrac{10\\, t^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "20 = 5\\, t^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "t^{2} = 4"
+            },
+            {
+              "t": "eq",
+              "tex": "t = 2\\ \\text{s}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item a: a velocidade média",
+          "cena": {
+            "mostrar": [
+              "ponte",
+              "h30",
+              "d20",
+              "pedra"
+            ],
+            "animar": [
+              "cai"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> A velocidade escalar média é a distância percorrida dividida pelo tempo:"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{\\Delta s}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = \\dfrac{20}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "v_{m} = 10\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item a: 10 m/s.</b>"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a energia mecânica",
+          "cena": {
+            "mostrar": [
+              "ponte",
+              "h30",
+              "p0",
+              "b0",
+              "b1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "alternativa",
+              "letra": "b",
+              "html": "a velocidade escalar dessa pedra no instante em que sua energia potencial gravitacional, em relação à superfície da água do rio, for igual à metade de sua energia cinética."
+            },
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Sem resistência do ar, a energia mecânica se conserva. No início, a pedra está em repouso e só há energia potencial gravitacional:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = m\\, g\\, h"
+            },
+            {
+              "t": "texto",
+              "html": "A altura <i>h</i> é medida a partir da superfície da água. No início, <i>h</i> = 30 m:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{m} = m\\, g \\cdot 30"
+            },
+            {
+              "t": "texto",
+              "html": "No instante pedido, a energia potencial é metade da cinética:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{p} = \\dfrac{E_{c}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{m} = E_{p} + E_{c}"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{m} = \\dfrac{E_{c}}{2} + E_{c} = \\dfrac{3\\, E_{c}}{2}"
+            }
+          ]
+        },
+        {
+          "titulo": "Item b: a velocidade",
+          "cena": {
+            "mostrar": [
+              "ponte",
+              "h30",
+              "ph",
+              "b0",
+              "b1"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Igualando a energia mecânica do início à do instante pedido:"
+            },
+            {
+              "t": "eq",
+              "tex": "m\\, g \\cdot 30 = \\dfrac{3}{2} \\cdot E_{c}"
+            },
+            {
+              "t": "texto",
+              "html": "A energia cinética é:"
+            },
+            {
+              "t": "eq",
+              "tex": "E_{c} = \\dfrac{m\\, v^{2}}{2}"
+            },
+            {
+              "t": "texto",
+              "html": "Substituindo:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\marca{a}{m} \\cdot 10 \\cdot 30 = \\dfrac{3}{2} \\cdot \\dfrac{\\marca{b}{m}\\, v^{2}}{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "300 = \\dfrac{3\\, v^{2}}{4}",
+              "cancelar": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = \\dfrac{300 \\cdot 4}{3}"
+            },
+            {
+              "t": "eq",
+              "tex": "v^{2} = 400"
+            },
+            {
+              "t": "eq",
+              "tex": "v = 20\\ \\text{m/s}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>Resposta do item b: 20 m/s.</b>"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Tela 3: a energia mecânica inicial já aparece com o valor substituído (m g · 30). Enunciar antes a fórmula da energia potencial, Ep = m g h, dizer que h é medido a partir da água e só então substituir h = 30 m. Na tela 4, colocar Ec = m v²/2 em uma linha própria da lousa, em vez de no meio do texto.",
+    "atualizadoEm": "2026-12-23T01:08:48.695Z"
+  }
+}

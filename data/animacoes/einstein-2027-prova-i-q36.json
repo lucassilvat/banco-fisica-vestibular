@@ -1,0 +1,613 @@
+{
+  "id": "einstein-2027-prova-i-q36",
+  "formato": "aula",
+  "titulo": "A bermuda no varal",
+  "conceitos": [
+    "Equilíbrio do ponto material",
+    "Decomposição de forças"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 375,
+      "elementos": {
+        "paredes": [
+          {
+            "t": "ret",
+            "x": 92,
+            "y": 30,
+            "w": 28,
+            "h": 330,
+            "cor": "#cf9560",
+            "borda": "#111111"
+          },
+          {
+            "t": "ret",
+            "x": 520,
+            "y": 30,
+            "w": 28,
+            "h": 330,
+            "cor": "#cf9560",
+            "borda": "#111111"
+          }
+        ],
+        "corda": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                89.5
+              ],
+              [
+                320,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                520,
+                89.5
+              ],
+              [
+                320,
+                205
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "circ",
+            "x": 120,
+            "y": 89.5,
+            "r": 5,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 520,
+            "y": 89.5,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "ang": [
+          {
+            "t": "angulo",
+            "centro": [
+              120,
+              89.5
+            ],
+            "de": 30,
+            "ate": 90,
+            "r": 34,
+            "cor": "#e08a1e",
+            "rotulo": "60º",
+            "dist": 22
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              520,
+              89.5
+            ],
+            "de": 90,
+            "ate": 150,
+            "r": 34,
+            "cor": "#e08a1e",
+            "rotulo": "60º",
+            "dist": 22
+          }
+        ],
+        "ber": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                205
+              ],
+              [
+                320,
+                222
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                272,
+                250
+              ],
+              [
+                320,
+                222
+              ],
+              [
+                368,
+                250
+              ],
+              [
+                272,
+                250
+              ]
+            ],
+            "cor": "#8a5a2b",
+            "larg": 5
+          },
+          {
+            "t": "caminho",
+            "d": "M276.0,254.0 L364.0,254.0 L376.0,330.0 L326.0,334.0 L320.0,290.0 L314.0,334.0 L264.0,330.0 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#3f6fae"
+          }
+        ],
+        "f": [
+          {
+            "t": "seta",
+            "de": [
+              320,
+              205
+            ],
+            "para": [
+              233.4,
+              155.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              235.39745962155615,
+              137.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              205
+            ],
+            "para": [
+              406.6,
+              155.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              404.60254037844385,
+              137.0
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              205
+            ],
+            "para": [
+              320,
+              305
+            ],
+            "cor": "peso",
+            "larg": 4.5,
+            "rotulo": "P",
+            "rot_em": [
+              332,
+              297
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 205,
+            "r": 5,
+            "cor": "#111111"
+          }
+        ],
+        "fw": [
+          {
+            "t": "seta",
+            "de": [
+              120,
+              89.5
+            ],
+            "para": [
+              206.6,
+              139.5
+            ],
+            "cor": "#c8321e",
+            "larg": 5,
+            "rotulo": "F",
+            "rot_em": [
+              200.60254037844385,
+              117.5299461620748
+            ]
+          },
+          {
+            "t": "seta",
+            "de": [
+              520,
+              89.5
+            ],
+            "para": [
+              433.4,
+              139.5
+            ],
+            "cor": "#c8321e",
+            "larg": 5,
+            "rotulo": "F",
+            "rot_em": [
+              439.39745962155615,
+              117.5299461620748
+            ],
+            "ancora": "end"
+          }
+        ],
+        "dec": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                60,
+                34.9
+              ],
+              [
+                320,
+                185
+              ],
+              [
+                580,
+                34.9
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                185
+              ],
+              [
+                320,
+                60
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190.1,
+                185
+              ],
+              [
+                190.1,
+                110.0
+              ],
+              [
+                320,
+                110.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                449.9,
+                185
+              ],
+              [
+                449.9,
+                110.0
+              ],
+              [
+                320,
+                110.0
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              185
+            ],
+            "de": 270,
+            "ate": 330,
+            "r": 34,
+            "cor": "#e08a1e",
+            "rotulo": "60º",
+            "dist": 24
+          },
+          {
+            "t": "angulo",
+            "centro": [
+              320,
+              185
+            ],
+            "de": 210,
+            "ate": 270,
+            "r": 34,
+            "cor": "#e08a1e",
+            "rotulo": "60º",
+            "dist": 24
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              185
+            ],
+            "para": [
+              190.1,
+              110.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              188.1,
+              90.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              185
+            ],
+            "para": [
+              190.1,
+              185
+            ],
+            "cor": "#7a3fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "sub": "x",
+            "rot_em": [
+              212.1,
+              215
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              316,
+              185
+            ],
+            "para": [
+              316,
+              110.0
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "T",
+            "sub": "y",
+            "rot_em": [
+              307,
+              98.0
+            ],
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              185
+            ],
+            "para": [
+              449.9,
+              110.0
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "rot_em": [
+              451.9,
+              90.0
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              185
+            ],
+            "para": [
+              449.9,
+              185
+            ],
+            "cor": "#7a3fb0",
+            "larg": 4.5,
+            "rotulo": "T",
+            "sub": "x",
+            "rot_em": [
+              427.9,
+              215
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              324,
+              185
+            ],
+            "para": [
+              324,
+              110.0
+            ],
+            "cor": "#1f8a3a",
+            "larg": 4.5,
+            "rotulo": "T",
+            "sub": "y",
+            "rot_em": [
+              333,
+              98.0
+            ],
+            "ancora": "start"
+          },
+          {
+            "t": "seta",
+            "de": [
+              320,
+              185
+            ],
+            "para": [
+              320,
+              335
+            ],
+            "cor": "peso",
+            "larg": 4.5,
+            "rotulo": "P",
+            "rot_em": [
+              332,
+              327
+            ]
+          },
+          {
+            "t": "circ",
+            "x": 320,
+            "y": 185,
+            "r": 6,
+            "cor": "#111111"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Decomposição da tração",
+      "telas": [
+        {
+          "titulo": "As forças no cabide",
+          "cena": {
+            "mostrar": [
+              "paredes",
+              "corda",
+              "ang",
+              "f"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> No ponto em que o cabide se apoia na corda agem três forças: o peso \\(\\vec{P}\\) e as trações \\(\\vec{T}\\) dos dois lados da corda, iguais pela simetria."
+            },
+            {
+              "t": "eq",
+              "tex": "P = m\\, g"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 1,2 \\cdot 10 = 12\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "O equilíbrio",
+          "cena": {
+            "mostrar": [
+              "dec"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Cada trecho da corda faz 60º com a vertical, como nas paredes (ângulos alternos internos). A componente vertical de cada tração é o cateto adjacente a esse ângulo:"
+            },
+            {
+              "t": "eq",
+              "tex": "T_{y} = T \\cdot \\cos 60^\\circ"
+            },
+            {
+              "t": "texto",
+              "html": "Na <b>horizontal</b>, as componentes \\(\\vec{T}_{x}\\) das duas trações são iguais e opostas: elas se anulam. Por isso, basta o equilíbrio na vertical."
+            },
+            {
+              "t": "texto",
+              "html": "Na <b>vertical</b>, cada trecho da corda contribui com uma componente \\(\\vec{T}_{y}\\). As duas juntas equilibram o peso:"
+            },
+            {
+              "t": "eq",
+              "tex": "2\\, T_{y} = P"
+            },
+            {
+              "t": "eq",
+              "tex": "2 \\cdot T \\cdot 0,50 = 12"
+            },
+            {
+              "t": "eq",
+              "tex": "T = 12\\ \\text{N}"
+            }
+          ]
+        },
+        {
+          "titulo": "A força nas paredes",
+          "cena": {
+            "mostrar": [
+              "paredes",
+              "corda",
+              "ber",
+              "fw"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> A corda tem massa desprezível: a tração é a mesma em toda ela. Em cada parede, a corda puxa com força de intensidade igual à tração:"
+            },
+            {
+              "t": "eq",
+              "tex": "F = T = 12\\ \\text{N}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Tela 2: falta dizer o que acontece na horizontal. Mostrar também as componentes horizontais das duas trações e explicar que são iguais e opostas, então se anulam; por isso basta o equilíbrio na vertical. No desenho só aparece uma componente vertical: indicar que cada trecho da corda contribui com uma, o que justifica o 2 da conta.",
+    "atualizadoEm": "2026-12-23T01:02:24.269Z"
+  }
+}
