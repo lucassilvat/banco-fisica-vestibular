@@ -7,7 +7,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 ## v2.38.0 — 2026-12-22
 
 - Resoluções animadas no formato aula das 30 questões do Einstein 2023 a 2027 (Prova I, Q36–Q40, e Prova II, Q3, de
-  cada ano), em revisão pelo Lucas. São as primeiras questões discursivas com resolução animada: cada item abre com
+  cada ano), todas aprovadas pelo Lucas. São as primeiras questões discursivas com resolução animada: cada item abre com
   o seu texto literal e fecha com a resposta.
 - Animações onde ajudam: corda vibrando em 3 fusos (2023 Q39), veículo na rodovia (2023 Prova II), engrenagens do
   afiador (2024 Q36), caixa descendo a prancha (2024 Prova II), ponto da corda oscilando (2025 Q39), pêndulo (2025
