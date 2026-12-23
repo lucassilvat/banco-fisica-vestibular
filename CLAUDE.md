@@ -29,7 +29,8 @@ Responda e escreva documentação em português do Brasil.
 Antes de começar, leia `docs/HISTORICO-E-PENDENCIAS.md` (estado atual, links do app e do
 repositório, pendências). Siga `docs/WORKFLOW.md` (etapas 1–9). Comandos: `python -m pipeline -h`.
 Resoluções animadas: só as marcadas como Aprovada pelo Lucas (coleção `revisoes` do app) vão
-para o site público; antes de cada pull request, importar as revisões (ver `docs/ANIMACOES.md`).
+para o site público; antes de cada pull request, importar as revisões (ver `docs/ANIMACOES.md`)
+e as classificações que o Lucas mudou no app (`docs/WORKFLOW.md`, etapa 9).
 Antes de produzir ou corrigir resoluções animadas, ler a seção "Diretrizes das revisões do Lucas"
 de `docs/ANIMACOES.md` e conferir cada item antes de publicar.
 Resolução animada já **Aprovada** não se altera direto: sugerir a mudança ao Lucas e esperar o
@@ -41,7 +42,7 @@ PDF é só rascunho (fórmulas e frações saem embaralhadas).
 ## Mapa do projeto
 
 - `data/questoes/` fonte da verdade (um JSON por questão); `data/figuras/` recortes PNG
-- `data/taxonomia.json` tópicos; `data/fontes/manifesto.json` PDFs oficiais
+- `data/taxonomia.json` árvore de conteúdos; `data/fontes/manifesto.json` PDFs oficiais
 - `pipeline/` ferramentas (segmentar, triagem, renderizar, rascunho, figuras, verificar, publicar, painel)
 - `app/index.html` código do app publicado como artefato
 - `fontes/` e `trabalho/` ficam fora do git

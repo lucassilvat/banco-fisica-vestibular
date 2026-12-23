@@ -79,11 +79,30 @@ Não entra questão em que a Física só aparece como cenário e não é usada n
 incluir (ex.: Fuvest 2020 Q2, Q8, Q11; 2023 Q71). As da Unicamp que ficaram de fora
 (2020 Q45 a Q48, 2021 Biológicas e Saúde Q33, 2027 Q25) continuam em aberto até nova decisão.
 
-## Tópicos
+## Conteúdos (classificação)
 
-- Só ids existentes em `data/taxonomia.json`. Para criar um tópico novo, edite a
-  taxonomia (o `id` é gerado do nome) e o array `AREAS` em `app/index.html`.
-- De 1 a 4 tópicos, do mais central ao acessório. Em interdisciplinares, só os físicos.
+A árvore de `data/taxonomia.json` foi definida pelo Lucas (v3.0.0). O campo `topicos` da questão guarda ids dela.
+Regras dele:
+
+1. O conceito precisa ser **necessário para resolver** a questão; o que é periférico não classifica.
+2. Uma questão pode ter mais de um classificador.
+3. Classificação em cascata: usar o nível mais baixo que se aplica; se não der, o mais próximo acima (Stevin sem vasos
+   comunicantes fica em "Teorema de Stevin"). Só o nível mais baixo é gravado; os de cima saem da árvore.
+4. Analisar questão a questão, sem herdar classificação anterior.
+5. O Lucas pode acrescentar e excluir classificações e criar classificadores no app de revisão; o que ele muda vale mais
+   que o repositório. O Claude não cria nem renomeia classificadores sem pedido: sugere.
+
+Convenções usadas na classificação de dezembro de 2026:
+
+- Equilíbrio de um ponto material (resultante nula) → Princípio da Inércia; corpo extenso → Torque e Equilíbrio.
+- Potência e energia de aparelho elétrico → Potência Elétrica; as demais → Energia › Potência.
+- Velocidade média pedida ou dada como média → Velocidade escalar média; velocidade constante → Movimento Uniforme;
+  composição de velocidades → Cinemática Vetorial.
+- c = λf → Equação fundamental da ondulatória e, se for luz ou rádio, também Ondas Eletromagnéticas.
+- Decibel, altura, intensidade e timbre → Qualidades fisiológicas do som.
+- Órbita circular com a gravidade como resultante centrípeta → Dinâmica do Movimento Circular e Força (ou Campo) gravitacional.
+- Sem lugar na árvore, no nível mais próximo: lei de Hooke → Dinâmica; energia do fóton (E = hf) → Moderna; cor de
+  objetos → Ótica › Reflexão; tensão superficial → Fluidos. Análise dimensional e o que não cabe em nenhuma área → Outros.
 
 ## Resolução
 

@@ -18,7 +18,7 @@ import re
 import subprocess
 from functools import lru_cache
 
-from .comum import FIG_RE, FIGURAS, RAIZ, STATUS, TIPOS, carregar_questoes, chave_prova, fonte_da_prova, ids_topicos, tipo_questao
+from .comum import FIG_RE, FIGURAS, RAIZ, STATUS, TIPOS, carregar_questoes, chave_prova, fonte_da_prova, ids_topicos, nos_taxonomia, tipo_questao
 
 MATH_RE = re.compile(r"\\\((.+?)\\\)")
 LATEX_CMDS = {
@@ -116,7 +116,8 @@ def checar(q: dict, topicos: set) -> tuple[list, list]:
         if not q.get("topicos"): erros.append("sem tópicos")
         if "_notas" in q: avisos.append("campo _notas ainda presente (apague ao revisar)")
     for t in q.get("topicos", []):
-        if t not in topicos: erros.append(f"tópico inexistente: {t}")
+        if t not in topicos: erros.append(f"conteúdo inexistente em data/taxonomia.json: {t}")
+    if len(set(q.get("topicos", []))) != len(q.get("topicos", [])): erros.append("conteúdo repetido em topicos")
     marcas = sorted({int(m) for m in FIG_RE.findall(q.get("enunciado", ""))})
     if marcas != list(range(1, len(q.get("figuras", [])) + 1)):
         erros.append(f"marcas [[figura N]] {marcas} não batem com {len(q.get('figuras', []))} arquivo(s)")
@@ -151,6 +152,11 @@ def checar(q: dict, topicos: set) -> tuple[list, list]:
 
 def executar(filtro: str | None = None, estrito: bool = False):
     topicos = ids_topicos(); n_err = n_av = 0; total = 0
+    vistos = set()
+    for n, pai, _ in nos_taxonomia():
+        if n["id"] in vistos: print(f"  ERRO   taxonomia.json: id repetido: {n['id']}"); n_err += 1
+        if pai and not n["id"].startswith(pai + "."): print(f"  ERRO   taxonomia.json: {n['id']} não começa pelo id do nó de cima ({pai})"); n_err += 1
+        vistos.add(n["id"])
     for f, q in carregar_questoes(filtro):
         total += 1
         erros, avisos = checar(q, topicos)

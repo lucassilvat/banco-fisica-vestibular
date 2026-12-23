@@ -4,8 +4,8 @@ import hashlib
 import json
 from collections import Counter
 
-from . import animacoes, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
-from .comum import DADOS, RAIZ, carregar_questoes, chave_prova, taxonomia
+from . import animacoes, classificacao, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
+from .comum import DADOS, RAIZ, carregar_questoes, chave_prova
 
 
 def nums(s: str) -> list[int]:
@@ -38,14 +38,7 @@ def painel(_):
     qs = [q for _, q in carregar_questoes()]
     print(f"{len(qs)} questões | status: {dict(Counter(q['status'] for q in qs))} | tipo: {dict(Counter(q.get('tipo', 'objetiva') for q in qs))}")
     print("por prova:", dict(sorted(Counter(f"{q['banca']} {q['ano']}{q.get('versao','')}" + (f" {q['edicao']}" if q.get('edicao') else "") for q in qs).items())))
-    uso = Counter(t for q in qs for t in q["topicos"])
-    vazios = []
-    for area in taxonomia()["areas"]:
-        n = sum(uso[t["id"]] for t in area["topicos"])
-        sem = [t["nome"] for t in area["topicos"] if not uso[t["id"]]]
-        vazios += sem
-        print(f"  {area['area']:<20} {n:>4} marcações | {len(sem)} tópico(s) sem questão")
-    print(f"{len(vazios)} tópicos ainda sem nenhuma questão (bom alvo para as próximas provas).")
+    classificacao.resumo()
 
 
 def main():
@@ -84,7 +77,10 @@ def main():
     x = s.add_parser("animacoes", help="resoluções animadas: verificar / preparar lotes / revisoes <arquivo> / resumo")
     x.add_argument("acao", choices=["verificar", "preparar", "revisoes", "resumo"]); x.add_argument("filtro", nargs="?")
     x.set_defaults(f=lambda a: animacoes.executar(a.acao, a.filtro))
-    x = s.add_parser("painel", help="cobertura do banco por prova e por tópico"); x.set_defaults(f=painel)
+    x = s.add_parser("classificacao", help="árvore de conteúdos: importar <classificacao> [<classificadores>] (do app de revisão) / resumo")
+    x.add_argument("acao", choices=["importar", "resumo"]); x.add_argument("args", nargs="*")
+    x.set_defaults(f=lambda a: classificacao.executar(a.acao, a.args))
+    x = s.add_parser("painel", help="cobertura do banco por prova e por conteúdo"); x.set_defaults(f=painel)
     a = p.parse_args(); a.f(a)
 
 

@@ -2,7 +2,8 @@
 
   python -m pipeline site [pasta]     (padrão: site/)
 
-Copia app/index.html, grava questoes.json, animacoes.json (roteiros das resoluções animadas) (só questões revisadas/publicadas, no mesmo
+Copia app/index.html, grava questoes.json, classificacao.json (árvore de conteúdos e
+classificação de cada questão), animacoes.json (roteiros das resoluções animadas) (só questões revisadas/publicadas, no mesmo
 formato do banco do app, com as figuras pelo nome do arquivo) e copia as figuras usadas
 para figuras/. O app detecta que está fora do Claude e lê esses arquivos.
 A pasta gerada fica fora do git; o GitHub Actions (.github/workflows/pages.yml) a
@@ -12,7 +13,7 @@ import json
 import shutil
 from pathlib import Path
 
-from . import animacoes
+from . import animacoes, classificacao
 from .comum import FIGURAS, RAIZ, carregar_questoes
 
 
@@ -49,6 +50,7 @@ def executar(destino: str = "site", revisao: bool = False):
              if a["status"] in ("revisado", "publicado") and a["id"] in ids
              and (revisao or animacoes.estado_revisao(a) == "aprovada")}
     (out / "animacoes.json").write_text(json.dumps(anims, ensure_ascii=False), encoding="utf-8")
+    (out / "classificacao.json").write_text(json.dumps(classificacao.documento_app(), ensure_ascii=False), encoding="utf-8")
     app = (RAIZ / "app" / "index.html").read_text(encoding="utf-8")
     if not app.lstrip().lower().startswith("<!doctype"):
         # Desde a v2.8.1 app/index.html já é um documento completo; este ramo só vale para versões

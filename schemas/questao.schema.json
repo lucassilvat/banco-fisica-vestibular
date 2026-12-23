@@ -33,7 +33,7 @@
       }
     },
     "resolucao": { "type": "string" },
-    "topicos": { "type": "array", "items": { "type": "string" }, "maxItems": 6 },
+    "topicos": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "ids da árvore data/taxonomia.json, só o nível mais baixo de cada ramo" },
     "status": { "enum": ["rascunho", "revisado", "publicado"] },
     "revisao": {
       "type": "object",
