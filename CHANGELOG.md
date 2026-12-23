@@ -4,7 +4,7 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
-## v2.38.0 — 2026-12-22
+## v2.39.0 — 2026-12-22
 
 - App de revisão: **histórico de comentários**. Cada comentário sobre uma resolução animada fica guardado, com
   data, hora e quem escreveu; um comentário novo não apaga mais o anterior. Preparado para vários professores.
@@ -13,6 +13,18 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 - Comentários existentes levados para o histórico (188, dos quais 14 já tinham sido sobrescritos no app e foram
   recuperados das versões do repositório). Os que não têm horário exato aparecem como "por volta de" uma data.
 - O site dos alunos não muda: os comentários só aparecem no app de revisão.
+
+## v2.38.0 — 2026-12-22
+
+- Resoluções animadas no formato aula das 30 questões do Einstein 2023 a 2027 (Prova I, Q36–Q40, e Prova II, Q3, de
+  cada ano), todas aprovadas pelo Lucas. São as primeiras questões discursivas com resolução animada: cada item abre com
+  o seu texto literal e fecha com a resposta.
+- Animações onde ajudam: corda vibrando em 3 fusos (2023 Q39), veículo na rodovia (2023 Prova II), engrenagens do
+  afiador (2024 Q36), caixa descendo a prancha (2024 Prova II), ponto da corda oscilando (2025 Q39), pêndulo (2025
+  Prova II), blocos na polia (2026 Q36), vaso em queda (2026 Prova II), pedra em queda (2027 Prova II). Dois métodos em 2025 Q40 e 2026 Q36.
+- Quinze resoluções corrigidas a partir dos comentários da revisão: 2023 Q37 e Q38; 2024 Q36, Q37 e Prova II; 2025
+  Q37, Q38 e Prova II; 2026 Q36, Q38, Q40 e Prova II; 2027 Q36, Q40 e Prova II. Segunda rodada: 2023 Prova II, 2025
+  Q37 e 2027 Q38.
 
 ## v2.37.0 — 2026-12-22
 

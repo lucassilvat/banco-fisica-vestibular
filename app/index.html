@@ -310,7 +310,7 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 /* Resoluções animadas (v2.14.0): o site público (GitHub Pages) só recebe em animacoes.json as
    aprovadas pelo Lucas; no app do Claude (modo revisão, só o dono) aparecem todas, com a
    seleção Não revisada / Comentada / Aprovada (coleção "revisoes") e o histórico de comentários
-   (coleção "comentarios", v2.38.0: um documento por comentário, com questao, autor, texto e
+   (coleção "comentarios", v2.39.0: um documento por comentário, com questao, autor, texto e
    criadoEm). O autor é o id do usuário no artefato, nunca o nome, ou "claude". O campo
    "comentario" de "revisoes" repete só o último, para a importação do pipeline. */
 let REVISAO = false, revDb = null, revUser = null;
@@ -631,7 +631,7 @@ const revAutor = a => a === "claude" ? "Claude" : state.nomes.get(a) || (a && a 
 function revData(c) {
   const d = new Date(c.criadoEm); if (isNaN(d)) return "sem data";
   const dia = d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
-  // dataAproximada: comentários anteriores à v2.38.0 cujo horário exato não ficou registrado.
+  // dataAproximada: comentários anteriores à v2.39.0 cujo horário exato não ficou registrado.
   return c.dataAproximada ? "por volta de " + dia : dia + ", " + d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
 }
 function revHist(id) {

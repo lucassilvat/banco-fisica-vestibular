@@ -1,0 +1,439 @@
+{
+  "id": "einstein-2024-prova-i-q39",
+  "formato": "aula",
+  "titulo": "A lente e o anteparo",
+  "conceitos": [
+    "Lentes esféricas",
+    "Vergência"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 375,
+      "elementos": {
+        "lente": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                15,
+                150
+              ],
+              [
+                628,
+                150
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5
+          },
+          {
+            "t": "caminho",
+            "d": "M150,40 Q176,150 150,260 Q124,150 150,40 Z",
+            "cor": "#111111",
+            "larg": 2,
+            "preench": "#bfe3f5"
+          },
+          {
+            "t": "circ",
+            "x": 150,
+            "y": 150,
+            "r": 3.5,
+            "cor": "#111111"
+          }
+        ],
+        "obj": [
+          {
+            "t": "seta",
+            "de": [
+              40.0,
+              150
+            ],
+            "para": [
+              40.0,
+              120
+            ],
+            "cor": "#2a6fb0",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 44.0,
+            "y": 108,
+            "txt": "objeto",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          }
+        ],
+        "foco": [
+          {
+            "t": "circ",
+            "x": 238.0,
+            "y": 150,
+            "r": 4.5,
+            "cor": "#1f8a3a"
+          },
+          {
+            "t": "texto",
+            "x": 240.0,
+            "y": 138,
+            "txt": "F′",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#1f8a3a"
+          }
+        ],
+        "cf": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                262
+              ],
+              [
+                150,
+                312
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                238.0,
+                158
+              ],
+              [
+                238.0,
+                312
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              304
+            ],
+            "para": [
+              238.0,
+              304
+            ],
+            "cor": "#1f8a3a",
+            "txt": "f = 40 cm",
+            "rot_em": [
+              248.0,
+              309
+            ],
+            "ancora": "start"
+          }
+        ],
+        "cp": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40.0,
+                158
+              ],
+              [
+                40.0,
+                344
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                150,
+                262
+              ],
+              [
+                150,
+                344
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              40.0,
+              336
+            ],
+            "para": [
+              150,
+              336
+            ],
+            "cor": "#111111",
+            "txt": "p = 50 cm",
+            "rot_em": [
+              95,
+              358
+            ]
+          }
+        ],
+        "img": [
+          {
+            "t": "seta",
+            "de": [
+              590.0,
+              150
+            ],
+            "para": [
+              590.0,
+              270
+            ],
+            "cor": "#c8321e",
+            "larg": 4.5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 598.0,
+            "y": 140,
+            "txt": "imagem",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "end"
+          }
+        ],
+        "raios": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                40.0,
+                120
+              ],
+              [
+                150,
+                120
+              ]
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5
+          },
+          {
+            "t": "seta",
+            "de": [
+              150,
+              120
+            ],
+            "para": [
+              590.0,
+              270
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              40.0,
+              120
+            ],
+            "para": [
+              590.0,
+              270
+            ],
+            "cor": "#e08a1e",
+            "larg": 2.5,
+            "vetor": false
+          }
+        ],
+        "cpl": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                590.0,
+                274
+              ],
+              [
+                590.0,
+                344
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              150,
+              336
+            ],
+            "para": [
+              590.0,
+              336
+            ],
+            "cor": "#c8321e",
+            "txt": "p′ = 200 cm",
+            "rot_em": [
+              370,
+              358
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Equação de Gauss",
+      "telas": [
+        {
+          "titulo": "A distância focal",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "obj",
+              "foco",
+              "cf",
+              "cp"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> A vergência é o inverso da distância focal. Com <i>V</i> em dioptrias, <i>f</i> sai em metros:"
+            },
+            {
+              "t": "eq",
+              "tex": "V = \\dfrac{1}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "2,5 = \\dfrac{1}{f}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = \\dfrac{1}{2,5} = 0,4\\ \\text{m}"
+            },
+            {
+              "t": "eq",
+              "tex": "f = 40\\ \\text{cm}"
+            }
+          ]
+        },
+        {
+          "titulo": "A posição da imagem",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "obj",
+              "foco",
+              "raios",
+              "img",
+              "cp",
+              "cpl"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Pela equação de Gauss, com <i>p</i> = 50 cm:"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{40} = \\marca{a}{\\dfrac{1}{50}} + \\dfrac{1}{p'}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{1}{40} - \\marca{a}{\\dfrac{1}{50}}",
+              "mover": [
+                "a"
+              ]
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{p'} = \\dfrac{5 - 4}{200} = \\dfrac{1}{200}"
+            },
+            {
+              "t": "eq",
+              "tex": "p' = 200\\ \\text{cm}"
+            },
+            {
+              "t": "texto",
+              "html": "<i>p</i>′ > 0: a imagem é <b>real</b> e pode ser projetada no anteparo."
+            }
+          ]
+        },
+        {
+          "titulo": "O aumento",
+          "cena": {
+            "mostrar": [
+              "lente",
+              "obj",
+              "foco",
+              "raios",
+              "img",
+              "cp",
+              "cpl"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> O aumento linear compara os tamanhos da imagem e do objeto:"
+            },
+            {
+              "t": "eq",
+              "tex": "A = -\\dfrac{p'}{p}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = -\\dfrac{200}{50}"
+            },
+            {
+              "t": "eq",
+              "tex": "A = -4"
+            },
+            {
+              "t": "texto",
+              "html": "O sinal negativo indica imagem invertida. Ela é <b>quatro vezes maior</b> que o objeto."
+            },
+            {
+              "t": "gabarito",
+              "letra": "A"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T22:30:59.586Z"
+  }
+}

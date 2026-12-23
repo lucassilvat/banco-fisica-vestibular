@@ -18,7 +18,7 @@ Q58 (gráfico v × t). Desde a v2.9.0 o trabalho segue por vestibular, ano a ano
 Unesp: 2026 completa (Q76–Q82) e 2025 completa (Q48, Q76–Q82, Q84, Q90).
 
 
-## Histórico de comentários (v2.38.0)
+## Histórico de comentários (v2.39.0)
 
 Coleção `comentarios` do banco do app, um documento por comentário (nada é sobrescrito):
 
@@ -28,7 +28,7 @@ Coleção `comentarios` do banco do app, um documento por comentário (nada é s
 | `autor` | id do usuário no artefato (nunca o nome, que o app busca na hora de mostrar) ou `"claude"` |
 | `texto` | texto puro, com quebras de linha |
 | `criadoEm` | data e hora em ISO 8601, UTC |
-| `dataAproximada` | `true` só nos comentários anteriores à v2.38.0 sem horário exato |
+| `dataAproximada` | `true` só nos comentários anteriores à v2.39.0 sem horário exato |
 
 - Para ler o que o Lucas pediu, consultar `comentarios` filtrando por `questao`, em ordem de `criadoEm`: vale o
   histórico inteiro, não só o último.
@@ -80,6 +80,8 @@ A resolução é dada como um professor faria na lousa:
 - **Resolução aprovada não se altera direto**: sugerir ao Lucas e esperar o aval; depois da mudança,
   ela volta à revisão.
 - Exemplo completo: `data/animacoes/unesp-2026-q81.json` (dois métodos, cancelamento e mover).
+- **Questões discursivas** (v2.38.0, Einstein Prova II): cada item começa com o seu texto literal (bloco `alternativa`,
+  letra `a` ou `b`) e termina com "Resposta do item a: ..." em negrito; sem bloco `gabarito`, só o `fim`.
 
 ## Diretrizes das revisões do Lucas
 
@@ -328,6 +330,27 @@ Revisões da Acafe 2021 e 2022 (dez/2026):
 - O que se quer descobrir não aparece no desenho antes da conclusão (sentido do campo externo, Verão 2022 Q34).
   Corrente induzida com setas em todo o circuito.
 - Dado do enunciado incompatível com os outros: resolver pelo caminho do gabarito e avisar (Inverno 2021 Q29).
+
+Revisões do Einstein 2023 a 2027 (dez/2026):
+
+- Volumes usados na conta aparecem pintados e rotulados no desenho (V<sub>0</sub> e ΔV), e o nível da água sobe na animação;
+  avisar o que se despreza, como a dilatação do recipiente (2023 Q37).
+- Espelho esférico: marcar C além de F e V; o raio que passa por C é prolongado até C, com seta. Objeto e imagem na mesma
+  posição, invertida: objeto em C, f = R/2 (2023 Q38).
+- Momentos: desenhar também a força aplicada no polo e dizer que ela tem braço zero (2024 Q37).
+- Tração é F<sub>tr</sub> quando T já nomeia outra coisa. A força pedida é desenhada no corpo em que age (2024 Prova II).
+- Passagem de sinal em linha própria: ΔU = 0 − τ, ΔU = −τ, sinal de τ, sinal de ΔU. Dizer que as grandezas têm sinais
+  opostos e concluir; não usar a expressão "menos com menos dá mais" (2025 Q37).
+- Informação tirada do enunciado: parafrasear o trecho, para o aluno saber onde ela está ("O enunciado informa que AB e
+  CD têm o mesmo comprimento L") (2023 Prova II).
+- Luz se representa só com raios, sem uma "bolinha" andando pelo raio (2027 Q38).
+- Resultante: primeiro as forças, depois a resultante no mesmo ponto, com rótulo (2025 Prova II).
+- Somar equações na lousa, com o cancelamento animado, e não só no texto (2026 Q36).
+- Imagem em espelho plano: o objeto sai refletido, inclusive os ponteiros de um relógio (2026 Q38).
+- Teste de possibilidades: mostrar também por que a outra opção não serve; quando a resposta já está definida, dar a dica
+  de prova (2026 Q40).
+- Índice que identifica sem ambiguidade: v<sub>João</sub>, não v<sub>J</sub>, com João e José na questão (2026 Prova II).
+- Equilíbrio em duas direções: dizer o que acontece na horizontal e desenhar as componentes das duas trações (2027 Q36).
 
 ### 7. Processo
 

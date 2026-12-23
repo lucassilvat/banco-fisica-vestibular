@@ -1,0 +1,331 @@
+{
+  "id": "einstein-2024-prova-i-q40",
+  "formato": "aula",
+  "titulo": "O tubarão e a pilha",
+  "conceitos": [
+    "Campo elétrico uniforme"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 410,
+      "elementos": {
+        "placas": [
+          {
+            "t": "ret",
+            "x": 190,
+            "y": 90,
+            "w": 14,
+            "h": 200,
+            "cor": "#a9b0b8",
+            "borda": "#111111"
+          },
+          {
+            "t": "ret",
+            "x": 436,
+            "y": 90,
+            "w": 14,
+            "h": 200,
+            "cor": "#a9b0b8",
+            "borda": "#111111"
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                190,
+                190
+              ],
+              [
+                120,
+                190
+              ],
+              [
+                120,
+                350
+              ],
+              [
+                315,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                450,
+                190
+              ],
+              [
+                520,
+                190
+              ],
+              [
+                520,
+                350
+              ],
+              [
+                325,
+                350
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                315,
+                330
+              ],
+              [
+                315,
+                370
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                325,
+                340
+              ],
+              [
+                325,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 5
+          },
+          {
+            "t": "texto",
+            "x": 296,
+            "y": 338,
+            "txt": "+",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 344,
+            "y": 338,
+            "txt": "−",
+            "tam": 18,
+            "negrito": true
+          },
+          {
+            "t": "texto",
+            "x": 320,
+            "y": 396,
+            "txt": "U = 1,5 V",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#2a6fb0"
+          },
+          {
+            "t": "texto",
+            "x": 176,
+            "y": 120,
+            "txt": "+",
+            "tam": 20,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "end"
+          },
+          {
+            "t": "texto",
+            "x": 464,
+            "y": 120,
+            "txt": "−",
+            "tam": 20,
+            "negrito": true,
+            "cor": "#2a6fb0",
+            "ancora": "start"
+          }
+        ],
+        "campo": [
+          {
+            "t": "seta",
+            "de": [
+              204,
+              115
+            ],
+            "para": [
+              432,
+              115
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              204,
+              165
+            ],
+            "para": [
+              432,
+              165
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              204,
+              215
+            ],
+            "para": [
+              432,
+              215
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "seta",
+            "de": [
+              204,
+              265
+            ],
+            "para": [
+              432,
+              265
+            ],
+            "cor": "#c8321e",
+            "larg": 2.5,
+            "vetor": false
+          },
+          {
+            "t": "vetor",
+            "x": 320,
+            "y": 196,
+            "letra": "E",
+            "cor": "#c8321e"
+          }
+        ],
+        "d": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                204,
+                50
+              ],
+              [
+                204,
+                88
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                436,
+                50
+              ],
+              [
+                436,
+                88
+              ]
+            ],
+            "cor": "#8a8a8a",
+            "larg": 1.5,
+            "tracejado": true
+          },
+          {
+            "t": "cota",
+            "de": [
+              204,
+              60
+            ],
+            "para": [
+              436,
+              60
+            ],
+            "cor": "#111111",
+            "txt": "d",
+            "rot_em": [
+              320,
+              50
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Campo uniforme",
+      "telas": [
+        {
+          "titulo": "A distância entre as placas",
+          "cena": {
+            "mostrar": [
+              "placas",
+              "campo",
+              "d"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> Entre as placas paralelas, o campo elétrico é uniforme, e a pilha mantém <i>U</i> = 1,5 V entre elas:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = E \\cdot d"
+            },
+            {
+              "t": "eq",
+              "tex": "1,5 = 10^{-6} \\cdot d"
+            },
+            {
+              "t": "eq",
+              "tex": "d = \\dfrac{1,5}{10^{-6}}"
+            },
+            {
+              "t": "eq",
+              "tex": "d = 1,5 \\times 10^{6}\\ \\text{m}"
+            },
+            {
+              "t": "texto",
+              "html": "São 1 500 km entre as placas: por isso, detectar um campo desses exige sensores muito sensíveis."
+            },
+            {
+              "t": "gabarito",
+              "letra": "B"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T18:30:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "",
+    "atualizadoEm": "2026-12-22T22:31:29.645Z"
+  }
+}

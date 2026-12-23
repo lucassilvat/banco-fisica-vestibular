@@ -1,0 +1,820 @@
+{
+  "id": "einstein-2027-prova-i-q40",
+  "formato": "aula",
+  "titulo": "O ebulidor de oito resistores",
+  "conceitos": [
+    "Associação de resistores",
+    "Efeito Joule",
+    "Calor sensível"
+  ],
+  "cena": {
+    "modelo": "diagrama",
+    "parametros": {
+      "altura": 395,
+      "elementos": {
+        "base": [
+          {
+            "t": "caminho",
+            "d": "M400,24 L400,120 Q400,130 410,130 L490,130 Q500,130 500,120 L500,24",
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 402,
+            "y": 50,
+            "w": 96,
+            "h": 78,
+            "cor": "#bfe0f5"
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 120,
+            "txt": "água",
+            "tam": 13,
+            "negrito": true
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                140
+              ],
+              [
+                210,
+                90
+              ],
+              [
+                422,
+                90
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                478,
+                90
+              ],
+              [
+                560,
+                90
+              ],
+              [
+                560,
+                360
+              ],
+              [
+                332,
+                360
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                360
+              ],
+              [
+                210,
+                360
+              ],
+              [
+                210,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                320,
+                338
+              ],
+              [
+                320,
+                382
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 3
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                332,
+                348
+              ],
+              [
+                332,
+                372
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 6
+          },
+          {
+            "t": "texto",
+            "x": 368,
+            "y": 346,
+            "txt": "60 V",
+            "tam": 16,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 422,
+            "y": 81,
+            "w": 56,
+            "h": 18,
+            "cor": "#d8322a",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 450,
+            "y": 72,
+            "txt": "20 Ω",
+            "tam": 15,
+            "negrito": true
+          },
+          {
+            "t": "ret",
+            "x": 552,
+            "y": 201,
+            "w": 16,
+            "h": 48,
+            "cor": "#f2c500",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 546,
+            "y": 230,
+            "txt": "5 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "end"
+          }
+        ],
+        "seis": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                140
+              ],
+              [
+                300,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                320
+              ],
+              [
+                300,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                140
+              ],
+              [
+                120,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                140
+              ],
+              [
+                210,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                140
+              ],
+              [
+                300,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 112,
+            "y": 164,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 134,
+            "y": 193,
+            "txt": "10 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 112,
+            "y": 248,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 134,
+            "y": 277,
+            "txt": "10 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 202,
+            "y": 164,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 224,
+            "y": 193,
+            "txt": "10 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 202,
+            "y": 248,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 224,
+            "y": 277,
+            "txt": "10 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 292,
+            "y": 164,
+            "w": 16,
+            "h": 48,
+            "cor": "#f2c500",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 314,
+            "y": 193,
+            "txt": "5 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 292,
+            "y": 248,
+            "w": 16,
+            "h": 48,
+            "cor": "#f2c500",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 314,
+            "y": 277,
+            "txt": "5 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 140,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 320,
+            "r": 6,
+            "cor": "#111111"
+          }
+        ],
+        "tres": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                140
+              ],
+              [
+                300,
+                140
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                320
+              ],
+              [
+                300,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                120,
+                140
+              ],
+              [
+                120,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                140
+              ],
+              [
+                210,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                300,
+                140
+              ],
+              [
+                300,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 112,
+            "y": 206,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 134,
+            "y": 235,
+            "txt": "20 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 202,
+            "y": 206,
+            "w": 16,
+            "h": 48,
+            "cor": "#4a90d0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 224,
+            "y": 235,
+            "txt": "20 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "ret",
+            "x": 292,
+            "y": 206,
+            "w": 16,
+            "h": 48,
+            "cor": "#f2c500",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 314,
+            "y": 235,
+            "txt": "10 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 140,
+            "r": 6,
+            "cor": "#111111"
+          },
+          {
+            "t": "circ",
+            "x": 210,
+            "y": 320,
+            "r": 6,
+            "cor": "#111111"
+          }
+        ],
+        "um": [
+          {
+            "t": "linha",
+            "pontos": [
+              [
+                210,
+                140
+              ],
+              [
+                210,
+                320
+              ]
+            ],
+            "cor": "#111111",
+            "larg": 2.5
+          },
+          {
+            "t": "ret",
+            "x": 202,
+            "y": 206,
+            "w": 16,
+            "h": 48,
+            "cor": "#9b7fd0",
+            "borda": "#111111",
+            "larg": 2,
+            "rx": 4
+          },
+          {
+            "t": "texto",
+            "x": 224,
+            "y": 235,
+            "txt": "5 Ω",
+            "tam": 15,
+            "negrito": true,
+            "ancora": "start"
+          }
+        ],
+        "i": [
+          {
+            "t": "seta",
+            "de": [
+              210,
+              130
+            ],
+            "para": [
+              210,
+              96
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          },
+          {
+            "t": "texto",
+            "x": 196,
+            "y": 116,
+            "txt": "i = 2 A",
+            "tam": 16,
+            "negrito": true,
+            "cor": "#e08a1e",
+            "ancora": "end"
+          },
+          {
+            "t": "seta",
+            "de": [
+              560,
+              300
+            ],
+            "para": [
+              560,
+              340
+            ],
+            "cor": "#e08a1e",
+            "larg": 5,
+            "vetor": false
+          }
+        ],
+        "pot": [
+          {
+            "t": "texto",
+            "x": 518,
+            "y": 60,
+            "txt": "P = 80 W",
+            "tam": 15,
+            "negrito": true,
+            "cor": "#c8321e",
+            "ancora": "start"
+          }
+        ]
+      }
+    }
+  },
+  "metodos": [
+    {
+      "nome": "Do circuito ao tempo",
+      "telas": [
+        {
+          "titulo": "O bloco de seis resistores",
+          "cena": {
+            "mostrar": [
+              "base",
+              "seis"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>1)</b> O bloco da esquerda tem três ramos. Em cada ramo, os dois resistores estão em <b>série</b>:"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{1} = 10 + 10 = 20\\ \\Omega"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{2} = 10 + 10 = 20\\ \\Omega"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{3} = 5 + 5 = 10\\ \\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "Os três ramos em paralelo",
+          "cena": {
+            "mostrar": [
+              "base",
+              "tres"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>2)</b> Os três ramos se unem nos mesmos dois <b>nós</b>, em cima e embaixo (pontos marcados): estão em <b>paralelo</b>."
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{p}} = \\dfrac{1}{20} + \\dfrac{1}{20} + \\dfrac{1}{10}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{p}} = \\dfrac{1 + 1 + 2}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\dfrac{1}{R_{p}} = \\dfrac{4}{20}"
+            },
+            {
+              "t": "eq",
+              "tex": "R_{p} = 5\\ \\Omega"
+            }
+          ]
+        },
+        {
+          "titulo": "A corrente do circuito",
+          "cena": {
+            "mostrar": [
+              "base",
+              "um",
+              "i"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>3)</b> Agora há três resistores em série: 5 Ω, 20 Ω e 5 Ω."
+            },
+            {
+              "t": "eq",
+              "tex": "R_{eq} = 5 + 20 + 5 = 30\\ \\Omega"
+            },
+            {
+              "t": "texto",
+              "html": "A corrente é a mesma em todos eles:"
+            },
+            {
+              "t": "eq",
+              "tex": "U = R_{eq} \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "60 = 30 \\cdot i"
+            },
+            {
+              "t": "eq",
+              "tex": "i = 2\\ \\text{A}"
+            }
+          ]
+        },
+        {
+          "titulo": "A potência que aquece a água",
+          "cena": {
+            "mostrar": [
+              "base",
+              "um",
+              "i",
+              "pot"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>4)</b> Só o resistor de 20 Ω está na água. A potência que ele dissipa é:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = R \\cdot i^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 20 \\cdot 2^{2}"
+            },
+            {
+              "t": "eq",
+              "tex": "P = 80\\ \\text{W}"
+            }
+          ]
+        },
+        {
+          "titulo": "O tempo de aquecimento",
+          "cena": {
+            "mostrar": [
+              "base",
+              "um",
+              "pot"
+            ]
+          },
+          "blocos": [
+            {
+              "t": "texto",
+              "html": "<b>5)</b> O calor de que a água precisa para ir de 24 ºC a 30 ºC:"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = m\\, c\\, \\Delta\\theta"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 0,5 \\cdot 4\\,000 \\cdot (30 - 24)"
+            },
+            {
+              "t": "eq",
+              "tex": "Q = 12\\,000\\ \\text{J}"
+            },
+            {
+              "t": "texto",
+              "html": "<b>6)</b> Por fim, o tempo para o resistor fornecer esse calor:"
+            },
+            {
+              "t": "eq",
+              "tex": "P = \\dfrac{Q}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "80 = \\dfrac{12\\,000}{\\Delta t}"
+            },
+            {
+              "t": "eq",
+              "tex": "\\Delta t = 150\\ \\text{s} = 2,5\\ \\text{min}"
+            },
+            {
+              "t": "gabarito",
+              "letra": "D"
+            },
+            {
+              "t": "fim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "revisado",
+  "criadoEm": "2026-12-22T18:30:00.000Z",
+  "atualizadoEm": "2026-12-22T21:00:00.000Z",
+  "revisao": {
+    "estado": "aprovada",
+    "comentario": "Telas 1 e 2: marcar com pontos os nós em que os três ramos se unem, em cima e embaixo. Hoje o fio do meio parece apenas cruzar a linha horizontal, e são esses dois nós que justificam a associação em paralelo.",
+    "atualizadoEm": "2026-12-23T01:05:42.685Z"
+  }
+}
