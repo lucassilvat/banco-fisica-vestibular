@@ -13,12 +13,20 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. O gráfico é uma reta pela origem (resistor ôhmico): \\(R = \\dfrac{U}{i}\\) em qualquer ponto.\n2. Tomando o ponto (140 mV; 10 pA): \\(R = \\dfrac{140 \\times 10^{-3}}{10 \\times 10^{-12}} = 1,4 \\times 10^{10}\\) Ω = 14 GΩ.",
+  "resolucao": "## Um resistor ôhmico\nO gráfico é uma reta que passa pela origem: o sistema é <b>ôhmico</b>, e a razão U/i é a mesma em qualquer ponto.\n\\[U = R\\, i\\]\n\\[R = \\dfrac{U}{i}\\]\n## Um ponto da reta\n[[desenho 1]]\nTomamos o ponto (140 mV; 10 pA). Atenção aos prefixos: m = 10<sup>−3</sup> e p = 10<sup>−12</sup>.\n\\[R = \\dfrac{140 \\cdot 10^{-3}}{10 \\cdot 10^{-12}} = 14 \\cdot 10^{9}\\ \\Omega\\]\nComo G = 10<sup>9</sup>:\n\\[R = 14\\ \\text{G}\\Omega\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2024-q39-1.png",
+      "legenda": "Leitura de um ponto da reta",
+      "largura": 411,
+      "altura": 307
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.primeira-lei-de-ohm",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-06T17:30:00.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

@@ -13,12 +13,20 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No gráfico <i>i</i> × <i>t</i>, a área é a carga.\n2. Retângulo (0 a 1,5 h, 1,2 A): 1,8 A·h. Triângulo (1,5 a 4,0 h): \\(\\dfrac{2,5 \\cdot 1,2}{2} = 1,5\\) A·h. Total: 3,3 A·h.\n3. Em coulombs: 3,3 A · 3600 s = 11 880 C.",
+  "resolucao": "## A ideia\nCarga é corrente vezes tempo (q = i Δt): no gráfico i × t, a <b>área</b> sob a curva é a carga.\nA corrente máxima é 1200 mA = 1,2 A.\n## As duas áreas\n[[desenho 1]]\nÁrea 1: retângulo de 0 a 1,5 h.\n\\[q_{1} = 1,5 \\cdot 1,2 = 1,8\\ \\text{A·h}\\]\nÁrea 2: triângulo de 1,5 h a 4,0 h (base 2,5 h).\n\\[A = \\dfrac{b\\, h}{2}\\]\n\\[q_{2} = \\dfrac{2,5 \\cdot 1,2}{2} = 1,5\\ \\text{A·h}\\]\n## A carga\n\\[q = 1,8 + 1,5 = 3,3\\ \\text{A·h}\\]\nEm coulombs: 1 A·h = 1 A · 3600 s = 3600 C.\n\\[q = 3,3 \\cdot 3\\,600\\]\n\\[q = 11\\,880\\ \\text{C}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2017-q63-1.png",
+      "legenda": "As duas áreas sob o gráfico",
+      "largura": 424,
+      "altura": 307
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.corrente-eletrica",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

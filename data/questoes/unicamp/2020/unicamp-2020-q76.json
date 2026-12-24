@@ -13,7 +13,15 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Sobre a bola atuam o peso e a força elétrica <i>qE</i>, ambos para baixo: \\(a = g + \\dfrac{qE}{m}\\).\n2. Com a mesma carga, a bola de massa <i>m</i> tem aceleração maior que a de massa 2<i>m</i>.\n3. Caindo da mesma altura a partir do repouso (<i>v</i><sup>2</sup> = 2<i>ah</i>), a bola de massa <i>m</i> chega ao chão mais rápida.",
+  "resolucao": "## As forças\n[[desenho 1]]\nEm cada bola agem o peso \\(\\vec{P}\\) e a força elétrica \\(\\vec{F}_{e}\\), ambos para baixo (carga positiva, campo para baixo):\n\\[P = m\\, g\\]\n\\[F_{e} = q\\, E\\]\nA força elétrica é a mesma nas duas bolas (mesma carga); o peso da segunda é o dobro.\n## As acelerações\nPela 2ª lei de Newton:\n\\[m\\, g + q\\, E = m\\, a\\]\n\\[a = \\dfrac{m\\, g + q\\, E}{m} = g + \\dfrac{q\\, E}{m}\\]\nA parcela qE/m é <b>maior</b> na bola de massa m: ela tem aceleração maior.\n## A velocidade no chão\nAs duas partem do repouso e caem da mesma altura h. Pela equação de Torricelli:\n\\[v^{2} = v_{0}^{2} + 2\\, a\\, h = 2\\, a\\, h\\]\nAceleração maior dá velocidade maior: a bola de massa m chega ao chão mais rápida.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2020-q76-1.png",
+      "legenda": "As forças em cada bola",
+      "largura": 416,
+      "altura": 301
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.leis-de-newton.principio-fundamental-da-dinamica",
     "eletricidade.eletrostatica.campo-eletrico.campo-eletrico-uniforme",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

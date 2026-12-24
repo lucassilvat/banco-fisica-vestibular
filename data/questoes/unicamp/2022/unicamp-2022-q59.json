@@ -11,12 +11,12 @@
   "figuras": [],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Como a gravidade faz o papel de resultante centrípeta: \\(g_{\\text{orb}} = \\dfrac{v^2}{R} \\Rightarrow R = \\dfrac{v^2}{g_{\\text{orb}}} = \\dfrac{(1600)^2}{1,4} \\approx 1,83 \\times 10^6\\) m.\n2. No MCU, \\(T = \\dfrac{2\\pi R}{v} = \\dfrac{2 \\cdot 3 \\cdot 1,83 \\times 10^6}{1600} \\approx 6,9 \\times 10^3\\) s (π = 3, conforme a instrução da prova).\n3. 6,9 × 10<sup>3</sup> s ≈ 1,9 h ≈ 2,0 h.",
+  "resolucao": "## O raio da órbita\nA gravidade da Lua faz o papel de resultante centrípeta: a aceleração centrípeta é g<sub>orb</sub>.\n\\[g_{\\text{orb}} = \\dfrac{v^{2}}{R}\\]\n\\[R = \\dfrac{v^{2}}{g_{\\text{orb}}}\\]\n## O período\nNo MCU, a velocidade é uma volta (2πR) dividida pelo período:\n\\[v = \\dfrac{2\\pi\\, R}{T}\\]\n\\[T = \\dfrac{2\\pi\\, R}{v}\\]\n## Substituindo R\nSubstituímos R pela fração v²/g<sub>orb</sub>, no numerador:\n\\[T = \\dfrac{2\\pi \\cdot \\dfrac{v^{2}}{g_{\\text{orb}}}}{v}\\]\nOrganizando a fração: dividir por v é multiplicar o denominador por v.\n\\[T = \\dfrac{2\\pi\\, v^{2}}{g_{\\text{orb}}\\, v} = \\dfrac{2\\pi\\, \\cancel{v} \\cdot v}{g_{\\text{orb}}\\, \\cancel{v}}\\]\n\\[T = \\dfrac{2\\pi\\, v}{g_{\\text{orb}}}\\]\n## Em horas\nCom π = 3:\n\\[T = \\dfrac{2 \\cdot 3 \\cdot 1\\,600}{1,4} = \\dfrac{9\\,600}{1,4}\\]\n\\[T \\approx 6\\,900\\ \\text{s}\\]\nEm horas: 6 900 / 3 600 ≈ 1,9 h, cerca de <b>2,0 h</b>.\n<b>Gabarito: B</b>",
   "topicos": [
     "mecanica.cinematica.movimento-circular-uniforme",
     "mecanica.dinamica.dinamica-do-movimento-circular"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-06T17:30:00.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

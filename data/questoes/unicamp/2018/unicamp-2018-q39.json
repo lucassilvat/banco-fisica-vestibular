@@ -13,12 +13,20 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Seja <i>L</i> o lado do equilátero. Áreas: equilátero \\(\\dfrac{\\sqrt{3}}{4}L^2\\); retângulo isósceles de hipotenusa <i>L</i> (catetos \\(\\dfrac{L}{\\sqrt{2}}\\)): \\(\\dfrac{L^2}{4}\\).\n2. Equilíbrio de momentos em O: \\(P_{\\text{e}} \\cdot e = P_{\\text{i}} \\cdot i \\Rightarrow \\dfrac{i}{e} = \\dfrac{P_{\\text{e}}}{P_{\\text{i}}}\\).\n3. \\(\\dfrac{i}{e} = \\dfrac{\\tfrac{\\sqrt{3}}{4}}{\\tfrac{1}{4}} = \\sqrt{3}\\).",
+  "resolucao": "## Os pesos\n[[desenho 1]]\nMesmo material e mesma espessura: o peso de cada triângulo é proporcional à sua <b>área</b>.\nSeja L o lado do equilátero:\n\\[A_{e} = \\dfrac{\\sqrt{3}}{4}\\, L^{2}\\]\nNo retângulo isósceles de hipotenusa L, os catetos c valem, por Pitágoras:\n\\[c^{2} + c^{2} = L^{2}\\]\n\\[c^{2} = \\dfrac{L^{2}}{2}\\]\n\\[A_{i} = \\dfrac{c \\cdot c}{2} = \\dfrac{c^{2}}{2} = \\dfrac{L^{2}}{4}\\]\n## Momentos em O\nNo equilíbrio, os momentos dos dois pesos em relação a O têm o mesmo módulo (momento = força × distância):\n\\[P_{e} \\cdot e = P_{i} \\cdot i\\]\nDividindo os dois lados por P<sub>i</sub> · e:\n\\[\\dfrac{i}{e} = \\dfrac{P_{e}}{P_{i}} = \\dfrac{A_{e}}{A_{i}}\\]\n\\[\\dfrac{i}{e} = \\dfrac{\\sqrt{3}}{4}\\, L^{2} \\div \\dfrac{L^{2}}{4}\\]\nDividir por uma fração é multiplicar pelo seu inverso:\n\\[\\dfrac{i}{e} = \\dfrac{\\sqrt{3}\\, \\cancel{L^{2}}}{\\cancel{4}} \\cdot \\dfrac{\\cancel{4}}{\\cancel{L^{2}}}\\]\n\\[\\dfrac{i}{e} = \\sqrt{3}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2018-q39-1.png",
+      "legenda": "Os pesos e as áreas dos triângulos",
+      "largura": 466,
+      "altura": 286
+    }
+  ],
   "topicos": [
     "mecanica.estatica.torque-momento-de-uma-forca",
     "mecanica.estatica.equilibrio-de-corpos-extensos"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }
