@@ -4,6 +4,11 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.4.1 — 2026-12-24
+
+- **Resolução animada da Unicamp 2027 Q14 corrigida**, com o aval do Lucas: a seta da corrente total (30 mA) desce pelo fio da
+  direita, como na figura da prova; antes subia. A animação volta à revisão dele e só retorna ao site quando for aprovada.
+
 ## v3.4.0 — 2026-12-23
 
 - **Resoluções comentadas da Unicamp reescritas** (116 questões, 2016 a 2027), no mesmo processo do Einstein e da Acafe:

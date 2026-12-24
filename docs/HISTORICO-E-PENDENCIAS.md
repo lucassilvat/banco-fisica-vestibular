@@ -286,8 +286,8 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 65. v3.3.0: resoluções comentadas das 84 questões da Acafe (2021 a 2026) no mesmo processo, a pedido do Lucas, no mesmo pull
     request do Einstein. 47 desenhos, em 34 questões.
 66. v3.4.0: resoluções comentadas das 116 questões da Unicamp (2016 a 2027) no mesmo processo, a pedido do Lucas. 32 desenhos,
-    em 32 questões. A Unicamp 2027 Q14 ficou sem desenho: na animada aprovada, a seta da corrente total está invertida
-    (apontado ao Lucas, à espera do aval dele para corrigir).
+    em 32 questões. Na animada da Unicamp 2027 Q14, a seta da corrente total estava invertida: corrigida com o aval
+    do Lucas (v3.4.1) e de volta à revisão dele.
 
 ## Pendências
 
