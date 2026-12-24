@@ -376,6 +376,8 @@ function montarArvore() {
   if (TOPIC.size) [...state.sel].forEach(id => { if (!TOPIC.has(id)) state.sel.delete(id); });
 }
 const acima = id => { const l = []; for (let n = TOPIC.get(id); n; n = n.pai) l.unshift(n); return l; };
+// Permite que um nome longo quebre depois da barra ("Magnetismo/" + "Eletromagnetismo"), e não no meio da palavra.
+const quebraBarra = s => s.split("/").flatMap((p, i) => i ? ["/", el("wbr"), p] : [p]);
 const caminho = id => acima(id).map(n => n.nome).join(" › ");
 const rotulo = id => { const n = TOPIC.get(id); return n.pai && NOME_REPETIDO.has(n.nome) ? n.pai.nome + " › " + n.nome : n.nome; };
 const topicosBase = q => BASE.questoes[q._id] || q.topicos || [];
@@ -452,7 +454,7 @@ function desenharArvore(box, o) {
     const row = el("div", { class: "no" + (n.nivel ? "" : " raiz") + (on ? " on" : "") + (c === 0 && !on ? " zero" : ""), style: "--nv:" + n.nivel },
       el("button", { type: "button", class: "abre" + (n.filhos.length ? "" : " vazio"), tabindex: n.filhos.length ? null : "-1", "aria-expanded": n.filhos.length ? String(aberto) : null, "aria-label": (aberto ? "Fechar " : "Abrir ") + n.nome, text: aberto ? "▼" : "▶",
         onclick: () => { o.abertos.has(n.id) ? o.abertos.delete(n.id) : o.abertos.add(n.id); desenharArvore(box, o); } }),
-      el("label", {}, cb, el("span", { class: "t", text: n.nome }), c == null ? null : el("span", { class: "c", text: String(c) })));
+      el("label", {}, cb, el("span", { class: "t" }, quebraBarra(n.nome)), c == null ? null : el("span", { class: "c", text: String(c) })));
     if (o.extra) row.append(...o.extra(n));
     box.append(row);
     if (o.depois) { const d = o.depois(n); if (d) box.append(d); }
