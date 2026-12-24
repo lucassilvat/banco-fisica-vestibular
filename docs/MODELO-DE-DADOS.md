@@ -22,7 +22,8 @@ Esquema formal: `schemas/questao.schema.json`.
 | `gabarito` | `A`–`E` | vazio nas discursivas |
 | `respostas` | lista | só nas discursivas: `[{"item": "a", "texto": "..."}]`, resposta final de cada item, na ordem do enunciado (`item` vazio se a questão não tem itens); mesma marcação do enunciado |
 | `gabaritoFonte` | texto | `oficial`, `prova-comentada-oficial`, `resolucao-propria` |
-| `resolucao` | texto | passo a passo, mesma marcação do enunciado |
+| `resolucao` | texto | passo a passo, mesma marcação do enunciado; as tiradas da animada têm marcação própria (docs/CRITERIOS.md, "Resolução") |
+| `desenhos` | lista | opcional: desenhos da resolução comentada, na ordem de `[[desenho N]]`: `[{"arquivo", "legenda", "largura", "altura"}]`; PNG em `data/desenhos/`, servidos pelo app e pelo site em `desenhos/` |
 | `topicos` | lista | ids da árvore `data/taxonomia.json`, só o nível mais baixo de cada ramo (`mecanica.dinamica.atrito`) |
 | `status` | texto | `rascunho` → `revisado` → `publicado` |
 | `revisao` | objeto | opcional: `divergenciasAceitas` (lista), `notas` (texto) |
@@ -35,6 +36,8 @@ Esquema formal: `schemas/questao.schema.json`.
   esquema em `schemas/animacao.schema.json`, explicação em `docs/ANIMACOES.md`). No app,
   vai para a coleção `animacoes` (documento = id da questão) com `titulo`, `conceitos`,
   `cena` e `passos`.
+
+- `data/comentadas/<id>.json`: escolhas da resolução comentada tirada do roteiro (desenhos e trocas de texto).
 
 - `data/taxonomia.json`: árvore de conteúdos, `{"versao": 2, "arvore": [{"id", "nome", "filhos": [...]}]}`. O `id` é o
   do nó de cima, um ponto e o slug do nome (`mecanica.energia.trabalho`); não muda se o nome for corrigido.

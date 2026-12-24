@@ -14,14 +14,28 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. No gráfico, valores mais abaixo indicam perda maior (mais decibéis necessários). Uma diferença de 10 dB corresponde a intensidade 10 vezes maior; 20 dB, 100 vezes; 30 dB, 1.000 vezes.\n2. I – Verdadeira: em 4 kHz, dano por disparo ≈ 60 dB e otosclerose ≈ 45 dB.\n3. II – Falsa: em 500 Hz, cerúmen ≈ 20 dB e otosclerose ≈ 50 dB. A diferença de 30 dB significa intensidade cerca de 1.000 vezes maior (não 30), e quem precisa de mais intensidade é a otosclerose, não o cerúmen.\n4. III – Verdadeira: em 8 kHz, dano por disparo ≈ 50 dB e otosclerose ≈ 40 dB; 10 dB a mais equivale a intensidade cerca de 10 vezes maior.\n5. IV – Verdadeira: em 4 kHz o dano por disparo (≈ 60 dB) exige nível bem maior que o cerúmen (≈ 25 dB).\n6. V – Falsa: a curva do cerúmen varia ao longo das frequências (cerca de 40 dB em 125 Hz, perto de 20 dB nas frequências médias e cerca de 35 dB em 8 kHz), não é uniforme.\n7. Verdadeiras: I, III e IV (três afirmações).\nGabarito: B.",
+  "resolucao": "## Como ler o gráfico\n<b>1)</b> No gráfico, quanto <b>mais para baixo</b>, maior a perda: mais decibéis precisam ser acrescentados para o som ser percebido.\n<b>2)</b> Para comparar intensidades, usamos a definição do nível sonoro, aplicada às duas situações:\n\\[\\Delta N = 10 \\log \\dfrac{I_{1}}{I_{2}}\\]\nUma diferença de 10 dB dá log(<i>I</i><sub>1</sub>/<i>I</i><sub>2</sub>) = 1: a razão é 10<sup>1</sup> = 10. Com 30 dB, o log vale 3, e a razão é 10<sup>3</sup> = 1 000 (o log é o expoente da base 10).\n<b>(I)</b> Para a frequência de 4 kHz, o indivíduo com dano por disparo necessita de um nível sonoro maior que aquele com otosclerose, indicando maior comprometimento auditivo, nessa faixa de frequência.\n[[desenho 1]]\n<b>Verdadeira.</b> Em 4 kHz, o dano por disparo está em 60 dB e a otosclerose em pouco mais de 40 dB: o dano por disparo exige nível sonoro maior.\n<b>(II)</b> Na frequência de 500 Hz, a diferença observada entre os valores indicados para o cerúmen incrustado e para a otosclerose é de aproximadamente 30 unidades, o que indica que a intensidade sonora mínima necessária para percepção, no primeiro caso, é cerca de 30 vezes maior que no segundo.\n<b>Falsa.</b> Em 500 Hz, o cerúmen está em cerca de 20 dB e a otosclerose em cerca de 50 dB: a diferença é 30 dB.\n\\[30 = 10 \\log \\dfrac{I_{\\text{oto}}}{I_{\\text{cer}}}\\]\n\\[\\log \\dfrac{I_{\\text{oto}}}{I_{\\text{cer}}} = 3\\]\n\\[\\dfrac{I_{\\text{oto}}}{I_{\\text{cer}}} = 10^{3} = 1\\,000\\]\nA intensidade é cerca de 1 000 vezes maior (não 30), e quem precisa de mais intensidade é a <b>otosclerose</b>, não o cerúmen.\n<b>(III)</b> Na frequência de 8 kHz, a diferença entre os valores indicados para o dano por disparo e para a otosclerose sugere que a intensidade sonora mínima necessária para a percepção do som, no primeiro caso, é aproximadamente 10 vezes maior que no segundo.\n[[desenho 2]]\n<b>Verdadeira.</b> Em 8 kHz, o dano por disparo está em cerca de 50 dB e a otosclerose em cerca de 40 dB: a diferença é 10 dB.\n\\[10 = 10 \\log \\dfrac{I_{\\text{dano}}}{I_{\\text{oto}}}\\]\n\\[\\dfrac{I_{\\text{dano}}}{I_{\\text{oto}}} = 10^{1} = 10\\]\n<b>(IV)</b> Na frequência de 4 kHz, compreendida na faixa associada à fala humana, o gráfico indica que o dano por disparo compromete mais, severamente, a percepção sonora que o cerúmen incrustado, exigindo níveis sonoros mais elevados para a detecção do estímulo.\n<b>Verdadeira.</b> Em 4 kHz, o dano por disparo (60 dB) exige nível bem maior que o cerúmen (pouco mais de 20 dB).\n<b>(V)</b> A análise do gráfico permite concluir que a perda auditiva associada ao cerúmen incrustado apresenta comportamento, aproximadamente, uniforme ao longo das frequências analisadas.\n<b>Falsa.</b> A curva do cerúmen varia ao longo das frequências: cerca de 36 dB em 125 Hz, perto de 20 dB nas frequências médias e perto de 30 dB em 8 kHz. Não é uniforme.\n## Conclusão\nSão verdadeiras I, III e IV: três afirmações.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2026-inverno-q35-1.png",
+      "legenda": "Leituras em 500 Hz e em 4 kHz",
+      "largura": 474,
+      "altura": 340
+    },
+    {
+      "arquivo": "acafe-2026-inverno-q35-2.png",
+      "legenda": "Leituras em 8 kHz",
+      "largura": 474,
+      "altura": 340
+    }
+  ],
   "topicos": [
     "ondulatoria.ondas-sonoras.qualidades-fisiologicas-do-som",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:27.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:23:41.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

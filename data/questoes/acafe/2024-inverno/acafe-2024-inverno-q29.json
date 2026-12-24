@@ -12,13 +12,21 @@
   "figuras": [],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Chamando de <i>x</i> cada uma das duas primeiras partes: a terceira vale 30% de 2<i>x</i> = 0,6<i>x</i>. Distância total: <i>x</i> + <i>x</i> + 0,6<i>x</i> = 2,6<i>x</i>.\n2. Tempos: \\(\\dfrac{x}{30} + \\dfrac{x}{60} + \\dfrac{0,6x}{20} = \\dfrac{2x + x + 1,8x}{60} = \\dfrac{4,8x}{60} = 0,08x\\) (em h, com <i>x</i> em km).\n3. Velocidade média: \\(v_{\\text{m}} = \\dfrac{2,6x}{0,08x} = 32,5\\) km/h.\nGabarito: B.",
+  "resolucao": "## A distância total\n[[desenho 1]]\n<b>1)</b> Chamando de <i>x</i> cada uma das duas primeiras partes, a terceira é 30% do que já foi percorrido (2<i>x</i>):\n\\[0,3 \\cdot 2x = 0,6x\\]\n\\[d = x + x + 0,6x = 2,6x\\]\n## O tempo total\n<b>2)</b> O tempo de cada parte é Δ<i>t</i> = <i>d</i>/<i>v</i>:\n\\[\\Delta t = \\dfrac{x}{30} + \\dfrac{x}{60} + \\dfrac{0,6x}{20}\\]\nCom o denominador comum 60:\n\\[\\Delta t = \\dfrac{2x + x + 1,8x}{60} = \\dfrac{4,8x}{60} = 0,08x\\]\n## A velocidade média\n<b>3)</b> A velocidade média:\n\\[v_{m} = \\dfrac{d}{\\Delta t}\\]\n\\[v_{m} = \\dfrac{2,6\\, \\cancel{x}}{0,08\\, \\cancel{x}}\\]\n\\[v_{m} = \\dfrac{2,6}{0,08} = 32,5\\ \\text{km/h}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2024-inverno-q29-1.png",
+      "legenda": "As três partes do percurso",
+      "largura": 442,
+      "altura": 109
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.velocidade-escalar-media"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:24.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

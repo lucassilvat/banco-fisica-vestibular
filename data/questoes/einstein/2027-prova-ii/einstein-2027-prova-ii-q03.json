@@ -25,7 +25,15 @@
       "texto": "<i>v</i> = 20 m/s"
     }
   ],
-  "resolucao": "a)\n1. Queda livre a partir do repouso: \\(\\Delta s = \\dfrac{gt^2}{2} \\Rightarrow 20 = \\dfrac{10t^2}{2}\\) ⇒ <i>t</i><sup>2</sup> = 4 ⇒ <i>t</i> = 2 s.\n2. Velocidade escalar média: \\(v_{\\text{m}} = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{20}{2} = 10\\) m/s.\n3. (No MUV, também \\(v_{\\text{m}} = \\dfrac{v_0 + v}{2} = \\dfrac{0 + 20}{2} = 10\\) m/s, pois após 2 s a velocidade é 20 m/s.)\nb)\n4. Sem resistência do ar, a energia mecânica se conserva. Com referência na água: <i>E</i><sub>m</sub> = <i>mg</i> · 30.\n5. No instante pedido, \\(E_{\\text{p}} = \\dfrac{E_{\\text{c}}}{2} \\Rightarrow E_{\\text{m}} = E_{\\text{p}} + E_{\\text{c}} = \\dfrac{3E_{\\text{c}}}{2}\\).\n6. \\(E_{\\text{c}} = \\dfrac{2}{3} \\cdot mg \\cdot 30 = 20mg \\Rightarrow \\dfrac{mv^2}{2} = 20m \\cdot 10\\) ⇒ <i>v</i><sup>2</sup> = 400 ⇒ <i>v</i> = 20 m/s (a pedra está, então, a 10 m acima da água).",
+  "resolucao": "# Item a\n## O tempo de queda\n<b>1)</b> A pedra parte do repouso e cai com aceleração <i>g</i>. Para os primeiros 20 m:\n\\[\\Delta s = v_{0}\\, t + \\dfrac{g\\, t^{2}}{2}\\]\n\\[20 = 0 + \\dfrac{10\\, t^{2}}{2}\\]\n\\[20 = 5\\, t^{2}\\]\n\\[t^{2} = 4\\]\n\\[t = 2\\ \\text{s}\\]\n## A velocidade média\n<b>2)</b> A velocidade escalar média é a distância percorrida dividida pelo tempo:\n\\[v_{m} = \\dfrac{\\Delta s}{\\Delta t}\\]\n\\[v_{m} = \\dfrac{20}{2}\\]\n\\[v_{m} = 10\\ \\text{m/s}\\]\n<b>Resposta do item a: 10 m/s.</b>\n# Item b\n## A energia mecânica\n[[desenho 1]]\n<b>3)</b> Sem resistência do ar, a energia mecânica se conserva. No início, a pedra está em repouso e só há energia potencial gravitacional:\n\\[E_{p} = m\\, g\\, h\\]\nA altura <i>h</i> é medida a partir da superfície da água. No início, <i>h</i> = 30 m:\n\\[E_{m} = m\\, g \\cdot 30\\]\nNo instante pedido, a energia potencial é metade da cinética:\n\\[E_{p} = \\dfrac{E_{c}}{2}\\]\n\\[E_{m} = E_{p} + E_{c}\\]\n\\[E_{m} = \\dfrac{E_{c}}{2} + E_{c} = \\dfrac{3\\, E_{c}}{2}\\]\n## A velocidade\n<b>4)</b> Igualando a energia mecânica do início à do instante pedido:\n\\[m\\, g \\cdot 30 = \\dfrac{3}{2} \\cdot E_{c}\\]\nA energia cinética é:\n\\[E_{c} = \\dfrac{m\\, v^{2}}{2}\\]\nSubstituindo:\n\\[\\cancel{m} \\cdot 10 \\cdot 30 = \\dfrac{3}{2} \\cdot \\dfrac{\\cancel{m}\\, v^{2}}{2}\\]\n\\[300 = \\dfrac{3\\, v^{2}}{4}\\]\n\\[v^{2} = \\dfrac{300 \\cdot 4}{3}\\]\n\\[v^{2} = 400\\]\n\\[v = 20\\ \\text{m/s}\\]\n<b>Resposta do item b: 20 m/s.</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2027-prova-ii-q03-1.png",
+      "legenda": "A energia no início e no instante pedido",
+      "largura": 488,
+      "altura": 310
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.queda-livre",
     "mecanica.cinematica.velocidade-escalar-media",
@@ -33,5 +41,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:54:47.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

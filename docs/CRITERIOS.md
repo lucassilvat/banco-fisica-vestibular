@@ -125,6 +125,27 @@ Convenções usadas na classificação de dezembro de 2026:
   final de cada item vai em `respostas` (`[{"item": "a", "texto": "..."}]`, com as unidades),
   e a resolução separa os itens com linhas `a)`, `b)` antes dos passos numerados.
 
+### Resolução comentada tirada da animada (v3.2.0)
+
+Decisão do Lucas (dez/2026): a comentada é fiel ao que está escrito na resolução animada aprovada, com desenhos
+estáticos só quando necessários. Feita prova a prova, quando ele pede, começando pelo Einstein.
+
+- O texto e as equações saem do roteiro (`data/animacoes/`) por `python -m pipeline comentadas gerar [filtro]`; nunca
+  se edita `resolucao` à mão nessas questões. Mudou o roteiro (e o Lucas aprovou), gera-se de novo: `verificar` acusa
+  a comentada que não bate com ele.
+- Uma equação por linha, como na lousa; cancelamentos riscados; os títulos das telas viram subtítulos.
+- Com dois métodos, o que já foi feito no primeiro não se repete: uma frase diz "Como no método 1, ...".
+- Discursiva: o texto do item não se repete (a resolução vem logo abaixo do enunciado). Análise de alternativas: cada
+  alternativa (ou afirmação I, II, III…) com o seu texto, uma vez só, o desenho, se houver, e Verdadeira/Falsa.
+- **Desenho** só quando mostra algo que a figura da prova não mostra (forças, raios, leitura de gráfico, áreas, circuito
+  reduzido) ou quando o texto depende dele. Quadros parecidos viram um só, juntando os elementos das telas.
+- Referência a tela ou a movimento ("relação da tela 1", "acompanhe o ponto") é adaptada ao papel, em `textos`.
+- O que não está no roteiro fica em `data/comentadas/<id>.json` (`desenhos`, `trocas`, `textos`; formato no início de
+  `pipeline/comentadas.py`). Uma questão com esse arquivo segue este formato, mesmo sem desenho.
+
+Marcação de `resolucao`, uma por linha: `# ` método ou item, `## ` subtítulo, `> ` citação, `\[...\]` equação em linha
+própria, `[[desenho N]]`; `\cancel{...}` risca o termo. O app e a lista .docx leem as mesmas linhas.
+
 ## Caracteres especiais
 
 Grave os caracteres como são (`<`, `>`, `&`), nunca como entidade HTML (`&lt;`, `&gt;`, `&amp;`):

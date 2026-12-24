@@ -14,14 +14,28 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Haste de baixo, em equilíbrio em torno do fio que a sustenta (momentos iguais): <i>m</i><sub>S</sub> · <i>g</i> · 30 = <i>m</i><sub>L</sub> · <i>g</i> · 60 ⇒ <i>m</i><sub>S</sub> = 2<i>m</i><sub>L</sub>.\n2. O fio que sustenta a haste de baixo (de massa desprezível) puxa a haste de cima com o peso de Sol e Lua: (<i>m</i><sub>S</sub> + <i>m</i><sub>L</sub>) · <i>g</i> = 3<i>m</i><sub>L</sub> · <i>g</i>, a 50 cm do ponto de suspensão.\n3. Haste de cima: <i>m</i><sub>T</sub> · <i>g</i> · 20 = 3<i>m</i><sub>L</sub> · <i>g</i> · 50 ⇒ \\(m_{\\text{T}} = \\dfrac{150\\,m_{\\text{L}}}{20} = 7,5\\,m_{\\text{L}}\\).\n4. \\(\\dfrac{m_{\\text{T}}}{m_{\\text{L}}} = 7,5\\).\nGabarito: E.",
+  "resolucao": "## O móbile\nO móbile tem duas hastes em equilíbrio. Vamos resolver <b>de baixo para cima</b>: primeiro a haste que sustenta o Sol e a Lua; depois, a de cima.\nEm cada haste, o momento que gira para um lado é igual ao que gira para o outro:\n\\[M = F \\cdot d\\]\n## A haste de baixo\n[[desenho 1]]\n<b>1)</b> Polo no ponto em que o fio segura a haste. A tração \\(\\vec{F}_{\\text{tr1}}\\) desse fio está aplicada no próprio polo: o braço é zero e ela <b>não produz momento</b>. É por isso que escolhemos esse ponto.\nO peso do Sol tem braço de 30 cm, e o da Lua, de 60 cm:\n\\[P_{S} \\cdot 30 = P_{L} \\cdot 60\\]\n\\[m_{S}\\, \\cancel{g} \\cdot 30 = m_{L}\\, \\cancel{g} \\cdot 60\\]\n\\[m_{S} \\cdot 30 = m_{L} \\cdot 60\\]\n\\[m_{S} = 2\\, m_{L}\\]\n## A haste de cima\n[[desenho 2]]\n<b>2)</b> O fio da direita sustenta o Sol e a Lua. Ele puxa a haste de cima com a força:\n\\[F = P_{S} + P_{L}\\]\n\\[F = 2\\, m_{L}\\, g + m_{L}\\, g\\]\n\\[F = 3\\, m_{L}\\, g\\]\n<b>3)</b> Polo no ponto de suspensão: a tração \\(\\vec{F}_{\\text{tr2}}\\) do fio de cima tem braço zero e também não entra na conta. Os momentos dos dois lados são iguais:\n\\[P_{T} \\cdot 20 = F \\cdot 50\\]\n\\[m_{T}\\, \\cancel{g} \\cdot 20 = 3\\, m_{L}\\, \\cancel{g} \\cdot 50\\]\n\\[m_{T} \\cdot 20 = 150\\, m_{L}\\]\n\\[\\dfrac{m_{T}}{m_{L}} = \\dfrac{150}{20} = 7,5\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2024-prova-i-q37-1.png",
+      "legenda": "Forças na haste de baixo",
+      "largura": 313,
+      "altura": 192
+    },
+    {
+      "arquivo": "einstein-2024-prova-i-q37-2.png",
+      "legenda": "Forças na haste de cima",
+      "largura": 262,
+      "altura": 319
+    }
+  ],
   "topicos": [
     "mecanica.estatica.torque-momento-de-uma-forca",
     "mecanica.estatica.equilibrio-de-corpos-extensos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:24.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "notas": "A razão mT/mL é desenhada no caderno como fração empilhada; transcrita em LaTeX, empilhada."
   }

@@ -14,7 +14,21 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Peso do conjunto: <i>P</i> = <i>mg</i> = 1,2 · 10 = 12 N.\n2. A figura é simétrica: os dois trechos da corda fazem 60º com a vertical (as paredes) e têm a mesma tração <i>T</i>.\n3. Equilíbrio do ponto em que o cabide se apoia na corda: as componentes horizontais das trações se anulam e as verticais equilibram o peso: 2<i>T</i> · cos 60º = <i>P</i> ⇒ 2<i>T</i> · 0,50 = 12 ⇒ <i>T</i> = 12 N.\n4. Corda de massa desprezível: a força que ela exerce em cada parede tem intensidade igual à tração, 12 N.\nGabarito: A.",
+  "resolucao": "## As forças no cabide\n<b>1)</b> No ponto em que o cabide se apoia na corda agem três forças: o peso \\(\\vec{P}\\) e as trações \\(\\vec{T}\\) dos dois lados da corda, iguais pela simetria.\n\\[P = m\\, g\\]\n\\[P = 1,2 \\cdot 10 = 12\\ \\text{N}\\]\n## O equilíbrio\n[[desenho 1]]\n<b>2)</b> Cada trecho da corda faz 60º com a vertical, como nas paredes (ângulos alternos internos). A componente vertical de cada tração é o cateto adjacente a esse ângulo:\n\\[T_{y} = T \\cdot \\cos 60^\\circ\\]\nNa <b>horizontal</b>, as componentes \\(\\vec{T}_{x}\\) das duas trações são iguais e opostas: elas se anulam. Por isso, basta o equilíbrio na vertical.\nNa <b>vertical</b>, cada trecho da corda contribui com uma componente \\(\\vec{T}_{y}\\). As duas juntas equilibram o peso:\n\\[2\\, T_{y} = P\\]\n\\[2 \\cdot T \\cdot 0,50 = 12\\]\n\\[T = 12\\ \\text{N}\\]\n## A força nas paredes\n[[desenho 2]]\n<b>3)</b> A corda tem massa desprezível: a tração é a mesma em toda ela. Em cada parede, a corda puxa com força de intensidade igual à tração:\n\\[F = T = 12\\ \\text{N}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2027-prova-i-q36-1.png",
+      "legenda": "As trações decompostas no ponto em que o cabide se apoia",
+      "largura": 432,
+      "altura": 256
+    },
+    {
+      "arquivo": "einstein-2027-prova-i-q36-2.png",
+      "legenda": "A força da corda em cada parede",
+      "largura": 381,
+      "altura": 280
+    }
+  ],
   "topicos": [
     "mecanica.estatica.equilibrio-de-ponto-material",
     "mecanica.dinamica.peso",
@@ -22,5 +36,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:29.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

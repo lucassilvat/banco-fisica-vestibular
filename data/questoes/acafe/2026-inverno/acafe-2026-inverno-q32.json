@@ -14,14 +14,22 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Engrenagem 1: 240 rpm = \\(\\dfrac{240}{60} = 4\\) Hz.\n2. Engrenagens engrenadas têm a mesma velocidade linear na periferia: <i>f</i><sub>1</sub><i>r</i><sub>1</sub> = <i>f</i><sub>2</sub><i>r</i><sub>2</sub> ⇒ \\(f_2 = \\dfrac{4 \\cdot 1,0}{4,0} = 1\\) Hz.\n3. A engrenagem 3 é solidária à 2 (mesmo eixo): <i>f</i><sub>3</sub> = 1 Hz.\n4. <i>f</i><sub>3</sub><i>r</i><sub>3</sub> = <i>f</i><sub>4</sub><i>r</i><sub>4</sub> ⇒ \\(f_4 = \\dfrac{1 \\cdot 1,5}{6,0} = 0,25\\) Hz. Isso elimina C e D.\n5. Aquecimento: todas as engrenagens dilatam e os raios aumentam na mesma proporção. Com a velocidade tangencial da engrenagem 1 constante, sua frequência \\(f_1 = \\dfrac{v}{2\\pi r_1}\\) diminui; as razões entre raios se mantêm, logo <i>f</i><sub>4</sub> também diminui.\n6. O mecanismo gira mais devagar do que na calibração: o relógio atrasa.\nGabarito: B.",
+  "resolucao": "## Engrenagens 1 e 2\n[[desenho 1]]\n<b>1)</b> Primeiro, a frequência da engrenagem 1 em hertz:\n\\[f_{1} = 240\\ \\text{rpm} = \\dfrac{240}{60}\\ \\text{Hz} = 4\\ \\text{Hz}\\]\n<b>2)</b> Engrenagens engrenadas têm a mesma velocidade na periferia (<i>v</i> = 2π<i>f r</i>):\n\\[\\cancel{2\\pi}\\, f_{1}\\, r_{1} = \\cancel{2\\pi}\\, f_{2}\\, r_{2}\\]\n\\[f_{1}\\, r_{1} = f_{2}\\, r_{2}\\]\n\\[4 \\cdot 1,0 = f_{2} \\cdot 4,0\\]\n\\[f_{2} = 1\\ \\text{Hz}\\]\n## Engrenagens 3 e 4\n<b>3)</b> A engrenagem 3 está no mesmo eixo da 2: gira com a mesma frequência, <i>f</i><sub>3</sub> = 1 Hz.\n<b>4)</b> A engrenagem 3 engrena com a 4:\n\\[f_{3}\\, r_{3} = f_{4}\\, r_{4}\\]\n\\[1 \\cdot 1,5 = f_{4} \\cdot 6,0\\]\n\\[f_{4} = \\dfrac{1,5}{6,0} = 0,25\\ \\text{Hz}\\]\nIsso elimina C e D.\n## O relógio aquecido\n<b>5)</b> Ao esquentar, todas as engrenagens dilatam: os raios aumentam na mesma proporção.\nA velocidade na periferia da engrenagem 1 é constante. Como\n\\[f_{1} = \\dfrac{v}{2\\pi\\, r_{1}}\\]\ncom <i>r</i><sub>1</sub> maior, <i>f</i><sub>1</sub> <b>diminui</b>. As razões entre os raios não mudam, então <i>f</i><sub>4</sub> também diminui.\n<b>6)</b> O mecanismo gira mais devagar do que na calibração: o relógio <b>atrasa</b>.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2026-inverno-q32-1.png",
+      "legenda": "As engrenagens e as suas frequências",
+      "largura": 411,
+      "altura": 287
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.transmissao-de-movimento-circular-uniforme",
     "termologia.dilatacao-termica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:27.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. 'raior3' (sem espaço) como no original."
   }

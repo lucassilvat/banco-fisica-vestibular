@@ -25,7 +25,27 @@
       "texto": "<i>h</i> = 12,8 m"
     }
   ],
-  "resolucao": "a)\n1. Período do pêndulo com <i>L</i> = 64 m: \\(T = 2,04 \\cdot \\sqrt{64} = 2,04 \\cdot 8 = 16,32\\) s.\n2. De A (extremo da oscilação) até B (ponto mais baixo) a pessoa percorre um quarto de oscilação: \\(\\Delta t = \\dfrac{T}{4} = \\dfrac{16,32}{4} = 4,08\\) s.\nb)\n3. Em B, a resultante das forças (tração para cima, peso para baixo) é a resultante centrípeta: \\(T - mg = \\dfrac{mv^2}{L}\\).\n4. \\(840 - 60 \\cdot 10 = \\dfrac{60 \\cdot v^2}{64} \\Rightarrow 240 = \\dfrac{60v^2}{64}\\) ⇒ <i>v</i><sup>2</sup> = 256 ⇒ <i>v</i> = 16 m/s.\n5. Sem resistência do ar, a energia mecânica se conserva entre A (repouso) e B: \\(mgh = \\dfrac{mv^2}{2} \\Rightarrow h = \\dfrac{v^2}{2g} = \\dfrac{256}{20} = 12,8\\) m.",
+  "resolucao": "# Item a\n## O período do pêndulo\n<b>1)</b> O período <i>T</i> é o tempo de uma oscilação completa (ida e volta). Pela expressão dada:\n\\[T = 2,04 \\cdot \\sqrt{L}\\]\n\\[T = 2,04 \\cdot \\sqrt{64}\\]\n\\[T = 2,04 \\cdot 8\\]\n\\[T = 16,32\\ \\text{s}\\]\n## De A até B\n[[desenho 1]]\n<b>2)</b> A oscilação completa tem quatro trechos iguais em tempo: de A até B, de B até o outro extremo, e a volta por B até A. De A até B passa <b>um quarto</b> do período:\n\\[\\Delta t = \\dfrac{T}{4}\\]\n\\[\\Delta t = \\dfrac{16,32}{4}\\]\n\\[\\Delta t = 4,08\\ \\text{s}\\]\n<b>Resposta do item a: 4,08 s.</b>\n# Item b\n## As forças em B\n[[desenho 2]]\n<b>3)</b> Em B, duas forças agem na pessoa: a tração \\(\\vec{F}_{\\text{tr}}\\), para cima, e o peso \\(\\vec{P}\\), para baixo.\n\\[F_{\\text{tr}} = 840\\ \\text{N}\\]\n\\[P = m\\, g\\]\n\\[P = 60 \\cdot 10 = 600\\ \\text{N}\\]\n## A velocidade em B\n[[desenho 3]]\n<b>4)</b> A <b>resultante</b> é a soma das duas forças. Como elas têm sentidos opostos, subtraímos as intensidades:\n\\[F_{R} = F_{\\text{tr}} - P\\]\n\\[F_{R} = 840 - 600 = 240\\ \\text{N}\\]\nEla aponta para cima, para o centro da circunferência de raio <i>L</i> = 64 m: é a resultante centrípeta.\n\\[F_{R} = F_{cp}\\]\n\\[F_{R} = \\dfrac{m\\, v^{2}}{L}\\]\n\\[240 = \\dfrac{60 \\cdot v^{2}}{64}\\]\n\\[4 = \\dfrac{v^{2}}{64}\\]\n\\[v^{2} = 256\\]\n\\[v = 16\\ \\text{m/s}\\]\n## A altura h\n<b>5)</b> Sem resistência do ar, a energia mecânica se conserva de A até B. Em A, a pessoa está em repouso; em B, tomamos altura zero:\n\\[E_{m}(A) = E_{m}(B)\\]\n\\[\\cancel{m}\\, g\\, h = \\dfrac{\\cancel{m}\\, v^{2}}{2}\\]\n\\[g\\, h = \\dfrac{v^{2}}{2}\\]\n\\[10 \\cdot h = \\dfrac{256}{2}\\]\n\\[h = 12,8\\ \\text{m}\\]\n<b>Resposta do item b: 12,8 m.</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2025-prova-ii-q03-1.png",
+      "legenda": "De A até B, um quarto da oscilação",
+      "largura": 327,
+      "altura": 317
+    },
+    {
+      "arquivo": "einstein-2025-prova-ii-q03-2.png",
+      "legenda": "Forças na pessoa em B",
+      "largura": 297,
+      "altura": 339
+    },
+    {
+      "arquivo": "einstein-2025-prova-ii-q03-3.png",
+      "legenda": "A resultante em B aponta para o centro",
+      "largura": 297,
+      "altura": 339
+    }
+  ],
   "topicos": [
     "mecanica.mhs",
     "mecanica.dinamica.dinamica-do-movimento-circular",
@@ -33,7 +53,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:54:45.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "2,04"

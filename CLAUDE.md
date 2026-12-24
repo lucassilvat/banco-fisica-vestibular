@@ -42,6 +42,8 @@ PDF é só rascunho (fórmulas e frações saem embaralhadas).
 ## Mapa do projeto
 
 - `data/questoes/` fonte da verdade (um JSON por questão); `data/figuras/` recortes PNG
+- `data/comentadas/` escolhas (desenhos, trocas) das resoluções comentadas tiradas das animadas; `data/desenhos/` PNG gerados.
+  Nessas questões, `resolucao` não se edita à mão: `python -m pipeline comentadas gerar` (docs/CRITERIOS.md, "Resolução")
 - `data/taxonomia.json` árvore de conteúdos; `data/fontes/manifesto.json` PDFs oficiais
 - `pipeline/` ferramentas (segmentar, triagem, renderizar, rascunho, figuras, verificar, publicar, painel)
 - `app/index.html` código do app publicado como artefato

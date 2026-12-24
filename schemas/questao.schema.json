@@ -32,7 +32,17 @@
         "additionalProperties": false
       }
     },
-    "resolucao": { "type": "string" },
+    "resolucao": { "type": "string", "description": "texto da resolução comentada; as geradas do roteiro da animada usam a marcação de docs/CRITERIOS.md (Resolução)" },
+    "desenhos": {
+      "type": "array",
+      "description": "desenhos estáticos da resolução comentada, em data/desenhos/, na ordem de [[desenho 1]], [[desenho 2]]...",
+      "items": {
+        "type": "object",
+        "required": ["arquivo", "legenda", "largura", "altura"],
+        "properties": { "arquivo": { "type": "string", "pattern": "\\.png$" }, "legenda": { "type": "string", "minLength": 1 }, "largura": { "type": "integer", "minimum": 1 }, "altura": { "type": "integer", "minimum": 1 } },
+        "additionalProperties": false
+      }
+    },
     "topicos": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "ids da árvore data/taxonomia.json, só o nível mais baixo de cada ramo" },
     "status": { "enum": ["rascunho", "revisado", "publicado"] },
     "revisao": {

@@ -14,7 +14,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. A partícula entra perpendicularmente ao campo uniforme: descreve MCU, com a força magnética como resultante centrípeta (o peso é desprezível diante dela).\n2. <i>v</i> = 72 km/h = 20 m/s. Raio: \\(R = \\dfrac{mv}{\\left|q\\right|B} = \\dfrac{4 \\times 10^{-4} \\cdot 20}{5 \\times 10^{-6} \\cdot 80} = \\dfrac{8 \\times 10^{-3}}{4 \\times 10^{-4}} = 20\\) m.\n3. Período: \\(T = \\dfrac{2\\pi m}{\\left|q\\right|B} = \\dfrac{2 \\cdot 3 \\cdot 4 \\times 10^{-4}}{4 \\times 10^{-4}} = 6\\) s.\n4. Em 4,5 s a partícula percorre \\(\\dfrac{4,5}{6} = \\dfrac{3}{4}\\) de volta (270º). O deslocamento é a corda que une dois pontos separados por 90º na circunferência (o arco de 270º e o de 90º têm a mesma corda): \\(\\left|\\Delta\\vec{r}\\right| = R\\sqrt{2} = 20 \\cdot 1,4 = 28\\) m.\n5. Velocidade média (vetorial): \\(v_{\\text{m}} = \\dfrac{28}{4,5} \\approx 6,2\\) m/s.\nGabarito: D.",
+  "resolucao": "## O raio\n<b>1)</b> A partícula entra perpendicular ao campo uniforme e faz MCU: a força magnética é a resultante centrípeta (o peso é desprezível diante dela).\n\\[F_{cp} = \\dfrac{m\\, v^{2}}{R}\\]\n\\[F_{mag} = |q|\\, v\\, B\\]\nIgualando as duas:\n\\[\\dfrac{m\\, v^{2}}{R} = |q|\\, v\\, B\\]\n\\[\\dfrac{m\\, v \\cdot \\cancel{v}}{R} = |q|\\, \\cancel{v}\\, B\\]\n\\[\\dfrac{m\\, v}{R} = |q|\\, B\\]\n\\[R = \\dfrac{m\\, v}{|q|\\, B}\\]\nCom <i>v</i> = 72 km/h = 20 m/s:\n\\[R = \\dfrac{4 \\times 10^{-4} \\cdot 20}{5 \\times 10^{-6} \\cdot 80} = \\dfrac{8 \\times 10^{-3}}{4 \\times 10^{-4}} = 20\\ \\text{m}\\]\n## O sentido da curva\n[[desenho 1]]\n<b>2)</b> Para que lado a partícula curva? Regra da mão direita espalmada: polegar em \\(\\vec{v}\\) (para cima), dedos em \\(\\vec{B}\\) (entrando); a palma empurra para a <b>esquerda</b>: o centro da curva fica à esquerda de O.\n## O período\n<b>3)</b> O período, pela velocidade do MCU:\n\\[v = \\dfrac{2\\pi R}{T}\\]\n\\[T = \\dfrac{2\\pi R}{v}\\]\n\\[T = \\dfrac{2 \\cdot 3 \\cdot 20}{20} = 6\\ \\text{s}\\]\n<b>4)</b> Em 4,5 s, a partícula dá\n\\[\\dfrac{4,5}{6} = \\dfrac{3}{4}\\ \\text{de volta (270°)}\\]\n## O deslocamento\n<b>5)</b> O deslocamento liga O ao ponto final. Os dois raios formam 90°: por Pitágoras,\n\\[|\\Delta \\vec{r}|^{2} = R^{2} + R^{2}\\]\n\\[|\\Delta \\vec{r}| = R\\sqrt{2} = 20 \\cdot 1,4 = 28\\ \\text{m}\\]\n<b>6)</b> A velocidade média:\n\\[v_{m} = \\dfrac{|\\Delta \\vec{r}|}{\\Delta t} = \\dfrac{28}{4,5} \\approx 6,2\\ \\text{m/s}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2023-inverno-q29-1.png",
+      "legenda": "A trajetória, de O até o ponto final, e o deslocamento",
+      "largura": 468,
+      "altura": 329
+    }
+  ],
   "topicos": [
     "magnetismo-eletromagnetismo.eletromagnetismo.forca-magnetica",
     "mecanica.cinematica.movimento-circular-uniforme",
@@ -22,7 +30,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:23.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. Dados do formulário da prova incluídos antes das alternativas (decisão do Lucas: só os dados necessários). O símbolo μ (de 5μC) está em fonte de símbolos e não aparece na camada de texto; transcrito da imagem."
   }

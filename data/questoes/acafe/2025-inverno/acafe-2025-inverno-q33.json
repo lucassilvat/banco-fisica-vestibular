@@ -12,13 +12,21 @@
   "figuras": [],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Alcance no mesmo nível: \\(A = \\dfrac{v_0^2 \\sen 2\\theta}{g} = \\dfrac{400 \\sen 2\\theta}{10} = 40 \\sen 2\\theta\\) (m).\n2. I – Verdadeira: <i>A</i> = 40 m ⇒ sen 2<i>θ</i> = 1 ⇒ <i>θ</i> = 45º.\n3. II – Verdadeira: sen 2<i>θ</i> = sen(180º − 2<i>θ</i>) = sen 2(90º − <i>θ</i>); ângulos complementares dão o mesmo alcance.\n4. III – Falsa: para 60º, \\(A = 40 \\sen 120^\\circ = 40 \\cdot \\dfrac{\\sqrt{3}}{2} = 20 \\cdot 1,73 \\approx 34,6\\) m.\n5. IV – Verdadeira: sem resistência do ar, a horizontal é MRU e a vertical é MUV (aceleração <i>g</i>).\n6. V – Verdadeira: tempo de voo \\(t = \\dfrac{2v_y}{g} = \\dfrac{2 \\cdot 14}{10} = 2,8\\) s.\n7. Verdadeiras: I, II, IV e V.\nGabarito: D.",
+  "resolucao": "## O alcance\nPara lançamento e chegada no mesmo nível, o alcance é\n\\[A = \\dfrac{v_{0}^{2} \\sen 2\\theta}{g}\\]\n\\[A = \\dfrac{20^{2} \\sen 2\\theta}{10} = 40 \\sen 2\\theta\\]\n<b>(I)</b> Se o alcance da bola em um dos lançamentos realizados por Marta foi de 40 m, é correto afirmar que o ângulo de lançamento foi de 45º.\n<b>Verdadeira.</b> Com alcance de 40 m:\n\\[40 = 40 \\sen 2\\theta\\]\n\\[\\sen 2\\theta = 1\\]\n\\[2\\theta = 90^\\circ\\]\n\\[\\theta = 45^\\circ\\]\n<b>(II)</b> Para a mesma velocidade inicial, lançamentos com ângulos complementares atingem o mesmo alcance.\n[[desenho 1]]\n<b>Verdadeira.</b> Alcance para um ângulo <i>α</i> qualquer e para o complementar, 90° − <i>α</i>:\n\\[A_{\\alpha} = \\dfrac{v_{0}^{2} \\sen 2\\alpha}{g}\\]\n\\[A_{90^\\circ - \\alpha} = \\dfrac{v_{0}^{2} \\sen 2(90^\\circ - \\alpha)}{g}\\]\n\\[A_{90^\\circ - \\alpha} = \\dfrac{v_{0}^{2} \\sen(180^\\circ - 2\\alpha)}{g}\\]\nNo ciclo trigonométrico, os ângulos 2<i>α</i> e 180° − 2<i>α</i> são simétricos em relação ao eixo vertical: os dois pontos ficam na mesma altura, e o seno é essa altura.\n\\[\\sen(180^\\circ - 2\\alpha) = \\sen 2\\alpha\\]\n\\[A_{90^\\circ - \\alpha} = A_{\\alpha}\\]\nOs dois lançamentos têm o mesmo alcance.\n<b>(III)</b> Para um ângulo de 60º, o alcance da bola em um chute realizado por Kerolin foi de aproximadamente 9,8 m.\n<b>Falsa.</b> Para 60°:\n\\[A = 40 \\sen 120^\\circ = 40 \\cdot \\dfrac{\\sqrt{3}}{2}\\]\n\\[A = 20 \\cdot 1,73 \\approx 34,6\\ \\text{m}\\]\ne não 9,8 m.\n<b>(IV)</b> O movimento oblíquo pode ser analisado como a combinação de um movimento retilíneo uniforme, no eixo horizontal, e um movimento uniformemente variado no eixo vertical.\n<b>Verdadeira.</b> Sem resistência do ar, na horizontal não há força: movimento uniforme (MRU). Na vertical, a aceleração é <i>g</i>: movimento uniformemente variado (MUV).\n<b>(V)</b> Supondo que a componente vertical da velocidade fosse de aproximadamente 14 m/s, o tempo total de voo, em um dos chutes realizados por Gabi Nunes, foi de aproximadamente 2,8 s.\n<b>Verdadeira.</b> Na vertical, a bola sobe até <i>v</i><sub>y</sub> = 0:\n\\[v_{y} = v_{0y} - g\\, t\\]\n\\[0 = 14 - 10\\, t_{s}\\]\n\\[t_{s} = 1,4\\ \\text{s}\\]\ne leva o mesmo tempo para descer:\n\\[t = 2 \\cdot 1,4 = 2,8\\ \\text{s}\\]\n## Conclusão\nSão verdadeiras I, II, IV e V.\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2025-inverno-q33-1.png",
+      "legenda": "Ângulos suplementares têm o mesmo seno",
+      "largura": 334,
+      "altura": 322
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.lancamento-obliquo"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:23:41.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. Dados do formulário da prova (CONSTANTES FÍSICAS) incluídos antes das alternativas (decisão do Lucas: só os dados necessários)."
   }

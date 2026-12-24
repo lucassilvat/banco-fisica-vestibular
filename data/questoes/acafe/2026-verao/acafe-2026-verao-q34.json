@@ -14,7 +14,21 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Com a chave fechada e os capacitores completamente carregados, não há corrente nos ramos 1 e 2 (capacitor carregado se comporta como circuito aberto). Só o ramo 3 conduz.\n2. I – Correta: <i>R</i><sub>eq</sub> = <i>R</i><sub>3</sub> + <i>R</i><sub>4</sub> = 4 + 6 = 10 kΩ; \\(i = \\dfrac{U}{R_{\\text{eq}}} = \\dfrac{300}{10 \\times 10^3} = 0,03\\) A = 30 mA.\n3. Como não há corrente em <i>R</i><sub>1</sub> e <i>R</i><sub>2</sub>, a ddp nesses resistores é nula e cada capacitor fica com a ddp total dos ramos: 300 V.\n4. II – Correta: \\(E = \\dfrac{CU^2}{2} = \\dfrac{10 \\times 10^{-6} \\cdot 300^2}{2} = 0,45\\) J = 450 mJ.\n5. III – Incorreta: com C<sub>2</sub> carregado não há corrente em R<sub>2</sub>, então a ddp em C<sub>2</sub> é 300 V.\n6. IV – Correta: <i>Q</i><sub>1</sub> = <i>C</i><sub>1</sub><i>U</i> = 10 × 10<sup>−6</sup> · 300 = 3 mC; <i>Q</i><sub>2</sub> = <i>C</i><sub>2</sub><i>U</i> = 20 × 10<sup>−6</sup> · 300 = 6 mC; total 9 mC.\n7. V – Incorreta: ao abrir a chave, só a fonte sai do circuito; os três ramos continuam ligados entre si e formam malhas fechadas. Os capacitores carregados se descarregam através dos resistores (principalmente pelo ramo 3), e há corrente transitória.\nGabarito: B.",
+  "resolucao": "## Capacitores carregados\n[[desenho 1]]\n<b>1)</b> Com a chave fechada por tempo suficiente, os capacitores ficam carregados e <b>não deixam passar corrente</b>: nos ramos 1 e 2, a corrente é nula.\n<b>2)</b> Só o ramo 3 (R<sub>3</sub> e R<sub>4</sub>) conduz corrente.\n<b>(I)</b> Com a chave A fechada, a corrente que atravessa a fonte ideal é de 30 mA.\n<b>Verdadeira.</b> Só o ramo 3 conduz, com R<sub>3</sub> e R<sub>4</sub> em série:\n\\[R_{\\text{eq}} = R_{3} + R_{4} = 4 + 6 = 10\\ \\text{k}\\Omega\\]\nPela lei de Ohm:\n\\[U = R_{\\text{eq}}\\, i\\]\n\\[i = \\dfrac{U}{R_{\\text{eq}}}\\]\n\\[i = \\dfrac{300}{10 \\times 10^{3}} = 0,03\\ \\text{A} = 30\\ \\text{mA}\\]\n<b>(II)</b> Com a chave A fechada, a energia armazenada no capacitor C<sub>1</sub>, totalmente carregado, é de 450 mJ.\n<b>Verdadeira.</b> Sem corrente em R<sub>1</sub>, a ddp nele é nula (<i>U</i> = <i>R</i> · 0 = 0): o capacitor C<sub>1</sub> fica com toda a ddp do ramo, 300 V.\n\\[E = \\dfrac{C\\, U^{2}}{2}\\]\n\\[E = \\dfrac{10 \\times 10^{-6} \\cdot 300^{2}}{2}\\]\n\\[E = \\dfrac{10 \\times 10^{-6} \\cdot 9 \\times 10^{4}}{2}\\]\n\\[E = 0,45\\ \\text{J} = 450\\ \\text{mJ}\\]\n<b>(III)</b> Com a chave A fechada e o capacitor C<sub>2</sub> completamente carregado, o potencial elétrico sobre ele é menor que 300 V, pois está em série com o resistor R<sub>2</sub>.\n<b>Falsa.</b> Com C<sub>2</sub> carregado, não há corrente em R<sub>2</sub>, e a ddp em R<sub>2</sub> é nula: C<sub>2</sub> fica com os <b>300 V</b> do ramo.\n<b>(IV)</b> Com os capacitores completamente carregados, a carga elétrica total acumulada na associação é de 9 mC.\n<b>Verdadeira.</b> Cada capacitor está com 300 V:\n\\[Q = C\\, U\\]\n\\[Q_{1} = 10 \\times 10^{-6} \\cdot 300 = 3 \\times 10^{-3}\\ \\text{C} = 3\\ \\text{mC}\\]\n\\[Q_{2} = 20 \\times 10^{-6} \\cdot 300 = 6 \\times 10^{-3}\\ \\text{C} = 6\\ \\text{mC}\\]\n\\[Q_{\\text{total}} = 3 + 6 = 9\\ \\text{mC}\\]\n<b>(V)</b> Com a chave A aberta, não haverá corrente percorrendo o circuito RC.\n[[desenho 2]]\n<b>Falsa.</b> Ao abrir a chave, só a fonte sai do circuito. Os três ramos continuam ligados entre si: os capacitores <b>se descarregam</b> através dos resistores, e há corrente durante algum tempo.\n## Conclusão\nAs afirmativas I, II e IV estão corretas.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2026-verao-q34-1.png",
+      "legenda": "Capacitores carregados: só o ramo 3 conduz",
+      "largura": 473,
+      "altura": 307
+    },
+    {
+      "arquivo": "acafe-2026-verao-q34-2.png",
+      "legenda": "Chave aberta: os capacitores se descarregam",
+      "largura": 473,
+      "altura": 332
+    }
+  ],
   "topicos": [
     "eletricidade.eletrostatica.capacitores",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
@@ -22,7 +36,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T12:50:19.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:23:41.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; decisão do Lucas em 10/11/2026). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

@@ -14,7 +14,21 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. O bloco de seis resistores tem três ramos em paralelo, cada um com dois resistores em série: 10 + 10 = 20 Ω, 10 + 10 = 20 Ω e 5 + 5 = 10 Ω.\n2. Paralelo: \\(\\dfrac{1}{R_{\\text{p}}} = \\dfrac{1}{20} + \\dfrac{1}{20} + \\dfrac{1}{10} = \\dfrac{4}{20}\\) ⇒ <i>R</i><sub>p</sub> = 5 Ω.\n3. Esse bloco está em série com o resistor de 20 Ω (na água) e com o de 5 Ω: <i>R</i><sub>eq</sub> = 5 + 20 + 5 = 30 Ω.\n4. Corrente (fonte ideal): \\(i = \\dfrac{60}{30} = 2\\) A. Potência no resistor imerso: <i>P</i> = <i>Ri</i><sup>2</sup> = 20 · 4 = 80 W.\n5. Calor absorvido pela água: <i>Q</i> = <i>mc</i>Δθ = 0,5 · 4 000 · (30 – 24) = 12 000 J.\n6. \\(\\Delta t = \\dfrac{Q}{P} = \\dfrac{12 000}{80} = 150\\) s = 2,5 min.\nGabarito: D.",
+  "resolucao": "## O bloco de seis resistores\n<b>1)</b> O bloco da esquerda tem três ramos. Em cada ramo, os dois resistores estão em <b>série</b>:\n\\[R_{1} = 10 + 10 = 20\\ \\Omega\\]\n\\[R_{2} = 10 + 10 = 20\\ \\Omega\\]\n\\[R_{3} = 5 + 5 = 10\\ \\Omega\\]\n## Os três ramos em paralelo\n[[desenho 1]]\n<b>2)</b> Os três ramos se unem nos mesmos dois <b>nós</b>, em cima e embaixo (pontos marcados): estão em <b>paralelo</b>.\n\\[\\dfrac{1}{R_{p}} = \\dfrac{1}{20} + \\dfrac{1}{20} + \\dfrac{1}{10}\\]\n\\[\\dfrac{1}{R_{p}} = \\dfrac{1 + 1 + 2}{20}\\]\n\\[\\dfrac{1}{R_{p}} = \\dfrac{4}{20}\\]\n\\[R_{p} = 5\\ \\Omega\\]\n## A corrente do circuito\n[[desenho 2]]\n<b>3)</b> Agora há três resistores em série: 5 Ω, 20 Ω e 5 Ω.\n\\[R_{eq} = 5 + 20 + 5 = 30\\ \\Omega\\]\nA corrente é a mesma em todos eles:\n\\[U = R_{eq} \\cdot i\\]\n\\[60 = 30 \\cdot i\\]\n\\[i = 2\\ \\text{A}\\]\n## A potência que aquece a água\n<b>4)</b> Só o resistor de 20 Ω está na água. A potência que ele dissipa é:\n\\[P = R \\cdot i^{2}\\]\n\\[P = 20 \\cdot 2^{2}\\]\n\\[P = 80\\ \\text{W}\\]\n## O tempo de aquecimento\n<b>5)</b> O calor de que a água precisa para ir de 24 ºC a 30 ºC:\n\\[Q = m\\, c\\, \\Delta\\theta\\]\n\\[Q = 0,5 \\cdot 4\\,000 \\cdot (30 - 24)\\]\n\\[Q = 12\\,000\\ \\text{J}\\]\n<b>6)</b> Por fim, o tempo para o resistor fornecer esse calor:\n\\[P = \\dfrac{Q}{\\Delta t}\\]\n\\[80 = \\dfrac{12\\,000}{\\Delta t}\\]\n\\[\\Delta t = 150\\ \\text{s} = 2,5\\ \\text{min}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2027-prova-i-q40-1.png",
+      "legenda": "Cada ramo do bloco trocado por um só resistor",
+      "largura": 381,
+      "altura": 302
+    },
+    {
+      "arquivo": "einstein-2027-prova-i-q40-2.png",
+      "legenda": "O circuito reduzido a três resistores em série",
+      "largura": 352,
+      "altura": 302
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.potencia-eletrica",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
@@ -23,5 +37,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

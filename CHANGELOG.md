@@ -4,6 +4,28 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.3.0 — 2026-12-23
+
+- **Resoluções comentadas da Acafe reescritas** (84 questões, verão e inverno de 2021 a 2026), no mesmo processo do Einstein:
+  texto e equações das animadas aprovadas e 47 desenhos estáticos, em 34 questões. Enunciados, gabaritos e animações não mudaram.
+- Afirmações julgadas uma a uma (I, II, III…; 1ª, 2ª…): texto da afirmação, desenho quando há, e Verdadeira/Falsa com a
+  justificativa. Quando a afirmação ocupa duas telas da animada, o texto dela aparece uma vez só.
+- App e site: no celular, equação larga rola dentro da própria linha, sem alargar a página. Lista .docx: a afirmação fica na
+  mesma página que o seu veredito.
+- `comentadas gerar`: opção `sem`, que omite um texto da cena no desenho.
+
+## v3.2.0 — 2026-12-23
+
+- **Resoluções comentadas do Einstein reescritas** (30 questões, 2023 a 2027), a pedido do Lucas: o texto e as equações são
+  os das resoluções animadas aprovadas, uma equação por linha, com os cancelamentos riscados. 35 desenhos estáticos, em 24
+  questões, só onde mostram algo que a figura da prova não mostra. Enunciados, gabaritos e animações não mudaram.
+- App e site: a resolução comentada ganha subtítulos, equações em linha própria, desenhos com legenda e Verdadeira/Falsa
+  em cor. As resoluções das outras provas aparecem como antes.
+- Lista .docx: os mesmos subtítulos e desenhos; as equações em linha própria saem como equação do Word em tamanho cheio, com o
+  risco do cancelamento.
+- Pipeline: `comentadas gerar` e `comentadas verificar`; `verificar` acusa a comentada que não bate com o roteiro e
+  desenho ausente. Dados: `data/comentadas/`, `data/desenhos/` e o campo `desenhos` da questão.
+
 ## v3.1.0 — 2026-12-23
 
 - **Pesquisa combinada por conteúdos** (app e site), a pedido do Lucas. Cada conteúdo é marcado com uma operação:

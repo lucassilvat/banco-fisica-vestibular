@@ -1,0 +1,57 @@
+{
+  "id": "acafe-2021-inverno-q29",
+  "desenhos": [],
+  "trocas": [
+    {
+      "metodo": 2,
+      "tela": 1,
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "<b>1)</b> Como no método 1, o carro parte do repouso e percorre Δ<i>S</i> = 40 m em Δ<i>t</i> = 4 s."
+        }
+      ]
+    },
+    {
+      "metodo": 2,
+      "tela": 2,
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "<b>2)</b> A velocidade média no percurso:"
+        },
+        {
+          "t": "eq",
+          "tex": "v_{m} = \\dfrac{\\Delta S}{\\Delta t}"
+        },
+        {
+          "t": "eq",
+          "tex": "v_{m} = \\dfrac{40}{4} = 10\\ \\text{m/s}"
+        },
+        {
+          "t": "texto",
+          "html": "<b>3)</b> No MUV, a velocidade média é a média entre a inicial e a final:"
+        },
+        {
+          "t": "eq",
+          "tex": "v_{m} = \\dfrac{v_{0} + v}{2}"
+        },
+        {
+          "t": "eq",
+          "tex": "10 = \\dfrac{0 + v}{2}"
+        },
+        {
+          "t": "eq",
+          "tex": "v = 20\\ \\text{m/s}"
+        },
+        {
+          "t": "gabarito",
+          "letra": "B"
+        },
+        {
+          "t": "fim"
+        }
+      ]
+    }
+  ]
+}

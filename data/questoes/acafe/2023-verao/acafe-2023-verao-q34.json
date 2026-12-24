@@ -14,14 +14,22 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Pela figura, a altura do looping é <i>H</i> = 80 cm = 2<i>R</i> ⇒ <i>R</i> = 0,4 m.\n2. No topo B, normal e peso apontam para o centro: \\(N + mg = \\dfrac{mv_{\\text{B}}^2}{R}\\). Com <i>N</i> = 3<i>mg</i>: <i>v</i><sub>B</sub><sup>2</sup> = 4<i>gR</i> = 4 · 10 · 0,4 = 16.\n3. Conservação da energia de A (base) até B (altura 2<i>R</i>): <i>v</i><sub>A</sub><sup>2</sup> = <i>v</i><sub>B</sub><sup>2</sup> + 2<i>g</i>(2<i>R</i>) = 16 + 16 = 32.\n4. \\(v_{\\text{A}} = \\sqrt{32} = 4\\sqrt{2}\\) m/s.\nGabarito: A.",
+  "resolucao": "## O raio\n<b>1)</b> Pela figura, a altura <i>H</i> vai do ponto mais baixo (A) ao mais alto (B) da circunferência: é o diâmetro.\n\\[H = 2R\\]\n\\[0,8 = 2R\\]\n\\[R = 0,4\\ \\text{m}\\]\n## No topo\n[[desenho 1]]\n<b>2)</b> No topo B, o carrinho está de cabeça para baixo, por dentro da pista: a normal e o peso apontam para baixo, para o centro. Juntos, formam a resultante centrípeta.\n\\[F_{cp} = \\dfrac{m\\, v_{B}^{2}}{R}\\]\n\\[F_{cp} = N + P\\]\n\\[N + P = \\dfrac{m\\, v_{B}^{2}}{R}\\]\nA força de contato do enunciado é a normal, o <b>triplo do peso</b>:\n\\[N = 3P = 3\\, m\\, g\\]\n\\[3\\, m\\, g + m\\, g = \\dfrac{m\\, v_{B}^{2}}{R}\\]\n\\[4\\, \\cancel{m}\\, g = \\dfrac{\\cancel{m}\\, v_{B}^{2}}{R}\\]\n\\[4\\, g = \\dfrac{v_{B}^{2}}{R}\\]\n\\[v_{B}^{2} = 4\\, g\\, R\\]\n\\[v_{B}^{2} = 4 \\cdot 10 \\cdot 0,4\\]\n\\[v_{B}^{2} = 16\\ \\text{m}^{2}/\\text{s}^{2}\\]\n## Conservação da energia\n<b>3)</b> Sem atrito, a energia mecânica se conserva entre A e B:\n\\[E_{m}(A) = E_{m}(B)\\]\nCom <i>E</i><sub>c</sub> = <i>mv</i><sup>2</sup>/2 e <i>E</i><sub>p</sub> = <i>mgh</i>, tomando A como nível de referência (<i>h</i> = 0), a altura de B é <i>h</i> = 2<i>R</i>:\n\\[\\dfrac{\\cancel{m}\\, v_{A}^{2}}{2} = \\dfrac{\\cancel{m}\\, v_{B}^{2}}{2} + \\cancel{m}\\, g \\cdot 2R\\]\n\\[\\dfrac{v_{A}^{2}}{2} = \\dfrac{v_{B}^{2}}{2} + 2\\, g\\, R\\]\nMultiplicando todos os termos por 2:\n\\[v_{A}^{2} = v_{B}^{2} + 4\\, g\\, R\\]\n\\[v_{A}^{2} = 16 + 4 \\cdot 10 \\cdot 0,4\\]\n\\[v_{A}^{2} = 32\\ \\text{m}^{2}/\\text{s}^{2}\\]\n\\[v_{A} = \\sqrt{32} = \\sqrt{16 \\cdot 2}\\]\n\\[v_{A} = 4\\sqrt{2}\\ \\text{m/s}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2023-verao-q34-1.png",
+      "legenda": "Forças no carrinho no ponto mais alto",
+      "largura": 432,
+      "altura": 304
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.dinamica-do-movimento-circular",
     "mecanica.energia.energia-mecanica.sistemas-conservativos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:22.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. g = 10 m/s² do formulário da prova incluído antes das alternativas (decisão do Lucas)."
   }

@@ -15,7 +15,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Pela Figura 4, o peso <i>P</i> = 50 N atua a 8 cm de S, e a força muscular <i>F</i><sub>m</sub> atua na extremidade a 10 cm, ou seja, a 10 − 8 = 2 cm de S, formando ângulo <i>α</i> com a horizontal. A força <i>F</i><sub>c</sub> passa por S e não produz torque em relação a esse ponto.\n2. Equilíbrio de rotação em relação a S (só a componente vertical de <i>F</i><sub>m</sub> tem braço de 2 cm): <i>P</i> · 8 = <i>F</i><sub>m</sub> sen <i>α</i> · 2 ⇒ 50 · 8 = <i>F</i><sub>m</sub> · 0,8 · 2 ⇒ <i>F</i><sub>m</sub> = 250 N.\n3. Equilíbrio de translação na horizontal: <i>F</i><sub>c</sub> cos <i>θ</i> = <i>F</i><sub>m</sub> cos <i>α</i> ⇒ <i>F</i><sub>c</sub> · 0,8 = 250 · 0,6 ⇒ <i>F</i><sub>c</sub> = 187,5 N.\nGabarito: C.",
+  "resolucao": "## Os braços\n<b>1)</b> A cabeça está em equilíbrio, então a soma dos momentos em relação ao ponto S é nula. O momento de uma força é\n\\[M = F \\cdot d\\]\nem que <i>d</i> é o braço: a distância, na perpendicular, de S à linha de ação da força.\n\\(\\vec{F}_{c}\\) passa por S: braço nulo, não gira a cabeça.\n\\(\\vec{P}\\) tem braço de 8 cm e gira a cabeça no sentido <b>anti-horário</b>.\n\\(\\vec{F}_{m}\\) é aplicada a 10 cm da linha do peso, isto é, a 10 − 8 = 2 cm de S na horizontal, e gira a cabeça no sentido <b>horário</b>.\n## A força muscular\n[[desenho 1]]\n<b>2)</b> Decompondo \\(\\vec{F}_{m}\\), a componente vertical é o cateto oposto a <i>α</i>:\n\\[F_{m,y} = F_{m} \\sen\\alpha\\]\ne o braço dela é de 2 cm. A banca considera só o momento dessa componente (como \\(\\vec{F}_{m}\\) é aplicada acima de S, a horizontal também teria momento, mas a figura não dá essa altura).\nMomento anti-horário = momento horário:\n\\[P \\cdot 8 = F_{m} \\sen\\alpha \\cdot 2\\]\n\\[50 \\cdot 8 = F_{m} \\cdot 0,8 \\cdot 2\\]\nEscrevendo 8 = 10 · 0,8:\n\\[50 \\cdot 10 \\cdot \\cancel{0,8} = F_{m} \\cdot \\cancel{0,8} \\cdot 2\\]\n\\[500 = 2\\, F_{m}\\]\n\\[F_{m} = 250\\ \\text{N}\\]\n## A força da coluna\n[[desenho 2]]\n<b>3)</b> A cabeça também não se desloca: na horizontal, a componente de \\(\\vec{F}_{c}\\) para a esquerda equilibra a de \\(\\vec{F}_{m}\\) para a direita.\n\\[F_{c} \\cos\\theta = F_{m} \\cos\\alpha\\]\n\\[F_{c} \\cdot 0,8 = 250 \\cdot 0,6\\]\n\\[F_{c} = \\dfrac{150}{0,8} = 187,5\\ \\text{N}\\]\nAtenção: os dados da questão não fecham na vertical (<i>F</i><sub>c</sub> sen <i>θ</i> = 112,5 N para cima, contra 50 + 200 = 250 N para baixo). O caminho da banca é este: momentos em S e equilíbrio na horizontal.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2023-inverno-q32-1.png",
+      "legenda": "As componentes da força muscular e os braços em relação a S",
+      "largura": 372,
+      "altura": 312
+    },
+    {
+      "arquivo": "acafe-2023-inverno-q32-2.png",
+      "legenda": "O equilíbrio na horizontal",
+      "largura": 402,
+      "altura": 312
+    }
+  ],
   "topicos": [
     "mecanica.estatica.torque-momento-de-uma-forca",
     "mecanica.estatica.equilibrio-de-corpos-extensos",
@@ -23,7 +37,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:23.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. Dados do formulário da prova incluídos antes das alternativas (decisão do Lucas: só os dados necessários)."
   }
