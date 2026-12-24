@@ -46,5 +46,5 @@ PDF é só rascunho (fórmulas e frações saem embaralhadas).
   Nessas questões, `resolucao` não se edita à mão: `python -m pipeline comentadas gerar` (docs/CRITERIOS.md, "Resolução")
 - `data/taxonomia.json` árvore de conteúdos; `data/fontes/manifesto.json` PDFs oficiais
 - `pipeline/` ferramentas (segmentar, triagem, renderizar, rascunho, figuras, verificar, publicar, painel)
-- `app/index.html` código do app publicado como artefato
+- `app/index.html` código do app publicado como artefato; `app/exportar.js` formatos da lista (.docx, .odt, .pdf), publicado junto
 - `fontes/` e `trabalho/` ficam fora do git

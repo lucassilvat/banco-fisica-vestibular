@@ -165,6 +165,8 @@ git add -A && git commit -m "Unicamp 2015: 8 questões de Física"
 git push -u origin unicamp-2015
 ```
 
+Mudança no app: publicar `app/index.html` e `app/exportar.js` juntos (e `app/fontes/` se as fontes mudarem).
+
 O app e o site leem a árvore e a classificação de `classificacao.json`, gerado por
 `python -m pipeline site <pasta> --revisao`: publique esse arquivo no artefato junto com `index.html` e
 `animacoes.json` sempre que a classificação ou a árvore mudar.
