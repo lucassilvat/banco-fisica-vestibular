@@ -7,7 +7,8 @@ O texto e as equações são os do roteiro em data/animacoes/. Em data/comentada
 roteiro não diz: quais desenhos entram e as raras trocas de texto. Método e tela contam a partir de 1:
 
   {"id": "...",
-   "desenhos": [{"metodo": 1, "tela": 2, "legenda": "...", "mostrar": ["..."]}],   mostrar: opcional
+   "desenhos": [{"metodo": 1, "tela": 2, "legenda": "...", "mostrar": ["..."], "sem": ["..."]}],
+                 mostrar (opcional): elementos da cena, se não forem os da tela; sem (opcional): textos da cena a omitir
    "trocas":   [{"metodo": 2, "tela": 1, "blocos": [...]}],                        blocos no lugar dos da tela
    "textos":   [{"de": "...", "para": "..."}]}
 
@@ -54,7 +55,7 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
     disc = tipo_questao(q) == "discursiva"
     trocas = {(t["metodo"], t["tela"]): t["blocos"] for t in conf.get("trocas", [])}
     pedidos = {(d["metodo"], d["tela"]): d for d in conf.get("desenhos", [])}
-    partes, desenhos, usados = [], [], set()
+    partes, desenhos, usados, ultima_alt = [], [], set(), None
     varios = len(rot["metodos"]) > 1
     telas = [(0, i, t) for i, t in enumerate(rot.get("abertura", []), 1)]
     for m, met in enumerate(rot["metodos"], 1):
@@ -66,18 +67,26 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
         if disc:
             partes += [f"# Item {b['letra']}" for b in blocos if b["t"] == "alternativa"]
             titulo = re.sub(r"^Item [a-z]: ", "", titulo); titulo = titulo[:1].upper() + titulo[1:]
-        if titulo and not any(b["t"] == "veredito" for b in blocos): partes.append(f"## {titulo}")
+        # tela que abre com uma afirmação: o texto dela faz as vezes de título; se a afirmação continua na tela
+        # seguinte, não se repete, e a tela volta a ter título
+        alt = next((b for b in blocos if b["t"] == "alternativa"), None)
+        nova = alt is not None and alt != ultima_alt
+        if titulo and not (nova and any(b["t"] == "veredito" for b in blocos)): partes.append(f"## {titulo}")
         if d := pedidos.get((m, i)):
             desenhos.append({"arquivo": f"{rot['id']}-{len(desenhos) + 1}.png", "legenda": d["legenda"],
-                             "mostrar": d.get("mostrar") or t["cena"]["mostrar"]})
-            partes.append(f"[[desenho {len(desenhos)}]]")
+                             "mostrar": d.get("mostrar") or t["cena"]["mostrar"], "sem": d.get("sem", [])})
+        marca = f"[[desenho {len(desenhos)}]]" if d else None   # logo depois do título ou, se houver, da afirmação julgada
+        if marca and not (nova and not disc): partes.append(marca)
         for j, b in enumerate(blocos):
             if b["t"] == "texto": partes.append(b["html"])
             elif b["t"] == "eq":
                 prox = next((x for x in blocos[j + 1:] if x["t"] == "eq"), {})
                 partes.append(f"\\[{_sem_marcas(b['tex'], set(prox.get('cancelar', [])))}\\]")
             elif b["t"] == "alternativa":
-                if not disc: partes.append(f"<b>({b['letra']})</b> {b['html']}")
+                if not disc and nova:
+                    partes.append(f"<b>({b['letra']})</b> {b['html']}")
+                    if marca: partes.append(marca); marca = None
+                ultima_alt = b
             elif b["t"] == "veredito": partes.append(f"<b>{'Verdadeira' if b['ok'] else 'Falsa'}.</b> {b['html']}")
             elif b["t"] == "citacao": partes.append(f"> {b['html']}")
             elif b["t"] == "gabarito": partes.append(f"<b>Gabarito: {b['letra']}</b>")
@@ -105,13 +114,14 @@ def conferir(q: dict) -> list[str]:
     return e
 
 
-_JS = r"""({rot, mostrar}) => {
+_JS = r"""({rot, mostrar, sem}) => {
   document.documentElement.dataset.theme = "light"; document.body.replaceChildren(); document.body.style.background = "#fff";
   const w = document.createElement("div"); w.className = "ap"; w.style.cssText = "position:static;display:block;max-width:none;max-height:none;overflow:visible;border:0;box-shadow:none;background:#fff"; document.body.append(w);
   const s = S("svg", {}, w); s.style.cssText = "display:block;background:#fff;font-family:var(--f-display)";
   const c = CENAS[rot.cena.modelo](s, rot.cena.parametros || {});
   const falta = mostrar.filter(k => !c.el[k]); if (falta.length) throw new Error("elemento inexistente: " + falta);
   Object.entries(c.el).forEach(([k, n]) => { if (mostrar.includes(k)) n.removeAttribute("class"); else n.remove(); });
+  sem.forEach(x => { const t = [...s.querySelectorAll("text")].filter(n => n.textContent === x); if (!t.length) throw new Error("texto inexistente: " + x); t.forEach(n => n.remove()); });
   const b = s.getBBox(), m = 10, L = b.width + 2 * m, A = b.height + 2 * m;
   s.setAttribute("viewBox", [b.x - m, b.y - m, L, A].join(" "));
   const lp = Math.round(L * ESC), ap = Math.round(A * ESC); s.style.width = lp + "px"; s.style.height = ap + "px"; s.id = "desenho";
@@ -130,7 +140,7 @@ def _desenhar(lista: list) -> None:
         pg.route("**/*", lambda r: r.fulfill(body=app, content_type="text/html; charset=utf-8") if r.request.url == "http://app.local/" else r.abort())
         pg.goto("http://app.local/", wait_until="domcontentloaded"); pg.wait_for_timeout(500)
         for rot, d in lista:
-            d["largura"], d["altura"] = pg.evaluate(_JS.replace("ESC", str(ESCALA_TELA)), {"rot": rot, "mostrar": d["mostrar"]})
+            d["largura"], d["altura"] = pg.evaluate(_JS.replace("ESC", str(ESCALA_TELA)), {"rot": rot, "mostrar": d["mostrar"], "sem": d["sem"]})
             pg.locator("#desenho").screenshot(path=str(DESENHOS / d["arquivo"]))
         nav.close()
 

@@ -14,14 +14,28 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Conversão: <i>v</i> = 108 km/h = 30 m/s.\n2. Em curva plana, quem faz a resultante centrípeta é o atrito estático: \\(\\mu mg = \\dfrac{mv^2}{R}\\).\n3. Coeficiente mínimo: \\(\\mu = \\dfrac{v^2}{Rg} = \\dfrac{900}{120 \\cdot 10} = 0,75\\).\nGabarito: B.",
+  "resolucao": "## A força para o centro\n[[desenho 1]]\n<b>1)</b> A velocidade em m/s:\n\\[v = \\dfrac{108}{3,6} = 30\\ \\text{m/s}\\]\n<b>2)</b> Na pista plana, a força que mantém o carro na curva é o atrito entre os pneus e o asfalto: ele aponta para o centro e é a resultante centrípeta.\n\\[F_{cp} = \\dfrac{m\\, v^{2}}{R}\\]\n## As forças na vertical\n[[desenho 2]]\n<b>3)</b> Na vertical, a normal equilibra o peso:\n\\[N = P\\]\n\\[N = m\\, g\\]\n<b>4)</b> O atrito pode crescer só até um valor máximo:\n\\[F_{at}^{\\text{máx}} = \\mu\\, N\\]\nO carro não derrapa enquanto o atrito necessário para a curva não passa desse máximo.\n## O coeficiente de atrito\n<b>5)</b> No limite para não derrapar, o atrito máximo é igual à resultante centrípeta:\n\\[F_{at}^{\\text{máx}} = F_{cp}\\]\n\\[\\mu\\, \\cancel{m}\\, g = \\dfrac{\\cancel{m}\\, v^{2}}{R}\\]\n\\[\\mu\\, g = \\dfrac{v^{2}}{R}\\]\n\\[\\mu = \\dfrac{v^{2}}{R\\, g}\\]\n\\[\\mu = \\dfrac{30^{2}}{120 \\cdot 10} = \\dfrac{900}{1\\,200}\\]\n\\[\\mu = 0,75\\]\nEsse é o <b>menor</b> coeficiente que mantém o carro na curva sem derrapar.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2022-verao-q29-1.png",
+      "legenda": "O atrito aponta para o centro da curva",
+      "largura": 306,
+      "altura": 330
+    },
+    {
+      "arquivo": "acafe-2022-verao-q29-2.png",
+      "legenda": "As forças no carro",
+      "largura": 475,
+      "altura": 255
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.dinamica-do-movimento-circular",
     "mecanica.dinamica.atrito"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:20.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

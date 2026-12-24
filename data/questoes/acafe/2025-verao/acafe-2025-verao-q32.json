@@ -12,13 +12,21 @@
   "figuras": [],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Reflexão total só ocorre quando a luz vai do meio mais refringente para o menos refringente: da lente (1,50) para o humor aquoso (1,23). Isso elimina A.\n2. Ângulo limite: \\(\\sen L = \\dfrac{n_{\\text{menor}}}{n_{\\text{maior}}} = \\dfrac{1,23}{1,50} = 0,82\\) (<i>L</i> ≈ 55°), o que elimina B (45°) e D (30°).\n3. Há reflexão total para ângulos de incidência maiores que <i>L</i>, isto é, com seno maior que 0,82.\nGabarito: C.",
+  "resolucao": "## O sentido da luz\n<b>1)</b> Reflexão total só acontece quando a luz vai do meio <b>mais refringente</b> para o menos refringente: da lente (1,50) para o humor aquoso (1,23). Isso elimina A.\n## O ângulo limite\n[[desenho 1]]\n<b>2)</b> No ângulo limite <i>L</i>, o raio refratado sai rasante (90°). Pela lei de Snell:\n\\[n_{\\text{lente}} \\sen L = n_{\\text{humor}} \\sen 90^\\circ\\]\n\\[1,50 \\sen L = 1,23 \\cdot 1\\]\n\\[\\sen L = \\dfrac{1,23}{1,50} = 0,82\\]\nIsso dá <i>L</i> ≈ 55°, e não 45° nem 30°: B e D ficam de fora.\n## A reflexão total\n<b>3)</b> Para ângulos de incidência maiores que <i>L</i>, isto é, com seno maior que 0,82, a luz é toda refletida de volta para a lente.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2025-verao-q32-1.png",
+      "legenda": "O ângulo limite e a reflexão total",
+      "largura": 464,
+      "altura": 296
+    }
+  ],
   "topicos": [
     "otica.refracao.reflexao-total"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

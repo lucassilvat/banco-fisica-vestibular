@@ -12,13 +12,27 @@
   "figuras": [],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "Atenção: pelos dados do enunciado, a resposta correta é 450 Hz, que não aparece entre as alternativas. O gabarito oficial (C, 550 Hz) vem de um erro de subtração na resolução divulgada pela própria Acafe (1200 − 750 escrito como 550).\n1. Efeito Doppler: \\(f′ = f_{\\text{F}} \\cdot \\dfrac{v_{\\text{S}} \\pm v_{\\text{O}}}{v_{\\text{S}} \\mp v_{\\text{F}}}\\), com sinais que aumentam a frequência na aproximação e a diminuem no afastamento.\n2. Aproximação (observador indo em direção à fonte e fonte indo em direção ao observador): \\(f_1′ = 1000 \\cdot \\dfrac{340 + 20}{340 - 40} = 1000 \\cdot \\dfrac{360}{300} = 1200\\) Hz.\n3. Afastamento: \\(f_2′ = 1000 \\cdot \\dfrac{340 - 40}{340 + 60} = 1000 \\cdot \\dfrac{300}{400} = 750\\) Hz.\n4. Variação: |Δ<i>f</i>’| = |1200 − 750| = 450 Hz. Nenhuma alternativa traz esse valor; a banca considerou 550 Hz.\nGabarito: C.",
+  "resolucao": "## A fórmula e os sinais\n<b>1)</b> A frequência percebida pelo observador, com todas as velocidades em <b>módulo</b>:\n\\[f' = f_{F} \\cdot \\dfrac{v_{S} \\pm v_{O}}{v_{S} \\pm v_{F}}\\]\nPara escolher os sinais, imaginamos um <b>eixo que liga o observador à fonte</b>, orientado do observador para a fonte.\nQuem se move a favor do eixo leva o sinal <b>+</b>; quem se move contra o eixo leva o sinal <b>−</b>. Isso vale para o observador (em cima) e para a fonte (embaixo).\n## Aproximação\n[[desenho 1]]\n<b>2)</b> O observador (20 m/s) vai a favor do eixo: sinal <b>+</b> em cima. A fonte (40 m/s) vai contra o eixo: sinal <b>−</b> embaixo.\n\\[f_{1}' = f_{F} \\cdot \\dfrac{v_{S} + v_{O}}{v_{S} - v_{F}}\\]\n\\[f_{1}' = 1\\,000 \\cdot \\dfrac{340 + 20}{340 - 40}\\]\n\\[f_{1}' = 1\\,000 \\cdot \\dfrac{360}{300}\\]\n\\[f_{1}' = 1\\,200\\ \\text{Hz}\\]\n## Afastamento\n[[desenho 2]]\n<b>3)</b> Depois do cruzamento, a fonte está do outro lado, e o eixo se inverte.\nAgora o observador (40 m/s) vai contra o eixo: sinal <b>−</b> em cima. A fonte (60 m/s) vai a favor: sinal <b>+</b> embaixo.\n\\[f_{2}' = f_{F} \\cdot \\dfrac{v_{S} - v_{O}}{v_{S} + v_{F}}\\]\n\\[f_{2}' = 1\\,000 \\cdot \\dfrac{340 - 40}{340 + 60}\\]\n\\[f_{2}' = 1\\,000 \\cdot \\dfrac{300}{400}\\]\n\\[f_{2}' = 750\\ \\text{Hz}\\]\n## O gabarito da banca\n<b>4)</b> A variação, em módulo:\n\\[|\\Delta f'| = 1\\,200 - 750 = 450\\ \\text{Hz}\\]\nAtenção: 450 Hz <b>não aparece</b> entre as alternativas. O gabarito oficial é C (550 Hz): a resolução divulgada pela Acafe chega às mesmas frequências, 1 200 Hz e 750 Hz, mas erra a subtração.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2022-verao-q33-1.png",
+      "legenda": "Aproximação: o eixo vai do observador para a fonte",
+      "largura": 464,
+      "altura": 250
+    },
+    {
+      "arquivo": "acafe-2022-verao-q33-2.png",
+      "legenda": "Afastamento: o eixo se inverte",
+      "largura": 464,
+      "altura": 250
+    }
+  ],
   "topicos": [
     "ondulatoria.efeito-doppler"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:20.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. Questão sem alternativa correta: a resposta pelos dados é 450 Hz; o gabarito oficial (C, 550 Hz) decorre de erro de subtração na resolução da banca. Não se sabe se foi anulada."
   }

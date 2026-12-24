@@ -146,11 +146,10 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .res .resp { display: block; margin-top: 8px; font-family: var(--f-body); }
 .res .resp b { font-family: var(--f-mono); font-weight: 500; }
 /* comentada gerada do roteiro da animada: subtítulos, equações em linha própria, desenhos */
-.res.rica { white-space: normal; font-size: 1.04rem; background: none; padding: 4px 0 0; }
+.res.rica { min-width: 0; white-space: normal; font-size: 1.04rem; background: none; padding: 4px 0 0; }
 .res.rica h3, .res.rica h4, .res.rica figcaption, .res.rica .gabarito { font-family: var(--f-display); }
 .res.rica h3 { font-size: 1.16rem; margin: 26px 0 0; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
 .res.rica h4 { font-size: 1.02rem; margin: 20px 0 6px; }
-.res.rica > :first-child { margin-top: 0; }
 .res.rica p { margin: 8px 0; }
 .res.rica math { font-family: "Banco Math", "STIX Two Math", "Cambria Math", math; padding: 0; }
 .res.rica .eqs { margin: 8px 0 12px; padding-left: 18px; display: grid; gap: 7px; overflow-x: auto; overflow-y: hidden; }
@@ -164,6 +163,8 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .res.rica figure { margin: 10px 0 14px; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--r); text-align: center; }
 .res.rica figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
 .res.rica figcaption { font-size: 0.85rem; color: #5b6676; margin-top: 8px; }
+.res.rica > :first-child { margin-top: 0; }
+@media (max-width: 560px) { .res.rica .eqs { padding-left: 10px; } }
 .q-tipo { font-family: var(--f-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--mark); color: var(--mark); border-radius: 3px; padding: 1px 6px; margin-left: 8px; }
 .q-foot { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 4px 22px 18px; }
 .tag { font-size: 0.76rem; padding: 3px 9px; border-radius: 999px; background: var(--soft); border: 1px solid transparent; }
@@ -728,6 +729,7 @@ function linhasRes(q) {
   });
 }
 const resEstruturada = q => /^(#{1,2} |\\\[|\[\[desenho )/m.test(q.resolucao || "");
+const ALT_RE = /^<b>\((?:[A-E]|[IVX]+|\dª)\)<\/b> /; // alternativa ou afirmação julgada
 function richResolucao(q) {
   const box = el("div", { class: "res rica" }); let eqs = null;
   linhasRes(q).forEach(({ t, v }) => {
@@ -737,7 +739,7 @@ function richResolucao(q) {
     else if (t === "eq") { if (!eqs) box.append(eqs = el("div", { class: "eqs" })); const d = el("div"); d.innerHTML = mathHTML(v); eqs.append(d); }
     else if (t === "des") { if (v) box.append(el("figure", {}, el("img", { src: desUrl(v.arquivo), width: v.largura, height: v.altura, alt: v.legenda, loading: "lazy" }), el("figcaption", { text: v.legenda }))); }
     else {
-      const d = el("p", { class: t === "cit" ? "cit" : /^<b>\([A-E]\)<\/b> /.test(v) ? "alt" : /^<b>Gabarito: /.test(v) ? "gabarito" : /^<b>Verdadeira\./.test(v) ? "certa" : /^<b>Falsa\./.test(v) ? "errada" : "" });
+      const d = el("p", { class: t === "cit" ? "cit" : ALT_RE.test(v) ? "alt" : /^<b>Gabarito: /.test(v) ? "gabarito" : /^<b>Verdadeira\./.test(v) ? "certa" : /^<b>Falsa\./.test(v) ? "errada" : "" });
       d.innerHTML = safeInline(v.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0")); box.append(d); // milhar não quebra no fim da linha
     }
   });
@@ -1066,7 +1068,8 @@ async function buildDocx(items, title) {
         const f = Math.min(1.2, 640 / v.largura, 400 / v.altura); // no papel: letras de uns 8 pt, até uns 12 cm de largura
         body += imgPara(rid, n, v.largura * f, v.altura * f, '<w:keepNext/><w:spacing w:before="60" w:after="20"/><w:jc w:val="center"/>', v.legenda);
         body += para(runsFromMarkup(v.legenda, { size: 18 }), '<w:spacing w:after="100"/><w:jc w:val="center"/>');
-      } else body += para(runsFromMarkup(v), `${rica && prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="60"/>`);
+      } else if (rica && ALT_RE.test(v)) body += para(runsFromMarkup(v), '<w:keepNext/><w:spacing w:before="140" w:after="40"/>');
+      else body += para(runsFromMarkup(v), `${rica && prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="60"/>`);
     }
   }
   body += para(runsFromMarkup("Fontes: " + [...new Set(items.map(q => q.origem).filter(Boolean))].join("; "), { size: 18 }), '<w:spacing w:before="360"/>');

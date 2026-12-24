@@ -12,14 +12,14 @@
   "figuras": [],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Volume inicial de ar: 2,0 − 0,6 = 1,4 L = 1,4 × 10<sup>−3</sup> m<sup>3</sup>, a <i>T</i><sub>0</sub> = 27 + 273 = 300 K. Temperatura final: <i>T</i> = 7 + 273 = 280 K.\n2. Transformação isobárica: \\(\\dfrac{V}{T}\\) constante ⇒ \\(V = \\dfrac{1,4 \\cdot 280}{300} \\approx 1,307\\) L. Δ<i>V</i> ≈ −0,093 L = −9,3 × 10<sup>−5</sup> m<sup>3</sup>.\n3. Trabalho: |<i>W</i>| = <i>p</i>|Δ<i>V</i>| = 1 × 10<sup>5</sup> · 9,3 × 10<sup>−5</sup> ≈ 9,3 J ≈ 10 J (1 atm ≈ 10<sup>5</sup> Pa). Como o gás é comprimido, o trabalho é realizado sobre o ar.\nGabarito: D.",
+  "resolucao": "## Os dados\n<b>1)</b> O ar ocupa o espaço que a água não ocupa:\n\\[V_{0} = 2,0 - 0,6 = 1,4\\ \\text{L}\\]\nAs temperaturas em kelvin:\n\\[T_{0} = 27 + 273 = 300\\ \\text{K}\\]\n\\[T = 7 + 273 = 280\\ \\text{K}\\]\n## O novo volume\n<b>2)</b> A quantidade de ar na garrafa não muda, então vale a lei geral dos gases:\n\\[\\dfrac{p_{0}\\, V_{0}}{T_{0}} = \\dfrac{p\\, V}{T}\\]\nA transformação é isobárica, isto é, a pressão é constante (<i>p</i> = <i>p</i><sub>0</sub>):\n\\[\\dfrac{\\cancel{p_{0}}\\, V_{0}}{T_{0}} = \\dfrac{\\cancel{p_{0}}\\, V}{T}\\]\n\\[\\dfrac{V_{0}}{T_{0}} = \\dfrac{V}{T}\\]\n\\[\\dfrac{1,4}{300} = \\dfrac{V}{280}\\]\n\\[V = \\dfrac{1,4 \\cdot 280}{300} \\approx 1,307\\ \\text{L}\\]\n## A variação de volume\n<b>3)</b> A variação de volume do ar:\n\\[\\Delta V = V - V_{0}\\]\n\\[\\Delta V = 1,307 - 1,4 \\approx -0,093\\ \\text{L}\\]\nPara o trabalho sair em joules, o volume deve estar em m<sup>3</sup>:\n\\[1\\ \\text{L} = 10^{-3}\\ \\text{m}^{3}\\]\n\\[\\Delta V = -0,093 \\times 10^{-3}\\ \\text{m}^{3} = -9,3 \\times 10^{-5}\\ \\text{m}^{3}\\]\n## O trabalho\n<b>4)</b> Trabalho a pressão constante (1 atm ≈ 10<sup>5</sup> Pa):\n\\[\\tau = p\\, \\Delta V\\]\n\\[\\tau = 10^{5} \\cdot (-9,3 \\times 10^{-5})\\]\n\\[\\tau \\approx -9,3\\ \\text{J}\\]\nO ar esfria e o seu volume diminui (a garrafa amassa): Δ<i>V</i> < 0 e, portanto, <i>τ</i> < 0. O sinal negativo indica trabalho realizado <b>sobre</b> o ar.\nA questão pede o módulo:\n\\[|\\tau| \\approx 9,3\\ \\text{J} \\approx 10\\ \\text{J}\\]\n## A conta aproximada\n<b>5)</b> Na hora da prova, dá para aproximar, porque as alternativas (10, 15, 25 e 30 J) são bem diferentes entre si. Simplificando a fração do volume:\n\\[V = \\dfrac{1,4 \\cdot 28\\cancel{0}}{30\\cancel{0}}\\]\n\\[V = \\dfrac{1,4 \\cdot 28}{30} = \\dfrac{39,2}{30} \\approx 1,3\\ \\text{L}\\]\n\\[\\Delta V \\approx 1,3 - 1,4 = -0,1\\ \\text{L} = -10^{-4}\\ \\text{m}^{3}\\]\n\\[\\tau \\approx 10^{5} \\cdot (-10^{-4}) = -10\\ \\text{J}\\]\nEm módulo, 10 J: o mesmo gabarito.\n<b>Gabarito: D</b>",
   "topicos": [
     "termologia.termodinamica.trabalho-numa-transformacao",
     "termologia.termodinamica.gases.transformacoes-gasosas"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:22.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

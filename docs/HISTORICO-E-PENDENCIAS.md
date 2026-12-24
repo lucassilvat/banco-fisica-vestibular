@@ -283,11 +283,13 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     necessários. Piloto com 6 questões do Einstein aprovado pelo Lucas; decisões dele: equações linha por linha, sem repetir
     no método 2 o que está no método 1, títulos das telas como subtítulos, quantidade de desenhos do piloto. As 30 do
     Einstein feitas (35 desenhos). Regras em `docs/CRITERIOS.md`, "Resolução".
+65. v3.3.0: resoluções comentadas das 84 questões da Acafe (2021 a 2026) no mesmo processo, a pedido do Lucas, no mesmo pull
+    request do Einstein. 47 desenhos, em 34 questões.
 
 ## Pendências
 
-- **Resoluções comentadas**: Einstein feito (item 64), à espera da revisão do Lucas nas 24 fora do piloto. As demais provas
-  (616 questões) continuam no formato antigo; seguir prova a prova, conforme ele pedir.
+- **Resoluções comentadas**: Einstein e Acafe feitos (itens 64 e 65), à espera da revisão do Lucas (menos as 6 do piloto). As
+  demais provas (532 questões) continuam no formato antigo; seguir prova a prova, conforme ele pedir.
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
   a decidir por ele: energia do fóton e cores.
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025

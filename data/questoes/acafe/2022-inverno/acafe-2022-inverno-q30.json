@@ -12,13 +12,27 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Nos dois trechos o motorista descreve um arco de circunferência, e a resultante das forças verticais (peso <i>P</i> e normal <i>N</i> do banco) é centrípeta.\n2. No alto da lombada o centro da curva está abaixo do motorista: \\(P - N = \\dfrac{mv^2}{R}\\) ⇒ <i>N</i> < <i>P</i> (sensação de ficar mais leve).\n3. No fundo da depressão o centro da curva está acima: \\(N - P = \\dfrac{mv^2}{R}\\) ⇒ <i>N</i> > <i>P</i> (sensação de ficar mais pesado).\nGabarito: A.",
+  "resolucao": "## As forças no motorista\nNas duas situações, o motorista percorre um arco de circunferência. As forças sobre ele são o peso \\(\\vec{P}\\) e a normal \\(\\vec{N}\\), que é a força que o banco exerce. A resultante delas aponta para o <b>centro da curva</b>:\n\\[F_{cp} = \\dfrac{m\\, v^{2}}{R}\\]\n## Na lombada\n[[desenho 1]]\n<b>1)</b> No alto da lombada, o centro da curva está <b>abaixo</b> do motorista: a resultante aponta para baixo, no sentido do peso.\n\\[P - N = F_{cp}\\]\n\\[N = P - F_{cp}\\]\n\\[N < P\\]\nA força do banco é <b>menor</b> que o peso: o motorista se sente mais leve.\n## Na depressão\n[[desenho 2]]\n<b>2)</b> No fundo da depressão, o centro da curva está <b>acima</b> do motorista: a resultante aponta para cima, no sentido da normal.\n\\[N - P = F_{cp}\\]\n\\[N = P + F_{cp}\\]\n\\[N > P\\]\nA força do banco é <b>maior</b> que o peso: o motorista se sente mais pesado.\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2022-inverno-q30-1.png",
+      "legenda": "Forças no motorista no alto da lombada",
+      "largura": 407,
+      "altura": 333
+    },
+    {
+      "arquivo": "acafe-2022-inverno-q30-2.png",
+      "legenda": "Forças no motorista no fundo da depressão",
+      "largura": 423,
+      "altura": 283
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.dinamica-do-movimento-circular"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:21.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }

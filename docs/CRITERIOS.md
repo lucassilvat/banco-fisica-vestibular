@@ -136,7 +136,7 @@ estáticos só quando necessários. Feita prova a prova, quando ele pede, começ
 - Uma equação por linha, como na lousa; cancelamentos riscados; os títulos das telas viram subtítulos.
 - Com dois métodos, o que já foi feito no primeiro não se repete: uma frase diz "Como no método 1, ...".
 - Discursiva: o texto do item não se repete (a resolução vem logo abaixo do enunciado). Análise de alternativas: cada
-  alternativa com o seu texto e Verdadeira/Falsa.
+  alternativa (ou afirmação I, II, III…) com o seu texto, uma vez só, o desenho, se houver, e Verdadeira/Falsa.
 - **Desenho** só quando mostra algo que a figura da prova não mostra (forças, raios, leitura de gráfico, áreas, circuito
   reduzido) ou quando o texto depende dele. Quadros parecidos viram um só, juntando os elementos das telas.
 - Referência a tela ou a movimento ("relação da tela 1", "acompanhe o ponto") é adaptada ao papel, em `textos`.

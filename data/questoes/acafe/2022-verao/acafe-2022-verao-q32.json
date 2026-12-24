@@ -15,13 +15,33 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Dentro da lâmina o raio percorre o segmento \\(AB = \\dfrac{e}{\\cos r}\\), em que <i>e</i> = 2 cm é a espessura.\n2. O desvio lateral <i>d</i> é a distância entre o raio emergente e o prolongamento do incidente: \\(d = AB \\cdot \\sen(i - r) = \\dfrac{e \\cdot \\sen(i - r)}{\\cos r}\\).\n3. Com <i>i</i> = 60º e <i>r</i> = 30º: \\(d = \\dfrac{2 \\cdot \\sen 30^\\circ}{\\cos 30^\\circ} = \\dfrac{2 \\cdot \\tfrac{1}{2}}{\\tfrac{\\sqrt{3}}{2}} = \\dfrac{2}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}\\) cm.\nObservação: na prova, o valor de cos 30º (e de sen 60º) aparece desenhado como raiz de 3/2; o valor correto, usado acima, é \\(\\dfrac{\\sqrt{3}}{2}\\).\nGabarito: B.",
+  "resolucao": "## O caminho da luz\n<b>1)</b> O raio incide a 60º com a normal, refrata a 30º e sai da lâmina paralelo ao raio incidente. O desvio lateral <i>d</i> é a distância entre o raio que sai e o prolongamento do raio incidente (tracejado).\n## O caminho dentro da lâmina\n[[desenho 1]]\n<b>2)</b> Primeiro, o caminho AB dentro da lâmina. No triângulo verde, a espessura é o cateto adjacente ao ângulo de 30º, e AB é a hipotenusa:\n\\[\\cos 30^\\circ = \\dfrac{e}{AB}\\]\n\\[\\dfrac{\\sqrt{3}}{2} = \\dfrac{2}{AB}\\]\n\\[AB = \\dfrac{4}{\\sqrt{3}}\\ \\text{cm}\\]\nAtenção: a prova escreve \\(\\cos 30^\\circ = \\sqrt{\\dfrac{3}{2}}\\), mas o valor correto é \\(\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}\\).\n## O ângulo entre os raios\n[[desenho 2]]\n<b>3)</b> Dentro da lâmina, o prolongamento do raio incidente (tracejado) também faz 60º com a normal: são ângulos <b>opostos pelo vértice</b>.\nO raio refratado AB faz 30º com a normal. O ângulo entre AB e o tracejado é o que sobra:\n\\[60^\\circ - 30^\\circ = 30^\\circ\\]\n## O desvio lateral\n[[desenho 3]]\n<b>4)</b> No triângulo roxo, AB também é a hipotenusa, e o desvio <i>d</i> é o cateto oposto ao ângulo de 30º:\n\\[\\sen 30^\\circ = \\dfrac{d}{AB}\\]\n\\[d = AB \\cdot \\sen 30^\\circ\\]\n\\[d = \\dfrac{4}{\\sqrt{3}} \\cdot \\dfrac{1}{2} = \\dfrac{2}{\\sqrt{3}}\\]\nRacionalizando:\n\\[d = \\dfrac{2}{\\sqrt{3}} \\cdot \\dfrac{\\sqrt{3}}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}\\ \\text{cm}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2022-verao-q32-1.png",
+      "legenda": "O caminho AB dentro da lâmina",
+      "largura": 464,
+      "altura": 334
+    },
+    {
+      "arquivo": "acafe-2022-verao-q32-2.png",
+      "legenda": "O ângulo entre AB e o prolongamento do raio incidente",
+      "largura": 464,
+      "altura": 334
+    },
+    {
+      "arquivo": "acafe-2022-verao-q32-3.png",
+      "legenda": "O desvio lateral d",
+      "largura": 464,
+      "altura": 334
+    }
+  ],
   "topicos": [
     "otica.refracao"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:20.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. Os valores de seno e cosseno dados na prova estão desenhados (editor de equações) e entram como figura 1."
   }

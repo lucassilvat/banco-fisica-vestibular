@@ -12,14 +12,28 @@
   "figuras": [],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Equilíbrio na horizontal: <i>T</i><sub>1</sub> sen 30° = <i>T</i><sub>2</sub> sen 60° ⇒ \\(\\dfrac{T_1}{2} = \\dfrac{T_2\\sqrt{3}}{2} \\Rightarrow T_1 = \\sqrt{3}\\,T_2\\).\n2. Equilíbrio na vertical: <i>T</i><sub>1</sub> cos 30° + <i>T</i><sub>2</sub> cos 60° = <i>T</i><sub>3</sub> ⇒ \\(\\sqrt{3}\\,T_2 \\cdot \\dfrac{\\sqrt{3}}{2} + \\dfrac{T_2}{2} = T_3\\) ⇒ 2<i>T</i><sub>2</sub> = <i>T</i><sub>3</sub>.\n3. \\(T_2 = \\dfrac{T_3}{2}\\) e \\(T_1 = \\dfrac{\\sqrt{3}\\,T_3}{2}\\).\nGabarito: C.",
+  "resolucao": "## O nó e o peso da esfera\n[[desenho 1]]\n<b>1)</b> E o peso da esfera? As cordas 1 e 2 se prendem a um <b>nó</b>, e a corda 3 desce do nó até a esfera. A esfera fica parada: a corda 3 a puxa para cima com força igual ao peso, então a tração nela é <i>T</i><sub>3</sub> = <i>P</i>.\n<b>2)</b> Isolamos o nó, de massa desprezível: sobre ele só agem as três trações, e o peso da esfera chega ao nó por meio de <i>T</i><sub>3</sub>.\n## As componentes\n[[desenho 2]]\n<b>3)</b> Os ângulos são medidos a partir da vertical. Em cada tração, o lado oposto ao ângulo é a componente horizontal, e o lado adjacente, a vertical:\n\\[T_{x} = T \\sen\\theta\\]\n\\[T_{y} = T \\cos\\theta\\]\n## Equilíbrio na horizontal\n<b>4)</b> Na horizontal, as componentes se equilibram:\n\\[T_{1} \\sen 30^\\circ = T_{2} \\sen 60^\\circ\\]\n\\[\\dfrac{T_{1}}{\\cancel{2}} = \\dfrac{T_{2}\\sqrt{3}}{\\cancel{2}}\\]\n\\[T_{1} = \\sqrt{3}\\, T_{2}\\]\n## Equilíbrio na vertical\n<b>5)</b> Na vertical, as componentes para cima equilibram <i>T</i><sub>3</sub>:\n\\[T_{1} \\cos 30^\\circ + T_{2} \\cos 60^\\circ = T_{3}\\]\n\\[\\sqrt{3}\\, T_{2} \\cdot \\dfrac{\\sqrt{3}}{2} + \\dfrac{T_{2}}{2} = T_{3}\\]\n\\[\\dfrac{3\\, T_{2}}{2} + \\dfrac{T_{2}}{2} = T_{3}\\]\n\\[2\\, T_{2} = T_{3}\\]\n\\[T_{2} = \\dfrac{T_{3}}{2}\\]\n<b>6)</b> Voltando em <i>T</i><sub>1</sub> = √3 <i>T</i><sub>2</sub>:\n\\[T_{1} = \\dfrac{\\sqrt{3}\\, T_{3}}{2}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2025-verao-q35-1.png",
+      "legenda": "As trações no nó",
+      "largura": 448,
+      "altura": 314
+    },
+    {
+      "arquivo": "acafe-2025-verao-q35-2.png",
+      "legenda": "As componentes das trações",
+      "largura": 448,
+      "altura": 314
+    }
+  ],
   "topicos": [
     "mecanica.estatica.equilibrio-de-ponto-material",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:25.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. As alternativas são fórmulas de editor de equações; transcritas da imagem."
   }

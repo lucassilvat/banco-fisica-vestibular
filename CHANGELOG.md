@@ -4,6 +4,16 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.3.0 — 2026-12-23
+
+- **Resoluções comentadas da Acafe reescritas** (84 questões, verão e inverno de 2021 a 2026), no mesmo processo do Einstein:
+  texto e equações das animadas aprovadas e 47 desenhos estáticos, em 34 questões. Enunciados, gabaritos e animações não mudaram.
+- Afirmações julgadas uma a uma (I, II, III…; 1ª, 2ª…): texto da afirmação, desenho quando há, e Verdadeira/Falsa com a
+  justificativa. Quando a afirmação ocupa duas telas da animada, o texto dela aparece uma vez só.
+- App e site: no celular, equação larga rola dentro da própria linha, sem alargar a página. Lista .docx: a afirmação fica na
+  mesma página que o seu veredito.
+- `comentadas gerar`: opção `sem`, que omite um texto da cena no desenho.
+
 ## v3.2.0 — 2026-12-23
 
 - **Resoluções comentadas do Einstein reescritas** (30 questões, 2023 a 2027), a pedido do Lucas: o texto e as equações são

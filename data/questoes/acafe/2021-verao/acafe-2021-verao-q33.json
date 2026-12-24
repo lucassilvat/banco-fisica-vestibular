@@ -14,13 +14,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Nos dois casos o sistema flutua em equilíbrio: empuxo = peso. O volume submerso da tábua é <i>A</i> vezes a profundidade imersa.\n2. Só a tábua: <i>d</i><sub>água</sub> · <i>A</i> · 1,0 · <i>g</i> = 10 · <i>g</i>.\n3. Tábua com o cubo (o cubo fica fora da água): <i>d</i><sub>água</sub> · <i>A</i> · 1,6 · <i>g</i> = (10 + <i>m</i>) · <i>g</i>.\n4. Dividindo as equações: \\(\\dfrac{1,6}{1,0} = \\dfrac{10 + m}{10}\\) ⇒ 16 = 10 + <i>m</i> ⇒ <i>m</i> = 6,0 kg. Não é preciso conhecer <i>A</i>, <i>h</i> nem a densidade da água.\nGabarito: C.",
+  "resolucao": "## Só a tábua\n[[desenho 1]]\n<b>1)</b> A tábua flutua em equilíbrio: o empuxo é igual ao peso. O volume imerso é a área <i>A</i> vezes a profundidade imersa.\n\\[E = P\\]\n\\[d\\, V_{im}\\, g = M\\, g\\]\n\\[d \\cdot A \\cdot 1,0 \\cdot \\cancel{g} = 10 \\cdot \\cancel{g}\\]\n\\[d \\cdot A \\cdot 1,0 = 10\\]\n\\[d \\cdot A = 10\\ \\text{kg/cm}\\]\nOu seja: cada 1 cm imerso sustenta 10 kg.\n## A tábua com o cubo\n<b>2)</b> Com o cubo em cima, a massa sustentada é 10 + <i>m</i>, e a parte imersa passa a 1,6 cm:\n\\[E' = P_{total}\\]\n\\[d \\cdot A \\cdot 1,6 \\cdot \\cancel{g} = (10 + m) \\cdot \\cancel{g}\\]\n\\[d \\cdot A \\cdot 1,6 = 10 + m\\]\n\\[10 \\cdot 1,6 = 10 + m\\]\n\\[16 = 10 + m\\]\n\\[m = 6,0\\ \\text{kg}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2021-verao-q33-1.png",
+      "legenda": "Forças na tábua, sem e com o cubo",
+      "largura": 496,
+      "altura": 247
+    }
+  ],
   "topicos": [
     "mecanica.fluidos.hidrostatica.empuxo-teorema-de-arquimedes"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:17:39.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido. A prova com justificativas da Verão 2021 imprime a alternativa correta seguida da justificativa e só depois as demais; a ordem das alternativas foi mantida como no PDF, por decisão do Lucas (caderno aplicado não obtido)."
   }

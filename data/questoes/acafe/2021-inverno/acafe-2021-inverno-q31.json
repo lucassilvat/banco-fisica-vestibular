@@ -12,14 +12,22 @@
   "figuras": [],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Peso do jogador: <i>P</i> = <i>mg</i> = 80 · 10 = 800 N, aplicado a 0,8 m do maqueiro mais próximo (1) e a 2 − 0,8 = 1,2 m do outro (2).\n2. Equilíbrio de momentos em relação à extremidade do maqueiro 2: <i>F</i><sub>1</sub> · 2 = 800 · 1,2 ⇒ <i>F</i><sub>1</sub> = 480 N.\n3. Conferência: <i>F</i><sub>2</sub> = 800 − 480 = 320 N; o maqueiro mais próximo do centro de massa faz a maior força.\nGabarito: D.",
+  "resolucao": "## As forças na maca\n[[desenho 1]]\n<b>1)</b> O peso do jogador age no centro de massa, a 0,8 m do maqueiro 1 (o mais próximo) e a 2 − 0,8 = 1,2 m do maqueiro 2.\n\\[P = m\\, g\\]\n\\[P = 80 \\cdot 10 = 800\\ \\text{N}\\]\n## O equilíbrio\n<b>2)</b> Queremos <i>F</i><sub>1</sub>. Tomando os momentos em relação ao ponto em que o maqueiro 2 segura a maca, <i>F</i><sub>2</sub> tem braço nulo e sai da conta.\n\\[M = F \\cdot d\\]\n\\(\\vec{F}_{1}\\) gira a maca no sentido horário (braço de 2 m) e \\(\\vec{P}\\), no anti-horário (braço de 1,2 m). No equilíbrio:\n\\[F_{1} \\cdot 2 = P \\cdot 1,2\\]\n\\[F_{1} \\cdot 2 = 800 \\cdot 1,2\\]\n\\[F_{1} = \\dfrac{960}{2} = 480\\ \\text{N}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "acafe-2021-inverno-q31-1.png",
+      "legenda": "As forças na maca, com o polo no maqueiro 2",
+      "largura": 447,
+      "altura": 326
+    }
+  ],
   "topicos": [
     "mecanica.estatica.torque-momento-de-uma-forca",
     "mecanica.estatica.equilibrio-de-corpos-extensos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T14:13:20.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:22:27.000Z",
   "revisao": {
     "notas": "Enunciado transcrito da prova com gabarito e justificativas divulgada pela própria Acafe (o caderno aplicado não foi obtido; exceção autorizada pelo Lucas). Gabarito oficial, do mesmo documento. Destaque em vermelho da alternativa correta não reproduzido."
   }
