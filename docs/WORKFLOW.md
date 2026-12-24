@@ -131,7 +131,8 @@ Para cada rascunho, comparando com a imagem da questão:
    da resolução (`"resolucao-propria"`), para ser conferido depois.
 4. **Resolução** comentada, passo a passo, numerada; em questões interdisciplinares,
    explicar também a parte não física que elimina alternativas.
-5. **Tópicos** da `data/taxonomia.json` (2 a 4, do mais central ao acessório).
+5. **Conteúdos** (`topicos`) da árvore `data/taxonomia.json`: só os necessários para resolver, no nível mais
+   baixo que se aplica (docs/CRITERIOS.md, "Conteúdos").
 6. Apagar o campo `_notas` e mudar `status` para `"revisado"`.
 
 ## 8. Verificar
@@ -163,6 +164,20 @@ git switch -c unicamp-2015
 git add -A && git commit -m "Unicamp 2015: 8 questões de Física"
 git push -u origin unicamp-2015
 ```
+
+O app e o site leem a árvore e a classificação de `classificacao.json`, gerado por
+`python -m pipeline site <pasta> --revisao`: publique esse arquivo no artefato junto com `index.html` e
+`animacoes.json` sempre que a classificação ou a árvore mudar.
+
+**Classificações mudadas pelo Lucas no app.** Antes de cada pull request, exporte as coleções `classificacao` e
+`classificadores` (db_list) e rode:
+
+```
+python -m pipeline classificacao importar <classificacao> <classificadores>
+```
+
+O comando acrescenta à árvore os classificadores que ele criou e grava a classificação nas questões. Os documentos do
+banco podem ficar onde estão.
 
 Abra um pull request do ramo para o `main`. O merge é sempre feito pelo Lucas: o Claude
 não envia direto ao `main` nem faz o merge.

@@ -23,7 +23,7 @@ Esquema formal: `schemas/questao.schema.json`.
 | `respostas` | lista | só nas discursivas: `[{"item": "a", "texto": "..."}]`, resposta final de cada item, na ordem do enunciado (`item` vazio se a questão não tem itens); mesma marcação do enunciado |
 | `gabaritoFonte` | texto | `oficial`, `prova-comentada-oficial`, `resolucao-propria` |
 | `resolucao` | texto | passo a passo, mesma marcação do enunciado |
-| `topicos` | lista | ids de `data/taxonomia.json` |
+| `topicos` | lista | ids da árvore `data/taxonomia.json`, só o nível mais baixo de cada ramo (`mecanica.dinamica.atrito`) |
 | `status` | texto | `rascunho` → `revisado` → `publicado` |
 | `revisao` | objeto | opcional: `divergenciasAceitas` (lista), `notas` (texto) |
 | `criadoEm`, `atualizadoEm` | ISO 8601 | |
@@ -36,7 +36,10 @@ Esquema formal: `schemas/questao.schema.json`.
   vai para a coleção `animacoes` (documento = id da questão) com `titulo`, `conceitos`,
   `cena` e `passos`.
 
-- `data/taxonomia.json`: 15 áreas, 151 tópicos (`id` = slug do nome).
+- `data/taxonomia.json`: árvore de conteúdos, `{"versao": 2, "arvore": [{"id", "nome", "filhos": [...]}]}`. O `id` é o
+  do nó de cima, um ponto e o slug do nome (`mecanica.energia.trabalho`); não muda se o nome for corrigido.
+- `classificacao.json` (gerado pelo `site`, fora do git): `{"arvore": [...], "questoes": {id: [ids]}}`, lido pelo app e
+  pelo site dos alunos.
 - `data/fontes/manifesto.json`: cada PDF oficial usado, com banca, ano, versão, tipo,
   descrição, URL, nº de páginas e sha256. Os PDFs ficam em `fontes/`, fora do git.
 - `data/figuras-publicadas.json`: arquivo de figura → `assetId` no app + sha256 (para
@@ -48,3 +51,14 @@ Gerado por `publicar`: mesmos campos, exceto `fonte.descricao` → `origem`, `fi
 como lista de `assetId`, sem `status`, `gabaritoFonte`, `revisao`. As discursivas levam
 também `tipo` e `respostas`; o app mostra o selo "Discursiva", as respostas por item na
 resolução e no gabarito da lista .docx, e um filtro "Tipo de questão".
+
+O app usa a classificação nesta ordem: coleção `classificacao`, arquivo `classificacao.json`, campo `topicos` do documento.
+
+## Classificação no app de revisão (coleções `classificacao` e `classificadores`)
+
+| Coleção | Documento | Campos |
+|---|---|---|
+| `classificacao` | id da questão | `topicos` (lista completa, substitui a do arquivo), `autor`, `atualizadoEm` |
+| `classificadores` | id do nó novo | `nome`, `pai` (id do nó de cima; vazio = grande área), `autor`, `criadoEm` |
+
+Só existem para o que o Lucas mudou. No app só dá para excluir um classificador criado ali, sem filhos e sem questões.

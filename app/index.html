@@ -12,7 +12,7 @@
 [hidden]:not([hidden=until-found i]) { display: none !important; }
 body { margin: 0; padding: 0; }
 img { max-width: 100%; }
-/* Layout: filtros por tópico à esquerda; à direita, uma questão por vez como folha de caderno de prova, com navegação e seleção para a lista. */
+/* Layout: filtros por conteúdo à esquerda; à direita, uma questão por vez como folha de caderno de prova, com navegação e seleção para a lista. */
 :root {
   --bg: #eef1f4; --paper: #ffffff; --ink: #18202b; --muted: #5b6676; --line: #d5dbe3;
   --accent: #1f4fbf; --accent-ink: #ffffff; --mark: #e9785e; --mark-soft: #fbe3dc; --soft: #e4eaf6;
@@ -64,20 +64,40 @@ aside#filters { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .pill { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 10px; font-size: 0.82rem; font-weight: 600; }
 .pill[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-details.area { border-bottom: 1px solid var(--line); }
-details.area summary { list-style: none; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
-details.area summary::-webkit-details-marker { display: none; }
-details.area summary .n { font-family: var(--f-mono); font-size: 0.75rem; color: var(--muted); font-weight: 400; }
-details.area summary::after { content: "+"; font-family: var(--f-mono); color: var(--muted); }
-details.area[open] summary::after { content: "−"; }
-.topics { display: grid; gap: 2px; padding: 0 8px 10px; }
-.topic { display: flex; align-items: flex-start; gap: 8px; padding: 6px 8px; border-radius: 4px; cursor: pointer; font-size: 0.86rem; }
-.topic:hover { background: var(--soft); }
-.topic input { margin-top: 3px; accent-color: var(--mark); flex: none; }
-.topic span.t { flex: 1; min-width: 0; }
-.topic .c { font-family: var(--f-mono); font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.topic.zero { opacity: .45; }
-.topic.on { background: var(--mark-soft); }
+/* árvore de conteúdos (filtro lateral e escolha da classificação) */
+.arv { display: grid; padding: 6px 6px 10px; }
+.no { display: flex; align-items: flex-start; gap: 4px; padding: 3px 6px 3px calc(var(--nv, 0) * 14px + 2px); border-radius: 4px; font-size: 0.86rem; }
+.no:hover { background: var(--soft); }
+.no.on { background: var(--mark-soft); }
+.no.zero > label { opacity: .45; }
+.no.raiz { font-weight: 700; font-size: 0.92rem; padding-block: 6px; }
+.no.raiz:not(:first-child) { border-top: 1px solid var(--line); border-radius: 0; }
+.no .abre { flex: none; width: 24px; height: 24px; border: 0; background: transparent; padding: 0; color: var(--muted); font-size: 0.7rem; line-height: 24px; border-radius: 4px; }
+.no .abre:hover { color: var(--accent); }
+.no .abre.vazio { visibility: hidden; }
+.no label { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 7px; cursor: pointer; padding-block: 2px; }
+.no input { margin-top: 3px; accent-color: var(--mark); flex: none; }
+.no .t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.no .c { font-family: var(--f-mono); font-size: 0.72rem; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.no .mini { flex: none; border: 1px solid transparent; background: transparent; border-radius: 4px; padding: 0 7px; min-height: 24px; font-size: 0.78rem; font-weight: 600; color: var(--accent); }
+.no .mini:hover { border-color: var(--accent); }
+.no .mini.exc { color: var(--danger); } .no .mini.exc:hover { border-color: var(--danger); }
+.no-novo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 6px 6px 8px calc(var(--nv, 0) * 14px + 28px); }
+.no-novo input { flex: 1 1 200px; min-width: 0; border: 1px solid var(--accent); border-radius: var(--r); background: var(--paper); padding: 6px 9px; font-size: 0.86rem; }
+.no-novo .btn { padding: 5px 10px; font-size: 0.82rem; }
+/* classificação da questão (app de revisão) */
+.cl { margin: 0 22px 14px; border: 1px dashed var(--accent); border-radius: var(--r); padding: 12px; display: grid; gap: 10px; }
+.cl-tit { font-weight: 700; font-size: 0.9rem; }
+.cl-lista { display: flex; flex-wrap: wrap; gap: 6px; }
+.cl-item { display: inline-flex; align-items: center; gap: 4px; background: var(--soft); border: 1px solid var(--line); border-radius: var(--r); padding: 3px 4px 3px 10px; font-size: 0.84rem; min-width: 0; }
+.cl-item .cam { color: var(--muted); }
+.cl-item b { font-weight: 600; }
+.cl-item button { border: 0; background: transparent; width: 26px; height: 26px; border-radius: 4px; line-height: 1; color: var(--danger); font-size: 1rem; flex: none; }
+.cl-item button:hover { background: var(--mark-soft); }
+.cl-acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.cl-acoes .btn { padding: 6px 12px; font-size: 0.86rem; }
+.cl-esc { border-top: 1px solid var(--line); padding-top: 10px; display: grid; gap: 8px; }
+.cl-arv { max-height: 440px; overflow: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--paper); }
 
 .selbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; min-height: 34px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--mark-soft); border: 1px solid var(--mark); border-radius: 999px; padding: 4px 6px 4px 12px; font-size: 0.84rem; font-weight: 600; }
@@ -277,8 +297,8 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
         <div class="pills" id="anoPills"></div>
         <div class="label" id="tipoLabel" hidden>Tipo de questão</div>
         <div class="pills" id="tipoPills" hidden></div>
-        <label class="label" for="topicSearch">Tópicos (marque vários para cruzar)</label>
-        <input class="field" id="topicSearch" type="search" placeholder="Buscar tópico, ex.: Snell, Kepler">
+        <label class="label" for="topicSearch">Conteúdos (marque vários para cruzar)</label>
+        <input class="field" id="topicSearch" type="search" placeholder="Buscar conteúdo, ex.: Snell, Kepler">
       </div>
       <div id="areaList"></div>
     </aside>
@@ -316,35 +336,67 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 let REVISAO = false, revDb = null, revUser = null;
 const REV_ESTADOS = [["nao-revisada", "Não revisada"], ["comentada", "Comentada"], ["aprovada", "Aprovada"]];
 const revEstado = id => (state.rev.get(id) || {}).estado || "nao-revisada";
-const AREAS = [
-  ["Fundamentos", ["Grandezas físicas e Sistema Internacional", "Análise dimensional", "Notação científica e ordem de grandeza", "Vetores: soma e decomposição", "Leitura e interpretação de gráficos"]],
-  ["Cinemática", ["Velocidade média e aceleração média", "Movimento retilíneo uniforme (MRU)", "Movimento retilíneo uniformemente variado (MRUV)", "Gráficos do movimento (s×t, v×t, a×t)", "Queda livre e lançamento vertical", "Lançamento horizontal", "Lançamento oblíquo", "Movimento relativo e composição de velocidades", "Movimento circular uniforme (MCU)", "Período, frequência e velocidade angular", "Transmissão de movimento circular (polias, engrenagens, coroas)", "Aceleração centrípeta"]],
-  ["Dinâmica", ["Leis de Newton", "Força peso e força normal", "Força de atrito estático e cinético", "Plano inclinado", "Força elástica (Lei de Hooke)", "Sistemas de blocos, fios e polias", "Resultante centrípeta (curvas, loop, globo da morte)", "Referenciais não inerciais e elevadores", "Força de arrasto e velocidade terminal"]],
-  ["Energia e momento", ["Trabalho de uma força", "Potência e rendimento", "Energia cinética e teorema trabalho-energia", "Energia potencial gravitacional", "Energia potencial elástica", "Conservação da energia mecânica", "Sistemas dissipativos (perda de energia mecânica)", "Impulso e quantidade de movimento", "Conservação da quantidade de movimento", "Colisões elásticas e inelásticas", "Centro de massa"]],
-  ["Gravitação", ["Lei da gravitação universal", "Leis de Kepler", "Satélites, órbitas e imponderabilidade", "Aceleração da gravidade e altitude"]],
-  ["Estática", ["Equilíbrio do ponto material", "Momento de uma força (torque)", "Equilíbrio do corpo extenso", "Alavancas e máquinas simples"]],
-  ["Fluidos", ["Densidade e massa específica", "Pressão", "Pressão atmosférica e Experimento de Torricelli", "Teorema de Stevin (pressão hidrostática)", "Vasos comunicantes", "Princípio de Pascal e prensa hidráulica", "Empuxo e Princípio de Arquimedes", "Vazão e equação da continuidade", "Equação de Bernoulli"]],
-  ["Termologia", ["Temperatura e escalas termométricas", "Dilatação térmica dos sólidos", "Dilatação dos líquidos e comportamento anômalo da água", "Calor sensível e capacidade térmica", "Calor latente e mudanças de fase", "Trocas de calor e equilíbrio térmico (calorímetro)", "Diagramas de fase", "Condução térmica (Lei de Fourier)", "Convecção e irradiação térmica", "Efeito estufa e balanço energético"]],
-  ["Termodinâmica", ["Gás ideal e equação de Clapeyron", "Transformações gasosas (isotérmica, isobárica, isocórica, adiabática)", "Trabalho em transformação gasosa (gráfico p×V)", "Energia interna", "Primeira lei da termodinâmica", "Máquinas térmicas e rendimento", "Ciclo de Carnot", "Segunda lei da termodinâmica e entropia", "Refrigeradores"]],
-  ["Óptica geométrica", ["Princípios da óptica geométrica (sombra, penumbra, eclipses)", "Câmara escura de orifício", "Reflexão da luz e espelhos planos", "Espelhos esféricos (equação de Gauss e aumento)", "Refração da luz e índice de refração", "Lei de Snell-Descartes", "Reflexão total e fibra óptica", "Dioptro plano (profundidade aparente)", "Prismas e dispersão da luz", "Lentes esféricas (vergência, Gauss, aumento)", "Óptica da visão e defeitos visuais", "Instrumentos ópticos (lupa, microscópio, luneta)", "Cor dos objetos"]],
-  ["Ondulatória", ["Movimento harmônico simples (MHS)", "Sistema massa-mola", "Pêndulo simples", "Ondas: classificação e elementos", "Equação fundamental da ondulatória (v = λf)", "Velocidade de onda em cordas (Taylor)", "Reflexão e refração de ondas", "Interferência", "Difração", "Ressonância", "Ondas estacionárias e cordas vibrantes", "Tubos sonoros", "Som: altura, intensidade e timbre", "Nível sonoro (decibéis)", "Efeito Doppler", "Espectro eletromagnético", "Polarização"]],
-  ["Eletrostática", ["Carga elétrica e processos de eletrização", "Lei de Coulomb", "Campo elétrico", "Linhas de campo e campo elétrico uniforme", "Potencial elétrico e diferença de potencial", "Trabalho da força elétrica e energia potencial elétrica", "Condutores em equilíbrio eletrostático e blindagem", "Poder das pontas e para-raios", "Capacitores e capacitância", "Associação de capacitores"]],
-  ["Eletrodinâmica", ["Corrente elétrica", "Primeira lei de Ohm", "Segunda lei de Ohm e resistividade", "Associação de resistores", "Potência elétrica e efeito Joule", "Energia elétrica e consumo (kWh, conta de luz)", "Geradores elétricos (fem e resistência interna)", "Receptores elétricos", "Leis de Kirchhoff", "Amperímetro, voltímetro e ponte de Wheatstone", "Instalações elétricas residenciais, fusíveis e disjuntores", "Choque elétrico e segurança"]],
-  ["Eletromagnetismo", ["Ímãs e campo magnético", "Campo magnético terrestre e bússola", "Campo magnético de fio retilíneo", "Campo magnético de espira e solenoide", "Força magnética sobre carga em movimento", "Movimento de carga em campo magnético uniforme", "Força magnética sobre condutor retilíneo", "Força entre fios paralelos", "Fluxo magnético", "Indução eletromagnética (Lei de Faraday)", "Lei de Lenz", "Transformadores", "Geradores e motores elétricos", "Usinas e geração de energia elétrica"]],
-  ["Física moderna", ["Relatividade restrita (dilatação do tempo, contração do espaço)", "Equivalência massa-energia (E = mc²)", "Radiação de corpo negro e quantização", "Efeito fotoelétrico", "Fótons e energia do fóton (E = hf)", "Dualidade onda-partícula (de Broglie)", "Modelos atômicos e modelo de Bohr", "Espectros de emissão e absorção", "Radioatividade e decaimento", "Meia-vida", "Fissão e fusão nuclear", "Semicondutores, LED e laser"]],
-];
 const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
-const TOPIC = new Map();
-AREAS.forEach(([area, list]) => list.forEach(name => TOPIC.set(slug(name), { name, area })));
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const $ = id => document.getElementById(id);
-const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null };
+
+/* ---------- árvore de conteúdos (v3.0.0) ----------
+   classificacao.json (gerado por "python -m pipeline site") traz a árvore de data/taxonomia.json e os
+   conteúdos de cada questão: {arvore: [{id, nome, filhos}], questoes: {idQuestao: [ids]}}. A questão guarda só o
+   nível mais baixo de cada ramo; marcar um nó no filtro traz também tudo o que está abaixo dele.
+   No app de revisão, o que o Lucas muda fica no banco e vale mais que o arquivo: coleção "classificacao"
+   (um documento por questão, {topicos, autor, atualizadoEm}) e "classificadores" (um por nó criado,
+   {nome, pai, autor, criadoEm}; o id do documento é o id do nó). "pipeline classificacao importar" leva os dois
+   para o repositório. */
+const TOPIC = new Map();          // id -> {id, nome, pai, filhos, nivel, criado}
+let RAIZES = [];
+let BASE = { arvore: [], questoes: {} };
+const CRIADOS = new Map();        // nós criados no app: id -> {nome, pai}
+const CLASSIF = new Map();        // classificação mudada no app: idQuestao -> {topicos}
+let NOME_REPETIDO = new Set();
+let INDICE = new Map();           // idQuestao -> conjunto dos nós da questão, com todos os níveis acima
+function montarArvore() {
+  TOPIC.clear(); RAIZES = [];
+  const por = (n, pai, criado) => {
+    const no = { id: n.id, nome: n.nome, pai, filhos: [], nivel: pai ? pai.nivel + 1 : 0, criado };
+    TOPIC.set(no.id, no);
+    if (pai) pai.filhos.push(no);
+    else { const o = RAIZES.findIndex(r => r.id === "outros"); criado && o >= 0 ? RAIZES.splice(o, 0, no) : RAIZES.push(no); }
+    (n.filhos || []).forEach(f => por(f, no, criado));
+  };
+  (BASE.arvore || []).forEach(n => por(n, null, false));
+  // Um nó criado pode estar dentro de outro também criado: repete até não entrar mais nenhum.
+  let falta = [...CRIADOS].filter(([id]) => !TOPIC.has(id)), antes = -1;
+  while (falta.length && falta.length !== antes) {
+    antes = falta.length;
+    falta = falta.filter(([id, d]) => { if (d.pai && !TOPIC.has(d.pai)) return true; por({ id, nome: d.nome }, d.pai ? TOPIC.get(d.pai) : null, true); return false; });
+  }
+  const vistos = new Set(); NOME_REPETIDO = new Set();
+  TOPIC.forEach(n => { vistos.has(n.nome) ? NOME_REPETIDO.add(n.nome) : vistos.add(n.nome); });
+  if (TOPIC.size) [...state.sel].forEach(id => { if (!TOPIC.has(id)) state.sel.delete(id); });
+}
+const acima = id => { const l = []; for (let n = TOPIC.get(id); n; n = n.pai) l.unshift(n); return l; };
+// Permite que um nome longo quebre depois da barra ("Magnetismo/" + "Eletromagnetismo"), e não no meio da palavra.
+const quebraBarra = s => s.split("/").flatMap((p, i) => i ? ["/", el("wbr"), p] : [p]);
+const caminho = id => acima(id).map(n => n.nome).join(" › ");
+const rotulo = id => { const n = TOPIC.get(id); return n.pai && NOME_REPETIDO.has(n.nome) ? n.pai.nome + " › " + n.nome : n.nome; };
+const topicosBase = q => BASE.questoes[q._id] || q.topicos || [];
+const topicosDe = q => (CLASSIF.has(q._id) ? CLASSIF.get(q._id).topicos || [] : topicosBase(q)).filter(t => TOPIC.has(t));
+function indexar() { INDICE = new Map(state.qs.map(q => [q._id, new Set(topicosDe(q).flatMap(t => acima(t).map(n => n.id)))])); }
+function atualizarArvore() { montarArvore(); indexar(); }
+async function carregarClassificacao() {
+  try { const r = await fetch("classificacao.json", { cache: "no-cache" }); if (r.ok) { const j = await r.json(); BASE = { arvore: j.arvore || [], questoes: j.questoes || {} }; } } catch (e) {}
+  if (!BASE.arvore.length) toast("Não consegui carregar a árvore de conteúdos. Recarregue a página.");
+  atualizarArvore();
+}
+
+const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null, fixa: null, clAberta: false, clBusca: "", clNovo: null };
 
 function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
 (function init() {
   const p = load("bfv-filtros", {});
-  (p.sel || []).forEach(t => TOPIC.has(t) && state.sel.add(t));
+  (p.sel || []).forEach(t => state.sel.add(t)); // ids que não existem mais saem em montarArvore
   (p.bancas || []).forEach(b => state.bancas.add(b));
   (p.anos || []).forEach(a => state.anos.add(a));
   (p.tipos || []).forEach(t => state.tipos.add(t));
@@ -371,8 +423,9 @@ const TIPOS = { objetiva: "Objetiva", discursiva: "Discursiva" };
 const tipoQ = q => q.tipo === "discursiva" ? "discursiva" : "objetiva";
 const sortQ = (a, b) => (a.ano - b.ano) || String(a.versao || "").localeCompare(String(b.versao || "")) || String(a.banca).localeCompare(b.banca) || String(a.fase || "").localeCompare(String(b.fase || "")) || (parseInt(a.numero) - parseInt(b.numero));
 function baseMatch(q) { return (!state.bancas.size || state.bancas.has(q.banca)) && (!state.anos.size || state.anos.has(anoKey(q))) && (!state.tipos.size || state.tipos.has(TIPOS[tipoQ(q)])); }
-function topicMatch(q, sel) { const t = q.topicos || []; for (const s of sel) if (!t.includes(s)) return false; return true; }
-function filtered() { return state.qs.filter(q => baseMatch(q) && topicMatch(q, state.sel) && revMatch(q)).sort(sortQ); }
+function topicMatch(q, sel) { const t = INDICE.get(q._id); for (const s of sel) if (!t || !t.has(s)) return false; return true; }
+// state.fixa: a questão cuja classificação acabou de mudar continua na tela até trocar de questão ou de filtro.
+function filtered() { return state.qs.filter(q => q._id === state.fixa || baseMatch(q) && topicMatch(q, state.sel) && revMatch(q)).sort(sortQ); }
 function revMatch(q) { if (!REVISAO || !state.revFiltro) return true; if (!state.anims.has(q._id)) return false; return state.revFiltro === "com-animacao" || revEstado(q._id) === state.revFiltro; }
 function label(q) { return [`${q.banca} ${anoKey(q)}`, q.fase, `Questão ${q.numero}`].filter(Boolean).join(" · "); }
 
@@ -386,40 +439,50 @@ function renderPills() {
   mk($("tipoPills"), tipos, state.tipos);
 }
 
-const openAreas = new Set();
+/* Desenha a árvore com caixas de seleção. o: { abertos, busca, marcado(id), aoMarcar(id, on), conta(id), extra(no) } */
+function desenharArvore(box, o) {
+  box.replaceChildren();
+  const termo = norm((o.busca || "").trim());
+  const bate = n => norm(n.nome).includes(termo);
+  const abaixoBate = n => n.filhos.some(f => bate(f) || abaixoBate(f));
+  const linha = (n, herdou) => {
+    const aqui = !termo || herdou || bate(n), dentro = !!termo && abaixoBate(n);
+    if (!aqui && !dentro) return;
+    const aberto = n.filhos.length > 0 && (dentro || o.abertos.has(n.id)), on = o.marcado(n.id), c = o.conta ? o.conta(n.id) : null;
+    const cb = el("input", { type: "checkbox" }); cb.checked = on;
+    cb.addEventListener("change", () => o.aoMarcar(n.id, cb.checked));
+    const row = el("div", { class: "no" + (n.nivel ? "" : " raiz") + (on ? " on" : "") + (c === 0 && !on ? " zero" : ""), style: "--nv:" + n.nivel },
+      el("button", { type: "button", class: "abre" + (n.filhos.length ? "" : " vazio"), tabindex: n.filhos.length ? null : "-1", "aria-expanded": n.filhos.length ? String(aberto) : null, "aria-label": (aberto ? "Fechar " : "Abrir ") + n.nome, text: aberto ? "▼" : "▶",
+        onclick: () => { o.abertos.has(n.id) ? o.abertos.delete(n.id) : o.abertos.add(n.id); desenharArvore(box, o); } }),
+      el("label", {}, cb, el("span", { class: "t" }, quebraBarra(n.nome)), c == null ? null : el("span", { class: "c", text: String(c) })));
+    if (o.extra) row.append(...o.extra(n));
+    box.append(row);
+    if (o.depois) { const d = o.depois(n); if (d) box.append(d); }
+    if (aberto) n.filhos.forEach(f => linha(f, !!termo && (herdou || bate(n))));
+  };
+  RAIZES.forEach(n => linha(n, false));
+  if (!box.children.length) box.append(el("p", { class: "note", style: "padding:8px", text: termo ? "Nenhum conteúdo com esse nome." : "Carregando a árvore…" }));
+}
+
+const abertosFiltro = new Set();
 function renderAreas() {
-  const box = $("areaList"); box.replaceChildren();
+  let box = $("areaList").firstElementChild;
+  if (!box) { box = el("div", { class: "arv" }); $("areaList").append(box); }
   const base = state.qs.filter(q => baseMatch(q) && topicMatch(q, state.sel));
-  const term = norm(state.search.trim());
-  AREAS.forEach(([area, list]) => {
-    const items = list.map(slug).filter(id => !term || norm(TOPIC.get(id).name).includes(term));
-    if (!items.length) return;
-    const selHere = items.filter(id => state.sel.has(id)).length;
-    const total = new Set(state.qs.filter(baseMatch).filter(q => (q.topicos || []).some(t => items.includes(t))).map(q => q._id)).size;
-    const d = el("details", { class: "area" });
-    if (term || selHere || openAreas.has(area)) d.open = true;
-    d.addEventListener("toggle", () => { d.open ? openAreas.add(area) : openAreas.delete(area); });
-    d.append(el("summary", {}, el("span", { text: area }), el("span", { class: "n", text: selHere ? `${selHere} marcado${selHere > 1 ? "s" : ""}` : `${total} ${total === 1 ? "questão" : "questões"}` })));
-    const t = el("div", { class: "topics" });
-    items.forEach(id => {
-      const on = state.sel.has(id);
-      const n = on ? base.length : base.filter(q => (q.topicos || []).includes(id)).length;
-      const cb = el("input", { type: "checkbox", id: "f-" + id }); cb.checked = on;
-      cb.addEventListener("change", () => { cb.checked ? state.sel.add(id) : state.sel.delete(id); savePrefs(); renderAll(); });
-      t.append(el("label", { class: "topic" + (on ? " on" : "") + (!on && !n && state.qs.length ? " zero" : ""), for: "f-" + id }, cb, el("span", { class: "t", text: TOPIC.get(id).name }), el("span", { class: "c", text: String(n) })));
-    });
-    d.append(t); box.append(d);
-  });
+  const conta = new Map();
+  base.forEach(q => (INDICE.get(q._id) || []).forEach(id => conta.set(id, (conta.get(id) || 0) + 1)));
+  desenharArvore(box, { abertos: abertosFiltro, busca: state.search, marcado: id => state.sel.has(id), conta: id => conta.get(id) || 0,
+    aoMarcar: (id, on) => { if (on) { state.sel.add(id); acima(id).slice(0, -1).forEach(n => abertosFiltro.add(n.id)); } else state.sel.delete(id); savePrefs(); renderAll(); } });
 }
 
 function renderSelbar(count) {
   const bar = $("selbar"); bar.replaceChildren();
-  [...state.sel].forEach((id, i) => {
+  [...state.sel].filter(id => TOPIC.has(id)).forEach((id, i) => {
     if (i) bar.append(el("span", { class: "cap", text: "∩" }));
-    bar.append(el("span", { class: "chip" }, TOPIC.get(id).name, el("button", { type: "button", "aria-label": "Remover " + TOPIC.get(id).name, text: "×", onclick: () => { state.sel.delete(id); savePrefs(); renderAll(); } })));
+    bar.append(el("span", { class: "chip", title: caminho(id) }, rotulo(id), el("button", { type: "button", "aria-label": "Remover " + rotulo(id), text: "×", onclick: () => { state.sel.delete(id); savePrefs(); renderAll(); } })));
   });
   const s = el("span", { class: "summary" });
-  s.append(el("b", { text: String(count) }), count === 1 ? " questão" : " questões", state.sel.size > 1 ? " com todos os tópicos marcados" : state.qs.length ? ` de ${state.qs.length} no banco` : "");
+  s.append(el("b", { text: String(count) }), count === 1 ? " questão" : " questões", state.sel.size > 1 ? " com todos os conteúdos marcados" : state.qs.length ? ` de ${state.qs.length} no banco` : "");
   bar.append(s);
   if (state.sel.size || state.bancas.size || state.anos.size || state.tipos.size) bar.append(el("button", { class: "btn ghost", type: "button", text: "Limpar filtros", onclick: () => { state.sel.clear(); state.bancas.clear(); state.anos.clear(); state.tipos.clear(); savePrefs(); renderAll(); } }));
 }
@@ -591,7 +654,7 @@ function go(delta) {
   const qs = filtered(); if (!qs.length) return;
   let i = qs.findIndex(q => q._id === state.cur); if (i < 0) i = 0;
   i = Math.min(qs.length - 1, Math.max(0, i + delta));
-  state.cur = qs[i]._id; state.showRes = false; store("bfv-atual", state.cur); renderViewer();
+  state.cur = qs[i]._id; state.fixa = null; state.showRes = false; store("bfv-atual", state.cur); renderViewer();
   $("viewer").scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
@@ -673,6 +736,94 @@ function revPanel(q) {
   return box;
 }
 
+/* ---------- classificação da questão (só no app de revisão) ---------- */
+const clFila = new Map(); // uma escrita por vez em cada documento
+function clGravar(chave, fn) {
+  const p = (clFila.get(chave) || Promise.resolve()).then(fn).then(() => true, () => false);
+  clFila.set(chave, p); return p;
+}
+async function clSalvar(q, topicos) { // topicos null: volta à classificação original
+  const antes = CLASSIF.get(q._id);
+  const doc = topicos && { topicos, autor: state.eu || "", atualizadoEm: new Date().toISOString() };
+  doc ? CLASSIF.set(q._id, doc) : CLASSIF.delete(q._id);
+  state.fixa = q._id; clAtualizar();
+  const ref = revDb.collection("classificacao").doc(q._id);
+  if (await clGravar(q._id, () => doc ? ref.set(doc) : ref.delete())) return true;
+  antes ? CLASSIF.set(q._id, antes) : CLASSIF.delete(q._id);
+  clAtualizar(); toast("Não consegui salvar a classificação."); return false;
+}
+async function clCriar(pai, nome, q) { // q: questão em que o novo classificador já entra marcado
+  nome = nome.trim().replace(/\s+/g, " ");
+  const parte = slug(nome); if (!parte) { toast("Escreva o nome do classificador."); return; }
+  const id = (pai ? pai + "." : "") + parte;
+  if (TOPIC.has(id)) { toast("Esse classificador já existe nesse ponto da árvore."); return; }
+  const doc = { nome, pai: pai || "", autor: state.eu || "", criadoEm: new Date().toISOString() };
+  if (!await clGravar("no:" + id, () => revDb.collection("classificadores").doc(id).set(doc))) { toast("Não consegui criar o classificador."); return; }
+  CRIADOS.set(id, doc); montarArvore(); state.clNovo = null; state.clBusca = "";
+  acima(id).slice(0, -1).forEach(n => { abertosEscolha.add(n.id); abertosFiltro.add(n.id); });
+  if (q) await clSalvar(q, [...topicosDe(q), id]); else clAtualizar();
+  const inp = $("clBusca"); if (inp) inp.value = "";
+  toast("Classificador criado: " + nome + ".");
+}
+async function clExcluir(n) { // só nós criados no app, sem filhos e sem questões
+  if (!await clGravar("no:" + n.id, () => revDb.collection("classificadores").doc(n.id).delete())) { toast("Não consegui excluir o classificador."); return; }
+  CRIADOS.delete(n.id); montarArvore(); clAtualizar(); toast("Classificador excluído: " + n.nome + ".");
+}
+const abertosEscolha = new Set();
+function clNovoForm(pai, q) {
+  const inp = el("input", { type: "text", placeholder: pai ? "Nome do classificador em " + pai.nome : "Nome da grande área", "aria-label": "Nome do novo classificador", maxlength: "80" });
+  const criar = marcar => clCriar(pai ? pai.id : "", inp.value, marcar ? q : null);
+  inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); criar(true); } if (e.key === "Escape") { e.stopPropagation(); state.clNovo = null; clAtualizar(); } });
+  setTimeout(() => { if (inp.isConnected) inp.focus({ preventScroll: true }); });
+  return el("div", { class: "no-novo", style: "--nv:" + (pai ? pai.nivel + 1 : 0) }, inp,
+    el("button", { class: "btn primary", type: "button", text: "Criar e marcar", title: "Cria o classificador e já o marca nesta questão", onclick: () => criar(true) }),
+    el("button", { class: "btn", type: "button", text: "Só criar", onclick: () => criar(false) }),
+    el("button", { class: "btn ghost", type: "button", text: "Cancelar", onclick: () => { state.clNovo = null; clAtualizar(); } }));
+}
+function clArvore(q) {
+  const box = $("clArv"); if (!box) return;
+  const rolagem = box.scrollTop, topo = $("clTopo"); topo.replaceChildren();
+  if (state.clNovo === "") topo.append(clNovoForm(null, q));
+  const usados = new Set(state.qs.flatMap(topicosDe));
+  desenharArvore(box.firstElementChild, { abertos: abertosEscolha, busca: state.clBusca, marcado: id => topicosDe(q).includes(id),
+    aoMarcar: (id, on) => clSalvar(q, on ? [...topicosDe(q), id] : topicosDe(q).filter(t => t !== id)),
+    extra: n => [n.criado && !n.filhos.length && !usados.has(n.id) ? el("button", { type: "button", class: "mini exc", text: "Excluir", title: "Excluir o classificador criado (sem questões)", onclick: () => clExcluir(n) }) : null,
+      el("button", { type: "button", class: "mini", text: "+ novo", "aria-label": "Novo classificador dentro de " + n.nome, title: "Novo classificador dentro de " + n.nome, onclick: () => { state.clNovo = n.id; abertosEscolha.add(n.id); clAtualizar(); } })].filter(Boolean),
+    depois: n => state.clNovo === n.id ? clNovoForm(n, q) : null });
+  box.scrollTop = rolagem;
+}
+function clLista(q) {
+  const ids = topicosDe(q);
+  return el("div", { class: "cl-lista", id: "clLista" }, ids.length ? ids.map(t => {
+    const l = acima(t), fim = l.pop();
+    return el("span", { class: "cl-item" }, el("span", {}, l.length ? el("span", { class: "cam", text: l.map(n => n.nome).join(" › ") + " › " }) : null, el("b", { text: fim.nome })),
+      el("button", { type: "button", text: "×", title: "Excluir esta classificação", "aria-label": "Excluir a classificação " + caminho(t), onclick: () => clSalvar(q, topicosDe(q).filter(x => x !== t)) }));
+  }) : el("p", { class: "note", text: "Questão sem classificação." }));
+}
+function clAcoes(q) {
+  const mudou = CLASSIF.has(q._id) && JSON.stringify([...topicosDe(q)].sort()) !== JSON.stringify(topicosBase(q).filter(t => TOPIC.has(t)).sort());
+  return el("div", { class: "cl-acoes", id: "clAcoes" },
+    el("button", { class: "btn", type: "button", "aria-expanded": String(state.clAberta), text: state.clAberta ? "Fechar a árvore" : "Adicionar classificação", onclick: () => { state.clAberta = !state.clAberta; state.clNovo = null; $("clPainel").replaceWith(clPainel(q)); clArvore(q); } }),
+    mudou ? el("button", { class: "btn ghost", type: "button", text: "Voltar à classificação original", onclick: () => clSalvar(q, null) }) : null);
+}
+function clPainel(q) {
+  const box = el("div", { class: "cl", id: "clPainel" }, el("div", { class: "cl-tit", text: "Classificação da questão" }), clLista(q), clAcoes(q));
+  if (state.clAberta) {
+    const busca = el("input", { class: "field", id: "clBusca", type: "search", placeholder: "Buscar classificador", "aria-label": "Buscar classificador" });
+    busca.value = state.clBusca; busca.addEventListener("input", () => { state.clBusca = busca.value; clArvore(q); });
+    box.append(el("div", { class: "cl-esc" }, el("p", { class: "note", text: "Marque para classificar a questão e desmarque para tirar. “+ novo” cria um classificador dentro daquele item." }), busca,
+      el("div", { class: "cl-arv", id: "clArv" }, el("div", { class: "arv" })),
+      el("div", { id: "clTopo" }), el("div", {}, el("button", { class: "btn ghost", type: "button", text: "+ Nova grande área", onclick: () => { state.clNovo = ""; clArvore(q); } }))));
+  }
+  return box;
+}
+// Atualiza só o painel e o filtro: redesenhar a questão fecharia a animação aberta e perderia a posição na página.
+function clAtualizar() {
+  indexar(); renderAreas();
+  const q = state.qs.find(x => x._id === state.cur); if (!q || !$("clPainel")) return;
+  $("clLista").replaceWith(clLista(q)); $("clAcoes").replaceWith(clAcoes(q)); clArvore(q);
+}
+
 function renderViewer() {
   const box = $("viewer"); box.replaceChildren();
   const qs = filtered();
@@ -682,11 +833,11 @@ function renderViewer() {
     return;
   }
   if (REVISAO) box.append(revBar());
-  if (!qs.length) { box.append(el("div", { class: "empty" }, el("h2", { text: "Nenhuma questão cobra todos esses tópicos juntos" }), el("p", { text: "Desmarque um tópico, ano ou banca para ampliar a busca." }))); return; }
+  if (!qs.length) { box.append(el("div", { class: "empty" }, el("h2", { text: "Nenhuma questão cobra todos esses conteúdos juntos" }), el("p", { text: "Desmarque um conteúdo, ano ou banca para ampliar a busca." }))); return; }
   let i = qs.findIndex(q => q._id === state.cur); if (i < 0) { i = 0; state.cur = qs[0]._id; }
   const q = qs[i];
   const range = el("input", { type: "range", min: "1", max: String(qs.length), value: String(i + 1), "aria-label": "Ir para a questão" });
-  range.addEventListener("input", () => { state.cur = qs[range.value - 1]._id; state.showRes = false; store("bfv-atual", state.cur); renderViewer(); });
+  range.addEventListener("input", () => { state.cur = qs[range.value - 1]._id; state.fixa = null; state.showRes = false; store("bfv-atual", state.cur); renderViewer(); });
   box.append(el("div", { class: "nav" },
     el("button", { class: "btn", type: "button", text: "← Anterior", disabled: i === 0, onclick: () => go(-1) }),
     el("span", { class: "pos", text: `${i + 1} de ${qs.length}` }), range,
@@ -719,9 +870,10 @@ function renderViewer() {
     res.append(r);
   }
   const foot = el("div", { class: "q-foot" });
-  (q.topicos || []).filter(t => TOPIC.has(t)).forEach(t => foot.append(el("span", { class: "tag" + (state.sel.has(t) ? " hit" : ""), text: TOPIC.get(t).name })));
+  if (!REVISAO) topicosDe(q).forEach(t => foot.append(el("span", { class: "tag" + (acima(t).some(n => state.sel.has(n.id)) ? " hit" : ""), title: caminho(t), text: rotulo(t) })));
   if (q.origem) foot.append(el("span", { class: "orig", text: "Fonte: " + q.origem }));
-  box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, foot));
+  box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, REVISAO ? clPainel(q) : null, foot));
+  if (REVISAO && state.clAberta) clArvore(q);
   if (state.aulaInline && state.aulaInline.id !== q._id) state.aulaInline.fechar(true);
 }
 
@@ -743,7 +895,7 @@ function renderPanel() {
 }
 
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 3200); }
-function renderAll() { renderPills(); renderAreas(); renderViewer(); }
+function renderAll() { state.fixa = null; renderPills(); renderAreas(); renderViewer(); }
 
 /* ---------- exportação .docx (WordprocessingML) ---------- */
 const xesc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -2179,6 +2331,7 @@ async function loadStatic() {
     if (!r.ok) throw new Error(r.status);
     state.qs = (await r.json()).map(q => ({ _id: q.id, ...q }));
   } catch (e) { state.qs = []; }
+  await carregarClassificacao();
   try { const r = await fetch("animacoes.json", { cache: "no-cache" }); if (r.ok) state.anims = new Map(Object.entries(await r.json())); } catch (e) {}
   state.ready = true;
   const ids = new Set(state.qs.map(q => q._id));
@@ -2207,9 +2360,10 @@ renderAll();
   const [db, dl] = await Promise.all([c.use("db"), c.use("downloads")]);
   state.downloads = dl;
   if (!db) { state.ready = true; renderViewer(); return; }
+  carregarClassificacao().then(() => { if (state.ready) renderAll(); });
   db.collection("questoes").onSnapshot(snap => {
     state.qs = snap.docs.map(d => ({ _id: d.id, ...d.data() }));
-    state.ready = true;
+    state.ready = true; indexar();
     const ids = new Set(state.qs.map(q => q._id));
     const before = state.list.length; state.list = state.list.filter(id => ids.has(id)); if (state.list.length !== before) saveList();
     renderAll();
@@ -2223,6 +2377,13 @@ renderAll();
   // Modo revisão: o app no Claude é só do Lucas; as revisões ficam na coleção "revisoes".
   // Os comentários ficam na coleção "comentarios", com o id de quem escreveu.
   REVISAO = true; revDb = db;
+  // Classificação mudada e classificadores criados no app. Depois da primeira leitura, a questão aberta não é redesenhada.
+  const ouvirClasse = (nome, mapa, refazer) => { let primeira = true; db.collection(nome).onSnapshot(snap => {
+    mapa.clear(); snap.docs.forEach(d => mapa.set(d.id, d.data())); refazer();
+    if (primeira) { primeira = false; if (state.ready) renderAll(); } else if (!/^(clBusca)$/.test(document.activeElement.id) && !document.activeElement.closest(".no-novo")) clAtualizar();
+  }, () => toast("Não consegui carregar as classificações.")); };
+  ouvirClasse("classificadores", CRIADOS, atualizarArvore);
+  ouvirClasse("classificacao", CLASSIF, indexar);
   db.collection("comentarios").onSnapshot(snap => revReceber(snap.docs), () => toast("Não consegui carregar os comentários."));
   c.use("user").then(async u => { if (!u) return; revUser = u; state.eu = await u.id(); revReceber([...state.coment.values()].flat().map(x => ({ data: () => x }))); }).catch(() => {});
   db.collection("revisoes").onSnapshot(snap => { state.rev = new Map(snap.docs.map(d => [d.id, d.data()])); if (state.ready && !/TEXTAREA/.test(document.activeElement.tagName)) renderViewer(); }, () => {});

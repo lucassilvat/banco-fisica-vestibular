@@ -1,7 +1,7 @@
 # Banco de Física Vestibular
 
 Banco de questões de Física de vestibulares brasileiros, com enunciados transcritos
-literalmente das provas oficiais, resolução comentada, classificação em 151 tópicos e
+literalmente das provas oficiais, resolução comentada, classificação numa árvore de conteúdos e
 exportação de listas de exercícios (.docx, abre no Word e no Google Docs).
 
 **Situação atual (v2.7.0):** 608 questões: 116 da Unicamp (1ª fase, 2016 a 2027, incluindo
@@ -17,7 +17,7 @@ Todas passam na verificação automática.
 app/index.html            app publicado como artefato do Claude (consulta, filtros, lista .docx)
 data/questoes/            uma questão por arquivo JSON: a fonte da verdade
 data/figuras/             figuras recortadas dos cadernos (PNG, 200 dpi)
-data/taxonomia.json       15 áreas, 151 tópicos
+data/taxonomia.json       árvore de conteúdos (9 grandes áreas)
 data/fontes/manifesto.json  PDFs oficiais usados (com sha256)
 data/figuras-publicadas.json figura -> id no armazenamento do app
 pipeline/                 ferramentas de importação (python -m pipeline -h)

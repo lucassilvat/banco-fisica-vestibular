@@ -26,8 +26,17 @@ def taxonomia() -> dict:
     return json.loads((DADOS / "taxonomia.json").read_text(encoding="utf-8"))
 
 
+def nos_taxonomia(tax: dict | None = None):
+    """Todos os nós da árvore de conteúdos, na ordem: (nó, id do nó de cima ou None, nível)."""
+    def desce(nos, pai, nivel):
+        for n in nos:
+            yield n, pai, nivel
+            yield from desce(n.get("filhos", []), n["id"], nivel + 1)
+    yield from desce((tax or taxonomia())["arvore"], None, 0)
+
+
 def ids_topicos() -> set:
-    return {t["id"] for a in taxonomia()["areas"] for t in a["topicos"]}
+    return {n["id"] for n, _, _ in nos_taxonomia()}
 
 
 def manifesto() -> list:

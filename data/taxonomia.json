@@ -1,684 +1,883 @@
 {
-  "versao": 1,
-  "areas": [
+  "versao": 2,
+  "arvore": [
     {
-      "area": "Fundamentos",
-      "topicos": [
+      "id": "fundamentos",
+      "nome": "Fundamentos",
+      "filhos": [
         {
-          "id": "grandezas-fisicas-e-sistema-internacional",
-          "nome": "Grandezas físicas e Sistema Internacional"
+          "id": "fundamentos.analise-dimensional",
+          "nome": "Análise Dimensional"
         },
         {
-          "id": "analise-dimensional",
-          "nome": "Análise dimensional"
+          "id": "fundamentos.vetores",
+          "nome": "Vetores"
         },
         {
-          "id": "notacao-cientifica-e-ordem-de-grandeza",
-          "nome": "Notação científica e ordem de grandeza"
+          "id": "fundamentos.analise-de-graficos",
+          "nome": "Análise de gráficos"
         },
         {
-          "id": "vetores-soma-e-decomposicao",
-          "nome": "Vetores: soma e decomposição"
-        },
-        {
-          "id": "leitura-e-interpretacao-de-graficos",
-          "nome": "Leitura e interpretação de gráficos"
+          "id": "fundamentos.metodo-cientifico-historia-da-ciencia",
+          "nome": "Método Científico/História da Ciência"
         }
       ]
     },
     {
-      "area": "Cinemática",
-      "topicos": [
+      "id": "mecanica",
+      "nome": "Mecânica",
+      "filhos": [
         {
-          "id": "velocidade-media-e-aceleracao-media",
-          "nome": "Velocidade média e aceleração média"
+          "id": "mecanica.cinematica",
+          "nome": "Cinemática",
+          "filhos": [
+            {
+              "id": "mecanica.cinematica.graficos",
+              "nome": "Gráficos"
+            },
+            {
+              "id": "mecanica.cinematica.velocidade-escalar-media",
+              "nome": "Velocidade escalar média"
+            },
+            {
+              "id": "mecanica.cinematica.aceleracao-escalar-media",
+              "nome": "Aceleração escalar média"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-uniforme",
+              "nome": "Movimento Uniforme"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-uniformemente-variado",
+              "nome": "Movimento Uniformemente Variado"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-variado",
+              "nome": "Movimento Variado"
+            },
+            {
+              "id": "mecanica.cinematica.queda-livre",
+              "nome": "Queda Livre"
+            },
+            {
+              "id": "mecanica.cinematica.lancamento-vertical",
+              "nome": "Lançamento Vertical"
+            },
+            {
+              "id": "mecanica.cinematica.lancamento-horizontal",
+              "nome": "Lançamento Horizontal"
+            },
+            {
+              "id": "mecanica.cinematica.lancamento-obliquo",
+              "nome": "Lançamento Oblíquo"
+            },
+            {
+              "id": "mecanica.cinematica.cinematica-vetorial",
+              "nome": "Cinemática Vetorial"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-circular-uniforme",
+              "nome": "Movimento Circular Uniforme"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-circular-uniformemente-variado",
+              "nome": "Movimento Circular Uniformemente Variado"
+            },
+            {
+              "id": "mecanica.cinematica.movimento-circular-variado",
+              "nome": "Movimento Circular Variado"
+            },
+            {
+              "id": "mecanica.cinematica.transmissao-de-movimento-circular-uniforme",
+              "nome": "Transmissão de Movimento Circular Uniforme"
+            }
+          ]
         },
         {
-          "id": "movimento-retilineo-uniforme-mru",
-          "nome": "Movimento retilíneo uniforme (MRU)"
+          "id": "mecanica.dinamica",
+          "nome": "Dinâmica",
+          "filhos": [
+            {
+              "id": "mecanica.dinamica.forca-elastica",
+              "nome": "Força Elástica"
+            },
+            {
+              "id": "mecanica.dinamica.graficos",
+              "nome": "Gráficos"
+            },
+            {
+              "id": "mecanica.dinamica.leis-de-newton",
+              "nome": "Leis de Newton",
+              "filhos": [
+                {
+                  "id": "mecanica.dinamica.leis-de-newton.principio-da-inercia",
+                  "nome": "Princípio da Inércia"
+                },
+                {
+                  "id": "mecanica.dinamica.leis-de-newton.principio-fundamental-da-dinamica",
+                  "nome": "Princípio Fundamental da Dinâmica"
+                },
+                {
+                  "id": "mecanica.dinamica.leis-de-newton.principio-da-acao-reacao",
+                  "nome": "Princípio da Ação-Reação"
+                }
+              ]
+            },
+            {
+              "id": "mecanica.dinamica.peso",
+              "nome": "Peso"
+            },
+            {
+              "id": "mecanica.dinamica.atrito",
+              "nome": "Atrito"
+            },
+            {
+              "id": "mecanica.dinamica.dinamica-do-movimento-circular",
+              "nome": "Dinâmica do Movimento Circular"
+            }
+          ]
         },
         {
-          "id": "movimento-retilineo-uniformemente-variado-mruv",
-          "nome": "Movimento retilíneo uniformemente variado (MRUV)"
+          "id": "mecanica.energia",
+          "nome": "Energia",
+          "filhos": [
+            {
+              "id": "mecanica.energia.trabalho",
+              "nome": "Trabalho"
+            },
+            {
+              "id": "mecanica.energia.potencia",
+              "nome": "Potência"
+            },
+            {
+              "id": "mecanica.energia.rendimento",
+              "nome": "Rendimento"
+            },
+            {
+              "id": "mecanica.energia.energia-mecanica",
+              "nome": "Energia mecânica",
+              "filhos": [
+                {
+                  "id": "mecanica.energia.energia-mecanica.energia-cinetica",
+                  "nome": "Energia cinética"
+                },
+                {
+                  "id": "mecanica.energia.energia-mecanica.energia-potencial-gravitacional",
+                  "nome": "Energia potencial gravitacional"
+                },
+                {
+                  "id": "mecanica.energia.energia-mecanica.energia-potencial-elastica",
+                  "nome": "Energia potencial elástica"
+                },
+                {
+                  "id": "mecanica.energia.energia-mecanica.sistemas-conservativos",
+                  "nome": "Sistemas conservativos"
+                },
+                {
+                  "id": "mecanica.energia.energia-mecanica.sistemas-nao-conservativos",
+                  "nome": "Sistemas não conservativos"
+                },
+                {
+                  "id": "mecanica.energia.energia-mecanica.teoremas",
+                  "nome": "Teoremas",
+                  "filhos": [
+                    {
+                      "id": "mecanica.energia.energia-mecanica.teoremas.teorema-da-energia-cinetica",
+                      "nome": "Teorema da Energia Cinética"
+                    },
+                    {
+                      "id": "mecanica.energia.energia-mecanica.teoremas.teorema-da-energia-potencial",
+                      "nome": "Teorema da Energia Potencial"
+                    },
+                    {
+                      "id": "mecanica.energia.energia-mecanica.teoremas.teorema-da-energia-mecanica",
+                      "nome": "Teorema da Energia Mecânica"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mecanica.energia.diagramas-de-energia",
+              "nome": "Diagramas de energia"
+            }
+          ]
         },
         {
-          "id": "graficos-do-movimento-s-t-v-t-a-t",
-          "nome": "Gráficos do movimento (s×t, v×t, a×t)"
+          "id": "mecanica.gravitacao",
+          "nome": "Gravitação",
+          "filhos": [
+            {
+              "id": "mecanica.gravitacao.fundamentos",
+              "nome": "Fundamentos"
+            },
+            {
+              "id": "mecanica.gravitacao.kepler",
+              "nome": "Kepler",
+              "filhos": [
+                {
+                  "id": "mecanica.gravitacao.kepler.lei-das-orbitas",
+                  "nome": "Lei das órbitas"
+                },
+                {
+                  "id": "mecanica.gravitacao.kepler.lei-das-areas",
+                  "nome": "Lei das áreas"
+                },
+                {
+                  "id": "mecanica.gravitacao.kepler.lei-dos-periodos",
+                  "nome": "Lei dos períodos"
+                }
+              ]
+            },
+            {
+              "id": "mecanica.gravitacao.newton",
+              "nome": "Newton",
+              "filhos": [
+                {
+                  "id": "mecanica.gravitacao.newton.forca-gravitacional",
+                  "nome": "Força gravitacional"
+                },
+                {
+                  "id": "mecanica.gravitacao.newton.campo-gravitacional",
+                  "nome": "Campo gravitacional"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "queda-livre-e-lancamento-vertical",
-          "nome": "Queda livre e lançamento vertical"
+          "id": "mecanica.estatica",
+          "nome": "Estática",
+          "filhos": [
+            {
+              "id": "mecanica.estatica.torque-momento-de-uma-forca",
+              "nome": "Torque/Momento de uma força"
+            },
+            {
+              "id": "mecanica.estatica.centro-de-massa",
+              "nome": "Centro de Massa"
+            },
+            {
+              "id": "mecanica.estatica.equilibrio-de-ponto-material",
+              "nome": "Equilíbrio de ponto material"
+            },
+            {
+              "id": "mecanica.estatica.equilibrio-de-corpos-extensos",
+              "nome": "Equilíbrio de corpos extensos"
+            }
+          ]
         },
         {
-          "id": "lancamento-horizontal",
-          "nome": "Lançamento horizontal"
+          "id": "mecanica.fluidos",
+          "nome": "Fluidos",
+          "filhos": [
+            {
+              "id": "mecanica.fluidos.tensao-superficial",
+              "nome": "Tensão Superficial"
+            },
+            {
+              "id": "mecanica.fluidos.hidrostatica",
+              "nome": "Hidrostática",
+              "filhos": [
+                {
+                  "id": "mecanica.fluidos.hidrostatica.pressao",
+                  "nome": "Pressão"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrostatica.densidade",
+                  "nome": "Densidade"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrostatica.teorema-de-stevin",
+                  "nome": "Teorema de Stevin",
+                  "filhos": [
+                    {
+                      "id": "mecanica.fluidos.hidrostatica.teorema-de-stevin.vasos-comunicantes",
+                      "nome": "Vasos comunicantes"
+                    }
+                  ]
+                },
+                {
+                  "id": "mecanica.fluidos.hidrostatica.principio-de-pascal",
+                  "nome": "Princípio de Pascal"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrostatica.empuxo-teorema-de-arquimedes",
+                  "nome": "Empuxo/Teorema de Arquimedes"
+                }
+              ]
+            },
+            {
+              "id": "mecanica.fluidos.hidrodinamica",
+              "nome": "Hidrodinâmica",
+              "filhos": [
+                {
+                  "id": "mecanica.fluidos.hidrodinamica.vazao",
+                  "nome": "Vazão"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrodinamica.equacao-da-continuidade",
+                  "nome": "Equação da continuidade"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrodinamica.equacao-de-bernoulli",
+                  "nome": "Equação de Bernoulli"
+                },
+                {
+                  "id": "mecanica.fluidos.hidrodinamica.equacao-de-torricelli",
+                  "nome": "Equação de Torricelli"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "lancamento-obliquo",
-          "nome": "Lançamento oblíquo"
+          "id": "mecanica.dinamica-impulsiva",
+          "nome": "Dinâmica impulsiva",
+          "filhos": [
+            {
+              "id": "mecanica.dinamica-impulsiva.impulso",
+              "nome": "Impulso"
+            },
+            {
+              "id": "mecanica.dinamica-impulsiva.quantidade-de-movimento",
+              "nome": "Quantidade de movimento"
+            },
+            {
+              "id": "mecanica.dinamica-impulsiva.teorema-do-impulso",
+              "nome": "Teorema do Impulso"
+            },
+            {
+              "id": "mecanica.dinamica-impulsiva.conservacao-da-quantidade-de-movimento",
+              "nome": "Conservação da quantidade de movimento"
+            },
+            {
+              "id": "mecanica.dinamica-impulsiva.choques",
+              "nome": "Choques"
+            }
+          ]
         },
         {
-          "id": "movimento-relativo-e-composicao-de-velocidades",
-          "nome": "Movimento relativo e composição de velocidades"
-        },
-        {
-          "id": "movimento-circular-uniforme-mcu",
-          "nome": "Movimento circular uniforme (MCU)"
-        },
-        {
-          "id": "periodo-frequencia-e-velocidade-angular",
-          "nome": "Período, frequência e velocidade angular"
-        },
-        {
-          "id": "transmissao-de-movimento-circular-polias-engrenagens-coroas",
-          "nome": "Transmissão de movimento circular (polias, engrenagens, coroas)"
-        },
-        {
-          "id": "aceleracao-centripeta",
-          "nome": "Aceleração centrípeta"
+          "id": "mecanica.mhs",
+          "nome": "MHS"
         }
       ]
     },
     {
-      "area": "Dinâmica",
-      "topicos": [
+      "id": "eletricidade",
+      "nome": "Eletricidade",
+      "filhos": [
         {
-          "id": "leis-de-newton",
-          "nome": "Leis de Newton"
+          "id": "eletricidade.eletrostatica",
+          "nome": "Eletrostática",
+          "filhos": [
+            {
+              "id": "eletricidade.eletrostatica.eletrizacao",
+              "nome": "Eletrização",
+              "filhos": [
+                {
+                  "id": "eletricidade.eletrostatica.eletrizacao.atrito",
+                  "nome": "Atrito"
+                },
+                {
+                  "id": "eletricidade.eletrostatica.eletrizacao.contato",
+                  "nome": "Contato"
+                },
+                {
+                  "id": "eletricidade.eletrostatica.eletrizacao.inducao",
+                  "nome": "Indução"
+                }
+              ]
+            },
+            {
+              "id": "eletricidade.eletrostatica.forca-eletrica",
+              "nome": "Força Elétrica"
+            },
+            {
+              "id": "eletricidade.eletrostatica.campo-eletrico",
+              "nome": "Campo Elétrico",
+              "filhos": [
+                {
+                  "id": "eletricidade.eletrostatica.campo-eletrico.campo-eletrico-de-carga-puntiforme",
+                  "nome": "Campo Elétrico de Carga Puntiforme"
+                },
+                {
+                  "id": "eletricidade.eletrostatica.campo-eletrico.campo-eletrico-uniforme",
+                  "nome": "Campo Elétrico Uniforme"
+                }
+              ]
+            },
+            {
+              "id": "eletricidade.eletrostatica.potencial-eletrico-de-carga-puntiforme",
+              "nome": "Potencial Elétrico de Carga Puntiforme"
+            },
+            {
+              "id": "eletricidade.eletrostatica.trabalho-da-forca-eletrica",
+              "nome": "Trabalho da força elétrica"
+            },
+            {
+              "id": "eletricidade.eletrostatica.capacitores",
+              "nome": "Capacitores"
+            }
+          ]
         },
         {
-          "id": "forca-peso-e-forca-normal",
-          "nome": "Força peso e força normal"
-        },
-        {
-          "id": "forca-de-atrito-estatico-e-cinetico",
-          "nome": "Força de atrito estático e cinético"
-        },
-        {
-          "id": "plano-inclinado",
-          "nome": "Plano inclinado"
-        },
-        {
-          "id": "forca-elastica-lei-de-hooke",
-          "nome": "Força elástica (Lei de Hooke)"
-        },
-        {
-          "id": "sistemas-de-blocos-fios-e-polias",
-          "nome": "Sistemas de blocos, fios e polias"
-        },
-        {
-          "id": "resultante-centripeta-curvas-loop-globo-da-morte",
-          "nome": "Resultante centrípeta (curvas, loop, globo da morte)"
-        },
-        {
-          "id": "referenciais-nao-inerciais-e-elevadores",
-          "nome": "Referenciais não inerciais e elevadores"
-        },
-        {
-          "id": "forca-de-arrasto-e-velocidade-terminal",
-          "nome": "Força de arrasto e velocidade terminal"
+          "id": "eletricidade.eletrodinamica",
+          "nome": "Eletrodinâmica",
+          "filhos": [
+            {
+              "id": "eletricidade.eletrodinamica.corrente-eletrica",
+              "nome": "Corrente Elétrica"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.potencia-eletrica",
+              "nome": "Potência Elétrica"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.primeira-lei-de-ohm",
+              "nome": "Primeira Lei de Ohm"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.segunda-lei-de-ohm",
+              "nome": "Segunda Lei de Ohm"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.associacao-de-resistores",
+              "nome": "Associação de resistores",
+              "filhos": [
+                {
+                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.serie",
+                  "nome": "Série"
+                },
+                {
+                  "id": "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
+                  "nome": "Paralelo"
+                }
+              ]
+            },
+            {
+              "id": "eletricidade.eletrodinamica.medidores-eletricos",
+              "nome": "Medidores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.geradores-eletricos",
+              "nome": "Geradores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.receptores-eletricos",
+              "nome": "Receptores Elétricos"
+            },
+            {
+              "id": "eletricidade.eletrodinamica.leis-de-kirchhoff",
+              "nome": "Leis de Kirchhoff"
+            }
+          ]
         }
       ]
     },
     {
-      "area": "Energia e momento",
-      "topicos": [
+      "id": "magnetismo-eletromagnetismo",
+      "nome": "Magnetismo/Eletromagnetismo",
+      "filhos": [
         {
-          "id": "trabalho-de-uma-forca",
-          "nome": "Trabalho de uma força"
+          "id": "magnetismo-eletromagnetismo.magnetismo",
+          "nome": "Magnetismo",
+          "filhos": [
+            {
+              "id": "magnetismo-eletromagnetismo.magnetismo.campo-magnetico-gerado-por-ima",
+              "nome": "Campo magnético gerado por ímã"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.magnetismo.linhas-de-inducao-gerado-por-ima",
+              "nome": "Linhas de indução gerado por ímã"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.magnetismo.inseparabilidade-dos-polos",
+              "nome": "Inseparabilidade dos polos"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.magnetismo.campo-magnetico-terrestre",
+              "nome": "Campo magnético terrestre"
+            }
+          ]
         },
         {
-          "id": "potencia-e-rendimento",
-          "nome": "Potência e rendimento"
-        },
-        {
-          "id": "energia-cinetica-e-teorema-trabalho-energia",
-          "nome": "Energia cinética e teorema trabalho-energia"
-        },
-        {
-          "id": "energia-potencial-gravitacional",
-          "nome": "Energia potencial gravitacional"
-        },
-        {
-          "id": "energia-potencial-elastica",
-          "nome": "Energia potencial elástica"
-        },
-        {
-          "id": "conservacao-da-energia-mecanica",
-          "nome": "Conservação da energia mecânica"
-        },
-        {
-          "id": "sistemas-dissipativos-perda-de-energia-mecanica",
-          "nome": "Sistemas dissipativos (perda de energia mecânica)"
-        },
-        {
-          "id": "impulso-e-quantidade-de-movimento",
-          "nome": "Impulso e quantidade de movimento"
-        },
-        {
-          "id": "conservacao-da-quantidade-de-movimento",
-          "nome": "Conservação da quantidade de movimento"
-        },
-        {
-          "id": "colisoes-elasticas-e-inelasticas",
-          "nome": "Colisões elásticas e inelásticas"
-        },
-        {
-          "id": "centro-de-massa",
-          "nome": "Centro de massa"
+          "id": "magnetismo-eletromagnetismo.eletromagnetismo",
+          "nome": "Eletromagnetismo",
+          "filhos": [
+            {
+              "id": "magnetismo-eletromagnetismo.eletromagnetismo.campo-gerado-por-corrente-em-fio",
+              "nome": "Campo gerado por corrente em fio"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.eletromagnetismo.campo-gerado-por-corrente-em-espira",
+              "nome": "Campo gerado por corrente em espira"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.eletromagnetismo.campo-gerado-por-corrente-em-solenoide",
+              "nome": "Campo gerado por corrente em solenóide"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.eletromagnetismo.forca-magnetica",
+              "nome": "Força magnética"
+            },
+            {
+              "id": "magnetismo-eletromagnetismo.eletromagnetismo.inducao-eletromagnetica",
+              "nome": "Indução eletromagnética"
+            }
+          ]
         }
       ]
     },
     {
-      "area": "Gravitação",
-      "topicos": [
+      "id": "termologia",
+      "nome": "Termologia",
+      "filhos": [
         {
-          "id": "lei-da-gravitacao-universal",
-          "nome": "Lei da gravitação universal"
+          "id": "termologia.termometria",
+          "nome": "Termometria"
         },
         {
-          "id": "leis-de-kepler",
-          "nome": "Leis de Kepler"
+          "id": "termologia.dilatacao-termica",
+          "nome": "Dilatação Térmica",
+          "filhos": [
+            {
+              "id": "termologia.dilatacao-termica.linear",
+              "nome": "Linear"
+            },
+            {
+              "id": "termologia.dilatacao-termica.superficial",
+              "nome": "Superficial"
+            },
+            {
+              "id": "termologia.dilatacao-termica.volumetrica",
+              "nome": "Volumétrica"
+            },
+            {
+              "id": "termologia.dilatacao-termica.liquidos",
+              "nome": "Líquidos"
+            }
+          ]
         },
         {
-          "id": "satelites-orbitas-e-imponderabilidade",
-          "nome": "Satélites, órbitas e imponderabilidade"
+          "id": "termologia.calorimetria",
+          "nome": "Calorimetria",
+          "filhos": [
+            {
+              "id": "termologia.calorimetria.processos-de-transferencia-de-calor",
+              "nome": "Processos de transferência de calor",
+              "filhos": [
+                {
+                  "id": "termologia.calorimetria.processos-de-transferencia-de-calor.lei-da-conducao-termica",
+                  "nome": "Lei da condução térmica"
+                }
+              ]
+            },
+            {
+              "id": "termologia.calorimetria.calor-sensivel",
+              "nome": "Calor sensível"
+            },
+            {
+              "id": "termologia.calorimetria.calor-latente",
+              "nome": "Calor latente"
+            },
+            {
+              "id": "termologia.calorimetria.sistema-termicamente-isolado",
+              "nome": "Sistema termicamente isolado"
+            },
+            {
+              "id": "termologia.calorimetria.diagramas-de-fases",
+              "nome": "Diagramas de fases"
+            }
+          ]
         },
         {
-          "id": "aceleracao-da-gravidade-e-altitude",
-          "nome": "Aceleração da gravidade e altitude"
+          "id": "termologia.termodinamica",
+          "nome": "Termodinâmica",
+          "filhos": [
+            {
+              "id": "termologia.termodinamica.gases",
+              "nome": "Gases",
+              "filhos": [
+                {
+                  "id": "termologia.termodinamica.gases.equacao-geral-dos-gases",
+                  "nome": "Equação geral dos gases"
+                },
+                {
+                  "id": "termologia.termodinamica.gases.equacao-de-clapeyron",
+                  "nome": "Equação de Clapeyron"
+                },
+                {
+                  "id": "termologia.termodinamica.gases.transformacoes-gasosas",
+                  "nome": "Transformações gasosas"
+                }
+              ]
+            },
+            {
+              "id": "termologia.termodinamica.energia-interna",
+              "nome": "Energia Interna"
+            },
+            {
+              "id": "termologia.termodinamica.trabalho-numa-transformacao",
+              "nome": "Trabalho numa transformação"
+            },
+            {
+              "id": "termologia.termodinamica.primeira-lei-da-termodinamica",
+              "nome": "Primeira Lei da Termodinâmica"
+            },
+            {
+              "id": "termologia.termodinamica.segunda-lei-da-termodinamica",
+              "nome": "Segunda Lei da Termodinâmica"
+            },
+            {
+              "id": "termologia.termodinamica.maquinas-termicas-e-frigorificas",
+              "nome": "Máquinas térmicas e frigoríficas",
+              "filhos": [
+                {
+                  "id": "termologia.termodinamica.maquinas-termicas-e-frigorificas.ciclo-de-carnot",
+                  "nome": "Ciclo de Carnot"
+                }
+              ]
+            },
+            {
+              "id": "termologia.termodinamica.entropia",
+              "nome": "Entropia"
+            }
+          ]
         }
       ]
     },
     {
-      "area": "Estática",
-      "topicos": [
+      "id": "otica",
+      "nome": "Ótica",
+      "filhos": [
         {
-          "id": "equilibrio-do-ponto-material",
-          "nome": "Equilíbrio do ponto material"
+          "id": "otica.reflexao",
+          "nome": "Reflexão",
+          "filhos": [
+            {
+              "id": "otica.reflexao.espelhos-planos",
+              "nome": "Espelhos Planos",
+              "filhos": [
+                {
+                  "id": "otica.reflexao.espelhos-planos.formacao-de-imagem",
+                  "nome": "Formação de imagem"
+                },
+                {
+                  "id": "otica.reflexao.espelhos-planos.rotacao",
+                  "nome": "Rotação"
+                },
+                {
+                  "id": "otica.reflexao.espelhos-planos.translacao",
+                  "nome": "Translação"
+                }
+              ]
+            },
+            {
+              "id": "otica.reflexao.espelhos-esfericos",
+              "nome": "Espelhos Esféricos",
+              "filhos": [
+                {
+                  "id": "otica.reflexao.espelhos-esfericos.analise-geometrica",
+                  "nome": "Análise geométrica"
+                },
+                {
+                  "id": "otica.reflexao.espelhos-esfericos.analise-algebrica-gauss",
+                  "nome": "Análise algébrica (Gauss)"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "momento-de-uma-forca-torque",
-          "nome": "Momento de uma força (torque)"
+          "id": "otica.refracao",
+          "nome": "Refração",
+          "filhos": [
+            {
+              "id": "otica.refracao.indice-de-refracao",
+              "nome": "Índice de refração"
+            },
+            {
+              "id": "otica.refracao.equacao-de-snell-descartes",
+              "nome": "Equação de Snell-Descartes"
+            },
+            {
+              "id": "otica.refracao.reflexao-total",
+              "nome": "Reflexão Total"
+            },
+            {
+              "id": "otica.refracao.imagem-em-um-dioptro-plano",
+              "nome": "Imagem em um dioptro plano"
+            },
+            {
+              "id": "otica.refracao.prisma",
+              "nome": "Prisma"
+            },
+            {
+              "id": "otica.refracao.lentes-esfericas",
+              "nome": "Lentes esféricas",
+              "filhos": [
+                {
+                  "id": "otica.refracao.lentes-esfericas.analise-geometrica",
+                  "nome": "Análise geométrica"
+                },
+                {
+                  "id": "otica.refracao.lentes-esfericas.analise-algebrica-gauss",
+                  "nome": "Análise algébrica (Gauss)"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "equilibrio-do-corpo-extenso",
-          "nome": "Equilíbrio do corpo extenso"
+          "id": "otica.instrumentos-oticos",
+          "nome": "Instrumentos óticos"
         },
         {
-          "id": "alavancas-e-maquinas-simples",
-          "nome": "Alavancas e máquinas simples"
+          "id": "otica.ametropias",
+          "nome": "Ametropias"
         }
       ]
     },
     {
-      "area": "Fluidos",
-      "topicos": [
+      "id": "ondulatoria",
+      "nome": "Ondulatória",
+      "filhos": [
         {
-          "id": "densidade-e-massa-especifica",
-          "nome": "Densidade e massa específica"
+          "id": "ondulatoria.equacao-fundamental-da-ondulatoria",
+          "nome": "Equação fundamental da ondulatória"
         },
         {
-          "id": "pressao",
-          "nome": "Pressão"
+          "id": "ondulatoria.equacao-de-onda",
+          "nome": "Equação de onda"
         },
         {
-          "id": "pressao-atmosferica-e-experimento-de-torricelli",
-          "nome": "Pressão atmosférica e Experimento de Torricelli"
+          "id": "ondulatoria.tipos-e-natureza-das-ondas",
+          "nome": "Tipos e natureza das ondas"
         },
         {
-          "id": "teorema-de-stevin-pressao-hidrostatica",
-          "nome": "Teorema de Stevin (pressão hidrostática)"
+          "id": "ondulatoria.fenomenos-ondulatorios",
+          "nome": "Fenômenos ondulatórios",
+          "filhos": [
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.difracao",
+              "nome": "Difração"
+            },
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.reflexao",
+              "nome": "Reflexão"
+            },
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.refracao",
+              "nome": "Refração"
+            },
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.interferencia",
+              "nome": "Interferência"
+            },
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.polarizacao",
+              "nome": "Polarização"
+            },
+            {
+              "id": "ondulatoria.fenomenos-ondulatorios.ressonancia",
+              "nome": "Ressonância"
+            }
+          ]
         },
         {
-          "id": "vasos-comunicantes",
-          "nome": "Vasos comunicantes"
+          "id": "ondulatoria.ondas-sonoras",
+          "nome": "Ondas Sonoras",
+          "filhos": [
+            {
+              "id": "ondulatoria.ondas-sonoras.qualidades-fisiologicas-do-som",
+              "nome": "Qualidades fisiológicas do som"
+            }
+          ]
         },
         {
-          "id": "principio-de-pascal-e-prensa-hidraulica",
-          "nome": "Princípio de Pascal e prensa hidráulica"
+          "id": "ondulatoria.ondas-eletromagneticas",
+          "nome": "Ondas Eletromagnéticas"
         },
         {
-          "id": "empuxo-e-principio-de-arquimedes",
-          "nome": "Empuxo e Princípio de Arquimedes"
-        },
-        {
-          "id": "vazao-e-equacao-da-continuidade",
-          "nome": "Vazão e equação da continuidade"
-        },
-        {
-          "id": "equacao-de-bernoulli",
-          "nome": "Equação de Bernoulli"
-        }
-      ]
-    },
-    {
-      "area": "Termologia",
-      "topicos": [
-        {
-          "id": "temperatura-e-escalas-termometricas",
-          "nome": "Temperatura e escalas termométricas"
-        },
-        {
-          "id": "dilatacao-termica-dos-solidos",
-          "nome": "Dilatação térmica dos sólidos"
-        },
-        {
-          "id": "dilatacao-dos-liquidos-e-comportamento-anomalo-da-agua",
-          "nome": "Dilatação dos líquidos e comportamento anômalo da água"
-        },
-        {
-          "id": "calor-sensivel-e-capacidade-termica",
-          "nome": "Calor sensível e capacidade térmica"
-        },
-        {
-          "id": "calor-latente-e-mudancas-de-fase",
-          "nome": "Calor latente e mudanças de fase"
-        },
-        {
-          "id": "trocas-de-calor-e-equilibrio-termico-calorimetro",
-          "nome": "Trocas de calor e equilíbrio térmico (calorímetro)"
-        },
-        {
-          "id": "diagramas-de-fase",
-          "nome": "Diagramas de fase"
-        },
-        {
-          "id": "conducao-termica-lei-de-fourier",
-          "nome": "Condução térmica (Lei de Fourier)"
-        },
-        {
-          "id": "conveccao-e-irradiacao-termica",
-          "nome": "Convecção e irradiação térmica"
-        },
-        {
-          "id": "efeito-estufa-e-balanco-energetico",
-          "nome": "Efeito estufa e balanço energético"
-        }
-      ]
-    },
-    {
-      "area": "Termodinâmica",
-      "topicos": [
-        {
-          "id": "gas-ideal-e-equacao-de-clapeyron",
-          "nome": "Gás ideal e equação de Clapeyron"
-        },
-        {
-          "id": "transformacoes-gasosas-isotermica-isobarica-isocorica-adiabatica",
-          "nome": "Transformações gasosas (isotérmica, isobárica, isocórica, adiabática)"
-        },
-        {
-          "id": "trabalho-em-transformacao-gasosa-grafico-p-v",
-          "nome": "Trabalho em transformação gasosa (gráfico p×V)"
-        },
-        {
-          "id": "energia-interna",
-          "nome": "Energia interna"
-        },
-        {
-          "id": "primeira-lei-da-termodinamica",
-          "nome": "Primeira lei da termodinâmica"
-        },
-        {
-          "id": "maquinas-termicas-e-rendimento",
-          "nome": "Máquinas térmicas e rendimento"
-        },
-        {
-          "id": "ciclo-de-carnot",
-          "nome": "Ciclo de Carnot"
-        },
-        {
-          "id": "segunda-lei-da-termodinamica-e-entropia",
-          "nome": "Segunda lei da termodinâmica e entropia"
-        },
-        {
-          "id": "refrigeradores",
-          "nome": "Refrigeradores"
-        }
-      ]
-    },
-    {
-      "area": "Óptica geométrica",
-      "topicos": [
-        {
-          "id": "principios-da-optica-geometrica-sombra-penumbra-eclipses",
-          "nome": "Princípios da óptica geométrica (sombra, penumbra, eclipses)"
-        },
-        {
-          "id": "camara-escura-de-orificio",
-          "nome": "Câmara escura de orifício"
-        },
-        {
-          "id": "reflexao-da-luz-e-espelhos-planos",
-          "nome": "Reflexão da luz e espelhos planos"
-        },
-        {
-          "id": "espelhos-esfericos-equacao-de-gauss-e-aumento",
-          "nome": "Espelhos esféricos (equação de Gauss e aumento)"
-        },
-        {
-          "id": "refracao-da-luz-e-indice-de-refracao",
-          "nome": "Refração da luz e índice de refração"
-        },
-        {
-          "id": "lei-de-snell-descartes",
-          "nome": "Lei de Snell-Descartes"
-        },
-        {
-          "id": "reflexao-total-e-fibra-optica",
-          "nome": "Reflexão total e fibra óptica"
-        },
-        {
-          "id": "dioptro-plano-profundidade-aparente",
-          "nome": "Dioptro plano (profundidade aparente)"
-        },
-        {
-          "id": "prismas-e-dispersao-da-luz",
-          "nome": "Prismas e dispersão da luz"
-        },
-        {
-          "id": "lentes-esfericas-vergencia-gauss-aumento",
-          "nome": "Lentes esféricas (vergência, Gauss, aumento)"
-        },
-        {
-          "id": "optica-da-visao-e-defeitos-visuais",
-          "nome": "Óptica da visão e defeitos visuais"
-        },
-        {
-          "id": "instrumentos-opticos-lupa-microscopio-luneta",
-          "nome": "Instrumentos ópticos (lupa, microscópio, luneta)"
-        },
-        {
-          "id": "cor-dos-objetos",
-          "nome": "Cor dos objetos"
-        }
-      ]
-    },
-    {
-      "area": "Ondulatória",
-      "topicos": [
-        {
-          "id": "movimento-harmonico-simples-mhs",
-          "nome": "Movimento harmônico simples (MHS)"
-        },
-        {
-          "id": "sistema-massa-mola",
-          "nome": "Sistema massa-mola"
-        },
-        {
-          "id": "pendulo-simples",
-          "nome": "Pêndulo simples"
-        },
-        {
-          "id": "ondas-classificacao-e-elementos",
-          "nome": "Ondas: classificação e elementos"
-        },
-        {
-          "id": "equacao-fundamental-da-ondulatoria-v-f",
-          "nome": "Equação fundamental da ondulatória (v = λf)"
-        },
-        {
-          "id": "velocidade-de-onda-em-cordas-taylor",
-          "nome": "Velocidade de onda em cordas (Taylor)"
-        },
-        {
-          "id": "reflexao-e-refracao-de-ondas",
-          "nome": "Reflexão e refração de ondas"
-        },
-        {
-          "id": "interferencia",
-          "nome": "Interferência"
-        },
-        {
-          "id": "difracao",
-          "nome": "Difração"
-        },
-        {
-          "id": "ressonancia",
-          "nome": "Ressonância"
-        },
-        {
-          "id": "ondas-estacionarias-e-cordas-vibrantes",
-          "nome": "Ondas estacionárias e cordas vibrantes"
-        },
-        {
-          "id": "tubos-sonoros",
-          "nome": "Tubos sonoros"
-        },
-        {
-          "id": "som-altura-intensidade-e-timbre",
-          "nome": "Som: altura, intensidade e timbre"
-        },
-        {
-          "id": "nivel-sonoro-decibeis",
-          "nome": "Nível sonoro (decibéis)"
-        },
-        {
-          "id": "efeito-doppler",
+          "id": "ondulatoria.efeito-doppler",
           "nome": "Efeito Doppler"
         },
         {
-          "id": "espectro-eletromagnetico",
-          "nome": "Espectro eletromagnético"
+          "id": "ondulatoria.onda-em-corda",
+          "nome": "Onda em corda"
         },
         {
-          "id": "polarizacao",
-          "nome": "Polarização"
+          "id": "ondulatoria.ondas-estacionarias",
+          "nome": "Ondas estacionárias",
+          "filhos": [
+            {
+              "id": "ondulatoria.ondas-estacionarias.tubo-aberto",
+              "nome": "Tubo aberto"
+            },
+            {
+              "id": "ondulatoria.ondas-estacionarias.tubo-fechado",
+              "nome": "Tubo fechado"
+            },
+            {
+              "id": "ondulatoria.ondas-estacionarias.corda",
+              "nome": "Corda"
+            }
+          ]
         }
       ]
     },
     {
-      "area": "Eletrostática",
-      "topicos": [
+      "id": "moderna",
+      "nome": "Moderna",
+      "filhos": [
         {
-          "id": "carga-eletrica-e-processos-de-eletrizacao",
-          "nome": "Carga elétrica e processos de eletrização"
-        },
-        {
-          "id": "lei-de-coulomb",
-          "nome": "Lei de Coulomb"
-        },
-        {
-          "id": "campo-eletrico",
-          "nome": "Campo elétrico"
-        },
-        {
-          "id": "linhas-de-campo-e-campo-eletrico-uniforme",
-          "nome": "Linhas de campo e campo elétrico uniforme"
-        },
-        {
-          "id": "potencial-eletrico-e-diferenca-de-potencial",
-          "nome": "Potencial elétrico e diferença de potencial"
-        },
-        {
-          "id": "trabalho-da-forca-eletrica-e-energia-potencial-eletrica",
-          "nome": "Trabalho da força elétrica e energia potencial elétrica"
-        },
-        {
-          "id": "condutores-em-equilibrio-eletrostatico-e-blindagem",
-          "nome": "Condutores em equilíbrio eletrostático e blindagem"
-        },
-        {
-          "id": "poder-das-pontas-e-para-raios",
-          "nome": "Poder das pontas e para-raios"
-        },
-        {
-          "id": "capacitores-e-capacitancia",
-          "nome": "Capacitores e capacitância"
-        },
-        {
-          "id": "associacao-de-capacitores",
-          "nome": "Associação de capacitores"
-        }
-      ]
-    },
-    {
-      "area": "Eletrodinâmica",
-      "topicos": [
-        {
-          "id": "corrente-eletrica",
-          "nome": "Corrente elétrica"
-        },
-        {
-          "id": "primeira-lei-de-ohm",
-          "nome": "Primeira lei de Ohm"
-        },
-        {
-          "id": "segunda-lei-de-ohm-e-resistividade",
-          "nome": "Segunda lei de Ohm e resistividade"
-        },
-        {
-          "id": "associacao-de-resistores",
-          "nome": "Associação de resistores"
-        },
-        {
-          "id": "potencia-eletrica-e-efeito-joule",
-          "nome": "Potência elétrica e efeito Joule"
-        },
-        {
-          "id": "energia-eletrica-e-consumo-kwh-conta-de-luz",
-          "nome": "Energia elétrica e consumo (kWh, conta de luz)"
-        },
-        {
-          "id": "geradores-eletricos-fem-e-resistencia-interna",
-          "nome": "Geradores elétricos (fem e resistência interna)"
-        },
-        {
-          "id": "receptores-eletricos",
-          "nome": "Receptores elétricos"
-        },
-        {
-          "id": "leis-de-kirchhoff",
-          "nome": "Leis de Kirchhoff"
-        },
-        {
-          "id": "amperimetro-voltimetro-e-ponte-de-wheatstone",
-          "nome": "Amperímetro, voltímetro e ponte de Wheatstone"
-        },
-        {
-          "id": "instalacoes-eletricas-residenciais-fusiveis-e-disjuntores",
-          "nome": "Instalações elétricas residenciais, fusíveis e disjuntores"
-        },
-        {
-          "id": "choque-eletrico-e-seguranca",
-          "nome": "Choque elétrico e segurança"
-        }
-      ]
-    },
-    {
-      "area": "Eletromagnetismo",
-      "topicos": [
-        {
-          "id": "imas-e-campo-magnetico",
-          "nome": "Ímãs e campo magnético"
-        },
-        {
-          "id": "campo-magnetico-terrestre-e-bussola",
-          "nome": "Campo magnético terrestre e bússola"
-        },
-        {
-          "id": "campo-magnetico-de-fio-retilineo",
-          "nome": "Campo magnético de fio retilíneo"
-        },
-        {
-          "id": "campo-magnetico-de-espira-e-solenoide",
-          "nome": "Campo magnético de espira e solenoide"
-        },
-        {
-          "id": "forca-magnetica-sobre-carga-em-movimento",
-          "nome": "Força magnética sobre carga em movimento"
-        },
-        {
-          "id": "movimento-de-carga-em-campo-magnetico-uniforme",
-          "nome": "Movimento de carga em campo magnético uniforme"
-        },
-        {
-          "id": "forca-magnetica-sobre-condutor-retilineo",
-          "nome": "Força magnética sobre condutor retilíneo"
-        },
-        {
-          "id": "forca-entre-fios-paralelos",
-          "nome": "Força entre fios paralelos"
-        },
-        {
-          "id": "fluxo-magnetico",
-          "nome": "Fluxo magnético"
-        },
-        {
-          "id": "inducao-eletromagnetica-lei-de-faraday",
-          "nome": "Indução eletromagnética (Lei de Faraday)"
-        },
-        {
-          "id": "lei-de-lenz",
-          "nome": "Lei de Lenz"
-        },
-        {
-          "id": "transformadores",
-          "nome": "Transformadores"
-        },
-        {
-          "id": "geradores-e-motores-eletricos",
-          "nome": "Geradores e motores elétricos"
-        },
-        {
-          "id": "usinas-e-geracao-de-energia-eletrica",
-          "nome": "Usinas e geração de energia elétrica"
-        }
-      ]
-    },
-    {
-      "area": "Física moderna",
-      "topicos": [
-        {
-          "id": "relatividade-restrita-dilatacao-do-tempo-contracao-do-espaco",
-          "nome": "Relatividade restrita (dilatação do tempo, contração do espaço)"
-        },
-        {
-          "id": "equivalencia-massa-energia-e-mc",
-          "nome": "Equivalência massa-energia (E = mc²)"
-        },
-        {
-          "id": "radiacao-de-corpo-negro-e-quantizacao",
-          "nome": "Radiação de corpo negro e quantização"
-        },
-        {
-          "id": "efeito-fotoeletrico",
+          "id": "moderna.efeito-fotoeletrico",
           "nome": "Efeito fotoelétrico"
         },
         {
-          "id": "fotons-e-energia-do-foton-e-hf",
-          "nome": "Fótons e energia do fóton (E = hf)"
+          "id": "moderna.corpo-negro",
+          "nome": "Corpo Negro"
         },
         {
-          "id": "dualidade-onda-particula-de-broglie",
-          "nome": "Dualidade onda-partícula (de Broglie)"
+          "id": "moderna.lei-de-stefan-boltzmann",
+          "nome": "Lei de Stefan-Boltzmann"
         },
         {
-          "id": "modelos-atomicos-e-modelo-de-bohr",
-          "nome": "Modelos atômicos e modelo de Bohr"
+          "id": "moderna.lei-de-wien",
+          "nome": "Lei de Wien"
         },
         {
-          "id": "espectros-de-emissao-e-absorcao",
-          "nome": "Espectros de emissão e absorção"
+          "id": "moderna.modelos-atomicos",
+          "nome": "Modelos atômicos"
         },
         {
-          "id": "radioatividade-e-decaimento",
-          "nome": "Radioatividade e decaimento"
+          "id": "moderna.radioatividade",
+          "nome": "Radioatividade"
         },
         {
-          "id": "meia-vida",
-          "nome": "Meia-vida"
+          "id": "moderna.teoria-da-relatividade",
+          "nome": "Teoria da Relatividade",
+          "filhos": [
+            {
+              "id": "moderna.teoria-da-relatividade.especial",
+              "nome": "Especial"
+            },
+            {
+              "id": "moderna.teoria-da-relatividade.geral",
+              "nome": "Geral"
+            }
+          ]
         },
         {
-          "id": "fissao-e-fusao-nuclear",
-          "nome": "Fissão e fusão nuclear"
-        },
-        {
-          "id": "semicondutores-led-e-laser",
-          "nome": "Semicondutores, LED e laser"
+          "id": "moderna.reacoes-nucleares",
+          "nome": "Reações nucleares"
         }
       ]
+    },
+    {
+      "id": "outros",
+      "nome": "Outros"
     }
   ]
 }
