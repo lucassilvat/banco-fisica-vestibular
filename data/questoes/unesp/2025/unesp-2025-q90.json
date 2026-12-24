@@ -13,11 +13,11 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Unidades: lado = 10 cm = 0,1 m; velocidade inicial = 6 m/min = 0,1 m/s.\n2. O primeiro lado leva \\(\\dfrac{0,1}{0,1} = 1\\) s. Como a velocidade dobra a cada lado, os tempos formam uma progressão geométrica de razão \\(\\tfrac{1}{2}\\): 1 s, 0,5 s, 0,25 s, ...\n3. 10 voltas = 30 lados. Tempo total: \\(\\dfrac{1 \\cdot \\left(1 - \\left(\\tfrac{1}{2}\\right)^{30}\\right)}{1 - \\tfrac{1}{2}} = 2\\left(1 - \\left(\\tfrac{1}{2}\\right)^{30}\\right) \\approx 2\\) s.\nGabarito: A.",
+  "resolucao": "## O primeiro lado\nPrimeiro, as unidades: lado e velocidade em metros e segundos.\n\\[10\\ \\text{cm} = 0,1\\ \\text{m}\\]\n\\[6\\ \\text{m/min} = \\dfrac{6\\ \\text{m}}{60\\ \\text{s}} = 0,1\\ \\text{m/s}\\]\nO primeiro lado leva:\n\\[t_{1} = \\dfrac{0,1}{0,1} = 1\\ \\text{s}\\]\n## A velocidade dobra, o tempo cai pela metade\nMesmo comprimento, velocidade <b>dobrada</b>: cada lado leva a <b>metade</b> do tempo do anterior.\n\\[1 + \\dfrac{1}{2} + \\dfrac{1}{4} + \\dfrac{1}{8} + \\cdots\\]\n10 voltas são 30 lados: somamos 30 termos de uma PG de razão 1/2.\n## Somando os tempos\n\\[S_{30} = \\dfrac{1 \\cdot \\left(1 - \\left(\\tfrac{1}{2}\\right)^{30}\\right)}{1 - \\tfrac{1}{2}}\\]\n\\[S_{30} = 2\\left(1 - \\left(\\tfrac{1}{2}\\right)^{30}\\right)\\]\n(1/2)<sup>30</sup> é menor que um bilionésimo: desprezível.\n\\[S_{30} \\approx 2\\ \\text{s}\\]\n<b>Gabarito: A</b>",
   "topicos": [
     "mecanica.cinematica.movimento-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

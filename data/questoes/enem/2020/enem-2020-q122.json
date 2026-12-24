@@ -13,14 +13,22 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Fase acelerada: 72 km/h = 20 m/s. Tempo: \\(t = \\dfrac{20}{1} = 20\\) s. Distância: \\(d = \\dfrac{at^2}{2} = \\dfrac{1 \\cdot 20^2}{2} = 200\\) m.\n2. Depois, o veículo segue a 20 m/s. O semáforo A (a 500 m) deve abrir quando o veículo está a 400 m de O: faltam 200 m após a aceleração, ou seja, 10 s. Instante: 20 + 10 = 30 s.\n3. B (a 1 000 m) abre com o veículo a 900 m: mais 500 m a 20 m/s = 25 s ⇒ 55 s. C (a 1 500 m) abre com o veículo a 1 400 m: mais 25 s ⇒ 80 s.\nGabarito: D.",
+  "resolucao": "## A fase acelerada\n<b>1)</b> Primeiro, calculamos o tempo que o carro leva, a partir do repouso e com aceleração de 1 m/s², para chegar a 72 km/h:\n\\[72\\ \\text{km/h} = \\dfrac{72}{3,6} = 20\\ \\text{m/s}\\]\n\\[v = v_{0} + a\\, t\\]\n\\[20 = 0 + 1 \\cdot t\\]\n\\[t = 20\\ \\text{s}\\]\n<b>2)</b> Agora, calculamos a distância percorrida nesses 20 s:\n\\[\\Delta s = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}\\]\n\\[\\Delta s = 0 + \\dfrac{1 \\cdot 20^{2}}{2} = 200\\ \\text{m}\\]\n## O semáforo A\n[[desenho 1]]\n<b>3)</b> Por fim, com a velocidade constante de 20 m/s, calculamos o tempo até o carro chegar a 100 m do semáforo A. A fica a 500 m de O: o carro precisa chegar a 400 m de O. Depois dos 200 m da fase acelerada, faltam 200 m:\n\\[v = \\dfrac{\\Delta s}{\\Delta t}\\]\n\\[\\Delta t = \\dfrac{\\Delta s}{v}\\]\n\\[\\Delta t = \\dfrac{200}{20} = 10\\ \\text{s}\\]\n<b>4)</b> O semáforo A abre no instante em que o carro chega a esse ponto: 20 s da fase acelerada mais 10 s da fase uniforme.\n\\[t_{A} = 20 + 10 = 30\\ \\text{s}\\]\n## Os semáforos B e C\n<b>5)</b> Os semáforos B e C abrem quando o carro está a 100 m de cada um. De um ponto de abertura ao seguinte, o carro anda 500 m, sempre a 20 m/s:\n\\[\\Delta t = \\dfrac{500}{20} = 25\\ \\text{s}\\]\n\\[t_{B} = 30 + 25 = 55\\ \\text{s}\\]\n\\[t_{C} = 55 + 25 = 80\\ \\text{s}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2020-q122-1.png",
+      "legenda": "Os trechos da fase acelerada e o ponto de abertura de cada semáforo",
+      "largura": 488,
+      "altura": 286
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.movimento-uniformemente-variado",
     "mecanica.cinematica.movimento-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:09:55.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi possível conferir com um gabarito publicado do caderno amarelo nesta sessão. Trocar para 'oficial' quando houver o PDF do INEP (2020_GB_impresso_D2_CD5.pdf). A única anulação de Ciências da Natureza no caderno amarelo (Q114) não é de Física."
   }

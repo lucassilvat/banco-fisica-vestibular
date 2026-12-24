@@ -13,11 +13,19 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Como PR é diâmetro, o ângulo em Q é reto (triângulo inscrito numa semicircunferência). Então \\(\\mathrm{QR} = \\sqrt{10^2 - 6^2} = 8\\) m.\n2. A volta de R a P é pela semicircunferência de raio 5 m: comprimento π · 5 = 3 · 5 = 15 m.\n3. Comprimento total do percurso: 6 + 8 + 15 = 29 m.\n4. Com aceleração escalar constante, vale a equação de Torricelli: <i>v</i>² = <i>v</i><sub>0</sub>² + 2<i>a</i>Δ<i>s</i> ⇒ 100 = 64 + 2<i>a</i> · 29 ⇒ \\(a = \\dfrac{36}{58} = \\dfrac{18}{29}\\) m/s².\nGabarito: D.",
+  "resolucao": "## O ângulo em Q é reto\nPR é um <b>diâmetro</b>: o triângulo inscrito tem ângulo <b>reto</b> em Q. Pelo teorema de Pitágoras:\n\\[QR = \\sqrt{10^{2} - 6^{2}} = \\sqrt{64}\\]\n\\[QR = 8\\ \\text{m}\\]\n## O comprimento total\n[[desenho 1]]\nDe R de volta a P, a partícula percorre a <b>semicircunferência</b> de raio 5 m:\n\\[\\pi \\cdot 5 = 3 \\cdot 5 = 15\\ \\text{m}\\]\nPercurso total:\n\\[\\Delta s = 6 + 8 + 15 = 29\\ \\text{m}\\]\n## A aceleração escalar\nA aceleração escalar é constante: vale a <b>equação de Torricelli</b>.\n\\[v^{2} = v_{0}^{2} + 2 a \\Delta s\\]\n\\[100 = 64 + 2a \\cdot 29\\]\n\\[100 - 64 = 58a\\]\n\\[a = \\dfrac{36}{58} = \\dfrac{\\cancel{2} \\cdot 18}{\\cancel{2} \\cdot 29}\\]\n\\[a = \\dfrac{18}{29}\\ \\text{m/s}^{2}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2023-q87-1.png",
+      "legenda": "As medidas do percurso",
+      "largura": 262,
+      "altura": 268
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.movimento-uniformemente-variado"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

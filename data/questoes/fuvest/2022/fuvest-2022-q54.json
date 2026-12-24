@@ -13,7 +13,15 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "Atenção: esta questão foi <b>anulada</b> pela Fuvest. O sentido pretendido é o da alternativa B, mas o módulo correto da força inclui a velocidade <i>v</i>, que não aparece em nenhuma alternativa.\n1. Eixos da figura: <i>z</i> para cima, <i>y</i> para a direita e <i>x</i> saindo do papel. O fio da esquerda tem corrente para cima (+<i>z</i>) e o da direita, para baixo (−<i>z</i>).\n2. Regra da mão direita no ponto da carga: o fio da esquerda (carga à sua direita) gera campo entrando no papel (−<i>x</i>); o fio da direita, com corrente oposta e a carga à sua esquerda, também gera campo para −<i>x</i>.\n3. Os campos se somam: \\(B = 2 \\cdot \\dfrac{\\mu_0 I}{2\\pi R} = \\dfrac{\\mu_0 I}{\\pi R}\\), no sentido −<i>x</i>.\n4. Força de Lorentz: <i>F</i>⃗ = <i>Q v</i>⃗ × <i>B</i>⃗, com <i>v</i>⃗ ao longo de +<i>z</i> e <i>B</i>⃗ ao longo de −<i>x</i>: <i>ẑ</i> × (−<i>x̂</i>) = −<i>ŷ</i> ⇒ a força aponta para −<i>y</i>.\n5. Módulo: \\(F = \\dfrac{Q v \\mu_0 I}{\\pi R}\\). As alternativas B a E omitem <i>v</i> (são dimensionalmente incorretas), por isso a questão foi anulada.\nGabarito pretendido: B (questão anulada).",
+  "resolucao": "## Antes de começar\n<b>Atenção:</b> esta questão foi <b>anulada</b> pela Fuvest. O sentido pretendido é o da alternativa B, mas o módulo correto da força depende da velocidade v, que não aparece nas alternativas.\nEixos da figura: z para cima, y para a direita e x saindo do papel. A carga está no meio, a uma distância R de cada fio.\n## O campo dos fios\nRegra da mão direita envolvente: polegar no sentido da corrente, os dedos dão o sentido do campo.\nFio da esquerda (corrente para cima), com a carga à sua direita: campo <b>entrando</b> no papel. Fio da direita (corrente para baixo), com a carga à sua esquerda: campo também entrando no papel.\n\\[B = \\dfrac{\\mu_{0}\\, I}{2\\pi\\, r}\\]\n\\[B_{total} = 2 \\cdot \\dfrac{\\mu_{0}\\, I}{2\\pi\\, R} = \\dfrac{\\mu_{0}\\, I}{\\pi\\, R}\\]\n## A força\n[[desenho 1]]\nRegra da mão direita espalmada (carga positiva): polegar no sentido de \\(\\vec{v}\\) (para cima), dedos no sentido de \\(\\vec{B}\\) (entrando no papel); a palma empurra no sentido da força: para a <b>esquerda</b>, −y.\n\\[F = |q|\\, v\\, B \\sen\\theta\\]\n\\[F = \\dfrac{Q\\, v\\, \\mu_{0}\\, I}{\\pi\\, R}\\]\nAs alternativas trazem Qμ<sub>0</sub>I/πR, sem v; por isso a questão foi anulada.\n<b>Gabarito: B</b>\n(gabarito pretendido; questão anulada)",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2022-q54-1.png",
+      "legenda": "O campo magnético e a força sobre a carga",
+      "largura": 396,
+      "altura": 280
+    }
+  ],
   "topicos": [
     "magnetismo-eletromagnetismo.eletromagnetismo.campo-gerado-por-corrente-em-fio",
     "magnetismo-eletromagnetismo.eletromagnetismo.forca-magnetica",
@@ -21,7 +29,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:14.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "notas": "Questão ANULADA pela Fuvest (inconsistência nas respostas: o módulo correto é QvμoI/πR, mas nenhuma alternativa traz a velocidade v). O gabarito B indica a resposta pretendida (direção −y)."
   }

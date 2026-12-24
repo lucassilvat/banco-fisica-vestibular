@@ -13,12 +13,20 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Ao ser abandonado, o pacote tem a velocidade horizontal do helicóptero (20 m/s) e velocidade vertical inicial nula: é um lançamento horizontal.\n2. Tempo de queda (vertical, MUV a partir do repouso): \\(h = \\dfrac{g t^2}{2} \\Rightarrow 320 = \\dfrac{10\\, t^2}{2} \\Rightarrow t^2 = 64 \\Rightarrow t = 8\\) s.\n3. Na horizontal (MU), o pacote anda 20 · 8 = 160 m, e a lancha, no mesmo tempo, 5 · 8 = 40 m.\n4. O pacote precisa alcançar a lancha: d + 40 = 160 ⇒ d = 120 m.\n5. Outro caminho: em relação à lancha, o pacote se aproxima com 20 − 5 = 15 m/s; em 8 s, d = 15 · 8 = 120 m.\nGabarito: D.",
+  "resolucao": "Há dois caminhos:\n1) Olhar o movimento <b>em relação ao lago</b>: quanto o pacote e a lancha andam enquanto o pacote cai.\n2) Olhar o movimento <b>em relação à lancha</b>, com a velocidade relativa.\n# Método 1: Em relação ao lago\n## O que acontece com o pacote\nAo ser abandonado, o pacote tem a mesma velocidade horizontal do helicóptero: <b>20 m/s</b>. Ele não cai em linha reta: é um <b>lançamento horizontal</b>.\nSem resistência do ar, os dois movimentos são independentes:\n• na <b>horizontal</b>, movimento uniforme a 20 m/s (o pacote fica sempre embaixo do helicóptero);\n• na <b>vertical</b>, queda livre a partir do repouso, com aceleração g.\nEnquanto o pacote cai, a lancha também anda, a 5 m/s.\n## O tempo de queda\nO tempo vem da vertical. Na queda livre a partir do repouso:\n\\[h = \\dfrac{g\\,t^{2}}{2}\\]\n\\[320 = \\dfrac{10\\,t^{2}}{2}\\]\nEscrevendo 10 = 5 · 2, o 2 <b>cancela</b>:\n\\[320 = \\dfrac{5 \\cdot \\cancel{2}\\,t^{2}}{\\cancel{2}}\\]\n\\[320 = 5\\,t^{2}\\]\nO 5 <b>passa para o outro lado</b>, dividindo:\n\\[t^{2} = \\dfrac{320}{5}\\]\n\\[t^{2} = 64 \\quad \\Rightarrow \\quad t = 8\\ \\text{s}\\]\n## Os deslocamentos horizontais\n[[desenho 1]]\nNesses 8 s, na horizontal, cada um anda em movimento uniforme:\n\\[\\Delta s = v \\cdot t\\]\n\\[\\Delta s_{\\text{pacote}} = 20 \\cdot 8 = 160\\ \\text{m}\\]\n\\[\\Delta s_{\\text{lancha}} = 5 \\cdot 8 = 40\\ \\text{m}\\]\nNas duas <b>fotografias</b> (no abandono e 8 s depois), o pacote anda d até o ponto onde a lancha estava e mais os 40 m que ela andou:\n\\[d + 40 = 160\\]\n\\[d = 160 - 40\\]\n\\[d = 120\\ \\text{m}\\]\n<b>Gabarito: D</b>\n# Método 2: Em relação à lancha\n## Visto da lancha\nAgora, olhe a cena <b>de dentro da lancha</b>: ela fica parada, e o helicóptero e o pacote se aproximam dela na horizontal com a velocidade relativa:\n\\[v_{\\text{rel}} = 20 - 5 = 15\\ \\text{m/s}\\]\nNa vertical nada muda: como no método 1, h = g t²/2 dá <b>t = 8 s</b>.\nNesse tempo, o pacote precisa percorrer, em relação à lancha, a distância d:\n\\[d = v_{\\text{rel}} \\cdot t = 15 \\cdot 8\\]\n\\[d = 120\\ \\text{m}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2027-q76-1.png",
+      "legenda": "Os deslocamentos em 8 s",
+      "largura": 528,
+      "altura": 353
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.lancamento-horizontal",
     "mecanica.cinematica.movimento-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-22T22:20:00.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

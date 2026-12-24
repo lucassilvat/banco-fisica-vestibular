@@ -14,12 +14,20 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A imagem formada pelo espelho convexo é virtual: <i>p</i>′ negativo. Equação de Gauss: \\(\\dfrac{1}{p} = \\dfrac{1}{f} - \\dfrac{1}{p′}\\), com \\(\\dfrac{1}{f} = -\\dfrac{1}{0,8} = -1,25\\) m<sup>−1</sup>.\n2. Em t<sub>0</sub>: \\(p′ = -\\dfrac{8}{11}\\) m ⇒ \\(\\dfrac{1}{\\mathrm{d}_0} = -1,25 + \\dfrac{11}{8} = -1,25 + 1,375 = 0,125\\) ⇒ d<sub>0</sub> = 8 m.\n3. Em t<sub>1</sub>: \\(p′ = -\\dfrac{20}{29}\\) m ⇒ \\(\\dfrac{1}{\\mathrm{d}_1} = -1,25 + \\dfrac{29}{20} = -1,25 + 1,45 = 0,2\\) ⇒ d<sub>1</sub> = 5 m.\n4. Velocidade constante: \\(v = \\dfrac{8 - 5}{2} = 1,5\\) m/s.\nGabarito: C.",
+  "resolucao": "## A ferramenta\nPara o espelho, a <b>equação de Gauss</b> relaciona objeto (p), imagem (p') e foco (f):\n\\[\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}\\]\nIsolamos 1/p: o termo da imagem <b>passa para o outro lado</b>, subtraindo.\n\\[\\dfrac{1}{f} - \\dfrac{1}{p'} = \\dfrac{1}{p}\\]\nO espelho é <b>convexo</b>: a imagem é virtual, então p' é <b>negativo</b>. E o foco também:\n\\[f = -0,8 = -\\dfrac{8}{10} \\quad \\Rightarrow \\quad \\dfrac{1}{f} = -\\dfrac{10}{8}\\]\n## Distância no instante inicial\nEm <b>t = 0</b>, a imagem está a 8/11 m: p' = −8/11 m.\n\\[\\dfrac{1}{d_{0}} = -\\dfrac{10}{8} + \\dfrac{11}{8}\\]\n\\[\\dfrac{1}{d_{0}} = \\dfrac{1}{8}\\]\n\\[d_{0} = 8\\ \\text{m}\\]\n## Distância dois segundos depois\n[[desenho 1]]\nEm <b>t = 2 s</b>, a imagem está a 20/29 m: p' = −20/29 m.\n\\[\\dfrac{1}{d_{1}} = -\\dfrac{10}{8} + \\dfrac{29}{20}\\]\nCom denominador comum 40:\n\\[\\dfrac{1}{d_{1}} = -\\dfrac{50}{40} + \\dfrac{58}{40} = \\dfrac{8}{40} = \\dfrac{1}{5}\\]\n\\[d_{1} = 5\\ \\text{m}\\]\n## A velocidade\nO carro se aproxima com velocidade <b>constante</b>: em 2 s, andou de 8 m para 5 m do muro.\n\\[v = \\dfrac{8 - 5}{2}\\]\n\\[v = 1,5\\ \\text{m/s}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2026-q79-1.png",
+      "legenda": "O espelho nos dois instantes",
+      "largura": 434,
+      "altura": 305
+    }
+  ],
   "topicos": [
     "otica.reflexao.espelhos-esfericos.analise-algebrica-gauss",
     "mecanica.cinematica.movimento-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:38.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

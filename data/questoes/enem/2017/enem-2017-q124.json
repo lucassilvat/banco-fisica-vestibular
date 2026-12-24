@@ -17,7 +17,15 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Acima da lona (<i>h</i> > 0), só o peso atua: <i>E</i><sub>c</sub> = <i>E</i><sub>c0</sub> − <i>mgh</i>, uma reta decrescente que zera em <i>h</i><sub>máx</sub>.\n2. Abaixo de <i>h</i> = 0, a lona age como mola: \\(E_{\\text{c}} = E_{\\text{c0}} + mg\\left|h\\right| - \\dfrac{kh^2}{2}\\), uma parábola com concavidade para baixo. A energia cinética ainda cresce logo abaixo de <i>h</i> = 0 (o peso supera a força elástica), passa por um máximo e cai a zero em <i>h</i><sub>mín</sub>.\n3. O gráfico com trecho curvo (com máximo) à esquerda de 0 e reta decrescente à direita é o C.\nGabarito: C.",
+  "resolucao": "## Acima da lona\nSem atrito, a energia mecânica se conserva. Seja E<sub>c0</sub> a energia cinética em h = 0 (para cima positivo).\n<b>1)</b> Acima da lona (h > 0), só o peso atua:\n\\[E_{c} + m\\, g\\, h = E_{c0}\\]\n\\[E_{c} = E_{c0} - m\\, g\\, h\\]\nÉ uma reta decrescente, que zera em h<sub>máx</sub>.\n## Abaixo da lona\n[[desenho 1]]\n<b>2)</b> Abaixo da lona (h < 0), a lona age como uma mola e também guarda energia potencial elástica:\n\\[E_{c} + m\\, g\\, h + \\dfrac{k\\, h^{2}}{2} = E_{c0}\\]\n\\[E_{c} = E_{c0} - m\\, g\\, h - \\dfrac{k\\, h^{2}}{2}\\]\nÉ uma parábola com concavidade para baixo. Logo abaixo de h = 0, o termo −m g h é positivo e ainda vence: a energia cinética continua crescendo (o peso supera a força da lona), passa por um máximo e cai a zero em h<sub>mín</sub>.\n## As figuras das alternativas\n<b>3)</b> O gráfico tem uma curva com máximo à esquerda de 0 e uma reta decrescente à direita: é o esboço C.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2017-q124-1.png",
+      "legenda": "Energia cinética acima e abaixo da lona",
+      "largura": 450,
+      "altura": 289
+    }
+  ],
   "topicos": [
     "mecanica.energia.diagramas-de-energia",
     "mecanica.energia.energia-mecanica.sistemas-conservativos",
@@ -26,7 +34,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:30:12.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi encontrado um gabarito do caderno amarelo acessível nesta sessão. Q97 confere com a questão correspondente do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2017_GB_impresso_D2_CD5.pdf). No PDF, h e o subscrito aparecem colados ('hmáx', 'hmín'); conferido na imagem.",
     "divergenciasAceitas": [

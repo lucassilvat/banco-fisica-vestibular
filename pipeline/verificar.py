@@ -139,7 +139,7 @@ def checar(q: dict, topicos: set) -> tuple[list, list]:
     if re.search(r"\\[\[\]]", EQ_RE.sub(" ", res)): erros.append("resolução: equação \\[...\\] precisa ocupar a linha inteira")
     des = q.get("desenhos", [])
     if [int(n) for n in DES_RE.findall(res)] != list(range(1, len(des) + 1)): erros.append(f"marcas [[desenho N]] não batem com {len(des)} desenho(s)")
-    if len(re.findall(r"\[\[", res)) != len(des): erros.append("resolução: marca [[...]] desconhecida ou fora de linha própria")
+    if len(re.findall(r"\[\[", EQ_RE.sub(" ", res))) != len(des): erros.append("resolução: marca [[...]] desconhecida ou fora de linha própria")
     from . import comentadas   # importado aqui: comentadas depende de animacoes, que depende deste módulo
     for d in des:
         if not (comentadas.DESENHOS / d["arquivo"]).exists(): erros.append(f"desenho ausente: data/desenhos/{d['arquivo']}")

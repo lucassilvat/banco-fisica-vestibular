@@ -13,12 +13,20 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Pela figura, a coluna de mercúrio do ramo aberto (sujeito à pressão atmosférica) está 152 mm acima da do ramo ligado ao gás. Logo, a pressão do gás é maior que a atmosférica: <i>p</i> = 760 + 152 = 912 mmHg.\n2. Conversão: \\(\\dfrac{912}{760} = 1,2\\) ⇒ <i>p</i> = 1,2 × 10<sup>5</sup> Pa.\n3. Equação de Clapeyron: <i>pV</i> = <i>nRT</i> ⇒ \\(T = \\dfrac{pV}{nR} = \\dfrac{1,2 \\times 10^5 \\cdot 6 \\times 10^{-3}}{0,25 \\cdot 8} = \\dfrac{720}{2} = 360\\) K.\nGabarito: D.",
+  "resolucao": "## A pressão do gás\nO ramo aberto, sob a pressão atmosférica, está <b>152 mm mais alto</b>: o gás empurra o mercúrio com pressão <b>maior</b> que a atmosférica.\n\\[p = p_{\\text{atm}} + 152\\ \\text{mmHg}\\]\nRepare que 152 = 0,2 · 760:\n\\[p = 760 + 0,2 \\cdot 760 = 1,2 \\cdot 760\\ \\text{mmHg}\\]\nComo 760 mmHg = 10<sup>5</sup> Pa:\n\\[p = 1,2 \\cdot 10^{5}\\ \\text{Pa}\\]\n## A temperatura\n[[desenho 1]]\nEquação de <b>Clapeyron</b>; isolamos T, e nR <b>passa para o outro lado</b>, dividindo:\n\\[p V = n R\\, T\\]\n\\[T = \\dfrac{p V}{n R}\\]\n\\[T = \\dfrac{1,2 \\cdot 10^{5} \\cdot 6 \\cdot 10^{-3}}{0,25 \\cdot 8}\\]\nNo denominador, 0,25 · 8 = 2, que simplifica com o 6:\n\\[T = \\dfrac{1,2 \\cdot 10^{5} \\cdot \\cancel{6} \\cdot 10^{-3}}{\\cancel{2}}\\]\n\\[T = 1,2 \\cdot 3 \\cdot 10^{2}\\]\n\\[T = 360\\ \\text{K}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q79-1.png",
+      "legenda": "A pressão do gás",
+      "largura": 469,
+      "altura": 314
+    }
+  ],
   "topicos": [
     "termologia.termodinamica.gases.equacao-de-clapeyron",
     "mecanica.fluidos.hidrostatica.teorema-de-stevin.vasos-comunicantes"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

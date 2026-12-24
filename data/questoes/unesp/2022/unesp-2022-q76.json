@@ -13,7 +13,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Na fase de aceleração, partindo do repouso: V<sub>máx</sub> = a<sub>1</sub> · T<sub>1</sub>.\n2. No gráfico v × t, o deslocamento é a área sob a curva, um triângulo de base T<sub>1</sub> + T<sub>2</sub> e altura V<sub>máx</sub>: \\(\\Delta\\mathrm{s} = \\dfrac{\\mathrm{V}_{\\text{máx}}(\\mathrm{T}_1 + \\mathrm{T}_2)}{2}\\).\n3. Velocidade escalar média: \\(\\mathrm{v}_\\mathrm{m} = \\dfrac{\\Delta\\mathrm{s}}{\\Delta\\mathrm{t}} = \\dfrac{\\tfrac{\\mathrm{V}_{\\text{máx}}(\\mathrm{T}_1 + \\mathrm{T}_2)}{2}}{\\mathrm{T}_1 + \\mathrm{T}_2} = \\dfrac{\\mathrm{V}_{\\text{máx}}}{2}\\).\n4. Substituindo V<sub>máx</sub>: \\(\\mathrm{v}_\\mathrm{m} = \\dfrac{\\mathrm{a}_1 \\times \\mathrm{T}_1}{2}\\).\nGabarito: D.",
+  "resolucao": "## A velocidade máxima\nNa fase de aceleração, o veículo parte do repouso e chega a V<sub>máx</sub> em T<sub>1</sub>:\n\\[V_{\\text{máx}} = a_{1}\\, T_{1}\\]\n## O deslocamento\nNo gráfico v × t, o <b>deslocamento é a área</b> sob a curva: um triângulo de base T<sub>1</sub> + T<sub>2</sub> e altura V<sub>máx</sub>.\n\\[\\Delta s = \\dfrac{V_{\\text{máx}}\\,(T_{1} + T_{2})}{2}\\]\n## A velocidade média\n[[desenho 1]]\nA velocidade média divide esse deslocamento pelo tempo total, T<sub>1</sub> + T<sub>2</sub>, que <b>cancela</b>:\n\\[v_{m} = \\dfrac{V_{\\text{máx}}\\,\\cancel{(T_{1} + T_{2})}}{2\\,\\cancel{(T_{1} + T_{2})}}\\]\n\\[v_{m} = \\dfrac{V_{\\text{máx}}}{2}\\]\n\\[v_{m} = \\dfrac{a_{1} \\times T_{1}}{2}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2022-q76-1.png",
+      "legenda": "O deslocamento e a velocidade média no gráfico",
+      "largura": 434,
+      "altura": 322
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.graficos",
     "mecanica.cinematica.velocidade-escalar-media",
@@ -22,7 +30,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:22.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:35:07.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "máx"

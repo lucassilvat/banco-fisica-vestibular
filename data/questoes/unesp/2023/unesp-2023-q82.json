@@ -13,7 +13,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No gráfico, entre Q e S (gerador) o potencial sobe de 0 para 80 V; entre T e U (R<sub>1</sub>) cai de 80 V para 30 V; entre X e Y (R<sub>2</sub>) cai de 30 V para 0. Nos fios o potencial não muda.\n2. Os resistores estão em série com o amperímetro: a corrente em ambos é 2 A.\n3. Lei de Ohm: \\(\\mathrm{R}_1 = \\dfrac{\\mathrm{U}_1}{\\mathrm{i}} = \\dfrac{80 - 30}{2} = 25\\) Ω; \\(\\mathrm{R}_2 = \\dfrac{\\mathrm{U}_2}{\\mathrm{i}} = \\dfrac{30}{2} = 15\\) Ω.\nGabarito: D.",
+  "resolucao": "## O que o gráfico mostra\nNo gráfico, ao longo de P a Z:\nno <b>gerador</b> (Q a S), o potencial sobe de 0 para 80 V;\nem <b>R<sub>1</sub></b> (T a U), cai de 80 V para 30 V;\nem <b>R<sub>2</sub></b> (X a Y), cai de 30 V para 0. Nos fios, não muda.\n## As resistências\n[[desenho 1]]\nOs resistores estão em <b>série</b> com o amperímetro: a corrente em ambos é 2 A. Pela primeira lei de Ohm:\n\\[R_{1} = \\dfrac{U_{1}}{i} = \\dfrac{80 - 30}{2} = \\dfrac{50}{2}\\]\n\\[R_{1} = 25\\ \\Omega\\]\n\\[R_{2} = \\dfrac{U_{2}}{i} = \\dfrac{30}{2}\\]\n\\[R_{2} = 15\\ \\Omega\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2023-q82-1.png",
+      "legenda": "As quedas de potencial nos resistores",
+      "largura": 466,
+      "altura": 334
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:25.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

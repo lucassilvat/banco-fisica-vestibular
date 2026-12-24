@@ -13,7 +13,15 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. 1ª lei: <i>Q</i> = <i>W</i> + Δ<i>U</i>, com Δ<i>U</i> ∝ Δ<i>T</i> (gás ideal).\n2. BC (isocórica, pressão diminui): <i>W</i> = 0 e a temperatura cai (<i>PV</i> = <i>nRT</i>) ⇒ Δ<i>U</i> < 0 ⇒ <i>Q</i> < 0: libera calor.\n3. CA (isotérmica, compressão de <i>V</i><sub>2</sub> para <i>V</i><sub>1</sub>): Δ<i>U</i> = 0 e <i>W</i> < 0 (trabalho feito sobre o gás) ⇒ <i>Q</i> = <i>W</i> < 0: libera calor. Logo, I é correta.\n4. II. Errada: em BC o volume não muda ⇒ trabalho nulo.\n5. III. Errada: em AB a temperatura aumenta (expansão isobárica), mas em CA ela é constante (isotérmica).\nGabarito: B.",
+  "resolucao": "## As ferramentas\n[[desenho 1]]\n1ª lei da termodinâmica e equação de Clapeyron:\n\\[Q = W + \\Delta U\\]\n\\[P\\, V = n\\, R\\, T\\]\nNum gás ideal, ΔU acompanha ΔT. W > 0 na expansão, W < 0 na compressão e W = 0 a volume constante.\n<b>(I)</b> O gás libera calor tanto na etapa BC quanto na etapa CA.\n<b>Verdadeira.</b> BC (isocórica, pressão caindo): W = 0 e T cai, então ΔU < 0 e Q < 0. CA (isotérmica, compressão): ΔU = 0 e W < 0, então Q < 0. Nas duas, o gás libera calor.\n<b>(II)</b> O módulo do trabalho realizado pelo gás é não nulo tanto na etapa AB quanto na etapa BC.\n<b>Falsa.</b> Em BC o volume não muda: o trabalho é <b>nulo</b>.\n<b>(III)</b> O gás tem sua temperatura aumentada tanto na etapa AB quanto na etapa CA.\n<b>Falsa.</b> Em AB a temperatura aumenta (expansão a pressão constante), mas em CA ela é constante (isotérmica).\n## Conclusão\nSó a afirmação I é correta.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2021-q50-1.png",
+      "legenda": "O que acontece em cada etapa do ciclo",
+      "largura": 411,
+      "altura": 302
+    }
+  ],
   "topicos": [
     "termologia.termodinamica.primeira-lei-da-termodinamica",
     "termologia.termodinamica.gases.transformacoes-gasosas",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:20.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

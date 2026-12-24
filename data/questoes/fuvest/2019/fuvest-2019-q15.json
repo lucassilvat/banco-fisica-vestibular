@@ -11,11 +11,11 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A mancha parece parada quando, entre dois flashes, a polia dá um número inteiro de voltas: <i>f</i><sub>polia</sub> = <i>k</i> · <i>f</i><sub>flash</sub>, com <i>k</i> inteiro.\n2. Aumentando a frequência dos flashes, o próximo valor em que a mancha parece parada corresponde a uma volta a menos entre flashes: <i>f</i> = <i>k</i> · 9 = (<i>k</i> − 1) · 12.\n3. 9<i>k</i> = 12<i>k</i> − 12 ⇒ <i>k</i> = 4 ⇒ <i>f</i> = 36 Hz (36 voltas por segundo).\n4. Em rpm: 36 · 60 = 2.160 rpm.\nGabarito: A.",
+  "resolucao": "## A condição\nA mancha parece parada quando, entre dois flashes, a polia dá um <b>número inteiro de voltas</b>. Com flashes de 9 Hz:\n\\[f_{polia} = k \\cdot 9\\]\n(k inteiro: o número de voltas entre dois flashes)\nAumentando a frequência dos flashes, o intervalo entre eles diminui. A próxima vez em que a mancha parece parada é quando a polia dá <b>uma volta a menos</b> entre dois flashes:\n\\[f_{polia} = (k - 1) \\cdot 12\\]\n## A frequência da polia\n\\[9k = 12(k - 1)\\]\n\\[9k = 12k - 12\\]\n\\[12 = 3k\\]\n\\[k = 4\\]\n\\[f_{polia} = 4 \\cdot 9 = 36\\ \\text{Hz}\\]\nSão 36 voltas por segundo. Em um minuto (60 s):\n\\[36 \\cdot 60 = 2\\,160\\ \\text{rpm}\\]\n<b>Gabarito: A</b>",
   "topicos": [
     "mecanica.cinematica.movimento-circular-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

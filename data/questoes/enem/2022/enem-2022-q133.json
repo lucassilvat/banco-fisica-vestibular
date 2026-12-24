@@ -11,13 +11,21 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Resistência da lâmpada: \\(R = \\dfrac{U^2}{P} = \\dfrac{4,5^2}{4,5} = 4,5\\) Ω.\n2. Com uma pilha invertida, sua f.e.m. se opõe às outras: ε<sub>total</sub> = 1,5 + 1,5 − 1,5 = 1,5 V. As resistências internas continuam em série: 3 · 0,5 = 1,5 Ω.\n3. Corrente: \\(i = \\dfrac{1,5}{4,5 + 1,5} = \\dfrac{1,5}{6} = 0,25\\) A.\nGabarito: A.",
+  "resolucao": "## A lâmpada\n[[desenho 1]]\nResistência da lâmpada, a partir das especificações:\n\\[P = \\dfrac{U^{2}}{R}\\]\n\\[R = \\dfrac{U^{2}}{P}\\]\n\\[R = \\dfrac{4,5 \\cdot \\cancel{4,5}}{\\cancel{4,5}}\\]\n\\[R = 4,5\\ \\Omega\\]\n## As pilhas\nCom uma pilha invertida, a f.e.m. dela se opõe à das outras duas:\n\\[\\varepsilon_{\\text{eq}} = 1,5 + 1,5 - 1,5 = 1,5\\ \\text{V}\\]\nAs resistências internas continuam todas em série, qualquer que seja a posição das pilhas:\n\\[r_{\\text{eq}} = 0,5 + 0,5 + 0,5 = 1,5\\ \\Omega\\]\n## A corrente\n\\[i = \\dfrac{\\varepsilon_{\\text{eq}}}{R + r_{\\text{eq}}}\\]\n\\[i = \\dfrac{1,5}{4,5 + 1,5}\\]\n\\[i = \\dfrac{1,5}{6} = 0,25\\ \\text{A}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2022-q133-1.png",
+      "legenda": "O circuito, com uma pilha invertida",
+      "largura": 429,
+      "altura": 263
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T22:54:03.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito do caderno amarelo publicado pela Estratégia Vestibulares. Trocar para 'oficial' quando houver o PDF do INEP (2022_GB_impresso_D2_CD5.pdf). Camada de texto do caderno parcialmente cifrada: fidelidade conferida pela imagem e pelo OCR."
   }

@@ -13,7 +13,15 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Corrente nominal do LED: \\(i = \\dfrac{P}{U} = \\dfrac{8}{4} = 2\\) A (a mesma no resistor, pois estão em série).\n2. Tensão no resistor: 6 − 4 = 2 V.\n3. \\(R = \\dfrac{U}{i} = \\dfrac{2}{2} = 1,0\\) Ω.\nGabarito: A.",
+  "resolucao": "## A corrente\nLED e resistor estão em série: a mesma corrente passa pelos dois. Para o LED funcionar com os valores nominais (8 W, 4 V):\n\\[P = U\\, i\\]\n\\[i = \\dfrac{P}{U} = \\dfrac{8}{4} = 2\\ \\text{A}\\]\n## O resistor\n[[desenho 1]]\nEm série, as tensões se somam: a fonte de 6 V se divide entre o resistor e o LED.\n\\[U_{F} = U_{R} + U_{L}\\]\n\\[6 = U_{R} + 4\\]\n\\[U_{R} = 2\\ \\text{V}\\]\n\\[U = R\\, i\\]\n\\[R = \\dfrac{U_{R}}{i} = \\dfrac{2}{2} = 1,0\\ \\Omega\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2018-q10-1.png",
+      "legenda": "A divisão da tensão",
+      "largura": 455,
+      "altura": 247
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.potencia-eletrica",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

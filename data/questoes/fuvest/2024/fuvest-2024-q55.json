@@ -14,12 +14,20 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Uma esfera com carga distribuída uniformemente gera, fora dela, o campo de uma carga pontual no centro: \\(E = \\dfrac{kq}{d^2}\\).\n2. Em P, à mesma distância <i>d</i> dos dois centros: o campo de A (+<i>Q</i>) aponta para longe de A, isto é, para a direita, com módulo \\(\\dfrac{kQ}{d^2}\\); o campo de B (+2<i>Q</i>) aponta para longe de B, para a esquerda, com módulo \\(\\dfrac{2kQ}{d^2}\\).\n3. Resultante: \\(\\dfrac{kQ}{d^2}\\) para a esquerda (←).\nGabarito: C.",
+  "resolucao": "## Os dois campos\nFora da cúpula, a carga esférica gera o campo de uma carga pontual no centro:\n\\[E = \\dfrac{k\\, |q|}{d^{2}}\\]\nEm P, à mesma distância d dos dois centros. As cargas são positivas: cada campo aponta para <b>longe</b> da sua carga.\n## A resultante\n[[desenho 1]]\n\\[E_{A} = \\dfrac{k\\, Q}{d^{2}}\\ \\text{(para a direita)}\\]\n\\[E_{B} = \\dfrac{2\\, k\\, Q}{d^{2}}\\ \\text{(para a esquerda)}\\]\nCom o sentido positivo para a direita:\n\\[E_{R} = \\dfrac{k\\, Q}{d^{2}} - \\dfrac{2\\, k\\, Q}{d^{2}} = -\\dfrac{k\\, Q}{d^{2}}\\]\nO sinal negativo indica que a resultante aponta para a <b>esquerda</b> (←).\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2024-q55-1.png",
+      "legenda": "Os dois campos em P",
+      "largura": 416,
+      "altura": 223
+    }
+  ],
   "topicos": [
     "eletricidade.eletrostatica.campo-eletrico.campo-eletrico-de-carga-puntiforme",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:08.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

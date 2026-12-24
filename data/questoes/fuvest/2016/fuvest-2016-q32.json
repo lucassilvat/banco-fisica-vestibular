@@ -13,13 +13,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para atingir a moeda, o raio refratado deve ir da borda da caixa até o centro do fundo: deslocamento horizontal de 0,5 m (raio da base) em 0,87 m de profundidade.\n2. Ângulo de refração <i>r</i> com a vertical: \\(\\tg r = \\dfrac{0,5}{0,87}\\) ⇒ <i>r</i> = 30° (sen 30° = 0,5, cos 30° = 0,87).\n3. Snell na superfície: 1,0 · sen θ = 1,4 · sen 30° = 0,70 ⇒ θ = 45°.\nGabarito: C.",
+  "resolucao": "## O raio dentro da água\nPara iluminar a moeda, o raio refratado vai da borda da caixa até o centro do fundo: 0,5 m na horizontal e 0,87 m na vertical. A hipotenusa desse triângulo é:\n\\[\\sqrt{0,5^{2} + 0,87^{2}} = \\sqrt{0,25 + 0,76} \\approx 1,0\\ \\text{m}\\]\nCom a vertical (a normal), o raio na água faz o ângulo r:\n\\[\\sen r = \\dfrac{0,5}{1,0} = 0,5\\]\n\\[r = 30^{\\circ}\\]\n## O ângulo no ar\n[[desenho 1]]\n\\[n_{1} \\sen \\theta_{1} = n_{2} \\sen \\theta_{2}\\]\n\\[1,0 \\cdot \\sen\\theta = 1,4 \\cdot \\sen 30^{\\circ}\\]\n\\[\\sen\\theta = 1,4 \\cdot 0,50 = 0,70\\]\n\\[\\theta = 45^{\\circ}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2016-q32-1.png",
+      "legenda": "O caminho do laser até a moeda",
+      "largura": 422,
+      "altura": 361
+    }
+  ],
   "topicos": [
     "otica.refracao.equacao-de-snell-descartes"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "notas": "No PDF de 2016, símbolos e números escritos com o editor de equações não aparecem na camada de texto; esses trechos foram transcritos da imagem do caderno e conferidos visualmente.",
     "divergenciasAceitas": [

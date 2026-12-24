@@ -13,7 +13,7 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No movimento circular (plano yz), a força magnética é a resultante centrípeta: \\(qvB = m\\omega^2 r\\) com \\(v = \\omega r \\Rightarrow \\omega = \\dfrac{qB}{m}\\), que não depende da velocidade.\n2. O íon dá <i>N</i> voltas no tempo <i>t</i>: \\(\\omega = \\dfrac{2\\pi N}{t}\\).\n3. Igualando: \\(\\dfrac{qB}{m} = \\dfrac{2\\pi N}{t} \\Rightarrow m = \\dfrac{qBt}{2\\pi N}\\).\nGabarito: A.",
+  "resolucao": "## A massa em função de ω\nNo plano yz, o movimento é circular uniforme: a força magnética é a resultante centrípeta. Nesse plano, a velocidade v é perpendicular a \\(\\vec{B}\\).\n\\[F_{m} = q\\, v\\, B\\]\n\\[F_{cp} = \\dfrac{m\\, v^{2}}{r}\\]\n\\[q\\, \\cancel{v}\\, B = \\dfrac{m\\, v \\cdot \\cancel{v}}{r}\\]\n\\[q\\, B = \\dfrac{m\\, v}{r}\\]\nNo movimento circular, v = ω r:\n\\[q\\, B = \\dfrac{m\\, \\omega\\, \\cancel{r}}{\\cancel{r}}\\]\n\\[q\\, B = m\\, \\omega\\]\n\\[m = \\dfrac{q\\, B}{\\omega}\\]\n## O período e a velocidade angular\nO íon dá N voltas no tempo t: o período (tempo de uma volta) é\n\\[T = \\dfrac{t}{N}\\]\nA velocidade angular é uma volta (2π) dividida pelo período:\n\\[\\omega = \\dfrac{2\\pi}{T}\\]\n\\[\\omega = \\dfrac{2\\pi}{\\dfrac{t}{N}}\\]\nDividir por uma fração é multiplicar pelo inverso:\n\\[\\omega = 2\\pi \\cdot \\dfrac{N}{t}\\]\n\\[\\omega = \\dfrac{2\\pi N}{t}\\]\n## A massa do íon\nSubstituindo ω na fórmula da massa:\n\\[m = \\dfrac{q\\, B}{\\dfrac{2\\pi N}{t}}\\]\nDe novo, dividir por uma fração é multiplicar pelo inverso:\n\\[m = q\\, B \\cdot \\dfrac{t}{2\\pi N}\\]\n\\[m = \\dfrac{q\\, B\\, t}{2\\pi N}\\]\n<b>Gabarito: A</b>",
   "topicos": [
     "magnetismo-eletromagnetismo.eletromagnetismo.forca-magnetica",
     "mecanica.dinamica.dinamica-do-movimento-circular",
@@ -21,7 +21,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:17:39.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria. Q91, Q95, Q97, Q100 e Q103 conferem com o gabarito do caderno amarelo publicado pelo Estratégia (blog, 10 nov. 2019); Q120 e Q129 conferem com as questões correspondentes do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2019_GB_impresso_D2_CD5.pdf)."
   }

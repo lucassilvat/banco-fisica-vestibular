@@ -13,7 +13,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Pelo gráfico, a água está a 40 ºC quando Q = 24 × 10<sup>4</sup> J e a 60 ºC quando Q = 48 × 10<sup>4</sup> J.\n2. Calor absorvido nesse intervalo: ΔQ = 48 × 10<sup>4</sup> − 24 × 10<sup>4</sup> = 24 × 10<sup>4</sup> J.\n3. Potência: \\(P = \\dfrac{\\Delta Q}{\\Delta t} \\Rightarrow \\Delta t = \\dfrac{24 \\times 10^4}{2\\,000} = 120\\) s.\n4. 120 s = 2,00 min.\nGabarito: D.",
+  "resolucao": "## A leitura do gráfico\n[[desenho 1]]\nO gráfico dá a temperatura da água para cada quantidade de calor absorvido.\nA água está a <b>40 ºC</b> quando Q = 24 · 10<sup>4</sup> J e a <b>60 ºC</b> quando Q = 48 · 10<sup>4</sup> J.\nO calor absorvido entre essas duas temperaturas é a diferença:\n\\[\\Delta Q = 48 \\cdot 10^{4} - 24 \\cdot 10^{4} = 24 \\cdot 10^{4}\\ \\text{J}\\]\n## A potência\nPotência é a energia transferida por unidade de tempo:\n\\[P = \\dfrac{\\Delta Q}{\\Delta t}\\]\nIsolando o intervalo de tempo:\n\\[\\Delta t = \\dfrac{\\Delta Q}{P}\\]\n\\[\\Delta t = \\dfrac{24 \\cdot 10^{4}}{2\\,000}\\]\nEscrevendo 24 = 2 · 12 e 2 000 = 2 · 10<sup>3</sup>, o 2 <b>cancela</b>:\n\\[\\Delta t = \\dfrac{\\cancel{2} \\cdot 12 \\cdot 10^{4}}{\\cancel{2} \\cdot 10^{3}}\\]\n\\[\\Delta t = 12 \\cdot 10 = 120\\ \\text{s}\\]\nComo 1 min = 60 s, 120 s = <b>2,00 min</b>.\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2027-q79-1.png",
+      "legenda": "Leitura do calor absorvido",
+      "largura": 443,
+      "altura": 333
+    }
+  ],
   "topicos": [
     "mecanica.energia.potencia",
     "termologia.calorimetria.calor-sensivel",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-22T22:20:00.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

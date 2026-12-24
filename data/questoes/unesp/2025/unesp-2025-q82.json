@@ -14,12 +14,20 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Os aparelhos estão ligados em paralelo à tensão de 110 V (figura); a potência total é a soma das potências e a corrente total é \\(i = \\dfrac{P_{\\text{total}}}{U}\\).\n2. Potência máxima suportada pelo disjuntor: 110 · 30 = 3 300 W.\n3. TV + ML = 220 + 880 = 1 100 W. Sobram 2 200 W para os demais.\n4. (A) 880 W; (B) 880 + 550 = 1 430 W; (D) 1 430 W; (E) 550 + 1 430 = 1 980 W: todas abaixo de 2 200 W.\n5. (C) 880 + 1 430 = 2 310 W > 2 200 W: total de 3 410 W, corrente de \\(\\dfrac{3 410}{110} = 31\\) A > 30 A. O disjuntor desarma.\nGabarito: C.",
+  "resolucao": "Há dois caminhos:\n1) Comparar <b>potências</b>: o disjuntor de 30 A em 110 V suporta 3 300 W.\n2) Comparar <b>correntes</b>: cada aparelho puxa P/U, e o total não pode passar de 30 A.\n# Método 1: Pela potência\n## O limite do disjuntor\nOs aparelhos estão ligados em <b>paralelo</b> na tensão de 110 V: as potências se <b>somam</b>.\nO disjuntor suporta até 30 A:\n\\[P_{\\text{máx}} = U\\, i_{\\text{máx}} = 110 \\cdot 30\\]\n\\[P_{\\text{máx}} = 3\\,300\\ \\text{W}\\]\n## O que já está ligado\nA TV e a máquina de lavar já estão ligadas:\n\\[220 + 880 = 1\\,100\\ \\text{W}\\]\nSobram <b>2 200 W</b> para os outros aparelhos.\n## Testando as alternativas\n[[desenho 1]]\nSomando as potências de cada alternativa, só a (C) passa de 2 200 W:\n\\[P_{MO} + P_{FP} = 880 + 1\\,430 = 2\\,310\\ \\text{W}\\]\n2 310 W > 2 200 W: a corrente passa de 30 A e o disjuntor <b>desarma</b>.\n<b>Gabarito: C</b>\n# Método 2: Pela corrente\n## O que já está ligado\nCada aparelho puxa uma corrente i = P/U. Com U = 110 V, todas dão valores inteiros:\n\\[i_{TV} = \\dfrac{220}{110} = 2\\ \\text{A}\\]\n\\[i_{ML} = \\dfrac{880}{110} = 8\\ \\text{A}\\]\nTV e máquina já somam 10 A: sobram <b>20 A</b> até o limite de 30 A.\n## Testando as alternativas\n\\[i_{MO} = \\dfrac{880}{110} = 8\\ \\text{A}\\]\n\\[i_{LI} = \\dfrac{550}{110} = 5\\ \\text{A}\\]\n\\[i_{FP} = \\dfrac{1\\,430}{110} = 13\\ \\text{A}\\]\nAlternativas: (A) 8 A; (B) 8 + 5 = 13 A; (D) 13 A; (E) 5 + 13 = 18 A. Todas abaixo de 20 A.\nEm (C): 8 + 13 = <b>21 A</b>, acima de 20 A. O disjuntor <b>desarma</b>.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q82-1.png",
+      "legenda": "A potência total em cada alternativa",
+      "largura": 489,
+      "altura": 328
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.potencia-eletrica",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

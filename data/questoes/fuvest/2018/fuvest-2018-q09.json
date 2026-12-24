@@ -13,12 +13,20 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Trabalho da força elétrica de A até B: <i>W</i> = <i>q</i>(<i>V<sub>A</sub></i> − <i>V<sub>B</sub></i>) = (−1,6 × 10<sup>−19</sup>) · (−2,0 × 10<sup>4</sup>) = 3,2 × 10<sup>−15</sup> J.\n2. I. Correta: pelo teorema da energia cinética, partindo do repouso, <i>E</i><sub>c</sub> = <i>W</i> = 3,2 × 10<sup>−15</sup> J.\n3. II. Correta: a força elétrica é conservativa; o trabalho só depende dos pontos inicial e final (da ddp), não da trajetória.\n4. III. Errada: pelo mesmo motivo, o trabalho é igual nas trajetórias 1 e 2.\nGabarito: D.",
+  "resolucao": "## O trabalho\n[[desenho 1]]\nV<sub>B</sub> > V<sub>A</sub>: o campo aponta de B para A, e a força sobre o elétron (carga negativa) aponta para B.\nTrabalho da força elétrica de A até B:\n\\[W_{AB} = q\\, (V_{A} - V_{B})\\]\n\\[W_{AB} = (-1,6 \\cdot 10^{-19}) \\cdot (-2,0 \\cdot 10^{4})\\]\n\\[W_{AB} = 3,2 \\cdot 10^{-15}\\ \\text{J}\\]\n<b>(I)</b> Se o elétron tiver velocidade inicial nula, sua energia cinética, ao atingir a placa B, será 3,2 × 10<sup>−15</sup> J.\n<b>Verdadeira.</b> Pelo teorema da energia cinética, o trabalho da resultante é a variação da energia cinética:\n\\[W = E_{c,final} - E_{c,inicial}\\]\n\\[3,2 \\cdot 10^{-15} = E_{c,final} - 0\\]\nE<sub>c,final</sub> = 3,2 · 10<sup>−15</sup> J.\n<b>(II)</b> A variação da energia cinética do elétron é a mesma, independentemente de ele ter percorrido as trajetórias 1 ou 2.\n<b>Verdadeira.</b> A força elétrica é conservativa: o trabalho depende só dos potenciais do início e do fim, V<sub>A</sub> e V<sub>B</sub>, e não do caminho. A variação da energia cinética é a mesma nas trajetórias 1 e 2.\n<b>(III)</b> O trabalho realizado pela força elétrica sobre o elétron na trajetória 2 é maior do que o realizado sobre o elétron na trajetória 1.\n<b>Falsa.</b> Pelo mesmo motivo, o trabalho é igual nas duas trajetórias: W = q (V<sub>A</sub> − V<sub>B</sub>).\n## Conclusão\nAs afirmações I e II estão corretas.\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2018-q09-1.png",
+      "legenda": "O campo e a força sobre o elétron",
+      "largura": 427,
+      "altura": 283
+    }
+  ],
   "topicos": [
     "eletricidade.eletrostatica.trabalho-da-forca-eletrica",
     "mecanica.energia.energia-mecanica.teoremas.teorema-da-energia-cinetica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

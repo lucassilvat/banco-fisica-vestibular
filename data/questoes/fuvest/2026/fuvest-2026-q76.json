@@ -13,12 +13,20 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Leitura do gráfico: α(8000 Hz) = 50 dB e α(500 Hz) = 20 dB.\n2. Pela definição, \\(\\dfrac{I}{I_0} = 10^{\\alpha/10}\\): <i>I</i>(8000) = 10<sup>5</sup> <i>I</i><sub>0</sub> e <i>I</i>(500) = 10<sup>2</sup> <i>I</i><sub>0</sub>.\n3. Razão: \\(\\dfrac{I(8000)}{I(500)} = \\dfrac{10^5}{10^2} = 10^3\\) (cada 10 dB de diferença multiplica a intensidade por 10; 30 dB ⇒ fator 1000).\nGabarito: B.",
+  "resolucao": "## Leitura do gráfico\n[[desenho 1]]\nNo gráfico: α = 50 dB em 8000 Hz e α = 20 dB em 500 Hz.\n## Isolando a intensidade\nDa definição dada, isolando I:\n\\[\\alpha = 10 \\log_{10}\\left(\\dfrac{I}{I_{0}}\\right)\\]\n\\[\\dfrac{\\alpha}{10} = \\log_{10}\\left(\\dfrac{I}{I_{0}}\\right)\\]\n\\[\\dfrac{I}{I_{0}} = 10^{\\alpha/10}\\]\n## Substituindo os valores\nEm 8000 Hz, α = 50 dB:\n\\[\\dfrac{I_{8000}}{I_{0}} = 10^{50/10} = 10^{5}\\]\n\\[I_{8000} = 10^{5}\\, I_{0}\\]\nEm 500 Hz, α = 20 dB:\n\\[\\dfrac{I_{500}}{I_{0}} = 10^{20/10} = 10^{2}\\]\n\\[I_{500} = 10^{2}\\, I_{0}\\]\n## A razão\n\\[\\dfrac{I_{8000}}{I_{500}} = \\dfrac{10^{5}\\, \\cancel{I_{0}}}{10^{2}\\, \\cancel{I_{0}}}\\]\n\\[\\dfrac{I_{8000}}{I_{500}} = 10^{3}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2026-q76-1.png",
+      "legenda": "Leitura de α em 500 Hz e em 8000 Hz",
+      "largura": 437,
+      "altura": 272
+    }
+  ],
   "topicos": [
     "ondulatoria.ondas-sonoras.qualidades-fisiologicas-do-som",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:03.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

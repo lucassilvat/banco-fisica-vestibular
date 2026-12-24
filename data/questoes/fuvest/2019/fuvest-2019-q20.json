@@ -13,12 +13,12 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Circuito série: a corrente é \\(i = \\dfrac{V}{R + R_i}\\) (lei de Pouillet).\n2. Potência dissipada em <i>R</i>: \\(P = R i^2 = \\dfrac{V^2 R}{(R + R_i)^2}\\).\n3. (A) seria o caso sem resistência interna; (B) e (D) não têm a dependência correta com a corrente.\nGabarito: C.",
+  "resolucao": "## A corrente\nTensão nos terminais da bateria (gerador com resistência interna):\n\\[U = V - R_{i}\\, i\\]\nNo resistor R, ligado a esses terminais:\n\\[U = R\\, i\\]\nIgualando:\n\\[R\\, i = V - R_{i}\\, i\\]\n\\[R\\, i + R_{i}\\, i = V\\]\n\\[i = \\dfrac{V}{R + R_{i}}\\]\n## A potência\nPotência dissipada no resistor:\n\\[P = R\\, i^{2}\\]\n\\[P = R \\left(\\dfrac{V}{R + R_{i}}\\right)^{2}\\]\n\\[P = \\dfrac{V^{2}\\, R}{(R + R_{i})^{2}}\\]\n<b>Gabarito: C</b>",
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos",
     "eletricidade.eletrodinamica.potencia-eletrica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

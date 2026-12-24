@@ -13,13 +13,21 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No triângulo retângulo Terra–Lua–Sol (ângulo reto na Lua), o cateto <i>d<sub>L</sub></i> é adjacente ao ângulo <i>α</i> na Terra e <i>d<sub>S</sub></i> é a hipotenusa: \\(\\dfrac{d_L}{d_S} = \\cos\\alpha\\).\n2. Em MCU, o ângulo varrido é proporcional ao tempo. De minguante a crescente (pelo lado do Sol), a Lua varre 2<i>α</i>; o ciclo completo (360°) dura <i>t</i><sub>1</sub> + <i>t</i><sub>2</sub> = 29,7 dias.\n3. \\(\\dfrac{2\\alpha}{360°} = \\dfrac{t_2}{t_1 + t_2} \\Rightarrow \\alpha = 180° \\cdot \\dfrac{14,8}{29,7} \\approx 89,7°\\).\n4. \\(\\dfrac{d_L}{d_S} \\approx \\cos 89,7°\\).\nGabarito: E.",
+  "resolucao": "## O triângulo\nNo quarto de lua, o triângulo Terra–Lua–Sol tem ângulo reto na Lua. A distância Terra–Lua, d<sub>L</sub>, é o cateto adjacente ao ângulo α; a distância Terra–Sol, d<sub>S</sub>, é a hipotenusa:\n\\[\\cos\\alpha = \\dfrac{\\text{cateto adjacente}}{\\text{hipotenusa}}\\]\n\\[\\dfrac{d_{L}}{d_{S}} = \\cos\\alpha\\]\n## O ângulo pelo tempo\n[[desenho 1]]\nEm MCU, o ângulo varrido é proporcional ao tempo. De minguante a crescente, pelo lado do Sol, a Lua varre 2α em t<sub>2</sub> = 14,8 dias; a volta completa (360º) leva t<sub>1</sub> + t<sub>2</sub> = 29,7 dias:\n\\[\\dfrac{2\\alpha}{360^{\\circ}} = \\dfrac{14,8}{29,7}\\]\n\\[\\alpha = 180^{\\circ} \\cdot \\dfrac{14,8}{29,7}\\]\n\\[\\alpha \\approx 89,7^{\\circ}\\]\n\\[\\dfrac{d_{L}}{d_{S}} \\approx \\cos 89,7^{\\circ}\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2016-q12-1.png",
+      "legenda": "Os ângulos varridos em cada intervalo de tempo",
+      "largura": 492,
+      "altura": 292
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.movimento-circular-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "notas": "No PDF de 2016, símbolos e números escritos com o editor de equações não aparecem na camada de texto; esses trechos foram transcritos da imagem do caderno e conferidos visualmente.",
     "divergenciasAceitas": [

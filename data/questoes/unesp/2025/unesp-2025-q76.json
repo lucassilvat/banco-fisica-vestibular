@@ -14,11 +14,19 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. A manivela M está presa à engrenagem A: <i>f</i><sub>A</sub> = 2,4 Hz.\n2. Engrenagens acopladas pelos dentes têm a mesma velocidade linear na periferia: <i>f</i><sub>A</sub><i>R</i><sub>A</sub> = <i>f</i><sub>B</sub><i>R</i><sub>B</sub>.\n3. Com <i>R</i><sub>A</sub> = 3<i>R</i><sub>B</sub>: <i>f</i><sub>B</sub> = 3 · 2,4 = 7,2 Hz.\n4. A roda R (e o cesto) gira solidária à engrenagem B, no mesmo eixo, com a mesma frequência: 7,2 Hz.\nGabarito: A.",
+  "resolucao": "## O mecanismo\nA manivela M gira presa à engrenagem A:\n\\[f_{A} = 2,4\\ \\text{Hz}\\]\nA e B estão <b>engrenadas</b>: os pontos em contato têm a <b>mesma velocidade linear</b>.\n## Mesma velocidade no contato\n[[desenho 1]]\n\\[v_{A} = v_{B}\\]\n\\[\\cancel{2\\pi} f_{A} R_{A} = \\cancel{2\\pi} f_{B} R_{B}\\]\n\\[f_{A} R_{A} = f_{B} R_{B}\\]\nO raio de A é o <b>triplo</b> do raio de B: R<sub>A</sub> = 3R<sub>B</sub>.\n\\[f_{A} \\cdot 3\\cancel{R_{B}} = f_{B}\\, \\cancel{R_{B}}\\]\n\\[f_{B} = 3 f_{A} = 3 \\cdot 2,4\\]\n\\[f_{B} = 7,2\\ \\text{Hz}\\]\n## O cesto\nA engrenagem B e a roda R estão presas ao <b>mesmo eixo</b>: giram com a <b>mesma frequência</b>, e o cesto, fixo em R, também.\n\\[f_{\\text{cesto}} = f_{B} = 7,2\\ \\text{Hz}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q76-1.png",
+      "legenda": "Os raios e a velocidade no ponto de contato",
+      "largura": 348,
+      "altura": 244
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.transmissao-de-movimento-circular-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

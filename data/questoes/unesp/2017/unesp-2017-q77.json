@@ -13,7 +13,15 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. O objeto descreve um pêndulo cônico: circunferência horizontal de raio \\(R = \\dfrac{15}{2} = 7,5\\) m, centro C, com a corda inclinada de θ em relação à vertical OC.\n2. Tração <i>T</i>: a componente vertical equilibra o peso, <i>T</i> cos θ = <i>mg</i>; a horizontal é a resultante centrípeta, <i>T</i> sen θ = <i>m</i>ω²<i>R</i>.\n3. Dividindo: \\(\\tg\\theta = \\dfrac{\\omega^2 R}{g} \\Rightarrow \\omega^2 = \\dfrac{g\\tg\\theta}{R} = \\dfrac{10 \\cdot \\tfrac{0,6}{0,8}}{7,5} = \\dfrac{7,5}{7,5} = 1\\).\n4. ω = 1,0 rad/s.\nGabarito: A.",
+  "resolucao": "## A trajetória\nO objeto percorre, num plano horizontal, um arco de circunferência de centro C. O raio é metade do diâmetro:\n\\[R = \\dfrac{15}{2} = 7,5\\ \\text{m}\\]\nA corda forma o ângulo θ com a vertical OC.\n## As forças\n[[desenho 1]]\nSobre o objeto agem o peso \\(\\vec{P}\\) e a tração \\(\\vec{T}\\) da corda.\nDecompomos \\(\\vec{T}\\): no triângulo retângulo, a componente vertical é o cateto adjacente a θ e a horizontal, o oposto.\n\\[T_{y} = T \\cos\\theta\\]\n\\[T_{x} = T \\sen\\theta\\]\n## As duas equações\nNa vertical não há movimento: T<sub>y</sub> equilibra o peso.\n\\[T \\cos\\theta = m\\, g\\]\nNa horizontal, T<sub>x</sub> aponta para C: é a resultante centrípeta, F<sub>cp</sub> = m ω² R.\n\\[T \\sen\\theta = m\\, \\omega^{2} R\\]\n## A velocidade angular\nDividimos a segunda equação pela primeira:\n\\[\\dfrac{\\cancel{T} \\sen\\theta}{\\cancel{T} \\cos\\theta} = \\dfrac{\\cancel{m}\\, \\omega^{2} R}{\\cancel{m}\\, g}\\]\n\\[\\tg\\theta = \\dfrac{\\omega^{2} R}{g}\\]\n\\[\\omega^{2} = \\dfrac{g \\tg\\theta}{R}\\]\n\\[\\omega^{2} = \\dfrac{10 \\cdot \\frac{0,6}{0,8}}{7,5} = \\dfrac{10 \\cdot 0,75}{7,5} = \\dfrac{7,5}{7,5} = 1\\]\n\\[\\omega = 1,0\\ \\text{rad/s}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2017-q77-1.png",
+      "legenda": "As forças no objeto",
+      "largura": 361,
+      "altura": 270
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.dinamica-do-movimento-circular",
     "mecanica.cinematica.movimento-circular-uniforme",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:19.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

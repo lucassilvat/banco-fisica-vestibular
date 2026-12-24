@@ -13,7 +13,15 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A lâmpada e o resistor entre A e B estão em série com a bateria ideal (o amperímetro ideal não tem resistência; o voltímetro ideal, ligado em paralelo com a lâmpada, não desvia corrente).\n2. Tensão no resistor: 9,0 − 5,70 = 3,30 V. A corrente é a mesma da lâmpada: 0,15 A.\n3. \\(R = \\dfrac{3,30}{0,15} = 22\\) Ω.\nGabarito: E.",
+  "resolucao": "Há dois caminhos:\n1) Achar a tensão que sobra para o resistor e usar a lei de Ohm.\n2) Usar a <b>resistência equivalente</b> do circuito em série.\n# Método 1: Tensão no resistor\n## O circuito\nO <b>voltímetro</b> está em paralelo com a lâmpada: mede a tensão nela, U = 5,70 V. O <b>amperímetro</b> está em série: mede a corrente, i = 0,15 A.\nIdeais, eles não alteram o circuito. A lâmpada e o resistor entre A e B ficam <b>em série</b> com a bateria: a mesma corrente passa pelos dois.\n## A tensão que sobra para o resistor\n[[desenho 1]]\nEm série, a tensão da bateria se divide entre a lâmpada e o resistor:\n\\[U_{\\text{bat}} = U + U_{R}\\]\n\\[9,0 = 5,70 + U_{R}\\]\n\\[U_{R} = 9,0 - 5,70\\]\n\\[U_{R} = 3,30\\ \\text{V}\\]\n## A resistência\nPrimeira lei de Ohm no resistor:\n\\[U_{R} = R\\, i\\]\n\\[R = \\dfrac{U_{R}}{i}\\]\n\\[R = \\dfrac{3,30}{0,15} = 22\\ \\Omega\\]\n<b>Gabarito: E</b>\n# Método 2: Resistência equivalente\n## Equivalente e lâmpada\nO circuito todo, com 9,0 V e 0,15 A, tem resistência equivalente:\n\\[R_{\\text{eq}} = \\dfrac{9,0}{0,15} = 60\\ \\Omega\\]\nA lâmpada, com 5,70 V e 0,15 A:\n\\[R_{L} = \\dfrac{5,70}{0,15} = 38\\ \\Omega\\]\n## A resistência entre A e B\nEm série, as resistências se somam:\n\\[R_{\\text{eq}} = R_{L} + R\\]\n\\[60 = 38 + R\\]\n\\[R = 60 - 38 = 22\\ \\Omega\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2018-q82-1.png",
+      "legenda": "O circuito e a tensão no resistor",
+      "largura": 509,
+      "altura": 266
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:28.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

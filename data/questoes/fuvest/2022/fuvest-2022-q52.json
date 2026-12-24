@@ -13,7 +13,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A bola vermelha vai em linha reta até a caçapa do canto: desloca-se 40 cm para a esquerda e 40 cm para cima (direção a 45°).\n2. Colisão elástica oblíqua entre massas iguais, uma delas em repouso: as velocidades após o choque são perpendiculares entre si e, somadas vetorialmente, dão <i>v</i>⃗<sub>0</sub> (conservação da quantidade de movimento).\n3. Como <i>v</i>⃗<sub>0</sub> é vertical e a vermelha sai a 45° para a esquerda, a branca sai a 45° para a direita, e as componentes horizontais se cancelam ⇒ as duas têm a mesma velocidade, \\(\\dfrac{v_0}{\\sqrt{2}}\\).\n4. No mesmo intervalo de tempo, as duas percorrem a mesma distância: a branca também sobe 40 cm (chegando à borda superior junto com a vermelha) e anda 40 cm para a direita.\n5. Na borda superior, a vermelha está 40 cm à esquerda da posição inicial e a branca 40 cm à direita ⇒ <i>d</i> = 80 cm.\nGabarito: D.",
+  "resolucao": "## A bola vermelha\nA bola vermelha vai em linha reta até a caçapa do canto: anda 40 cm para a esquerda e 40 cm para cima, numa direção a 45º.\n## A colisão\n[[desenho 1]]\nNa colisão, a quantidade de movimento do sistema se conserva:\n\\[\\vec{Q}_{antes} = \\vec{Q}_{depois}\\]\n\\[\\vec{Q} = m\\, \\vec{v}\\]\n\\[\\cancel{m}\\, \\vec{v}_{0} = \\cancel{m}\\, \\vec{v}_{verm} + \\cancel{m}\\, \\vec{v}_{branca}\\]\n\\[\\vec{v}_{0} = \\vec{v}_{verm} + \\vec{v}_{branca}\\]\n\\(\\vec{v}_{0}\\) é vertical: as componentes horizontais das duas bolas se cancelam. A vermelha sai a 45º para a esquerda, então a branca sai a 45º para a direita.\nNuma colisão elástica entre massas iguais, com uma delas parada, as velocidades depois do choque são perpendiculares. Com os dois ângulos iguais, as velocidades têm o mesmo módulo.\n## A distância d\nNo mesmo intervalo de tempo, as duas percorrem a mesma distância: a branca sobe 40 cm, chegando à borda superior junto com a vermelha, e anda 40 cm para a direita.\n\\[d = 40 + 40 = 80\\ \\text{cm}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2022-q52-1.png",
+      "legenda": "As trajetórias depois da colisão",
+      "largura": 278,
+      "altura": 315
+    }
+  ],
   "topicos": [
     "mecanica.dinamica-impulsiva.choques",
     "mecanica.dinamica-impulsiva.conservacao-da-quantidade-de-movimento",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:14.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

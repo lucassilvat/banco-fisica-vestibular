@@ -11,7 +11,15 @@
   "figuras": [],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Subida na rampa (sem dissipação após a colisão): o conjunto, com velocidade <i>V</i>, atinge altura <i>h</i> ⇒ \\(\\dfrac{V^2}{2} = gh \\Rightarrow V = \\sqrt{2gh}\\).\n2. Colisão perfeitamente inelástica (rapaz e <i>skate</i> seguem juntos), com conservação da quantidade de movimento: <i>m</i><sub>1</sub> <i>v</i> = (<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>) <i>V</i>.\n3. \\(v = \\dfrac{m_1 + m_2}{m_1}\\sqrt{2gh}\\).\nGabarito: D.",
+  "resolucao": "## A subida\nDepois da colisão, rapaz e skate seguem juntos com velocidade V e sobem a rampa sem perdas, até parar na altura h:\n\\[\\dfrac{\\cancel{(m_{1} + m_{2})}\\, V^{2}}{2} = \\cancel{(m_{1} + m_{2})}\\, g\\, h\\]\n\\[V^{2} = 2\\, g\\, h\\]\n\\[V = \\sqrt{2gh}\\]\n## A colisão\n[[desenho 1]]\nNa colisão, a quantidade de movimento se conserva:\n\\[Q_{antes} = Q_{depois}\\]\n\\[Q = m\\, v\\]\n\\[m_{1}\\, v = (m_{1} + m_{2})\\, V\\]\n\\[v = \\dfrac{(m_{1} + m_{2})}{m_{1}}\\, V\\]\n\\[v = \\dfrac{(m_{1} + m_{2})}{m_{1}}\\sqrt{2gh}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2019-q17-1.png",
+      "legenda": "Antes e depois da colisão",
+      "largura": 496,
+      "altura": 299
+    }
+  ],
   "topicos": [
     "mecanica.dinamica-impulsiva.choques",
     "mecanica.dinamica-impulsiva.conservacao-da-quantidade-de-movimento",
@@ -19,5 +27,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

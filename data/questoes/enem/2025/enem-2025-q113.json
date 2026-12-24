@@ -17,14 +17,22 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Em paralelo, o equipamento ficaria submetido à tensão total da fonte, 20% acima da recomendada; o resistor de proteção não ajudaria (elimina A e B). O resistor de proteção precisa ficar em série, para \"absorver\" a tensão excedente.\n2. Seja <i>U</i> a tensão recomendada. A fonte fornece 1,2<i>U</i>; em série, o resistor deve ficar com 1,2<i>U</i> − <i>U</i> = 0,2<i>U</i>.\n3. Em série a corrente <i>i</i> é a mesma nos dois: <i>U</i> = R<sub>C</sub><i>i</i> e 0,2<i>U</i> = R<sub>P</sub><i>i</i>. Dividindo: \\(\\dfrac{\\mathrm{R}_\\mathrm{P}}{\\mathrm{R}_\\mathrm{C}} = 0,2\\), ou seja, R<sub>P</sub> = 0,2 R<sub>C</sub>.\n4. Circuito em série com R<sub>P</sub> = 0,2 R<sub>C</sub>.\nGabarito: E.",
+  "resolucao": "## Em série\n[[desenho 1]]\nEm paralelo, o equipamento ficaria ligado direto na fonte, com 20% de tensão a mais: o resistor de proteção não adiantaria.\nO resistor precisa ficar em <b>série</b>, ficando com a tensão em excesso. Chamando de U a tensão recomendada:\n\\[U_{fonte} = 1,2\\, U\\]\n\\[U_{P} = 1,2\\, U - U = 0,2\\, U\\]\n## O valor de Rₚ\nEm série, a mesma corrente i passa pelos dois:\n\\[U = R\\, i\\]\n\\[U = R_{C}\\, i\\]\n\\[0,2\\, U = R_{P}\\, i\\]\nDividindo a segunda pela primeira:\n\\[\\dfrac{0,2\\, \\cancel{U}}{\\cancel{U}} = \\dfrac{R_{P}\\, \\cancel{i}}{R_{C}\\, \\cancel{i}}\\]\n\\[R_{P} = 0,2\\, R_{C}\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2025-q113-1.png",
+      "legenda": "O resistor em série com o equipamento",
+      "largura": 411,
+      "altura": 275
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T21:50:11.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito oficial do INEP (caderno 5, amarelo, aplicação regular), lido na transcrição publicada pelo O Povo em 19/11/2025; o PDF do INEP não pôde ser baixado nesta sessão. Conferido com a resolução."
   }

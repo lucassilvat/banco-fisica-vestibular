@@ -13,12 +13,20 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Na posição inicial, o ar no copo está à pressão atmosférica: <i>p</i><sub>1</sub> = 10<sup>5</sup> Pa.\n2. Na posição final, a superfície da água dentro do copo está 2,5 m abaixo da superfície livre. Por Stevin, <i>p</i><sub>2</sub> = <i>p</i><sub>atm</sub> + <i>dgh</i> = 10<sup>5</sup> + 10<sup>3</sup> · 10 · 2,5 = 1,25 × 10<sup>5</sup> Pa.\n3. Transformação isotérmica (lei de Boyle): <i>p</i><sub>1</sub>V<sub>1</sub> = <i>p</i><sub>2</sub>V<sub>2</sub> ⇒ \\(\\dfrac{\\mathrm{V}_2}{\\mathrm{V}_1} = \\dfrac{p_1}{p_2} = \\dfrac{1}{1,25} = 0,80\\).\nGabarito: B.",
+  "resolucao": "## Na superfície\nNa superfície, o ar preso no copo está à <b>pressão atmosférica</b>:\n\\[p_{1} = 10^{5}\\ \\text{Pa}\\]\n## A 2,5 m de profundidade\n[[desenho 1]]\nA 2,5 m de profundidade, a água empurra o ar com a pressão atmosférica <b>mais</b> a da coluna de água (teorema de Stevin):\n\\[p_{2} = p_{\\text{atm}} + d\\,g\\,h\\]\n\\[p_{2} = 10^{5} + 10^{3} \\cdot 10 \\cdot 2,5\\]\n\\[p_{2} = 10^{5} + 0,25 \\cdot 10^{5} = 1,25 \\cdot 10^{5}\\ \\text{Pa}\\]\n## A razão entre os volumes\nA temperatura não muda: transformação <b>isotérmica</b> (lei de Boyle).\n\\[p_{1} V_{1} = p_{2} V_{2}\\]\n\\[\\dfrac{V_{2}}{V_{1}} = \\dfrac{p_{1}}{p_{2}} = \\dfrac{\\cancel{10^{5}}}{1,25 \\cdot \\cancel{10^{5}}}\\]\n\\[\\dfrac{V_{2}}{V_{1}} = \\dfrac{1}{1,25} = 0,80\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2024-q78-1.png",
+      "legenda": "As pressões nas duas posições",
+      "largura": 496,
+      "altura": 304
+    }
+  ],
   "topicos": [
     "mecanica.fluidos.hidrostatica.teorema-de-stevin",
     "termologia.termodinamica.gases.transformacoes-gasosas"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:30.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

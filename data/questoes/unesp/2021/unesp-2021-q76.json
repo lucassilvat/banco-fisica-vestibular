@@ -13,11 +13,19 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Como 60² + 80² = 100², o triângulo ABC é retângulo em B, e BD é a altura relativa à hipotenusa AC (o ângulo em D é reto, como indica a figura).\n2. Relações métricas: \\(\\mathrm{BD} = \\dfrac{\\mathrm{AB} \\cdot \\mathrm{BC}}{\\mathrm{AC}} = \\dfrac{60 \\cdot 80}{100} = 48\\) m; \\(\\mathrm{DC} = \\dfrac{\\mathrm{BC}^2}{\\mathrm{AC}} = \\dfrac{80^2}{100} = 64\\) m.\n3. Comprimento da volta BCDB: BC + CD + DB = 80 + 64 + 48 = 192 m.\n4. Velocidade escalar média: \\(v_{\\text{m}} = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{192}{40} = 4,8\\) m/s.\nGabarito: D.",
+  "resolucao": "## O triângulo é retângulo\nOs lados satisfazem o teorema de Pitágoras:\n\\[60^{2} + 80^{2} = 3\\,600 + 6\\,400 = 10\\,000 = 100^{2}\\]\nO triângulo ABC é <b>retângulo em B</b>, e BD é a altura relativa à hipotenusa AC.\n## Os lados que faltam\nRelações métricas no triângulo retângulo:\n\\[BD = \\dfrac{AB \\cdot BC}{AC} = \\dfrac{60 \\cdot 80}{100} = 48\\ \\text{m}\\]\n\\[DC = \\dfrac{BC^{2}}{AC} = \\dfrac{6\\,400}{100} = 64\\ \\text{m}\\]\n## A velocidade média\n[[desenho 1]]\nA volta BCDB:\n\\[\\Delta s = 80 + 64 + 48 = 192\\ \\text{m}\\]\n\\[v_{m} = \\dfrac{192}{40} = 4,8\\ \\text{m/s}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2021-q76-1.png",
+      "legenda": "Os lados do triângulo e a volta BCDB",
+      "largura": 461,
+      "altura": 296
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.velocidade-escalar-media"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:12.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

@@ -17,12 +17,20 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Diferença entre as fórmulas: \\(\\mathrm{T}_\\mathrm{C} - \\mathrm{T}^*_\\mathrm{C} = \\dfrac{5(\\mathrm{T}_\\mathrm{F} - 32)}{9} - \\dfrac{\\mathrm{T}_\\mathrm{F} - 30}{2} = \\dfrac{10(\\mathrm{T}_\\mathrm{F} - 32) - 9(\\mathrm{T}_\\mathrm{F} - 30)}{18} = \\dfrac{\\mathrm{T}_\\mathrm{F} - 50}{18}\\).\n2. Erro absoluto: \\(\\mathrm{E}(\\mathrm{T}_\\mathrm{F}) = \\dfrac{\\left|\\mathrm{T}_\\mathrm{F} - 50\\right|}{18}\\), um gráfico em “V” com vértice (erro nulo) em T<sub>F</sub> = 50.\n3. Para T<sub>F</sub> = 0: \\(\\mathrm{E} = \\dfrac{50}{18} = \\dfrac{25}{9}\\).\n4. O gráfico com zero em 50 e valor \\(\\dfrac{25}{9}\\) em T<sub>F</sub> = 0 é o da alternativa B. (Em C, o valor em 0 seria 18, incompatível.)\nGabarito: B.",
+  "resolucao": "## A diferença entre as fórmulas\nComeçamos pela diferença entre as duas fórmulas:\n\\[T_{C} - T^{*}_{C} = \\dfrac{5(T_{F} - 32)}{9} - \\dfrac{T_{F} - 30}{2}\\]\nCom denominador comum 18:\n\\[T_{C} - T^{*}_{C} = \\dfrac{10(T_{F} - 32) - 9(T_{F} - 30)}{18}\\]\n\\[T_{C} - T^{*}_{C} = \\dfrac{10T_{F} - 320 - 9T_{F} + 270}{18}\\]\n\\[T_{C} - T^{*}_{C} = \\dfrac{T_{F} - 50}{18}\\]\nÉ uma <b>reta</b>, que se anula em T<sub>F</sub> = 50.\n## O módulo\nO erro é o <b>módulo</b> dessa diferença: a parte negativa da reta é <b>rebatida</b> para cima, e o gráfico vira um <b>V</b>.\n\\[E(T_{F}) = \\dfrac{|T_{F} - 50|}{18}\\]\nO vértice, onde o erro é nulo, fica em T<sub>F</sub> = 50.\n## O valor em 0 °F\n[[desenho 1]]\nPara identificar o gráfico, o valor em T<sub>F</sub> = 0:\n\\[E(0) = \\dfrac{50}{18} = \\dfrac{\\cancel{2} \\cdot 25}{\\cancel{2} \\cdot 9}\\]\n\\[E(0) = \\dfrac{25}{9}\\]\nO gráfico em V com zero em 50 e valor 25/9 em T<sub>F</sub> = 0 é o da alternativa B.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q84-1.png",
+      "legenda": "O gráfico do erro",
+      "largura": 456,
+      "altura": 302
+    }
+  ],
   "topicos": [
     "termologia.termometria",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

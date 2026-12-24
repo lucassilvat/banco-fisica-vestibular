@@ -13,12 +13,38 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Cada fio gera no centro um campo de mesmo módulo (mesma corrente e mesma distância), perpendicular à diagonal que liga o fio ao centro.\n2. Dois fios em vértices opostos com correntes de <b>mesmo</b> sentido geram campos opostos no centro, que se cancelam; com sentidos <b>opostos</b>, os campos se somam.\n3. I: nas duas diagonais as correntes são opostas ⇒ dois campos não nulos, perpendiculares entre si ⇒ resultante não nula.\n4. II: em cada diagonal as correntes têm o mesmo sentido ⇒ tudo se cancela ⇒ campo nulo.\n5. III: todas as correntes entram ⇒ cancelamento nas duas diagonais ⇒ campo nulo.\n6. IV: uma diagonal com sentidos iguais (cancela) e outra com sentidos opostos (soma) ⇒ não nulo.\nGabarito: D.",
+  "resolucao": "## A ideia\nCada fio gera no centro do quadrado um campo de mesmo módulo: mesma corrente, mesma distância. Vamos achar o sentido de cada um, fio por fio, com a regra da mão direita envolvente.\n## Arranjo I: fio 1\nFio de cima, à esquerda: a corrente entra no papel (⊗).\nRegra da mão direita envolvente: com o polegar no sentido da corrente, os dedos se dobram no sentido do campo, aqui <b>horário</b>.\nAs linhas de campo são circunferências centradas no fio. A que passa pelo centro do quadrado tem como raio a meia diagonal. No centro, o campo é <b>tangente</b> a ela, isto é, perpendicular ao raio: fica na direção da <b>outra diagonal</b>.\n## Arranjo I: fio 2\nFio de cima, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo I: fio 3\nFio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo I: fio 4\nFio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo I: resultado\n[[desenho 1]]\nNas duas diagonais, as correntes têm sentidos opostos: os campos de cada diagonal apontam no mesmo sentido e se somam. Os dois resultados são perpendiculares: o campo total <b>não é nulo</b>.\n## Arranjo II: fio 1\nFio de cima, à esquerda: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo II: fio 2\nFio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo II: fio 3\nFio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo II: fio 4\nFio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo II: resultado\n[[desenho 2]]\nEm cada diagonal, as correntes têm o mesmo sentido: os campos são opostos e se cancelam. Campo total <b>nulo</b>.\n## Arranjo III: fio 1\nFio de cima, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo III: fio 2\nFio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo III: fio 3\nFio de baixo, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo III: fio 4\nFio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo III: resultado\n[[desenho 3]]\nAs quatro correntes entram no papel: em cada diagonal, os campos são opostos e se cancelam. Campo total <b>nulo</b>.\n## Arranjo IV: fio 1\nFio de cima, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo IV: fio 2\nFio de cima, à direita: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo IV: fio 3\nFio de baixo, à direita: a corrente sai do papel (⊙); pela regra da mão direita, o campo gira no sentido anti-horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo IV: fio 4\nFio de baixo, à esquerda: a corrente entra no papel (⊗); pela regra da mão direita, o campo gira no sentido horário.\nNo centro, o campo é perpendicular à diagonal desse fio.\n## Arranjo IV: resultado\n[[desenho 4]]\nNuma diagonal, as correntes têm o mesmo sentido e os campos se cancelam; na outra, sentidos opostos e os campos se somam. O campo total <b>não é nulo</b>.\n## Conclusão\nO campo total é nulo apenas em II e III.\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2017-q61-1.png",
+      "legenda": "Arranjo I: os campos no centro",
+      "largura": 248,
+      "altura": 296
+    },
+    {
+      "arquivo": "fuvest-2017-q61-2.png",
+      "legenda": "Arranjo II: os campos no centro",
+      "largura": 248,
+      "altura": 310
+    },
+    {
+      "arquivo": "fuvest-2017-q61-3.png",
+      "legenda": "Arranjo III: os campos no centro",
+      "largura": 248,
+      "altura": 310
+    },
+    {
+      "arquivo": "fuvest-2017-q61-4.png",
+      "legenda": "Arranjo IV: os campos no centro",
+      "largura": 248,
+      "altura": 310
+    }
+  ],
   "topicos": [
     "magnetismo-eletromagnetismo.eletromagnetismo.campo-gerado-por-corrente-em-fio",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:28.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:36:49.000Z"
 }

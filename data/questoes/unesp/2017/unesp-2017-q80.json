@@ -13,11 +13,19 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para um ponto do tubo ser visto de fora, algum raio que sai dele deve atravessar a superfície da água fora da boia sem sofrer reflexão total.\n2. Ângulo limite (água → ar): \\(\\sen L = \\dfrac{1,00}{1,25} = 0,8\\) ⇒ cos <i>L</i> = 0,6 e \\(\\tg L = \\dfrac{4}{3}\\).\n3. Um ponto à profundidade <i>h</i> emite, para a borda da boia (a 0,2 m do eixo), um raio com \\(\\tg i = \\dfrac{0,2}{h}\\). Esse é o raio de menor incidência que escapa da boia; ele sai da água se <i>i</i> < <i>L</i>, isto é, \\(\\dfrac{0,2}{h} < \\dfrac{4}{3} \\Rightarrow h > 0,15\\) m.\n4. Os primeiros 15 cm do tubo, logo abaixo da boia, ficam ocultos; a parte visível vai de 15 cm a 100 cm: 85 cm.\nGabarito: B.",
+  "resolucao": "## O ângulo limite\nUm ponto do tubo é visto de fora se algum raio que sai dele atravessa a superfície <b>fora da boia</b> sem sofrer reflexão total.\nÂngulo limite da água para o ar:\n\\[\\sen L = \\dfrac{n_{\\text{ar}}}{n_{\\text{água}}} = \\dfrac{1,00}{1,25} = 0,8\\]\nComo sen² L + cos² L = 1:\n\\[\\cos L = 0,6 \\quad \\quad \\tg L = \\dfrac{0,8}{0,6} = \\dfrac{4}{3}\\]\n## O raio pela borda da boia\nDe um ponto à profundidade h, o raio que passa rente à borda da boia (a 0,2 m do tubo) é o de <b>menor</b> ângulo de incidência que escapa da boia:\n\\[\\tg i = \\dfrac{0,2}{h}\\]\nNo limite, esse raio incide com o ângulo L e sai rasante:\n\\[\\dfrac{0,2}{h} = \\dfrac{4}{3}\\]\n\\[h = \\dfrac{3 \\cdot 0,2}{4} = 0,15\\ \\text{m}\\]\n## A parte visível\n[[desenho 1]]\nAcima de 15 cm de profundidade, até o raio pela borda tem incidência maior que L e sofre reflexão total: essa parte fica <b>oculta</b>. Abaixo, há raios que saem.\n\\[100 - 15 = 85\\ \\text{cm visíveis}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2017-q80-1.png",
+      "legenda": "O ângulo limite e a parte visível do tubo",
+      "largura": 448,
+      "altura": 297
+    }
+  ],
   "topicos": [
     "otica.refracao.reflexao-total"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:19.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

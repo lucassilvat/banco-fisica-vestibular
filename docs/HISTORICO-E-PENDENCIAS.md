@@ -288,11 +288,20 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 66. v3.4.0: resoluções comentadas das 116 questões da Unicamp (2016 a 2027) no mesmo processo, a pedido do Lucas. 32 desenhos,
     em 32 questões. Na animada da Unicamp 2027 Q14, a seta da corrente total estava invertida: corrigida com o aval
     do Lucas (v3.4.1), revista e aprovada por ele.
+67. v3.5.0: resoluções comentadas do ENEM (165), da Fuvest (148) e da Unesp (102), a pedido do Lucas, no mesmo processo. 210
+    desenhos, em 190 questões. Com isso, 645 das 646 estão no formato novo; a Fuvest 2026 Q73 não tem animada.
 
 ## Pendências
 
-- **Resoluções comentadas**: Einstein, Acafe e Unicamp feitos (itens 64 a 66), à espera da revisão do Lucas (menos as 6 do
-  piloto). As demais provas (416 questões) continuam no formato antigo; seguir prova a prova, conforme ele pedir.
+- **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
+  (menos as 6 do piloto).
+- **Desenhos de animadas aprovadas a corrigir** (achados na v3.5.0; apontados ao Lucas, nada muda sem o aval dele):
+  Fuvest 2022 Q55 (a curva termina em 0,77 V; na prova, em cerca de 0,92 V); Fuvest 2026 Q72 (água e café trocados de lugar no
+  filtro, e H medido a partir de uma linha abaixo dele); Fuvest 2019 Q18 (r₂ e r₃ junto aos lados de fora do triângulo, e não
+  aos segmentos que saem de q); Fuvest 2019 Q19 (seta do segundo raio solta, fora do raio); Unesp 2017 Q79 (vₓ maior no topo
+  que no lançamento). Texto branco borrado pelo contorno branco: ENEM 2016 Q64, 2020 Q113, 2022 Q119, 2022 Q126, 2023 Q114,
+  2025 Q118, 2026 Q116, Fuvest 2021 Q52, 2022 Q52, Unesp 2019 Q77 e Q82.
+- **Figuras com resto de texto da prova na borda**: Fuvest 2016 Q32, 2020 Q76, 2020 Q77 (figura 1) e 2022 Q55.
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
   a decidir por ele: energia do fóton e cores.
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025

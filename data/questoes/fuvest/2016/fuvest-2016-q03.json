@@ -11,13 +11,13 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Seja 3<i>d</i> a distância total (cada terço vale <i>d</i>). Tempos: \\(\\dfrac{d}{60}\\), \\(\\dfrac{d}{40}\\) e \\(\\dfrac{d}{20}\\).\n2. Tempo total: \\(d\\left(\\dfrac{1}{60} + \\dfrac{1}{40} + \\dfrac{1}{20}\\right) = \\dfrac{d(2 + 3 + 6)}{120} = \\dfrac{11d}{120}\\).\n3. \\(v_{\\text{m}} = \\dfrac{\\text{distância total}}{\\text{tempo total}} = \\dfrac{3d}{\\tfrac{11d}{120}} = \\dfrac{360}{11} \\approx 32,7\\) km/h ≈ 32,5 km/h.\n4. Atenção: não é a média aritmética (40 km/h), pois o veículo passa mais tempo nos trechos lentos.\nGabarito: A.",
+  "resolucao": "## Os tempos\nChamando de d cada terço do trajeto (total 3d), o tempo em cada trecho é:\n\\[v = \\dfrac{\\Delta s}{\\Delta t}\\]\n\\[\\Delta t = \\dfrac{\\Delta s}{v}\\]\n\\[\\Delta t_{1} = \\dfrac{d}{60},\\quad \\Delta t_{2} = \\dfrac{d}{40},\\quad \\Delta t_{3} = \\dfrac{d}{20}\\]\n\\[\\Delta t_{total} = \\dfrac{2d + 3d + 6d}{120} = \\dfrac{11d}{120}\\]\n## A velocidade média\n\\[v_{m} = \\dfrac{3\\cancel{d}}{\\dfrac{11\\cancel{d}}{120}}\\]\n\\[v_{m} = \\dfrac{3 \\cdot 120}{11}\\]\n\\[v_{m} = \\dfrac{360}{11} \\approx 32,7\\ \\text{km/h}\\]\nNão é a média aritmética (40 km/h): o veículo passa mais tempo nos trechos lentos. O valor mais próximo é 32,5.\n<b>Gabarito: A</b>",
   "topicos": [
     "mecanica.cinematica.velocidade-escalar-media"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "notas": "No PDF de 2016, símbolos e números escritos com o editor de equações não aparecem na camada de texto; esses trechos foram transcritos da imagem do caderno e conferidos visualmente.",
     "divergenciasAceitas": [
