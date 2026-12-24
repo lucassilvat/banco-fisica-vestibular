@@ -16,7 +16,7 @@ img { max-width: 100%; }
 :root {
   --bg: #eef1f4; --paper: #ffffff; --ink: #18202b; --muted: #5b6676; --line: #d5dbe3;
   --accent: #1f4fbf; --accent-ink: #ffffff; --mark: #e9785e; --mark-soft: #fbe3dc; --soft: #e4eaf6;
-  --ok: #1d7a4a; --ok-soft: #dff1e7; --danger: #b3261e;
+  --ok: #1d7a4a; --ok-soft: #dff1e7; --danger: #b3261e; --danger-soft: #fbe4e2;
   --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --f-body: "Source Serif 4", Georgia, "Times New Roman", serif;
   --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -25,11 +25,11 @@ img { max-width: 100%; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #12161c; --paper: #1a2029; --ink: #e6eaf0; --muted: #98a3b3; --line: #2c3542;
   --accent: #7ea2ff; --accent-ink: #0e1420; --mark: #f08f77; --mark-soft: #3a2621; --soft: #222c3d;
-  --ok: #6fd39c; --ok-soft: #173326; --danger: #ff8a80; color-scheme: dark } }
+  --ok: #6fd39c; --ok-soft: #173326; --danger: #ff8a80; --danger-soft: #3d2022; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #12161c; --paper: #1a2029; --ink: #e6eaf0; --muted: #98a3b3; --line: #2c3542;
   --accent: #7ea2ff; --accent-ink: #0e1420; --mark: #f08f77; --mark-soft: #3a2621; --soft: #222c3d;
-  --ok: #6fd39c; --ok-soft: #173326; --danger: #ff8a80; color-scheme: dark }
+  --ok: #6fd39c; --ok-soft: #173326; --danger: #ff8a80; --danger-soft: #3d2022; color-scheme: dark }
 
 * { box-sizing: border-box; }
 body { background: var(--bg); color: var(--ink); font-family: var(--f-display); font-size: 15px; line-height: 1.45; }
@@ -82,6 +82,17 @@ aside#filters { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px
 .no .mini { flex: none; border: 1px solid transparent; background: transparent; border-radius: 4px; padding: 0 7px; min-height: 24px; font-size: 0.78rem; font-weight: 600; color: var(--accent); }
 .no .mini:hover { border-color: var(--accent); }
 .no .mini.exc { color: var(--danger); } .no .mini.exc:hover { border-color: var(--danger); }
+/* pesquisa combinada (v3.1.0): E = verde, OU = azul, NÃO = vermelho; o nome da operação aparece sempre escrito */
+.op-e { --op: var(--ok); --op-soft: var(--ok-soft); } .op-ou { --op: var(--accent); --op-soft: var(--soft); } .op-nao { --op: var(--danger); --op-soft: var(--danger-soft); }
+.modo { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 14px; display: grid; gap: 8px; }
+.modo-ops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.modo-ops button { border: 1px solid var(--line); background: var(--paper); border-radius: var(--r); padding: 5px 4px; min-height: 44px; display: grid; align-content: center; justify-items: center; line-height: 1.2; }
+.modo-ops button b { font-size: 0.9rem; } .modo-ops button span { font-size: 0.72rem; color: var(--muted); }
+.modo-ops button:hover { border-color: var(--op); }
+.modo-ops button[aria-pressed="true"] { background: var(--op-soft); border-color: var(--op); box-shadow: inset 0 0 0 1px var(--op); }
+.modo-ops button[aria-pressed="true"] b { color: var(--op); } .modo-ops button[aria-pressed="true"] span { color: var(--ink); }
+.no.on[class*="op-"] { background: var(--op-soft); } .no[class*="op-"] input { accent-color: var(--op); }
+.no .op { flex: none; font-size: 0.68rem; font-weight: 700; color: var(--op); border: 1px solid var(--op); border-radius: 4px; padding: 0 5px; line-height: 1.5; margin-top: 1px; }
 .no-novo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 6px 6px 8px calc(var(--nv, 0) * 14px + 28px); }
 .no-novo input { flex: 1 1 200px; min-width: 0; border: 1px solid var(--accent); border-radius: var(--r); background: var(--paper); padding: 6px 9px; font-size: 0.86rem; }
 .no-novo .btn { padding: 5px 10px; font-size: 0.82rem; }
@@ -101,10 +112,13 @@ aside#filters { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px
 
 .selbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; min-height: 34px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--mark-soft); border: 1px solid var(--mark); border-radius: 999px; padding: 4px 6px 4px 12px; font-size: 0.84rem; font-weight: 600; }
+.chip[class*="op-"] { background: var(--op-soft); border-color: var(--op); padding-left: 6px; min-width: 0; }
+.chip select { border: 0; background: transparent; color: var(--op); font-weight: 700; font-size: 0.8rem; min-height: 26px; cursor: pointer; }
+.chip select option { background: var(--paper); color: var(--ink); }
 .chip button { border: 0; background: transparent; width: 22px; height: 22px; border-radius: 50%; line-height: 1; }
-.cap { font-family: var(--f-mono); color: var(--mark); }
 .summary { color: var(--muted); font-size: 0.9rem; }
 .summary b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.selbar .dica { flex-basis: 100%; }
 
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r) var(--r) 0 0; padding: 10px 12px; }
 .nav .pos { font-family: var(--f-mono); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
@@ -192,7 +206,7 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .ap-stage { color-scheme: light;
   --bg: #eef1f4; --paper: #ffffff; --ink: #18202b; --muted: #5b6676; --line: #d5dbe3;
   --accent: #1f4fbf; --accent-ink: #ffffff; --mark: #e9785e; --mark-soft: #fbe3dc; --soft: #e4eaf6;
-  --ok: #1d7a4a; --ok-soft: #dff1e7; --danger: #b3261e;
+  --ok: #1d7a4a; --ok-soft: #dff1e7; --danger: #b3261e; --danger-soft: #fbe4e2;
   --anim-acel: #7a45c9; --anim-luz: #f6c344; --anim-fio: #3a4452; }
 .ap-stage svg { width: 100%; height: auto; display: block; background: var(--paper); border-radius: 8px; border: 1px solid var(--line); font-family: var(--f-display); }
 .ap-step { padding: 16px 20px; overflow: auto; display: grid; align-content: start; gap: 12px; }
@@ -297,8 +311,12 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
         <div class="pills" id="anoPills"></div>
         <div class="label" id="tipoLabel" hidden>Tipo de questão</div>
         <div class="pills" id="tipoPills" hidden></div>
-        <label class="label" for="topicSearch">Conteúdos (marque vários para cruzar)</label>
+        <label class="label" for="topicSearch">Conteúdos</label>
         <input class="field" id="topicSearch" type="search" placeholder="Buscar conteúdo, ex.: Snell, Kepler">
+      </div>
+      <div class="modo" role="group" aria-labelledby="modoLabel">
+        <div class="label" id="modoLabel">Ao marcar um conteúdo, a questão</div>
+        <div class="modo-ops" id="modoOps"></div>
       </div>
       <div id="areaList"></div>
     </aside>
@@ -373,7 +391,7 @@ function montarArvore() {
   }
   const vistos = new Set(); NOME_REPETIDO = new Set();
   TOPIC.forEach(n => { vistos.has(n.nome) ? NOME_REPETIDO.add(n.nome) : vistos.add(n.nome); });
-  if (TOPIC.size) [...state.sel].forEach(id => { if (!TOPIC.has(id)) state.sel.delete(id); });
+  if (TOPIC.size) [...state.sel.keys()].forEach(id => { if (!TOPIC.has(id)) state.sel.delete(id); });
 }
 const acima = id => { const l = []; for (let n = TOPIC.get(id); n; n = n.pai) l.unshift(n); return l; };
 // Permite que um nome longo quebre depois da barra ("Magnetismo/" + "Eletromagnetismo"), e não no meio da palavra.
@@ -390,13 +408,19 @@ async function carregarClassificacao() {
   atualizarArvore();
 }
 
-const state = { qs: [], sel: new Set(), bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null, fixa: null, clAberta: false, clBusca: "", clNovo: null };
+const state = { qs: [], sel: new Map(), modo: "e", bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null, fixa: null, clAberta: false, clBusca: "", clNovo: null };
 
 function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+/* ---------- pesquisa por conteúdos (v3.1.0) ----------
+   state.sel guarda, para cada conteúdo marcado, a operação: "e" (a questão tem que ter), "ou" (tem que ter pelo
+   menos um dos marcados com OU) ou "nao" (não pode ter). As três se somam: (A ou B) e C, mas sem D.
+   state.modo é a operação que a próxima marcação na árvore vai receber. */
+const OPS = { e: ["E", "tem que ter"], ou: ["OU", "ao menos um"], nao: ["NÃO", "não pode ter"] };
+const comOp = op => [...state.sel].filter(([id, o]) => o === op && TOPIC.has(id)).map(([id]) => id);
 (function init() {
   const p = load("bfv-filtros", {});
-  (p.sel || []).forEach(t => state.sel.add(t)); // ids que não existem mais saem em montarArvore
+  (p.sel || []).forEach(t => Array.isArray(t) ? OPS[t[1]] && state.sel.set(t[0], t[1]) : state.sel.set(t, "e")); // até a v3.0.0 só havia interseção (lista de ids); ids que não existem mais saem em montarArvore
   (p.bancas || []).forEach(b => state.bancas.add(b));
   (p.anos || []).forEach(a => state.anos.add(a));
   (p.tipos || []).forEach(t => state.tipos.add(t));
@@ -423,9 +447,18 @@ const TIPOS = { objetiva: "Objetiva", discursiva: "Discursiva" };
 const tipoQ = q => q.tipo === "discursiva" ? "discursiva" : "objetiva";
 const sortQ = (a, b) => (a.ano - b.ano) || String(a.versao || "").localeCompare(String(b.versao || "")) || String(a.banca).localeCompare(b.banca) || String(a.fase || "").localeCompare(String(b.fase || "")) || (parseInt(a.numero) - parseInt(b.numero));
 function baseMatch(q) { return (!state.bancas.size || state.bancas.has(q.banca)) && (!state.anos.size || state.anos.has(anoKey(q))) && (!state.tipos.size || state.tipos.has(TIPOS[tipoQ(q)])); }
-function topicMatch(q, sel) { const t = INDICE.get(q._id); for (const s of sel) if (!t || !t.has(s)) return false; return true; }
+// ignora: "ou" desconsidera a união inteira; um id desconsidera só aquele conteúdo (usado nas contagens da árvore).
+function topicMatch(q, ignora) {
+  const t = INDICE.get(q._id) || new Set(); let temOu = false, bateOu = false;
+  for (const [id, op] of state.sel) {
+    if (id === ignora) continue;
+    if (op === "e" && !t.has(id) || op === "nao" && t.has(id)) return false;
+    if (op === "ou") { temOu = true; bateOu = bateOu || t.has(id); }
+  }
+  return !temOu || bateOu || ignora === "ou";
+}
 // state.fixa: a questão cuja classificação acabou de mudar continua na tela até trocar de questão ou de filtro.
-function filtered() { return state.qs.filter(q => q._id === state.fixa || baseMatch(q) && topicMatch(q, state.sel) && revMatch(q)).sort(sortQ); }
+function filtered() { return state.qs.filter(q => q._id === state.fixa || baseMatch(q) && topicMatch(q) && revMatch(q)).sort(sortQ); }
 function revMatch(q) { if (!REVISAO || !state.revFiltro) return true; if (!state.anims.has(q._id)) return false; return state.revFiltro === "com-animacao" || revEstado(q._id) === state.revFiltro; }
 function label(q) { return [`${q.banca} ${anoKey(q)}`, q.fase, `Questão ${q.numero}`].filter(Boolean).join(" · "); }
 
@@ -439,7 +472,7 @@ function renderPills() {
   mk($("tipoPills"), tipos, state.tipos);
 }
 
-/* Desenha a árvore com caixas de seleção. o: { abertos, busca, marcado(id), aoMarcar(id, on), conta(id), extra(no) } */
+/* Desenha a árvore com caixas de seleção. o: { abertos, busca, marcado(id), aoMarcar(id, on), conta(id), extra(no), op(id): operação da pesquisa } */
 function desenharArvore(box, o) {
   box.replaceChildren();
   const termo = norm((o.busca || "").trim());
@@ -448,13 +481,13 @@ function desenharArvore(box, o) {
   const linha = (n, herdou) => {
     const aqui = !termo || herdou || bate(n), dentro = !!termo && abaixoBate(n);
     if (!aqui && !dentro) return;
-    const aberto = n.filhos.length > 0 && (dentro || o.abertos.has(n.id)), on = o.marcado(n.id), c = o.conta ? o.conta(n.id) : null;
+    const aberto = n.filhos.length > 0 && (dentro || o.abertos.has(n.id)), on = o.marcado(n.id), op = o.op && o.op(n.id), c = o.conta ? o.conta(n.id) : null;
     const cb = el("input", { type: "checkbox" }); cb.checked = on;
     cb.addEventListener("change", () => o.aoMarcar(n.id, cb.checked));
-    const row = el("div", { class: "no" + (n.nivel ? "" : " raiz") + (on ? " on" : "") + (c === 0 && !on ? " zero" : ""), style: "--nv:" + n.nivel },
+    const row = el("div", { class: "no" + (n.nivel ? "" : " raiz") + (on ? " on" : "") + (op ? " op-" + op : "") + (c === 0 && !on ? " zero" : ""), style: "--nv:" + n.nivel },
       el("button", { type: "button", class: "abre" + (n.filhos.length ? "" : " vazio"), tabindex: n.filhos.length ? null : "-1", "aria-expanded": n.filhos.length ? String(aberto) : null, "aria-label": (aberto ? "Fechar " : "Abrir ") + n.nome, text: aberto ? "▼" : "▶",
         onclick: () => { o.abertos.has(n.id) ? o.abertos.delete(n.id) : o.abertos.add(n.id); desenharArvore(box, o); } }),
-      el("label", {}, cb, el("span", { class: "t" }, quebraBarra(n.nome)), c == null ? null : el("span", { class: "c", text: String(c) })));
+      el("label", {}, cb, el("span", { class: "t" }, quebraBarra(n.nome)), op ? el("span", { class: "op", text: OPS[op][0] }) : null, c == null ? null : el("span", { class: "c", text: String(c) })));
     if (o.extra) row.append(...o.extra(n));
     box.append(row);
     if (o.depois) { const d = o.depois(n); if (d) box.append(d); }
@@ -468,23 +501,37 @@ const abertosFiltro = new Set();
 function renderAreas() {
   let box = $("areaList").firstElementChild;
   if (!box) { box = el("div", { class: "arv" }); $("areaList").append(box); }
-  const base = state.qs.filter(q => baseMatch(q) && topicMatch(q, state.sel));
-  const conta = new Map();
-  base.forEach(q => (INDICE.get(q._id) || []).forEach(id => conta.set(id, (conta.get(id) || 0) + 1)));
-  desenharArvore(box, { abertos: abertosFiltro, busca: state.search, marcado: id => state.sel.has(id), conta: id => conta.get(id) || 0,
-    aoMarcar: (id, on) => { if (on) { state.sel.add(id); acima(id).slice(0, -1).forEach(n => abertosFiltro.add(n.id)); } else state.sel.delete(id); savePrefs(); renderAll(); } });
+  // O número ao lado de cada conteúdo segue a operação: em E, quantas questões ficam ao marcá-lo; em OU, quantas ele traz
+  // para a união; em NÃO, quantas ele tira.
+  const base = state.qs.filter(baseMatch);
+  const contar = ignora => { const m = new Map(); base.filter(q => topicMatch(q, ignora)).forEach(q => (INDICE.get(q._id) || []).forEach(id => m.set(id, (m.get(id) || 0) + 1))); return m; };
+  const geral = contar(), semOu = contar("ou");
+  const conta = id => { const op = state.sel.get(id) || state.modo; return (op === "ou" ? semOu : state.sel.get(id) === "nao" ? contar(id) : geral).get(id) || 0; };
+  $("modoOps").replaceChildren(...Object.entries(OPS).map(([op, [nome, txt]]) => el("button", { type: "button", class: "op-" + op, "data-op": op, "aria-pressed": String(state.modo === op), onclick: () => { state.modo = op; renderAreas(); $("modoOps").querySelector(`[data-op="${op}"]`).focus({ preventScroll: true }); } }, el("b", { text: nome }), el("span", { text: txt }))));
+  desenharArvore(box, { abertos: abertosFiltro, busca: state.search, marcado: id => state.sel.has(id), op: id => state.sel.get(id), conta,
+    // Marcar de novo com a mesma operação desmarca; com outra operação, troca.
+    aoMarcar: id => { if (state.sel.get(id) === state.modo) state.sel.delete(id); else { state.sel.set(id, state.modo); acima(id).slice(0, -1).forEach(n => abertosFiltro.add(n.id)); } savePrefs(); renderAll(); } });
 }
 
+// A pesquisa por extenso: "com (Cinemática ou Dinâmica) e Termologia, mas sem Ondulatória".
+function fraseBusca() {
+  const [e, ou, nao] = ["e", "ou", "nao"].map(op => comOp(op).map(rotulo));
+  const uniao = ou.join(" ou "), com = [ou.length > 1 && e.length + nao.length ? "(" + uniao + ")" : uniao, ...e].filter(Boolean).join(" e ");
+  return (com ? " com " + com : "") + (nao.length ? (com ? ", mas sem " : " sem ") + nao.join(" nem ") : "");
+}
 function renderSelbar(count) {
   const bar = $("selbar"); bar.replaceChildren();
-  [...state.sel].filter(id => TOPIC.has(id)).forEach((id, i) => {
-    if (i) bar.append(el("span", { class: "cap", text: "∩" }));
-    bar.append(el("span", { class: "chip", title: caminho(id) }, rotulo(id), el("button", { type: "button", "aria-label": "Remover " + rotulo(id), text: "×", onclick: () => { state.sel.delete(id); savePrefs(); renderAll(); } })));
-  });
+  ["ou", "e", "nao"].forEach(op => comOp(op).forEach(id => {
+    const troca = el("select", { "aria-label": "Operação de " + rotulo(id) }, Object.entries(OPS).map(([v, [nome]]) => el("option", { value: v, text: nome, selected: v === op })));
+    troca.addEventListener("change", () => { state.sel.set(id, troca.value); savePrefs(); renderAll(); });
+    bar.append(el("span", { class: "chip op-" + op, title: caminho(id) }, troca, el("span", { text: rotulo(id) }), el("button", { type: "button", "aria-label": "Remover " + rotulo(id), text: "×", onclick: () => { state.sel.delete(id); savePrefs(); renderAll(); } })));
+  }));
   const s = el("span", { class: "summary" });
-  s.append(el("b", { text: String(count) }), count === 1 ? " questão" : " questões", state.sel.size > 1 ? " com todos os conteúdos marcados" : state.qs.length ? ` de ${state.qs.length} no banco` : "");
+  s.append(el("b", { text: String(count) }), count === 1 ? " questão" : " questões", fraseBusca() || (state.qs.length ? ` de ${state.qs.length} no banco` : ""));
   bar.append(s);
-  if (state.sel.size || state.bancas.size || state.anos.size || state.tipos.size) bar.append(el("button", { class: "btn ghost", type: "button", text: "Limpar filtros", onclick: () => { state.sel.clear(); state.bancas.clear(); state.anos.clear(); state.tipos.clear(); savePrefs(); renderAll(); } }));
+  if (state.sel.size || state.bancas.size || state.anos.size || state.tipos.size) bar.append(el("button", { class: "btn ghost", type: "button", text: "Limpar filtros", onclick: () => { state.sel.clear(); state.modo = "e"; state.bancas.clear(); state.anos.clear(); state.tipos.clear(); savePrefs(); renderAll(); } }));
+  const ou = comOp("ou"), e = comOp("e");
+  if (ou.length === 1 && e.length) bar.append(el("p", { class: "note dica", text: `Só “${rotulo(ou[0])}” está como OU, então por enquanto é obrigatório. Para formar a união, passe outro conteúdo para OU.` }));
 }
 
 // No artefato do Claude as figuras vêm do armazenamento do artefato; no site estático
@@ -833,7 +880,7 @@ function renderViewer() {
     return;
   }
   if (REVISAO) box.append(revBar());
-  if (!qs.length) { box.append(el("div", { class: "empty" }, el("h2", { text: "Nenhuma questão cobra todos esses conteúdos juntos" }), el("p", { text: "Desmarque um conteúdo, ano ou banca para ampliar a busca." }))); return; }
+  if (!qs.length) { box.append(el("div", { class: "empty" }, el("h2", { text: "Nenhuma questão atende a essa pesquisa" }), el("p", { text: "Retire um conteúdo ou troque a operação dele (E, OU, NÃO), ou desmarque um ano ou uma banca." }))); return; }
   let i = qs.findIndex(q => q._id === state.cur); if (i < 0) { i = 0; state.cur = qs[0]._id; }
   const q = qs[i];
   const range = el("input", { type: "range", min: "1", max: String(qs.length), value: String(i + 1), "aria-label": "Ir para a questão" });
@@ -870,7 +917,7 @@ function renderViewer() {
     res.append(r);
   }
   const foot = el("div", { class: "q-foot" });
-  if (!REVISAO) topicosDe(q).forEach(t => foot.append(el("span", { class: "tag" + (acima(t).some(n => state.sel.has(n.id)) ? " hit" : ""), title: caminho(t), text: rotulo(t) })));
+  if (!REVISAO) topicosDe(q).forEach(t => foot.append(el("span", { class: "tag" + (acima(t).some(n => ["e", "ou"].includes(state.sel.get(n.id))) ? " hit" : ""), title: caminho(t), text: rotulo(t) })));
   if (q.origem) foot.append(el("span", { class: "orig", text: "Fonte: " + q.origem }));
   box.append(el("article", { class: "q" }, head, el("div", { class: "q-body" }, richEnunciado(q)), res, REVISAO ? clPainel(q) : null, foot));
   if (REVISAO && state.clAberta) clArvore(q);
