@@ -108,7 +108,7 @@ Convenções usadas na classificação de dezembro de 2026:
 - Análise de gráficos (Fundamentos): quando é preciso ler, interpretar ou escolher um gráfico, de qualquer conteúdo. Soma-se aos
   itens específicos (Gráficos da Cinemática e da Dinâmica, Diagramas de energia, Diagramas de fases). Entra também quando o
   texto repete o que o gráfico mostra (ciclo no diagrama P × V). Não entra para tabela, mapa ou desenho de trajetória.
-- Método Científico (Fundamentos): quando se cobra a relação entre hipótese, teoria, modelo e experimento, ou história da
+- Método Científico/História da Ciência (Fundamentos): quando se cobra a relação entre hipótese, teoria, modelo e experimento, ou história da
   ciência (Huygens e a natureza da luz, Kepler e suas leis). Não entra só por haver um experimento ou um cientista no enunciado.
 - Análise Dimensional (Fundamentos): quando se pede a unidade ou a dimensão de uma grandeza. Converter unidades não conta.
 - Sem lugar na árvore, no nível mais próximo: energia do fóton (E = hf) → Moderna; cor de objetos → Ótica › Reflexão.
