@@ -7,7 +7,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 ## v3.4.1 — 2026-12-24
 
 - **Resolução animada da Unicamp 2027 Q14 corrigida**, com o aval do Lucas: a seta da corrente total (30 mA) desce pelo fio da
-  direita, como na figura da prova; antes subia. A animação volta à revisão dele e só retorna ao site quando for aprovada.
+  direita, como na figura da prova; antes subia. Revista e aprovada por ele no app.
 
 ## v3.4.0 — 2026-12-23
 

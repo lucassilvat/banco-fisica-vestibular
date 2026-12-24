@@ -287,7 +287,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     request do Einstein. 47 desenhos, em 34 questões.
 66. v3.4.0: resoluções comentadas das 116 questões da Unicamp (2016 a 2027) no mesmo processo, a pedido do Lucas. 32 desenhos,
     em 32 questões. Na animada da Unicamp 2027 Q14, a seta da corrente total estava invertida: corrigida com o aval
-    do Lucas (v3.4.1) e de volta à revisão dele.
+    do Lucas (v3.4.1), revista e aprovada por ele.
 
 ## Pendências
 
