@@ -189,7 +189,7 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 /* opções do arquivo: formato, o que incluir e onde */
 .exp { display: grid; gap: 6px; }
 .exp .label { margin-top: 4px; }
-.exp-fmt { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.exp-fmt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .exp-fmt button, .exp-lug button { border: 1px solid var(--line); background: var(--paper); border-radius: var(--r); padding: 6px 4px; min-height: 44px; display: grid; align-content: center; justify-items: center; line-height: 1.25; font-size: 0.86rem; font-weight: 600; }
 .exp-fmt button span { font-family: var(--f-mono); font-size: 0.72rem; font-weight: 400; color: var(--muted); }
 .exp-lug { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
@@ -198,10 +198,6 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .exp-inc { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .exp-inc label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 0.92rem; cursor: pointer; }
 .exp-inc input { width: 18px; height: 18px; accent-color: var(--accent); margin: 0; }
-.exp-google { font-size: 0.86rem; background: var(--soft); border-radius: var(--r); padding: 10px 14px; }
-.exp-google ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }
-.exp-google a { color: var(--accent); }
-@media (max-width: 380px) { .exp-fmt { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: var(--r); font-size: 0.9rem; z-index: 30; max-width: calc(100% - 32px); }
 /* ---------- resolução animada (player) ---------- */
 :root { --anim-acel: #7a45c9; --anim-luz: #f6c344; --anim-fio: #3a4452; }
@@ -378,14 +374,6 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
       <div class="exp" id="expOps"></div>
       <button class="btn primary" type="button" id="exportBtn">Baixar lista</button>
       <p class="note" id="exportNote"></p>
-      <div class="exp-google" id="expGoogle" hidden>
-        <b>Para abrir no Google Docs</b>
-        <ol>
-          <li>Abra o <a href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Google Drive</a> e arraste o arquivo baixado para lá (ou Novo › Upload de arquivo).</li>
-          <li>Clique no arquivo com o botão direito: Abrir com › Documentos Google.</li>
-          <li>Se aparecer “.DOCX” ao lado do título, escolha Arquivo › Salvar como Documento Google.</li>
-        </ol>
-      </div>
       <button class="btn ghost" type="button" id="clearList">Esvaziar lista</button>
     </footer>
   </section>
@@ -1027,7 +1015,7 @@ function renderPanel() {
 /* ---------- opções do arquivo (v3.6.0) ----------
    A montagem da lista e os formatos ficam em exportar.js. A escolha fica guardada no navegador. */
 state.exp = { formato: "docx", gabarito: true, resolucao: true, lugar: "documento", ...load("bfv-exportar", {}) };
-function mudarExp(m, foco) { Object.assign(state.exp, m); store("bfv-exportar", state.exp); $("expGoogle").hidden = true; renderExp(); const b = $(foco); if (b) b.focus(); }
+function mudarExp(m, foco) { Object.assign(state.exp, m); store("bfv-exportar", state.exp); renderExp(); const b = $(foco); if (b) b.focus(); }
 function renderExp() {
   const o = state.exp, semDownload = state.downloads === null && state.ready;
   if (!EXP_FORMATOS[o.formato]) o.formato = "docx";
@@ -1054,14 +1042,12 @@ $("exportBtn").addEventListener("click", async () => {
   const items = state.list.map(id => byId.get(id)).filter(Boolean);
   if (!items.length || !state.downloads) return;
   const b = $("exportBtn"), op = { ...state.exp }, f = EXP_FORMATOS[op.formato]; b.disabled = true; b.dataset.gerando = "1"; b.textContent = "Gerando arquivo…";
-  $("expGoogle").hidden = true;
   try {
     const title = $("listTitle").value.trim() || "Lista de exercícios — Física";
     let data = await gerarArquivo(op.formato, items, title, op);
     let filename = (title.replace(/[\\/:*?"<>|]+/g, " ").trim().slice(0, 80) || "Lista") + "." + f.ext;
     if (op.formato === "odt" && !STATIC) { const z = new JSZip(); z.file(filename, data); data = await z.generateAsync({ type: "uint8array" }); filename += ".zip"; } // o app do Claude não aceita baixar .odt
     await state.downloads.save(STATIC ? { filename, data, mime: f.mime } : { filename, data });
-    if (op.formato === "google") { $("expGoogle").hidden = false; $("expGoogle").scrollIntoView({ block: "nearest" }); }
     toast("Arquivo salvo.");
   } catch (e) {
     const c = e && e.code; if (!c) console.error(e);

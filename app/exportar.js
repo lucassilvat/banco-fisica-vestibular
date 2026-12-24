@@ -1,6 +1,6 @@
 /* ---------- exportação da lista (v3.6.0) ----------
    A lista é montada uma vez só, como uma sequência de blocos que não depende do formato (montarLista), e cada
-   escritor transforma os mesmos blocos num arquivo: escreverDocx (Word e Google Docs), escreverOdt (LibreOffice)
+   escritor transforma os mesmos blocos num arquivo: escreverDocx (Word), escreverOdt (LibreOffice)
    e escreverPdf. Mudança de conteúdo se faz em montarLista; mudança de aparência, nos três escritores.
 
    Blocos (medidas em pt):
@@ -14,9 +14,8 @@
    Usa do app (index.html): parseTex, emBold, texToOMML, texToMathML, linhasRes, resEstruturada, ALT_RE, FIG_RE, figUrl, desUrl, anoKey, tipoQ. */
 
 const EXP_FORMATOS = {
-  docx: { nome: "Word", sub: ".docx", ext: "docx", mime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", nota: "Abre no Word, com texto e equações editáveis." },
+  docx: { nome: "Word", sub: ".docx", ext: "docx", mime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", nota: "Abre no Word e no Google Docs, com texto editável." },
   pdf: { nome: "PDF", sub: ".pdf", ext: "pdf", mime: "application/pdf", nota: "Pronto para imprimir ou enviar. Não dá para editar." },
-  google: { nome: "Google Docs", sub: ".docx", ext: "docx", mime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", nota: "Baixa um arquivo que o Google Docs converte em documento editável. Os passos aparecem aqui depois do download." },
   odt: { nome: "LibreOffice", sub: ".odt", ext: "odt", mime: "application/vnd.oasis.opendocument.text", nota: "Abre no LibreOffice Writer, com texto e equações editáveis." },
 };
 
@@ -114,7 +113,7 @@ async function montarLista(items, titulo, op) {
   return bl;
 }
 
-/* ---------- .docx (WordprocessingML; Word e Google Docs) ---------- */
+/* ---------- .docx (WordprocessingML) ---------- */
 const xesc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 async function escreverDocx(blocos) {
   const zip = new JSZip(), rels = []; let body = "", n = 0;

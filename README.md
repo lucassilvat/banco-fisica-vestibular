@@ -2,7 +2,7 @@
 
 Banco de questões de Física de vestibulares brasileiros, com enunciados transcritos
 literalmente das provas oficiais, resolução comentada, classificação numa árvore de conteúdos e
-exportação de listas de exercícios (Word, PDF, Google Docs e LibreOffice).
+exportação de listas de exercícios (Word, PDF e LibreOffice).
 
 **Situação atual (v2.7.0):** 608 questões: 116 da Unicamp (1ª fase, 2016 a 2027, incluindo
 as duas provas de 2021), 149 da Fuvest (1ª fase, 2016 a 2027), 94 da Unesp (1ª fase,

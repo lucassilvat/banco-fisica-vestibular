@@ -6,8 +6,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
 ## v3.6.0 — 2026-12-24
 
-- **Lista em quatro formatos**, à escolha em "Minha lista": Word (.docx), PDF, Google Docs (.docx, com o passo a passo para abrir
-  no Drive) e LibreOffice (.odt).
+- **Lista em três formatos**, à escolha em "Minha lista": Word (.docx), PDF e LibreOffice (.odt).
 - **O que incluir**: gabarito e resolução comentada, cada um por sua conta. Sem o gabarito, a resolução sai sem a linha
   "Gabarito: X". Só com o gabarito, ao final do documento, ele vem num quadro (discursivas: as respostas por item).
 - **Onde colocar**: ao final de cada questão ou ao final do documento. A escolha fica guardada no navegador; o padrão é o de
