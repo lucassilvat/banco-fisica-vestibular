@@ -4,6 +4,17 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.1.0 — 2026-12-23
+
+- **Pesquisa combinada por conteúdos** (app e site), a pedido do Lucas. Cada conteúdo é marcado com uma operação:
+  **E** (a questão tem que ter), **OU** (tem que ter ao menos um dos marcados com OU) ou **NÃO** (não pode ter). As três se
+  somam: (A ou B) e C, mas sem D. Vale para qualquer nível da árvore: excluir um item exclui tudo o que está abaixo dele.
+- Acima da questão, a pesquisa aparece por extenso com o número de questões, e a operação de cada conteúdo pode ser
+  trocada ali mesmo. O número ao lado de cada item da árvore acompanha a operação escolhida.
+- Filtros salvos no navegador antes desta versão continuam valendo, como interseção (E).
+- Celular (e resolução animada aberta com os filtros reabertos): a coluna de filtros rola com a página; antes ficava presa
+  no alto e a questão aparecia por trás dela.
+
 ## v3.0.0 — 2026-12-23
 
 - **Nova árvore de conteúdos**, definida pelo Lucas: 9 grandes áreas (Fundamentos, Mecânica, Eletricidade, Magnetismo/Eletromagnetismo,
