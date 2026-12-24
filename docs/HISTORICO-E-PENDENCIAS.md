@@ -291,19 +291,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 67. v3.5.0: resoluções comentadas do ENEM (165), da Fuvest (148) e da Unesp (102), a pedido do Lucas, no mesmo processo. 210
     desenhos, em 190 questões. Com isso, 645 das 646 estão no formato novo; a Fuvest 2026 Q73 não tem animada.
 68. v3.5.1: desenhos de 16 animadas aprovadas corrigidos e 7 figuras da prova recortadas de novo, com o aval do Lucas.
+69. v3.5.2: as 16 aprovadas pelo Lucas; leitura da Fuvest 2022 Q55 trocada e mais 7 figuras recortadas, 3 delas do PDF
+    enviado por ele (Fuvest 2020 e Unicamp 2026).
 
 ## Pendências
 
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
-- **16 animadas corrigidas na v3.5.1** (lista no CHANGELOG): à espera da revisão do Lucas. Depois de aprovadas, incluir na
-  comentada os desenhos que ficaram de fora por causa dos erros (Fuvest 2022 Q55, 2026 Q72, 2019 Q18 e Unesp 2017 Q79, no topo).
-- **Fuvest 2022 Q55, leitura do gráfico**: a resolução lê 0,4 V para 0,5 A; na figura, a curva passa por cerca de 0,38 V nesse
-  ponto. O ponto exato da grade é 0,2 V para 0,25 A, com o mesmo resultado (0,8 Ω). Trocar só com o aval do Lucas.
-- **Figuras cortadas, que dependem do PDF da prova**: Fuvest 2020 Q77, alternativa (A) (falta o índice de F_B) e Unicamp 2026
-  Q13, figura 3 (cortados o "120" e o rótulo do eixo do tempo).
-- **Figuras com resto de texto na borda, ainda não recortadas**: ENEM 2023 Q91, Fuvest 2020 Q08 (figura 5), Unesp 2024 Q82
-  (figura 1) e Unicamp 2024 Q40.
+- **Fuvest 2022 Q55**: animada com a leitura nova (v3.5.2), à espera da revisão do Lucas.
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
   a decidir por ele: energia do fóton e cores.
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025

@@ -579,16 +579,16 @@
             "t": "linha",
             "pontos": [
               [
-                217.5,
+                158.8,
                 330.0
               ],
               [
-                217.5,
-                210.0
+                158.8,
+                270.0
               ],
               [
                 100.0,
-                210.0
+                270.0
               ]
             ],
             "cor": "perigo",
@@ -596,18 +596,25 @@
             "tracejado": true
           },
           {
+            "t": "texto",
+            "x": 158.8,
+            "y": 346.0,
+            "txt": "0,25",
+            "cor": "perigo"
+          },
+          {
             "t": "circ",
-            "x": 217.5,
-            "y": 210.0,
+            "x": 158.8,
+            "y": 270.0,
             "r": 6,
             "cor": "perigo",
             "borda": "tinta"
           },
           {
             "t": "rotulo",
-            "x": 382.0,
-            "y": 255.0,
-            "txt": "trecho reto: 0,4 V com 0,5 A",
+            "x": 345.0,
+            "y": 295.0,
+            "txt": "trecho reto: 0,2 V com 0,25 A",
             "cor": "var(--danger)"
           }
         ]
@@ -648,7 +655,7 @@
           "blocos": [
             {
               "t": "texto",
-              "html": "Nesse trecho, lê-se 0,4 V para 0,5 A:"
+              "html": "Nesse trecho, lê-se 0,2 V para 0,25 A:"
             },
             {
               "t": "eq",
@@ -663,7 +670,7 @@
             },
             {
               "t": "eq",
-              "tex": "R = \\dfrac{0,4}{0,5} = 0,8\\ \\Omega"
+              "tex": "R = \\dfrac{0,2}{0,25} = 0,8\\ \\Omega"
             },
             {
               "t": "gabarito",
@@ -679,10 +686,10 @@
   ],
   "status": "revisado",
   "criadoEm": "2026-11-15T09:00:00-03:00",
-  "atualizadoEm": "2026-12-24T12:30:00-03:00",
+  "atualizadoEm": "2026-12-24T14:45:00-03:00",
   "revisao": {
     "estado": "nao-revisada",
     "comentario": "",
-    "atualizadoEm": "2026-12-24T15:32:00.000Z"
+    "atualizadoEm": "2026-12-24T17:45:00.000Z"
   }
 }
