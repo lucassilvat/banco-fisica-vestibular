@@ -145,6 +145,25 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .res .gab { font-family: var(--f-mono); font-weight: 500; display: block; margin-top: 8px; }
 .res .resp { display: block; margin-top: 8px; font-family: var(--f-body); }
 .res .resp b { font-family: var(--f-mono); font-weight: 500; }
+/* comentada gerada do roteiro da animada: subtítulos, equações em linha própria, desenhos */
+.res.rica { white-space: normal; font-size: 1.04rem; background: none; padding: 4px 0 0; }
+.res.rica h3, .res.rica h4, .res.rica figcaption, .res.rica .gabarito { font-family: var(--f-display); }
+.res.rica h3 { font-size: 1.16rem; margin: 26px 0 0; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.res.rica h4 { font-size: 1.02rem; margin: 20px 0 6px; }
+.res.rica > :first-child { margin-top: 0; }
+.res.rica p { margin: 8px 0; }
+.res.rica math { font-family: "Banco Math", "STIX Two Math", "Cambria Math", math; padding: 0; }
+.res.rica .eqs { margin: 8px 0 12px; padding-left: 18px; display: grid; gap: 7px; overflow-x: auto; overflow-y: hidden; }
+.res.rica .eqs math { font-size: 1.16em; }
+.res.rica .corte { background: linear-gradient(to bottom right, transparent calc(50% - 1px), var(--danger) calc(50% - 1px), var(--danger) calc(50% + 1px), transparent calc(50% + 1px)); }
+.res.rica .alt { margin-top: 18px; }
+.res.rica .certa > b:first-child { color: var(--ok); }
+.res.rica .errada > b:first-child { color: var(--danger); }
+.res.rica .cit { color: var(--muted); font-style: italic; padding-left: 18px; }
+.res.rica .gabarito { margin-top: 14px; }
+.res.rica figure { margin: 10px 0 14px; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--r); text-align: center; }
+.res.rica figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.res.rica figcaption { font-size: 0.85rem; color: #5b6676; margin-top: 8px; }
 .q-tipo { font-family: var(--f-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--mark); color: var(--mark); border-radius: 3px; padding: 1px 6px; margin-left: 8px; }
 .q-foot { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 4px 22px 18px; }
 .tag { font-size: 0.76rem; padding: 3px 9px; border-radius: 999px; background: var(--soft); border: 1px solid transparent; }
@@ -616,6 +635,7 @@ function parseTex(src) {
     }
     if (c === "vec" || c === "overrightarrow") return { t: "vec", b: arg() };
     if (c === "boldsymbol") return { t: "bold", b: arg() };
+    if (c === "cancel") return { t: "cancel", b: arg() }; // termo riscado (resolução comentada)
     if (c === "marca") { const id = rawGroup(); return { t: "mark", id, b: arg() }; } // trecho nomeado (animações de álgebra)
     if (c === "text" || c === "mathrm" || c === "textrm") return { t: "text", v: rawGroup() };
     if (c === "mathbf") return { t: "text", v: rawGroup(), bf: true };
@@ -655,6 +675,7 @@ function texToMathML(n) {
     case "vec": return `<mover accent="true">${one(n.b)}<mo stretchy="false">→</mo></mover>`;
     case "fence": return `<mrow><mo>${mesc(n.o)}</mo>${texToMathML(n.b)}<mo>${mesc(n.cl)}</mo></mrow>`;
     case "mark": return `<mrow data-m="${mesc(n.id)}">${texToMathML(n.b)}</mrow>`;
+    case "cancel": return `<mrow class="corte">${texToMathML(n.b)}</mrow>`;
   }
   return "";
 }
@@ -676,6 +697,7 @@ function texToOMML(n) {
     case "subsup": return `<m:sSubSup><m:e>${e(n.b)}</m:e><m:sub>${e(n.sub)}</m:sub><m:sup>${e(n.sup)}</m:sup></m:sSubSup>`;
     case "vec": return `<m:acc><m:accPr><m:chr m:val="⃗"/></m:accPr><m:e>${e(n.b)}</m:e></m:acc>`;
     case "mark": return texToOMML(n.b);
+    case "cancel": return `<m:borderBox><m:borderBoxPr><m:hideTop m:val="1"/><m:hideBot m:val="1"/><m:hideLeft m:val="1"/><m:hideRight m:val="1"/><m:strikeBLTR m:val="1"/></m:borderBoxPr><m:e>${e(n.b)}</m:e></m:borderBox>`;
     case "fence": return `<m:d><m:dPr><m:begChr m:val="${mesc(n.o)}"/><m:endChr m:val="${mesc(n.cl)}"/></m:dPr><m:e>${e(n.b)}</m:e></m:d>`;
   }
   return "";
@@ -689,6 +711,37 @@ function safeInline(s) {
   s = s.replace(MATH_RE, (_, tex) => { math.push(tex); return `\u0000${math.length - 1}\u0000`; });
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/&lt;(\/?)(i|b|u|sub|sup)&gt;/g, "<$1$2>")
     .replace(/\u0000(\d+)\u0000/g, (_, k) => mathHTML(math[k]));
+}
+/* Resolução comentada: uma linha por parágrafo. As geradas do roteiro da animada (pipeline/comentadas.py) usam
+   "# " método ou item, "## " subtítulo, "> " citação, \\[...\\] equação em linha própria e [[desenho N]].
+   As demais são só texto corrido, com linhas numeradas. O app e o .docx leem as mesmas linhas. */
+const desUrl = f => "desenhos/" + f;
+function linhasRes(q) {
+  return String(q.resolucao || "").split("\n").filter(l => l.trim()).map(l => {
+    let m;
+    if ((m = /^# (.+)$/.exec(l))) return { t: "secao", v: m[1] };
+    if ((m = /^## (.+)$/.exec(l))) return { t: "sub", v: m[1] };
+    if ((m = /^> (.+)$/.exec(l))) return { t: "cit", v: m[1] };
+    if ((m = /^\\\[(.+)\\\]$/.exec(l))) return { t: "eq", v: m[1] };
+    if ((m = /^\[\[desenho (\d+)\]\]$/.exec(l))) return { t: "des", v: (q.desenhos || [])[m[1] - 1] };
+    return { t: "txt", v: l };
+  });
+}
+const resEstruturada = q => /^(#{1,2} |\\\[|\[\[desenho )/m.test(q.resolucao || "");
+function richResolucao(q) {
+  const box = el("div", { class: "res rica" }); let eqs = null;
+  linhasRes(q).forEach(({ t, v }) => {
+    if (t !== "eq") eqs = null;
+    if (t === "secao") box.append(el("h3", { text: v }));
+    else if (t === "sub") box.append(el("h4", { text: v }));
+    else if (t === "eq") { if (!eqs) box.append(eqs = el("div", { class: "eqs" })); const d = el("div"); d.innerHTML = mathHTML(v); eqs.append(d); }
+    else if (t === "des") { if (v) box.append(el("figure", {}, el("img", { src: desUrl(v.arquivo), width: v.largura, height: v.altura, alt: v.legenda, loading: "lazy" }), el("figcaption", { text: v.legenda }))); }
+    else {
+      const d = el("p", { class: t === "cit" ? "cit" : /^<b>\([A-E]\)<\/b> /.test(v) ? "alt" : /^<b>Gabarito: /.test(v) ? "gabarito" : /^<b>Verdadeira\./.test(v) ? "certa" : /^<b>Falsa\./.test(v) ? "errada" : "" });
+      d.innerHTML = safeInline(v.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0")); box.append(d); // milhar não quebra no fim da linha
+    }
+  });
+  return box;
 }
 function richEnunciado(q) {
   const box = el("div", { class: "enunciado" });
@@ -910,7 +963,8 @@ function renderViewer() {
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
   if (state.aulaInline && state.aulaInline.id === q._id) res.append(state.aulaInline.node);
   if (REVISAO && rot) res.append(revPanel(q));
-  if (state.showRes) {
+  if (state.showRes && resEstruturada(q)) res.append(richResolucao(q));
+  else if (state.showRes) {
     const r = el("div", { class: "res" }); r.innerHTML = safeInline(q.resolucao || "Resolução ainda não cadastrada.");
     if (tipoQ(q) === "discursiva" && (q.respostas || []).length) {
       const box = el("span", { class: "resp" }, el("b", { text: (q.respostas.length > 1 ? "Respostas" : "Resposta") }));
@@ -961,11 +1015,13 @@ function runsFromMarkup(text, base = {}) {
   }
   push(text.slice(last)); return out.join("");
 }
+// equação sozinha na linha: oMathPara, para o Word desenhar as frações em tamanho cheio
+const eqPara = tex => { try { return `<m:oMathPara><m:oMathParaPr><m:jc m:val="left"/></m:oMathParaPr><m:oMath>${texToOMML(parseTex(tex))}</m:oMath></m:oMathPara>`; } catch (e) { return runsFromMarkup(tex); } };
 const para = (runs, opts = "") => `<w:p>${opts ? `<w:pPr>${opts}</w:pPr>` : ""}${runs}</w:p>`;
-function imgPara(rid, n, wpx, hpx) {
+function imgPara(rid, n, wpx, hpx, opts = "", nome = "Figura " + n) {
   const maxW = 5486400; let cx = Math.round(wpx * 9525 * 0.75), cy = Math.round(hpx * 9525 * 0.75);
   if (cx > maxW) { cy = Math.round(cy * maxW / cx); cx = maxW; }
-  return `<w:p><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${n}" name="Figura ${n}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="fig${n}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+  return `<w:p>${opts ? `<w:pPr>${opts}</w:pPr>` : ""}<w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${n}" name="${xesc(nome)}" descr="${xesc(nome)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="fig${n}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
 }
 async function imgInfo(id) {
   const r = await fetch(figUrl(id)); if (!r.ok) throw new Error("figura");
@@ -992,12 +1048,27 @@ async function buildDocx(items, title) {
   }
   body += `<w:p><w:r><w:br w:type="page"/></w:r></w:p>`;
   body += para(runsFromMarkup("Gabarito e resoluções", { b: true, size: 30 }), '<w:spacing w:after="240"/>');
-  items.forEach((q, k) => {
-    const disc = tipoQ(q) === "discursiva";
+  for (let k = 0; k < items.length; k++) {
+    const q = items[k], disc = tipoQ(q) === "discursiva";
     body += para(runsFromMarkup(`Questão ${k + 1}`, { b: true, size: 24 }) + runsFromMarkup(`  (${[`${q.banca} ${anoKey(q)}`, q.fase].filter(Boolean).join(", ")}, questão ${q.numero})` + (disc ? "" : `  ·  Gabarito: ${q.gabarito || "—"}`), { size: 20 }), '<w:spacing w:before="240" w:after="80"/><w:keepNext/>');
     if (disc) (q.respostas || []).forEach((x, j) => { body += para(runsFromMarkup(j ? "" : "Resposta" + (q.respostas.length > 1 ? "s" : "") + ": ", { b: true }) + runsFromMarkup((x.item ? x.item + ") " : "") + x.texto), '<w:spacing w:after="60"/><w:keepNext/>'); });
-    String(q.resolucao || "").split("\n").forEach(l => { if (l.trim()) body += para(runsFromMarkup(l), '<w:spacing w:after="60"/>'); });
-  });
+    const linhas = linhasRes(q), rica = resEstruturada(q);
+    for (let i = 0; i < linhas.length; i++) {
+      const { t, v } = linhas[i], prox = (linhas[i + 1] || {}).t;
+      if (t === "secao") body += para(runsFromMarkup(v, { b: true, size: 24 }), '<w:keepNext/><w:pBdr><w:bottom w:val="single" w:sz="4" w:space="2" w:color="BFC6D0"/></w:pBdr><w:spacing w:before="200" w:after="80"/>');
+      else if (t === "sub") body += para(runsFromMarkup(v, { b: true }), '<w:keepNext/><w:spacing w:before="140" w:after="60"/>');
+      else if (t === "eq") body += para(eqPara(v), `${prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="${prox === "eq" ? 40 : 100}"/><w:ind w:left="400"/>`);
+      else if (t === "cit") body += para(runsFromMarkup(v, { i: true }), '<w:spacing w:after="60"/><w:ind w:left="400"/>');
+      else if (t === "des") {
+        if (!v) continue;
+        const r = await fetch(desUrl(v.arquivo)); if (!r.ok) throw new Error("desenho"); n++; const rid = "rIdImg" + n;
+        zip.file(`word/media/fig${n}.png`, await r.arrayBuffer()); rels.push(`<Relationship Id="${rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig${n}.png"/>`);
+        const f = Math.min(1.2, 640 / v.largura, 400 / v.altura); // no papel: letras de uns 8 pt, até uns 12 cm de largura
+        body += imgPara(rid, n, v.largura * f, v.altura * f, '<w:keepNext/><w:spacing w:before="60" w:after="20"/><w:jc w:val="center"/>', v.legenda);
+        body += para(runsFromMarkup(v.legenda, { size: 18 }), '<w:spacing w:after="100"/><w:jc w:val="center"/>');
+      } else body += para(runsFromMarkup(v), `${rica && prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="60"/>`);
+    }
+  }
   body += para(runsFromMarkup("Fontes: " + [...new Set(items.map(q => q.origem).filter(Boolean))].join("; "), { size: 18 }), '<w:spacing w:before="360"/>');
   const doc = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>`;
   const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial"/><w:sz w:val="22"/><w:lang w:val="pt-BR"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="80" w:line="276" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>`;

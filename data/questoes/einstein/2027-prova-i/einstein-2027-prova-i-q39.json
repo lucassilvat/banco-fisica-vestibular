@@ -14,14 +14,22 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Mesma corda sob a mesma tração: a velocidade de propagação \\(v = \\sqrt{\\dfrac{T}{\\mu}}\\) é a mesma para as duas ondas.\n2. Comprimentos de onda, contando os quadros da malha: na onda 1, de uma crista à seguinte há 4 quadros (λ<sub>1</sub> = 4 quadros); na onda 2, as cristas se repetem a cada 2 quadros (λ<sub>2</sub> = 2 quadros).\n3. <i>v</i> = λ<i>f</i> ⇒ λ<sub>1</sub><i>f</i><sub>1</sub> = λ<sub>2</sub><i>f</i><sub>2</sub> ⇒ \\(\\dfrac{f_1}{f_2} = \\dfrac{\\lambda_2}{\\lambda_1} = \\dfrac{2}{4} = \\dfrac{1}{2}\\).\nGabarito: E.",
+  "resolucao": "## A velocidade das ondas\n<b>1)</b> A velocidade de uma onda na corda depende só da tração <i>T</i> e da densidade linear μ da corda:\n\\[v = \\sqrt{\\dfrac{T}{\\mu}}\\]\nA corda é a mesma, e a tração é constante. Logo, as duas ondas têm a <b>mesma velocidade</b>:\n\\[v_{1} = v_{2}\\]\n## Os comprimentos de onda\n[[desenho 1]]\n<b>2)</b> O comprimento de onda é a distância entre duas cristas vizinhas. Contando os quadros da malha, cada um de lado <i>q</i>:\n\\[\\lambda_{1} = 4\\, q\\]\n\\[\\lambda_{2} = 2\\, q\\]\n## A razão entre as frequências\n<b>3)</b> Igualando as velocidades, com <i>v</i> = λ <i>f</i>:\n\\[\\lambda_{1}\\, f_{1} = \\lambda_{2}\\, f_{2}\\]\n\\[4\\, \\cancel{q}\\, f_{1} = 2\\, \\cancel{q}\\, f_{2}\\]\n\\[4\\, f_{1} = 2\\, f_{2}\\]\n\\[\\dfrac{f_{1}}{f_{2}} = \\dfrac{2}{4} = \\dfrac{1}{2}\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2027-prova-i-q39-1.png",
+      "legenda": "Os comprimentos de onda medidos na malha",
+      "largura": 459,
+      "altura": 304
+    }
+  ],
   "topicos": [
     "ondulatoria.equacao-fundamental-da-ondulatoria",
     "ondulatoria.onda-em-corda"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "notas": "A relação f1/f2 e as alternativas A, C e E são frações empilhadas no caderno; transcritas em LaTeX, empilhadas."
   }

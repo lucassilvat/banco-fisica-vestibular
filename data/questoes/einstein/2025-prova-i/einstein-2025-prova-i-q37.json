@@ -14,7 +14,15 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para gás ideal, a temperatura cresce quando a energia interna cresce (Δ<i>U</i> > 0). Primeira lei: Δ<i>U</i> = <i>Q</i> – τ.\n2. AB, compressão adiabática: <i>Q</i> = 0 e τ < 0 (o gás recebe trabalho) ⇒ Δ<i>U</i> = –τ > 0: aquecimento.\n3. BC, compressão isobárica: <i>pV</i> = <i>nRT</i> com <i>p</i> constante e <i>V</i> diminuindo ⇒ <i>T</i> diminui: resfriamento (o gás libera <i>Q</i><sub>ext</sub>).\n4. CD, expansão adiabática: <i>Q</i> = 0 e τ > 0 ⇒ Δ<i>U</i> = –τ < 0: resfriamento.\n5. DA, expansão isobárica: <i>p</i> constante e <i>V</i> aumentando ⇒ <i>T</i> aumenta: aquecimento (o gás absorve <i>Q</i><sub>int</sub>).\n6. Aquecimento em AB e DA.\nGabarito: B.",
+  "resolucao": "## Quando o gás aquece\nPara um gás ideal, a energia interna só depende da temperatura: se Δ<i>U</i> > 0, o gás <b>aquece</b>; se Δ<i>U</i> < 0, <b>resfria</b>.\nPela primeira lei da Termodinâmica:\n\\[\\Delta U = Q - \\tau\\]\nVamos analisar cada etapa do ciclo.\n## AB: compressão adiabática\n<b>1)</b> Adiabática: não há troca de calor, <i>Q</i> = 0. O volume diminui, então o trabalho do gás é negativo, τ < 0.\n\\[\\Delta U = 0 - \\tau\\]\n\\[\\Delta U = -\\tau\\]\nΔ<i>U</i> e τ têm sinais opostos. Como τ é negativo, Δ<i>U</i> é positivo:\n\\[\\Delta U > 0\\]\nEm AB, o gás <b>aquece</b>.\n## BC: compressão isobárica\n<b>2)</b> A pressão é constante. Pela lei dos gases, volume e temperatura absoluta são proporcionais:\n\\[\\dfrac{V_{B}}{T_{B}} = \\dfrac{V_{C}}{T_{C}}\\]\nO volume diminui; logo, a temperatura também diminui. Em BC, o gás <b>resfria</b>.\n## CD: expansão adiabática\n<b>3)</b> De novo, <i>Q</i> = 0. Agora o volume aumenta: o gás realiza trabalho, τ > 0.\n\\[\\Delta U = 0 - \\tau\\]\n\\[\\Delta U = -\\tau\\]\nΔ<i>U</i> e τ têm sinais opostos. Como τ é positivo, Δ<i>U</i> é negativo:\n\\[\\Delta U < 0\\]\nEm CD, o gás <b>resfria</b>.\n## DA: expansão isobárica\n<b>4)</b> A pressão é constante e o volume aumenta; logo, a temperatura também aumenta:\n\\[\\dfrac{V_{D}}{T_{D}} = \\dfrac{V_{A}}{T_{A}}\\]\nEm DA, o gás <b>aquece</b>.\n## Conclusão\n[[desenho 1]]\nO gás sofre aquecimento em <b>AB</b> e <b>DA</b>.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2025-prova-i-q37-1.png",
+      "legenda": "O que acontece com o gás em cada etapa",
+      "largura": 445,
+      "altura": 315
+    }
+  ],
   "topicos": [
     "termologia.termodinamica.primeira-lei-da-termodinamica",
     "termologia.termodinamica.gases.transformacoes-gasosas",
@@ -23,7 +31,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:26.000Z",
-  "atualizadoEm": "2026-12-24T00:50:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "ext",

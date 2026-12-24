@@ -1,0 +1,172 @@
+r"""Resoluções comentadas tiradas das resoluções animadas aprovadas (docs/CRITERIOS.md, "Resolução").
+
+  python -m pipeline comentadas gerar     [filtro]   grava `resolucao` e `desenhos` nas questões e os PNG
+  python -m pipeline comentadas verificar [filtro]   acusa a comentada que não bate mais com o roteiro
+
+O texto e as equações são os do roteiro em data/animacoes/. Em data/comentadas/<id>.json fica só o que o
+roteiro não diz: quais desenhos entram e as raras trocas de texto. Método e tela contam a partir de 1:
+
+  {"id": "...",
+   "desenhos": [{"metodo": 1, "tela": 2, "legenda": "...", "mostrar": ["..."]}],   mostrar: opcional
+   "trocas":   [{"metodo": 2, "tela": 1, "blocos": [...]}],                        blocos no lugar dos da tela
+   "textos":   [{"de": "...", "para": "..."}]}
+
+Marcação de `resolucao` (uma por linha): "# " método ou item, "## " subtítulo, "> " citação,
+"\[...\]" equação em linha própria, "[[desenho N]]"; \cancel{...} risca o termo cancelado.
+
+Os desenhos são feitos pelo próprio app (CENAS, em app/index.html), num navegador sem tela:
+pip install playwright e um Chrome (variável CHROME, padrão /usr/bin/google-chrome).
+"""
+import json
+import os
+import re
+from datetime import datetime, timezone
+
+from . import animacoes
+from .comum import DADOS, RAIZ, carregar_questoes, salvar_questao, tipo_questao
+
+COMENTADAS = DADOS / "comentadas"
+DESENHOS = DADOS / "desenhos"
+ESCALA_TELA = 0.8   # px na página por unidade da cena
+ESCALA_PNG = 2.5    # px do PNG por px na página
+
+
+def config(id_: str) -> dict | None:
+    f = COMENTADAS / f"{id_}.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def _sem_marcas(tex: str, riscar: set) -> str:
+    r"""\marca{id}{X} -> \cancel{X} se o termo é cancelado na equação seguinte; senão, X."""
+    while (i := tex.find("\\marca{")) >= 0:
+        j = tex.index("}", i); id_ = tex[i + 7:j]
+        k, prof = j + 1, 0
+        while True:
+            prof += {"{": 1, "}": -1}.get(tex[k], 0); k += 1
+            if not prof: break
+        dentro = tex[j + 2:k - 1]
+        tex = tex[:i] + (f"\\cancel{{{dentro}}}" if id_ in riscar else dentro) + tex[k:]
+    return tex
+
+
+def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
+    """Texto da resolução e lista de desenhos ({arquivo, legenda, mostrar})."""
+    disc = tipo_questao(q) == "discursiva"
+    trocas = {(t["metodo"], t["tela"]): t["blocos"] for t in conf.get("trocas", [])}
+    pedidos = {(d["metodo"], d["tela"]): d for d in conf.get("desenhos", [])}
+    partes, desenhos, usados = [], [], set()
+    varios = len(rot["metodos"]) > 1
+    telas = [(0, i, t) for i, t in enumerate(rot.get("abertura", []), 1)]
+    for m, met in enumerate(rot["metodos"], 1):
+        telas += [(m, i, t) for i, t in enumerate(met["telas"], 1)]
+    for m, i, t in telas:
+        blocos = trocas.get((m, i), t["blocos"]); usados.add((m, i))
+        if varios and m and i == 1: partes.append(f"# Método {m}: {rot['metodos'][m - 1]['nome']}")
+        titulo = t.get("titulo", "")
+        if disc:
+            partes += [f"# Item {b['letra']}" for b in blocos if b["t"] == "alternativa"]
+            titulo = re.sub(r"^Item [a-z]: ", "", titulo); titulo = titulo[:1].upper() + titulo[1:]
+        if titulo and not any(b["t"] == "veredito" for b in blocos): partes.append(f"## {titulo}")
+        if d := pedidos.get((m, i)):
+            desenhos.append({"arquivo": f"{rot['id']}-{len(desenhos) + 1}.png", "legenda": d["legenda"],
+                             "mostrar": d.get("mostrar") or t["cena"]["mostrar"]})
+            partes.append(f"[[desenho {len(desenhos)}]]")
+        for j, b in enumerate(blocos):
+            if b["t"] == "texto": partes.append(b["html"])
+            elif b["t"] == "eq":
+                prox = next((x for x in blocos[j + 1:] if x["t"] == "eq"), {})
+                partes.append(f"\\[{_sem_marcas(b['tex'], set(prox.get('cancelar', [])))}\\]")
+            elif b["t"] == "alternativa":
+                if not disc: partes.append(f"<b>({b['letra']})</b> {b['html']}")
+            elif b["t"] == "veredito": partes.append(f"<b>{'Verdadeira' if b['ok'] else 'Falsa'}.</b> {b['html']}")
+            elif b["t"] == "citacao": partes.append(f"> {b['html']}")
+            elif b["t"] == "gabarito": partes.append(f"<b>Gabarito: {b['letra']}</b>")
+            elif b["t"] != "fim": raise SystemExit(f"{rot['id']}: bloco desconhecido {b['t']}")
+    sobra = (set(trocas) | set(pedidos)) - usados
+    if sobra: raise SystemExit(f"{rot['id']}: tela inexistente em data/comentadas: {sorted(sobra)}")
+    texto = "\n".join(partes)
+    for s in conf.get("textos", []):
+        if texto.count(s["de"]) != 1: raise SystemExit(f"{rot['id']}: o trecho a trocar não aparece uma única vez: {s['de']}")
+        texto = texto.replace(s["de"], s["para"])
+    return texto, desenhos
+
+
+def conferir(q: dict) -> list[str]:
+    """Erros da comentada de uma questão que tem configuração (usado também por `verificar`)."""
+    conf = config(q["id"])
+    if conf is None: return []
+    f = animacoes.ANIMACOES / f"{q['id']}.json"
+    if not f.exists(): return ["comentada: não há roteiro da resolução animada"]
+    texto, des = montar(json.loads(f.read_text(encoding="utf-8")), conf, q)
+    e = []
+    if texto != q.get("resolucao"): e.append("comentada diferente do roteiro: rode python -m pipeline comentadas gerar")
+    if [(d["arquivo"], d["legenda"]) for d in des] != [(d["arquivo"], d["legenda"]) for d in q.get("desenhos", [])]:
+        e.append("desenhos diferentes da configuração: rode python -m pipeline comentadas gerar")
+    return e
+
+
+_JS = r"""({rot, mostrar}) => {
+  document.documentElement.dataset.theme = "light"; document.body.replaceChildren(); document.body.style.background = "#fff";
+  const w = document.createElement("div"); w.className = "ap"; w.style.cssText = "position:static;display:block;max-width:none;max-height:none;overflow:visible;border:0;box-shadow:none;background:#fff"; document.body.append(w);
+  const s = S("svg", {}, w); s.style.cssText = "display:block;background:#fff;font-family:var(--f-display)";
+  const c = CENAS[rot.cena.modelo](s, rot.cena.parametros || {});
+  const falta = mostrar.filter(k => !c.el[k]); if (falta.length) throw new Error("elemento inexistente: " + falta);
+  Object.entries(c.el).forEach(([k, n]) => { if (mostrar.includes(k)) n.removeAttribute("class"); else n.remove(); });
+  const b = s.getBBox(), m = 10, L = b.width + 2 * m, A = b.height + 2 * m;
+  s.setAttribute("viewBox", [b.x - m, b.y - m, L, A].join(" "));
+  const lp = Math.round(L * ESC), ap = Math.round(A * ESC); s.style.width = lp + "px"; s.style.height = ap + "px"; s.id = "desenho";
+  return [lp, ap];
+}"""
+
+
+def _desenhar(lista: list) -> None:
+    """lista: (roteiro, desenho); grava o PNG e acrescenta largura e altura (px na página)."""
+    from playwright.sync_api import sync_playwright
+    app = (RAIZ / "app" / "index.html").read_text(encoding="utf-8")
+    DESENHOS.mkdir(exist_ok=True)
+    with sync_playwright() as p:
+        nav = p.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"), args=["--no-sandbox"])
+        pg = nav.new_page(viewport={"width": 900, "height": 900}, device_scale_factor=ESCALA_PNG)
+        pg.route("**/*", lambda r: r.fulfill(body=app, content_type="text/html; charset=utf-8") if r.request.url == "http://app.local/" else r.abort())
+        pg.goto("http://app.local/", wait_until="domcontentloaded"); pg.wait_for_timeout(500)
+        for rot, d in lista:
+            d["largura"], d["altura"] = pg.evaluate(_JS.replace("ESC", str(ESCALA_TELA)), {"rot": rot, "mostrar": d["mostrar"]})
+            pg.locator("#desenho").screenshot(path=str(DESENHOS / d["arquivo"]))
+        nav.close()
+
+
+def gerar(filtro: str | None = None):
+    feitas, lista = [], []
+    for _, q in carregar_questoes(filtro):
+        conf = config(q["id"])
+        if conf is None: continue
+        rot = json.loads((animacoes.ANIMACOES / f"{q['id']}.json").read_text(encoding="utf-8"))
+        if animacoes.estado_revisao(rot) != "aprovada":
+            print(f"pulada (resolução animada não aprovada): {q['id']}"); continue
+        texto, des = montar(rot, conf, q)
+        for velho in q.get("desenhos", []): (DESENHOS / velho["arquivo"]).unlink(missing_ok=True)
+        lista += [(rot, d) for d in des]; feitas.append((q, texto, des))
+    if lista: _desenhar(lista)
+    agora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    for q, texto, des in feitas:
+        novos = [{k: d[k] for k in ("arquivo", "legenda", "largura", "altura")} for d in des]
+        if q["resolucao"] != texto or q.get("desenhos", []) != novos: q["atualizadoEm"] = agora
+        nova = {}
+        for k, v in q.items():   # `desenhos` logo depois de `resolucao`
+            if k == "desenhos": continue
+            nova[k] = texto if k == "resolucao" else v
+            if k == "resolucao" and novos: nova["desenhos"] = novos
+        salvar_questao(nova)
+        print(f"{q['id']}: {len(novos)} desenho(s)")
+    print(f"{len(feitas)} resoluções comentadas geradas, {len(lista)} desenhos.")
+
+
+def executar(acao: str, filtro: str | None = None):
+    if acao == "gerar": gerar(filtro); return
+    n = tot = 0
+    for _, q in carregar_questoes(filtro):
+        if config(q["id"]) is None: continue
+        tot += 1
+        for e in conferir(q): print(f"ERRO {q['id']}: {e}"); n += 1
+    print(f"{tot} comentadas conferidas com o roteiro: {n} erro(s).")
+    if n: raise SystemExit(1)

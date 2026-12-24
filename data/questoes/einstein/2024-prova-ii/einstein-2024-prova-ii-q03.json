@@ -25,7 +25,27 @@
       "texto": "<i>m</i><sub>A</sub> = 10 kg; <i>T</i> = 60 N"
     }
   ],
-  "resolucao": "a)\n1. Rompido o fio, sem atrito, a única força que acelera a caixa ao longo da prancha é a componente do peso: <i>a</i> = <i>g</i> · sen θ = 10 · 0,6 = 6 m/s<sup>2</sup>.\n2. A caixa parte do repouso e percorre 6,75 m: \\(d = \\dfrac{at^2}{2} \\Rightarrow 6,75 = \\dfrac{6t^2}{2}\\) ⇒ <i>t</i><sup>2</sup> = 2,25 ⇒ <i>t</i> = 1,5 s.\nb)\n3. O mesmo fio sai da caixa A, passa pela polia fixa no alto da prancha, desce, contorna a polia móvel que sustenta B e sobe até o teto (ponto T). Fio ideal: a tração <i>T</i> é a mesma em todo ele.\n4. Equilíbrio da polia móvel (ideal) com o bloco B: 2<i>T</i> = <i>m</i><sub>B</sub> · <i>g</i> = 12 · 10 = 120 N ⇒ <i>T</i> = 60 N. Essa é a força que o fio exerce no teto.\n5. Equilíbrio da caixa A ao longo da prancha (fio paralelo à prancha): <i>T</i> = <i>m</i><sub>A</sub> · <i>g</i> · sen θ ⇒ 60 = <i>m</i><sub>A</sub> · 10 · 0,6 ⇒ <i>m</i><sub>A</sub> = 10 kg.",
+  "resolucao": "# Item a\n## A aceleração da caixa\n[[desenho 1]]\n<b>1)</b> Sem o fio e sem atrito, só a componente do peso ao longo da prancha acelera a caixa:\n\\[P_{x} = P_{A} \\cdot \\sen \\theta\\]\n\\[F_{R} = P_{x}\\]\n\\[\\cancel{m_{A}}\\, a = \\cancel{m_{A}}\\, g\\, \\sen \\theta\\]\n\\[a = g\\, \\sen \\theta\\]\n\\[a = 10 \\cdot 0,6 = 6\\ \\text{m/s}^{2}\\]\n## O tempo de descida\n<b>2)</b> A caixa parte do repouso e percorre 6,75 m com aceleração constante:\n\\[\\Delta s = v_{0}\\, t + \\dfrac{a\\, t^{2}}{2}\\]\n\\[6,75 = 0 + \\dfrac{6\\, t^{2}}{2}\\]\n\\[6,75 = 3\\, t^{2}\\]\n\\[t^{2} = 2,25\\]\n\\[t = 1,5\\ \\text{s}\\]\n<b>Resposta do item a: 1,5 s.</b>\n# Item b\n## A tração no fio\n[[desenho 2]]\n<b>3)</b> Começamos pela polia que sustenta o bloco B. O fio é um só e é ideal: a tração \\(\\vec{F}_{\\text{tr}}\\) é a mesma em toda a sua extensão, e a polia é puxada para cima pelos dois lados.\n\\[2\\, F_{\\text{tr}} = P_{B}\\]\n\\[2\\, F_{\\text{tr}} = m_{B}\\, g\\]\n\\[2\\, F_{\\text{tr}} = 12 \\cdot 10\\]\n\\[F_{\\text{tr}} = 60\\ \\text{N}\\]\nO fio puxa o teto com essa mesma intensidade: no <b>ponto T</b>, a força é vertical, para baixo, de <b>60 N</b>.\n## A massa da caixa A\n[[desenho 3]]\n<b>4)</b> Ao longo da prancha, a tração equilibra a componente do peso da caixa:\n\\[F_{\\text{tr}} = P_{x}\\]\n\\[F_{\\text{tr}} = m_{A}\\, g\\, \\sen \\theta\\]\n\\[60 = m_{A} \\cdot 10 \\cdot 0,6\\]\n\\[60 = 6\\, m_{A}\\]\n\\[m_{A} = 10\\ \\text{kg}\\]\n<b>Resposta do item b: <i>m</i><sub>A</sub> = 10 kg e força de 60 N no ponto T.</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2024-prova-ii-q03-1.png",
+      "legenda": "Forças na caixa A sem o fio",
+      "largura": 268,
+      "altura": 242
+    },
+    {
+      "arquivo": "einstein-2024-prova-ii-q03-2.png",
+      "legenda": "Trações na polia que sustenta B e no ponto T",
+      "largura": 361,
+      "altura": 364
+    },
+    {
+      "arquivo": "einstein-2024-prova-ii-q03-3.png",
+      "legenda": "Forças na caixa A em equilíbrio",
+      "largura": 355,
+      "altura": 310
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.leis-de-newton.principio-fundamental-da-dinamica",
     "mecanica.estatica.equilibrio-de-ponto-material",
@@ -34,5 +54,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:54:43.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

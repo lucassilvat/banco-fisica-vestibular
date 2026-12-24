@@ -15,7 +15,15 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Os três ramos estão em paralelo com o gerador ideal: cada ramo fica sob 60 V.\n2. Dados nominais de cada lâmpada (\\(i = \\dfrac{P}{U}\\), \\(R = \\dfrac{U}{i}\\)): L<sub>1</sub>: 30 V, \\(i = \\dfrac{1}{3}\\) A, <i>R</i> = 90 Ω. L<sub>2</sub>: 60 V, \\(i = \\dfrac{1}{6}\\) A, <i>R</i> = 360 Ω. L<sub>3</sub>: 20 V, <i>i</i> = 0,5 A, <i>R</i> = 40 Ω.\n3. Contato Z (sem resistor): a lâmpada recebe os 60 V do gerador ⇒ L<sub>2</sub>.\n4. Contato Y (90 Ω em série): com L<sub>1</sub>, <i>R</i><sub>total</sub> = 90 + 90 = 180 Ω, \\(i = \\dfrac{60}{180} = \\dfrac{1}{3}\\) A e a lâmpada fica com \\(90 \\cdot \\dfrac{1}{3} = 30\\) V ⇒ L<sub>1</sub>.\n5. Contato X (40 Ω + 40 Ω = 80 Ω em série): com L<sub>3</sub>, <i>R</i><sub>total</sub> = 80 + 40 = 120 Ω, \\(i = \\dfrac{60}{120} = 0,5\\) A e a lâmpada fica com 40 · 0,5 = 20 V ⇒ L<sub>3</sub>.\n6. L<sub>1</sub>, L<sub>2</sub> e L<sub>3</sub> em Y, Z e X, respectivamente.\nGabarito: B.",
+  "resolucao": "## Os três ramos\n<b>1)</b> Os três ramos estão em <b>paralelo</b> com o gerador ideal: cada um recebe 60 V.\nEm cada ramo, os resistores ficam em série com a lâmpada, e os 60 V se dividem entre eles.\n## O contato Z\n<b>2)</b> O ramo Z não tem resistor. A lâmpada recebe os 60 V inteiros: é a <b>L<sub>2</sub></b> (60 V – 10 W).\n<b>Dica para a prova:</b> só a alternativa B coloca L<sub>2</sub> em Z. A resposta já está definida aqui; o resto é conferência.\n## A corrente nominal de L₁ e L₃\n<b>3)</b> Para funcionar de acordo com os valores nominais, cada lâmpada precisa de uma corrente:\n\\[P = U \\cdot i\\]\nL<sub>1</sub> (30 V – 10 W):\n\\[10 = 30 \\cdot i_{1}\\]\n\\[i_{1} = \\dfrac{1}{3}\\ \\text{A}\\]\nL<sub>3</sub> (20 V – 10 W):\n\\[10 = 20 \\cdot i_{3}\\]\n\\[i_{3} = \\dfrac{1}{2}\\ \\text{A}\\]\n## O contato Y\n<b>4)</b> Testando L<sub>1</sub> em Y: se a lâmpada fica com 30 V, sobram 60 − 30 = 30 V para o resistor de 90 Ω. A corrente no ramo é:\n\\[U = R \\cdot i\\]\n\\[30 = 90 \\cdot i\\]\n\\[i = \\dfrac{1}{3}\\ \\text{A}\\]\nÉ a corrente de que L<sub>1</sub> precisa: ela pode ficar em Y.\n## Por que L₃ não serve em Y\n<b>5)</b> E L<sub>3</sub>, serviria em Y? Se a lâmpada fica com 20 V, sobram 60 − 20 = 40 V para o resistor de 90 Ω:\n\\[U = R \\cdot i\\]\n\\[40 = 90 \\cdot i\\]\n\\[i = \\dfrac{40}{90} \\approx 0,44\\ \\text{A}\\]\nL<sub>3</sub> precisa de 0,5 A: ela <b>não serve</b> em Y. Portanto, L<sub>1</sub> vai em <b>Y</b>.\n## O contato X\n<b>6)</b> Conferindo L<sub>3</sub> em X: se a lâmpada fica com 20 V, sobram 60 − 20 = 40 V para os dois resistores em série, 40 + 40 = 80 Ω:\n\\[U = R \\cdot i\\]\n\\[40 = 80 \\cdot i\\]\n\\[i = \\dfrac{1}{2}\\ \\text{A}\\]\nÉ a corrente de que L<sub>3</sub> precisa. L<sub>3</sub> vai em <b>X</b>.\n## Conclusão\n[[desenho 1]]\nL<sub>1</sub>, L<sub>2</sub> e L<sub>3</sub> devem ser ligadas, respectivamente, em <b>Y</b>, <b>Z</b> e <b>X</b>.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2026-prova-i-q40-1.png",
+      "legenda": "As lâmpadas nos contatos certos, com a tensão em cada trecho",
+      "largura": 400,
+      "altura": 299
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -23,7 +31,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:27.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "vazios"

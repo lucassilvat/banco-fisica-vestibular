@@ -31,6 +31,7 @@ def documento_app(q: dict, reg: dict) -> dict:
     if q.get("versao"): d["versao"] = q["versao"]
     if q.get("tipo") == "discursiva":
         d["tipo"] = "discursiva"; d["respostas"] = q.get("respostas", [])
+    if q.get("desenhos"): d["desenhos"] = q["desenhos"]
     d["origem"] = q["fonte"]["descricao"]
     d["figuras"] = [reg[f]["assetId"] for f in q["figuras"]]
     return d

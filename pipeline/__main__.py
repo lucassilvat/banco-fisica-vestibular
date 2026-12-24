@@ -4,7 +4,7 @@ import hashlib
 import json
 from collections import Counter
 
-from . import animacoes, classificacao, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
+from . import animacoes, classificacao, comentadas, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
 from .comum import DADOS, RAIZ, carregar_questoes, chave_prova
 
 
@@ -77,6 +77,9 @@ def main():
     x = s.add_parser("animacoes", help="resoluções animadas: verificar / preparar lotes / revisoes <arquivo> / resumo")
     x.add_argument("acao", choices=["verificar", "preparar", "revisoes", "resumo"]); x.add_argument("filtro", nargs="?")
     x.set_defaults(f=lambda a: animacoes.executar(a.acao, a.filtro))
+    x = s.add_parser("comentadas", help="resoluções comentadas tiradas das animadas aprovadas: gerar / verificar")
+    x.add_argument("acao", choices=["gerar", "verificar"]); x.add_argument("filtro", nargs="?")
+    x.set_defaults(f=lambda a: comentadas.executar(a.acao, a.filtro))
     x = s.add_parser("classificacao", help="árvore de conteúdos: importar <classificacao> [<classificadores>] (do app de revisão) / resumo")
     x.add_argument("acao", choices=["importar", "resumo"]); x.add_argument("args", nargs="*")
     x.set_defaults(f=lambda a: classificacao.executar(a.acao, a.args))

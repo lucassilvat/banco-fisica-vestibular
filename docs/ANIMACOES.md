@@ -9,7 +9,8 @@
 > e gravar com `python -m pipeline animacoes revisoes <arquivo.json>`. Não produzir animações novas
 > sem novo pedido.
 
-Adicional à resolução comentada (que continua igual): um passo a passo animado, feito para
+Adicional à resolução comentada (que, desde a v3.2.0, é tirada do roteiro da animada, prova a prova: `docs/CRITERIOS.md`,
+"Resolução"): um passo a passo animado, feito para
 o aluno, com os conceitos físicos explícitos. No app, aparece o botão **Resolução animada**
 ao lado de **Ver resolução** nas questões que têm roteiro.
 

@@ -179,6 +179,11 @@ python -m pipeline classificacao importar <classificacao> <classificadores>
 O comando acrescenta à árvore os classificadores que ele criou e grava a classificação nas questões. Os documentos do
 banco podem ficar onde estão.
 
+**Resoluções comentadas tiradas das animadas** (docs/CRITERIOS.md, "Resolução"). Com as animadas da prova aprovadas:
+criar `data/comentadas/<id>.json` de cada questão, rodar `python -m pipeline comentadas gerar <prova>` (precisa de
+`playwright` e de um Chrome), olhar todas no app e na lista .docx, rodar `verificar`, publicar no artefato os PNG de
+`data/desenhos/` como `desenhos/<arquivo>` e gravar `resolucao`, `desenhos` e `atualizadoEm` na coleção `questoes`.
+
 Abra um pull request do ramo para o `main`. O merge é sempre feito pelo Lucas: o Claude
 não envia direto ao `main` nem faz o merge.
 

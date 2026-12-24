@@ -1,0 +1,45 @@
+{
+  "id": "einstein-2025-prova-i-q40",
+  "desenhos": [
+    {
+      "metodo": 1,
+      "tela": 1,
+      "legenda": "O fio inteiro e os três pedaços"
+    },
+    {
+      "metodo": 2,
+      "tela": 3,
+      "legenda": "A corrente em cada ramo do segundo circuito"
+    }
+  ],
+  "trocas": [
+    {
+      "metodo": 2,
+      "tela": 1,
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "<b>1)</b> Como no método 1, cada pedaço tem um terço da resistência do fio inteiro:"
+        },
+        {
+          "t": "eq",
+          "tex": "R' = \\dfrac{R}{3}"
+        }
+      ]
+    },
+    {
+      "metodo": 2,
+      "tela": 2,
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "<b>2)</b> Também como no método 1, a corrente no primeiro circuito é:"
+        },
+        {
+          "t": "eq",
+          "tex": "i_{1} = \\dfrac{U}{R}"
+        }
+      ]
+    }
+  ]
+}

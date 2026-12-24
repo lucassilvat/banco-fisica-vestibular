@@ -14,13 +14,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para um gerador real: <i>U</i> = ε – <i>r</i> · <i>i</i>, em que <i>U</i> é a diferença de potencial entre os polos, ε a força eletromotriz e <i>r</i> a resistência interna.\n2. O clip liga os polos com resistência desprezível: <i>U</i> = <i>R</i><sub>clip</sub> · <i>i</i> ≈ 0.\n3. Com <i>U</i> = 0: \\(i = \\dfrac{\\varepsilon}{r}\\), a maior corrente possível (corrente de curto-circuito). Toda a potência ε · <i>i</i> é dissipada na resistência interna, por isso a pilha esquenta.\n4. A – Incorreta: <i>U</i> = ε só ocorre com a pilha em aberto (<i>i</i> = 0). B – Incorreta: a corrente continua saindo pelo polo positivo; não há inversão. D e E – Incorretas: ε e <i>r</i> são características da pilha e não mudam com o clip.\nGabarito: C.",
+  "resolucao": "## A pilha real\nUma pilha tem força eletromotriz ε e resistência interna <i>r</i>. A diferença de potencial entre os seus polos é:\n\\[U = \\varepsilon - r \\cdot i\\]\nCom os polos sem ligação, <i>i</i> = 0 e <i>U</i> = ε.\n## A pilha com o clip\n[[desenho 1]]\nO clip liga os polos com resistência desprezível. Pela lei de Ohm, a diferença de potencial entre os extremos dele, que são os polos da pilha, é:\n\\[U = R \\cdot i\\]\n\\[U = 0\\]\nLevando à equação da pilha:\n\\[0 = \\varepsilon - r \\cdot i\\]\n\\[i = \\dfrac{\\varepsilon}{r}\\]\nEssa é a <b>corrente de curto-circuito</b>, a maior possível. Toda a energia é dissipada na resistência interna: a pilha esquenta.\n<b>(A)</b> igualou a diferença de potencial entre os extremos da pilha à sua força eletromotriz.\n<b>Falsa.</b> <i>U</i> = ε só acontece com <i>i</i> = 0, isto é, sem nada ligado aos polos. Com o clip, a corrente é máxima.\n<b>(B)</b> inverteu as polaridades da pilha, transformando-a em um receptor elétrico.\n<b>Falsa.</b> A corrente continua saindo pelo polo positivo. A pilha segue funcionando como <b>gerador</b>, com as mesmas polaridades.\n<b>(C)</b> tornou nula a diferença de potencial entre os extremos da pilha.\n<b>Verdadeira.</b> Como a resistência do clip é desprezível, a diferença de potencial entre os extremos da pilha é <b>nula</b>, e a corrente é ε/<i>r</i>.\n<b>(D)</b> diminuiu a resistência interna da pilha a um valor desprezível.\n<b>Falsa.</b> A resistência interna é uma característica da pilha, e o clip não a altera. É nela que a energia é dissipada, por isso a pilha esquenta.\n<b>(E)</b> elevou a força eletromotriz da pilha.\n<b>Falsa.</b> A força eletromotriz também é uma característica da pilha e não depende do que se liga aos polos.\n## Conclusão\nO clip tornou nula a diferença de potencial entre os extremos da pilha.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2023-prova-i-q40-1.png",
+      "legenda": "A pilha real com o clip entre os polos",
+      "largura": 352,
+      "altura": 211
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:23.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "estudantes",

@@ -26,7 +26,15 @@
       "texto": "<i>t</i><sub>D</sub> = 26 s; <i>R</i> = 120 m"
     }
   ],
-  "resolucao": "a)\n1. No trecho BC (de 6 s a 14 s) a velocidade cai de 20 m/s para 10 m/s: \\(a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{10 - 20}{14 - 6} = -\\dfrac{10}{8} = -1,25\\) m/s<sup>2</sup>. Intensidade: 1,25 m/s<sup>2</sup>.\n2. Teorema da energia cinética entre A (20 m/s) e D (10 m/s): \\(\\tau_{\\text{R}} = \\Delta E_{\\text{c}} = \\dfrac{1}{2} \\cdot 1 000 \\cdot (10^2 - 20^2) = 500 \\cdot (-300) = -150 000\\) J.\n3. τ<sub>R</sub> = –1,5 × 10<sup>5</sup> J (trabalho resistente, pois o veículo perdeu energia cinética).\nb)\n4. Trecho AB: velocidade constante de 20 m/s durante 6 s ⇒ <i>L</i> = 20 · 6 = 120 m.\n5. Trecho CD: mesmo comprimento <i>L</i> = 120 m, percorrido a 10 m/s ⇒ \\(\\Delta t = \\dfrac{120}{10} = 12\\) s. Logo <i>t</i><sub>D</sub> = 14 + 12 = 26 s.\n6. Comprimento do arco BC = área sob o gráfico entre 6 s e 14 s (trapézio): \\(s = \\dfrac{20 + 10}{2} \\cdot 8 = 120\\) m.\n7. A figura mostra que o arco BC corresponde a um ângulo central de 60° = \\(\\dfrac{\\pi}{3}\\) rad. Comprimento do arco: \\(s = \\dfrac{\\pi}{3} \\cdot R = \\dfrac{3}{3} \\cdot R = R\\) (com π = 3).\n8. <i>R</i> = 120 m.",
+  "resolucao": "## O movimento\nPelo gráfico, o veículo passa por três etapas:\n<b>AB</b>: velocidade constante de 20 m/s, em linha reta.\n<b>BC</b>: a velocidade diminui de 20 m/s para 10 m/s, na curva.\n<b>CD</b>: velocidade constante de 10 m/s, em linha reta.\n# Item a\n## A aceleração em BC\n<b>1)</b> No trecho BC, entre 6 s e 14 s, a velocidade vai de 20 m/s a 10 m/s:\n\\[a = \\dfrac{\\Delta v}{\\Delta t}\\]\n\\[a = \\dfrac{10 - 20}{14 - 6}\\]\n\\[a = -\\dfrac{10}{8} = -1,25\\ \\text{m/s}^{2}\\]\nO sinal negativo indica que o veículo freia. <b>Intensidade: 1,25 m/s².</b>\n## O trabalho da resultante\n<b>2)</b> Pelo teorema da energia cinética, o trabalho da resultante é a variação da energia cinética entre A (20 m/s) e D (10 m/s):\n\\[\\tau_{R} = \\Delta E_{c}\\]\n\\[\\tau_{R} = \\dfrac{m\\, v_{D}^{2}}{2} - \\dfrac{m\\, v_{A}^{2}}{2}\\]\n\\[\\tau_{R} = \\dfrac{1\\,000 \\cdot 10^{2}}{2} - \\dfrac{1\\,000 \\cdot 20^{2}}{2}\\]\n\\[\\tau_{R} = 50\\,000 - 200\\,000\\]\n\\[\\tau_{R} = -150\\,000\\ \\text{J}\\]\n<b>Resposta do item a: 1,25 m/s² e −1,5 × 10<sup>5</sup> J.</b>\n# Item b\n## O comprimento L\n[[desenho 1]]\n<b>3)</b> A área sob o gráfico <i>v</i> × <i>t</i> é a distância percorrida. De A até B, temos um retângulo:\n\\[L = 20 \\cdot 6\\]\n\\[L = 120\\ \\text{m}\\]\n## O instante em D\n<b>4)</b> O enunciado informa que os trechos AB e CD são retilíneos e têm o mesmo comprimento <i>L</i>. Então, a área sob o gráfico no trecho CD também vale <i>L</i> = 120 m. A velocidade nesse trecho é de 10 m/s:\n\\[L = 10 \\cdot \\Delta t\\]\n\\[120 = 10 \\cdot \\Delta t\\]\n\\[\\Delta t = 12\\ \\text{s}\\]\nO trecho CD começa em 14 s:\n\\[t_{D} = 14 + 12\\]\n\\[t_{D} = 26\\ \\text{s}\\]\n## O comprimento do arco BC\n<b>5)</b> De B até C, a área é um retângulo mais um triângulo:\n\\[A_{1} = 8 \\cdot 10 = 80\\ \\text{m}\\]\n\\[A_{2} = \\dfrac{8 \\cdot 10}{2} = 40\\ \\text{m}\\]\n\\[s_{BC} = 80 + 40\\]\n\\[s_{BC} = 120\\ \\text{m}\\]\n## O raio R\n<b>6)</b> O arco BC corresponde a 60º, que é 1/6 da volta completa (360º):\n\\[s_{BC} = \\dfrac{2 \\pi R}{6}\\]\n\\[120 = \\dfrac{2 \\cdot 3 \\cdot R}{6}\\]\n\\[120 = \\dfrac{\\cancel{6}\\, R}{\\cancel{6}}\\]\n\\[R = 120\\ \\text{m}\\]\n<b>Resposta do item b: <i>t</i><sub>D</sub> = 26 s e <i>R</i> = 120 m.</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2023-prova-ii-q03-1.png",
+      "legenda": "As áreas sob o gráfico são as distâncias percorridas",
+      "largura": 472,
+      "altura": 278
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.graficos",
     "mecanica.cinematica.movimento-uniformemente-variado",
@@ -36,5 +44,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:54:42.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

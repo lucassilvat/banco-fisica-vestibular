@@ -14,14 +14,22 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Massa constante e temperatura constante: transformação isotérmica, <i>pV</i> = constante (lei de Boyle).\n2. <i>P</i><sub>inicial</sub> · <i>V</i><sub>inicial</sub> = <i>P</i><sub>final</sub> · <i>V</i><sub>final</sub> ⇒ 24 · 0,1 = <i>P</i><sub>final</sub> · 0,8.\n3. \\(P_{\\text{final}} = \\dfrac{2,4}{0,8} = 3\\) kPa.\nGabarito: C.",
+  "resolucao": "## A lei dos gases\n[[desenho 1]]\n<b>1)</b> A massa de gás é constante. Entre o início e o fim:\n\\[\\dfrac{P_{i}\\, V_{i}}{T_{i}} = \\dfrac{P_{f}\\, V_{f}}{T_{f}}\\]\nA temperatura também é constante, então ela se cancela:\n\\[\\dfrac{P_{i}\\, V_{i}}{\\cancel{T}} = \\dfrac{P_{f}\\, V_{f}}{\\cancel{T}}\\]\n\\[P_{i}\\, V_{i} = P_{f}\\, V_{f}\\]\n## A pressão final\n<b>2)</b> Substituindo os valores do gráfico, com 0,8 = 8 · 0,1:\n\\[24 \\cdot \\cancel{0,1} = P_{f} \\cdot 8 \\cdot \\cancel{0,1}\\]\n\\[24 = P_{f} \\cdot 8\\]\n\\[P_{f} = 3\\ \\text{kPa}\\]\nO volume ficou 8 vezes maior, e a pressão, 8 vezes menor.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2027-prova-i-q37-1.png",
+      "legenda": "O diagrama com os valores do enunciado",
+      "largura": 466,
+      "altura": 307
+    }
+  ],
   "topicos": [
     "termologia.termodinamica.gases.transformacoes-gasosas",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:29.000Z",
-  "atualizadoEm": "2026-12-24T00:50:00.000Z",
+  "atualizadoEm": "2026-12-24T02:03:04.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "inicial"

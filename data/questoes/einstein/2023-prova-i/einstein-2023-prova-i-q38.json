@@ -14,11 +14,25 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Objeto e imagem no mesmo ponto, com imagem real e invertida do mesmo tamanho: o objeto está no centro de curvatura. Logo <i>R</i> = 40 cm e a distância focal é \\(f = \\dfrac{R}{2} = 20\\) cm.\n2. (Conferindo pela equação de Gauss: \\(\\dfrac{1}{f} = \\dfrac{1}{40} + \\dfrac{1}{40} = \\dfrac{1}{20}\\) ⇒ <i>f</i> = 20 cm.)\n3. Nova posição: <i>p</i> = 10 cm (entre o foco e o vértice). \\(\\dfrac{1}{p′} = \\dfrac{1}{f} - \\dfrac{1}{p} = \\dfrac{1}{20} - \\dfrac{1}{10} = -\\dfrac{1}{20}\\) ⇒ <i>p</i>' = –20 cm.\n4. <i>p</i>' negativo: imagem virtual, atrás do espelho, a 20 cm dele (a situação de um espelho de aumento).\nGabarito: E.",
+  "resolucao": "## A distância focal\n[[desenho 1]]\n<b>1)</b> Na primeira situação, a imagem é invertida: é uma imagem <b>real</b>, na frente do espelho, e <i>p</i>′ > 0.\n<b>Atalho:</b> objeto e imagem estão na mesma posição, têm o mesmo tamanho e a imagem é invertida. Isso só acontece com o objeto no <b>centro de curvatura</b> <i>C</i>. Então:\n\\[R = 40\\ \\text{cm}\\]\n\\[f = \\dfrac{R}{2} = \\dfrac{40}{2}\\]\n\\[f = 20\\ \\text{cm}\\]\nA equação de Gauss confirma:\n\\[p = 40\\ \\text{cm}\\]\n\\[p' = 40\\ \\text{cm}\\]\n\\[\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}\\]\n\\[\\dfrac{1}{f} = \\dfrac{1}{40} + \\dfrac{1}{40}\\]\n\\[\\dfrac{1}{f} = \\dfrac{2}{40} = \\dfrac{1}{20}\\]\n\\[f = 20\\ \\text{cm}\\]\n## A nova posição\n[[desenho 2]]\n<b>2)</b> O espelho é o mesmo, então <i>f</i> = 20 cm. Agora <i>p</i> = 10 cm:\n\\[\\dfrac{1}{20} = \\dfrac{1}{10} + \\dfrac{1}{p'}\\]\n\\[\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{10}\\]\n\\[\\dfrac{1}{p'} = \\dfrac{1 - 2}{20} = -\\dfrac{1}{20}\\]\n\\[p' = -20\\ \\text{cm}\\]\nO sinal negativo indica imagem <b>virtual</b>, atrás do espelho, a 20 cm dele.\nNo desenho, o raio paralelo ao eixo reflete passando por <i>F</i>, e o raio alinhado com <i>C</i> reflete sobre si mesmo. Os prolongamentos dos dois se cruzam atrás do espelho, na imagem.\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2023-prova-i-q38-1.png",
+      "legenda": "Objeto e imagem no centro de curvatura",
+      "largura": 500,
+      "altura": 247
+    },
+    {
+      "arquivo": "einstein-2023-prova-i-q38-2.png",
+      "legenda": "Formação da imagem na nova posição",
+      "largura": 512,
+      "altura": 269
+    }
+  ],
   "topicos": [
     "otica.reflexao.espelhos-esfericos.analise-algebrica-gauss"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:23.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

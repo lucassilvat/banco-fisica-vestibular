@@ -25,12 +25,20 @@
       "texto": "<i>h</i> = 20 m"
     }
   ],
-  "resolucao": "a)\n1. Sem resistência do ar, só o peso realiza trabalho. Pelo teorema da energia cinética: Δ<i>E</i><sub>c</sub> = τ<sub>peso</sub> = <i>mg</i>Δ<i>s</i> = 0,4 · 10 · 11,25 = 45 J.\nb)\n2. Seja <i>v</i><sub>0</sub> a velocidade do vaso diante de João. No trecho até José (MUV com <i>a</i> = <i>g</i>): \\(\\Delta s = v_0 t + \\dfrac{gt^2}{2}\\) ⇒ 11,25 = 0,5<i>v</i><sub>0</sub> + 5 · 0,25 ⇒ 0,5<i>v</i><sub>0</sub> = 10 ⇒ <i>v</i><sub>0</sub> = 20 m/s.\n3. (Conferindo o item a: diante de José, <i>v</i> = 20 + 10 · 0,5 = 25 m/s e \\(\\Delta E_{\\text{c}} = \\dfrac{0,4 \\cdot (25^2 - 20^2)}{2} = 0,2 \\cdot 225 = 45\\) J.)\n4. O vaso partiu do repouso a uma altura <i>h</i> acima de João: <i>v</i><sub>0</sub><sup>2</sup> = 2<i>gh</i> ⇒ \\(h = \\dfrac{400}{20} = 20\\) m.",
+  "resolucao": "# Item a\n## A variação da energia cinética\n<b>1)</b> Sem resistência do ar, só o peso realiza trabalho. Pelo teorema da energia cinética:\n\\[\\Delta E_{c} = \\tau_{P}\\]\n\\[\\Delta E_{c} = m\\, g\\, \\Delta s\\]\n\\[\\Delta E_{c} = 0,4 \\cdot 10 \\cdot 11,25\\]\n\\[\\Delta E_{c} = 45\\ \\text{J}\\]\n<b>Resposta do item a: 45 J.</b>\n# Item b\n## A velocidade diante de João\n[[desenho 1]]\n<b>2)</b> Primeiro, a velocidade <i>v</i><sub>João</sub> ao passar por João. De João até José, o vaso percorre 11,25 m em 0,5 s, com aceleração <i>g</i>:\n\\[\\Delta s = v_{\\text{João}}\\, t + \\dfrac{g\\, t^{2}}{2}\\]\n\\[11,25 = v_{\\text{João}} \\cdot 0,5 + \\dfrac{10 \\cdot 0,5^{2}}{2}\\]\n\\[11,25 = 0,5\\, v_{\\text{João}} + 1,25\\]\n\\[0,5\\, v_{\\text{João}} = 10\\]\n\\[v_{\\text{João}} = 20\\ \\text{m/s}\\]\n## A altura h\n<b>3)</b> Agora, do repouso até João. O vaso cai a altura <i>h</i> e chega a 20 m/s:\n\\[v_{\\text{João}}^{2} = v_{0}^{2} + 2\\, g\\, h\\]\n\\[20^{2} = 0 + 2 \\cdot 10 \\cdot h\\]\n\\[400 = 20\\, h\\]\n\\[h = 20\\ \\text{m}\\]\n<b>Resposta do item b: 20 m.</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2026-prova-ii-q03-1.png",
+      "legenda": "A queda do vaso até João e de João até José",
+      "largura": 399,
+      "altura": 338
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.teoremas.teorema-da-energia-cinetica",
     "mecanica.cinematica.queda-livre"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:54:46.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }

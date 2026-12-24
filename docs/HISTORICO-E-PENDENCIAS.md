@@ -279,9 +279,15 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 63. v3.1.0: pesquisa por conteúdos com E, OU e NÃO combinados, a pedido do Lucas. Há um único grupo OU por pesquisa:
     (A ou B) e C, sem D. Dois grupos OU na mesma pesquisa, (A ou B) e (C ou D), não são possíveis
     (o Lucas preferiu assim, para a tela ficar simples).
+64. v3.2.0: início da reescrita das resoluções comentadas, fiéis às animadas aprovadas, com desenhos estáticos só quando
+    necessários. Piloto com 6 questões do Einstein aprovado pelo Lucas; decisões dele: equações linha por linha, sem repetir
+    no método 2 o que está no método 1, títulos das telas como subtítulos, quantidade de desenhos do piloto. As 30 do
+    Einstein feitas (35 desenhos). Regras em `docs/CRITERIOS.md`, "Resolução".
 
 ## Pendências
 
+- **Resoluções comentadas**: Einstein feito (item 64), à espera da revisão do Lucas nas 24 fora do piloto. As demais provas
+  (616 questões) continuam no formato antigo; seguir prova a prova, conforme ele pedir.
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
   a decidir por ele: energia do fóton e cores.
 - **Resolução animada**: formato aula (item 37); Unesp 2026 aprovada (7 no site público); Unesp 2025

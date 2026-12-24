@@ -5,7 +5,7 @@
 Copia app/index.html, grava questoes.json, classificacao.json (árvore de conteúdos e
 classificação de cada questão), animacoes.json (roteiros das resoluções animadas) (só questões revisadas/publicadas, no mesmo
 formato do banco do app, com as figuras pelo nome do arquivo) e copia as figuras usadas
-para figuras/. O app detecta que está fora do Claude e lê esses arquivos.
+para figuras/ e os desenhos das resoluções comentadas para desenhos/. O app detecta que está fora do Claude e lê esses arquivos.
 A pasta gerada fica fora do git; o GitHub Actions (.github/workflows/pages.yml) a
 gera a cada envio ao ramo main e publica no GitHub Pages.
 """
@@ -15,6 +15,7 @@ from pathlib import Path
 
 from . import animacoes, classificacao
 from .comum import FIGURAS, RAIZ, carregar_questoes
+from .comentadas import DESENHOS
 
 
 CABECALHO = (
@@ -31,6 +32,7 @@ def documento_site(q: dict) -> dict:
     if q.get("versao"): d["versao"] = q["versao"]
     if q.get("tipo") == "discursiva":
         d["tipo"] = "discursiva"; d["respostas"] = q.get("respostas", [])
+    if q.get("desenhos"): d["desenhos"] = q["desenhos"]
     d["origem"] = q["fonte"]["descricao"]
     d["figuras"] = list(q["figuras"])
     return d
@@ -44,6 +46,8 @@ def executar(destino: str = "site", revisao: bool = False):
     for q in qs:
         for f in q["figuras"]:
             shutil.copy(FIGURAS / f, out / "figuras" / f)
+        for d in q.get("desenhos", []):   # desenhos da resolução comentada
+            (out / "desenhos").mkdir(exist_ok=True); shutil.copy(DESENHOS / d["arquivo"], out / "desenhos" / d["arquivo"])
     (out / "questoes.json").write_text(json.dumps([documento_site(q) for q in qs], ensure_ascii=False), encoding="utf-8")
     ids = {q["id"] for q in qs}
     anims = {a["id"]: animacoes.documento_app(a) for a in animacoes.carregar()

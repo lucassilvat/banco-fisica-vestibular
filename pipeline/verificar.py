@@ -21,9 +21,11 @@ from functools import lru_cache
 from .comum import FIG_RE, FIGURAS, RAIZ, STATUS, TIPOS, carregar_questoes, chave_prova, fonte_da_prova, ids_topicos, nos_taxonomia, tipo_questao
 
 MATH_RE = re.compile(r"\\\((.+?)\\\)")
+EQ_RE = re.compile(r"(?m)^\\\[(.+)\\\]$")          # equação em linha própria (só na resolução)
+DES_RE = re.compile(r"(?m)^\[\[desenho (\d+)\]\]$")
 LATEX_CMDS = {
     # estrutura
-    "frac", "dfrac", "tfrac", "sqrt", "vec", "marca", "overrightarrow", "boldsymbol", "text", "mathrm", "mathbf", "textrm", "left", "right",
+    "frac", "dfrac", "tfrac", "sqrt", "vec", "marca", "cancel", "overrightarrow", "boldsymbol", "text", "mathrm", "mathbf", "textrm", "left", "right",
     # letras gregas e símbolos
     "alpha", "beta", "gamma", "delta", "epsilon", "varepsilon", "zeta", "eta", "theta", "iota", "kappa", "lambda",
     "mu", "nu", "xi", "pi", "rho", "sigma", "tau", "phi", "varphi", "chi", "psi", "omega",
@@ -132,7 +134,16 @@ def checar(q: dict, topicos: set) -> tuple[list, list]:
     for r in q.get("respostas", []):
         if re.search(r"&(?:lt|gt|amp|quot|nbsp);", str(r.get("texto", ""))): erros.append("respostas: entidade HTML aparece escrita no app; use o próprio caractere")
     erros += checar_latex(q.get("enunciado", ""), "enunciado")
-    erros += checar_latex(q.get("resolucao", ""), "resolução")
+    res = q.get("resolucao", "")
+    erros += checar_latex(EQ_RE.sub(r"\\(\1\\)", res), "resolução")
+    if re.search(r"\\[\[\]]", EQ_RE.sub(" ", res)): erros.append("resolução: equação \\[...\\] precisa ocupar a linha inteira")
+    des = q.get("desenhos", [])
+    if [int(n) for n in DES_RE.findall(res)] != list(range(1, len(des) + 1)): erros.append(f"marcas [[desenho N]] não batem com {len(des)} desenho(s)")
+    if len(re.findall(r"\[\[", res)) != len(des): erros.append("resolução: marca [[...]] desconhecida ou fora de linha própria")
+    from . import comentadas   # importado aqui: comentadas depende de animacoes, que depende deste módulo
+    for d in des:
+        if not (comentadas.DESENHOS / d["arquivo"]).exists(): erros.append(f"desenho ausente: data/desenhos/{d['arquivo']}")
+    erros += comentadas.conferir(q)
     for r in q.get("respostas", []):
         erros += checar_latex(str(r.get("texto", "")), f"resposta {r.get('item', '')}".strip())
     # fidelidade ao PDF

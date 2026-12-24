@@ -14,12 +14,26 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Engrenagens que se tocam têm a mesma velocidade linear na periferia: <i>f</i><sub>A</sub> · <i>R</i><sub>A</sub> = <i>f</i><sub>B</sub> · <i>R</i><sub>B</sub>. Como o raio é proporcional ao número de dentes <i>N</i>, vale <i>f</i><sub>A</sub> · <i>N</i><sub>A</sub> = <i>f</i><sub>B</sub> · <i>N</i><sub>B</sub>.\n2. Engrenagem 1 (56 dentes, 75 rpm) aciona a engrenagem 2 (14 dentes): \\(f_2 = 75 \\cdot \\dfrac{56}{14} = 300\\) rpm.\n3. A engrenagem 3 está no mesmo eixo da engrenagem 2 (mesma frequência): <i>f</i><sub>3</sub> = 300 rpm.\n4. A engrenagem 3 (28 dentes) aciona a engrenagem 4 (14 dentes): \\(f_4 = 300 \\cdot \\dfrac{28}{14} = 600\\) rpm = 10 Hz.\n5. O pino que move a fita está no eixo da engrenagem 4. Sem escorregamento, a fita tem a velocidade da periferia do pino: <i>v</i> = 2π<i>R</i><i>f</i> = 2 · 3 · 0,05 · 10 = 3,0 m/s.\nGabarito: D.",
+  "resolucao": "## Da engrenagem 1 para a 2\n[[desenho 1]]\n<b>1)</b> As engrenagens 1 e 2 se tocam: no contato, os dentes andam juntos e a velocidade linear é a mesma.\n\\[v_{1} = v_{2}\\]\nNo movimento circular uniforme, a velocidade linear é:\n\\[v = 2\\pi R f\\]\nSubstituindo nos dois lados:\n\\[\\cancel{2\\pi}\\, R_{1} f_{1} = \\cancel{2\\pi}\\, R_{2} f_{2}\\]\n\\[R_{1} f_{1} = R_{2} f_{2}\\]\nO raio é proporcional ao número de dentes <i>N</i>, então podemos trocar <i>R</i> por <i>N</i>:\n\\[N_{1} f_{1} = N_{2} f_{2}\\]\n\\[56 \\cdot 75 = 14 \\cdot f_{2}\\]\n\\[f_{2} = 75 \\cdot \\dfrac{56}{14} = 75 \\cdot 4\\]\n\\[f_{2} = 300\\ \\text{rpm}\\]\n## Da engrenagem 3 para a 4\n<b>2)</b> As engrenagens 2 e 3 estão no <b>mesmo eixo</b>: giram juntas, com a mesma frequência.\n\\[f_{3} = f_{2} = 300\\ \\text{rpm}\\]\nA engrenagem 3 toca a 4. Vale a mesma relação do passo 1: no contato, as velocidades lineares são iguais.\n\\[v_{3} = v_{4}\\]\nLogo, também aqui:\n\\[N_{3} f_{3} = N_{4} f_{4}\\]\n\\[28 \\cdot 300 = 14 \\cdot f_{4}\\]\n\\[f_{4} = 300 \\cdot 2 = 600\\ \\text{rpm}\\]\nEm hertz, dividimos por 60:\n\\[f_{4} = \\dfrac{600}{60} = 10\\ \\text{Hz}\\]\n## A velocidade da fita\n[[desenho 2]]\n<b>3)</b> O pino que move a fita está no eixo da engrenagem 4 e gira com 10 Hz. Sem escorregar, a fita tem a velocidade da borda do pino, de raio 5 cm = 0,05 m:\n\\[v = 2\\pi R f\\]\n\\[v = 2 \\cdot 3 \\cdot 0,05 \\cdot 10\\]\n\\[v = 3,0\\ \\text{m/s}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "einstein-2024-prova-i-q36-1.png",
+      "legenda": "As engrenagens vistas de frente: 2 e 3 estão no mesmo eixo",
+      "largura": 452,
+      "altura": 271
+    },
+    {
+      "arquivo": "einstein-2024-prova-i-q36-2.png",
+      "legenda": "O pino gira com a engrenagem 4 e move a fita",
+      "largura": 447,
+      "altura": 262
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.transmissao-de-movimento-circular-uniforme",
     "mecanica.cinematica.movimento-circular-uniforme"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-10T16:52:24.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:03:04.000Z"
 }
