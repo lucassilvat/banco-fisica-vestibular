@@ -58,6 +58,9 @@ body.anim-foco #toggleFilters { display: inline-flex !important; }
 body.anim-foco .res-wrap { max-width: none; }
 body.anim-foco .res-wrap > :not(.ap) { max-width: 75ch; }
 aside#filters { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); overflow: auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); }
+/* Em uma coluna só, os filtros ficam acima da questão e rolam com a página; presos no alto, a questão passava por trás deles. */
+@media (max-width: 860px) { aside#filters { position: relative; top: auto; } }
+body.anim-foco aside#filters { position: relative; top: auto; }
 .f-head { padding: 14px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
 .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; }
 .field { width: 100%; border: 1px solid var(--line); background: var(--bg); border-radius: var(--r); padding: 8px 10px; }

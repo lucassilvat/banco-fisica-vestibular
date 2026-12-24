@@ -277,7 +277,8 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     Termodinâmica; Força Elástica em Dinâmica; Tensão Superficial em Fluidos; grande área Fundamentos, com Análise
     Dimensional, Vetores, Análise de gráficos e Método Científico/História da Ciência; Equilíbrio de ponto material em Estática.
 63. v3.1.0: pesquisa por conteúdos com E, OU e NÃO combinados, a pedido do Lucas. Há um único grupo OU por pesquisa:
-    (A ou B) e C, sem D. Dois grupos OU na mesma pesquisa, (A ou B) e (C ou D), não são possíveis.
+    (A ou B) e C, sem D. Dois grupos OU na mesma pesquisa, (A ou B) e (C ou D), não são possíveis
+    (o Lucas preferiu assim, para a tela ficar simples).
 
 ## Pendências
 

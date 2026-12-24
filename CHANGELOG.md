@@ -12,6 +12,8 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 - Acima da questão, a pesquisa aparece por extenso com o número de questões, e a operação de cada conteúdo pode ser
   trocada ali mesmo. O número ao lado de cada item da árvore acompanha a operação escolhida.
 - Filtros salvos no navegador antes desta versão continuam valendo, como interseção (E).
+- Celular (e resolução animada aberta com os filtros reabertos): a coluna de filtros rola com a página; antes ficava presa
+  no alto e a questão aparecia por trás dela.
 
 ## v3.0.0 — 2026-12-23
 
