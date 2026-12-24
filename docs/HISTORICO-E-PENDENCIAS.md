@@ -275,7 +275,7 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     em qualquer ponto da árvore; o pipeline importa (`classificacao importar`). Ajustes dele no mesmo dia: Medidores,
     Geradores, Receptores e Kirchhoff direto em Eletrodinâmica; leis da Termodinâmica e máquinas térmicas direto em
     Termodinâmica; Força Elástica em Dinâmica; Tensão Superficial em Fluidos; grande área Fundamentos, com Análise
-    Dimensional e Vetores.
+    Dimensional, Vetores, Análise de gráficos e Método Científico; Equilíbrio de ponto material em Estática.
 
 ## Pendências
 

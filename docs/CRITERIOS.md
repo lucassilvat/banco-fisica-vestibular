@@ -94,7 +94,8 @@ Regras dele:
 
 Convenções usadas na classificação de dezembro de 2026:
 
-- Equilíbrio de um ponto material (resultante nula) → Princípio da Inércia; corpo extenso → Torque e Equilíbrio.
+- Corpo em repouso ou na iminência de se mover, com resultante nula → Equilíbrio de ponto material; em movimento com velocidade
+  constante → Princípio da Inércia; corpo extenso → Torque e Equilíbrio de corpos extensos. Corpo que só flutua (E = P) → Empuxo.
 - Potência e energia de aparelho elétrico → Potência Elétrica; as demais → Energia › Potência.
 - Velocidade média pedida ou dada como média → Velocidade escalar média; velocidade constante → Movimento Uniforme;
   composição de velocidades → Cinemática Vetorial.
@@ -104,6 +105,11 @@ Convenções usadas na classificação de dezembro de 2026:
 - Força Elástica: quando a lei de Hooke é usada. Se só entra a energia armazenada, → Energia potencial elástica.
 - Vetores (Fundamentos): quando é preciso somar ou decompor vetores (forças, velocidades, campos, quantidades de movimento)
   ou achar o ângulo entre eles. Não entra só por equilibrar forças numa reta (T = P) nem só pela regra da mão direita.
+- Análise de gráficos (Fundamentos): quando é preciso ler, interpretar ou escolher um gráfico, de qualquer conteúdo. Soma-se aos
+  itens específicos (Gráficos da Cinemática e da Dinâmica, Diagramas de energia, Diagramas de fases). Não entra quando o texto
+  já dá tudo o que o gráfico mostra, nem para tabela, mapa ou desenho de trajetória.
+- Método Científico (Fundamentos): quando se cobra a relação entre hipótese, teoria, modelo e experimento. Não entra só por
+  haver um experimento ou um cientista no enunciado.
 - Análise Dimensional (Fundamentos): quando se pede a unidade ou a dimensão de uma grandeza. Converter unidades não conta.
 - Sem lugar na árvore, no nível mais próximo: energia do fóton (E = hf) → Moderna; cor de objetos → Ótica › Reflexão.
   O que não cabe em nenhuma área → Outros.
