@@ -2193,7 +2193,7 @@ function formaDiag(g, f) {
       return a;
     }
     case "vetor": return pintaVec(sVec(g, f.letra, f.sub || "", "t-b").move(f.x, f.y, f.ancora || "middle"), cor || "var(--ink)");
-    case "texto": { const t = sRich(g, f.x, f.y, f.txt, (f.negrito ? "t-b" : "") + (f.mudo ? " t-mute" : ""), f.ancora || "middle"); if (cor) t.style.fill = cor; if (f.tam) t.style.fontSize = f.tam + "px"; return t; }
+    case "texto": { const t = sRich(g, f.x, f.y, f.txt, (f.negrito ? "t-b" : "") + (f.mudo ? " t-mute" : ""), f.ancora || "middle"); if (cor) t.style.fill = cor; if (f.cor === "papel" || f.cor === "#ffffff") t.style.stroke = "none"; /* o contorno da cor do papel borraria o texto branco */ if (f.tam) t.style.fontSize = f.tam + "px"; return t; }
     case "rotulo": return sPill(g, f.x, f.y, f.txt, cor || "var(--ink)");
     case "angulo": { sWedge(g, f.centro[0], f.centro[1], f.r || 36, f.de, f.ate, cor || "var(--mark)"); if (f.rotulo) { const m = (f.de + f.ate) / 2 * Math.PI / 180, rr = (f.r || 36) + (f.dist || 24); sPill(g, f.centro[0] + rr * Math.cos(m), f.centro[1] + rr * Math.sin(m), f.rotulo, f.cor_rotulo ? corD(f.cor_rotulo) : "var(--ink)"); } return g; }
     case "cota": {

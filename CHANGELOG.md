@@ -4,6 +4,27 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.5.2 — 2026-12-24
+
+- **As 16 animadas da v3.5.1 foram revistas e aprovadas pelo Lucas.** Com isso, as comentadas ganham os desenhos que tinham
+  ficado de fora: Fuvest 2026 Q72, 2019 Q18 (distâncias), 2022 Q55 e Unesp 2017 Q79 (lançamento e topo).
+- **Fuvest 2022 Q55**: a leitura do gráfico passa de 0,4 V e 0,5 A para 0,2 V e 0,25 A, ponto exato da grade, na animada e na
+  comentada (mesmo resultado, 0,8 Ω). A animada foi revista e aprovada pelo Lucas.
+- **Figuras recortadas de novo do PDF da prova**: Fuvest 2020 Q77, alternativa (A) (faltava o índice de F_B); Unicamp 2026 Q13,
+  figuras 3 e 4 (faltavam o fim do "120" e, na 3, o rótulo do eixo do tempo).
+- **Figuras sem restos de texto na borda**: ENEM 2023 Q91, Fuvest 2020 Q08 (figura 5), Unesp 2024 Q82 e Unicamp 2024 Q40.
+
+## v3.5.1 — 2026-12-24
+
+- **Desenhos de 16 resoluções animadas corrigidos**, com o aval do Lucas; as 16 voltam à revisão dele e só retornam ao site
+  quando forem aprovadas. Textos e equações não mudaram.
+  - Fuvest 2022 Q55: curva medida na figura da prova (termina em 0,92 V). Fuvest 2026 Q72: água em cima e pó embaixo no
+    filtro, com H e D medidos a partir do vértice. Fuvest 2019 Q18: r₁, r₂ e r₃ sobre os segmentos que saem de q. Fuvest 2019
+    Q19: seta sobre o segundo raio. Unesp 2017 Q79: vₓ do mesmo tamanho no lançamento e no topo.
+  - Texto branco sem o contorno que o borrava (mudança no player): ENEM 2016 Q64, 2020 Q113, 2022 Q119, 2022 Q126, 2023 Q114,
+    2025 Q118, 2026 Q116, Fuvest 2021 Q52, 2022 Q52, Unesp 2019 Q77 e Q82.
+- **Figuras da prova sem restos de texto na borda**: Fuvest 2016 Q32, 2020 Q76, 2020 Q77 (figuras 1, 2, 4 e 5) e 2022 Q55.
+
 ## v3.5.0 — 2026-12-24
 
 - **Resoluções comentadas do ENEM, da Fuvest e da Unesp reescritas** (415 questões, 2016 a 2027), no mesmo processo: 165 do
