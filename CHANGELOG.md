@@ -4,6 +4,19 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.6.0 — 2026-12-24
+
+- **Lista em quatro formatos**, à escolha em "Minha lista": Word (.docx), PDF, Google Docs (.docx, com o passo a passo para abrir
+  no Drive) e LibreOffice (.odt).
+- **O que incluir**: gabarito e resolução comentada, cada um por sua conta. Sem o gabarito, a resolução sai sem a linha
+  "Gabarito: X". Só com o gabarito, ao final do documento, ele vem num quadro (discursivas: as respostas por item).
+- **Onde colocar**: ao final de cada questão ou ao final do documento. A escolha fica guardada no navegador; o padrão é o de
+  antes (Word, com gabarito e resolução ao final do documento).
+- A letra da alternativa que é só uma figura não se separa mais da figura na quebra de página.
+- Código: a exportação saiu de `app/index.html` para `app/exportar.js`, com o conteúdo montado uma vez só e um escritor por
+  formato. PDF desenhado no navegador (texto selecionável e equações vetoriais), com fontes em `app/fontes/pdf/`.
+- Limite: o app no Claude não baixa .odt; lá ele vem dentro de um .zip. No site vem direto.
+
 ## v3.5.2 — 2026-12-24
 
 - **As 16 animadas da v3.5.1 foram revistas e aprovadas pelo Lucas.** Com isso, as comentadas ganham os desenhos que tinham

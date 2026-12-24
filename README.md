@@ -2,7 +2,7 @@
 
 Banco de questões de Física de vestibulares brasileiros, com enunciados transcritos
 literalmente das provas oficiais, resolução comentada, classificação numa árvore de conteúdos e
-exportação de listas de exercícios (.docx, abre no Word e no Google Docs).
+exportação de listas de exercícios (Word, PDF, Google Docs e LibreOffice).
 
 **Situação atual (v2.7.0):** 608 questões: 116 da Unicamp (1ª fase, 2016 a 2027, incluindo
 as duas provas de 2021), 149 da Fuvest (1ª fase, 2016 a 2027), 94 da Unesp (1ª fase,
@@ -14,7 +14,8 @@ Todas passam na verificação automática.
 ## Estrutura
 
 ```
-app/index.html            app publicado como artefato do Claude (consulta, filtros, lista .docx)
+app/index.html            app publicado como artefato do Claude (consulta, filtros, lista)
+app/exportar.js           formatos da lista: .docx, .odt e .pdf (fontes do PDF em app/fontes/pdf)
 data/questoes/            uma questão por arquivo JSON: a fonte da verdade
 data/figuras/             figuras recortadas dos cadernos (PNG, 200 dpi)
 data/taxonomia.json       árvore de conteúdos (9 grandes áreas)
@@ -55,7 +56,7 @@ listados em `data/fontes/manifesto.json` (o sha256 garante que é o mesmo arquiv
   Para mudar o app, edite o arquivo e publique de novo no mesmo artefato.
 - **Site estático (GitHub Pages)**: `python -m pipeline site` gera a pasta `site/` com o app,
   `questoes.json` e as figuras. Fora do Claude, o app lê esses arquivos e baixa a lista
-  .docx direto pelo navegador. O workflow `.github/workflows/pages.yml` gera e publica o
+  direto pelo navegador. O workflow `.github/workflows/pages.yml` gera e publica o
   site a cada envio ao ramo `main`.
 
 Teste local do site: `python -m pipeline site && python -m http.server -d site`, e abra

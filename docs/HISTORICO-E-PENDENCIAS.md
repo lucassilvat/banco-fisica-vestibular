@@ -293,6 +293,9 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 68. v3.5.1: desenhos de 16 animadas aprovadas corrigidos e 7 figuras da prova recortadas de novo, com o aval do Lucas.
 69. v3.5.2: as 16 aprovadas pelo Lucas; leitura da Fuvest 2022 Q55 trocada (também aprovada) e mais 7 figuras recortadas, 3 delas do PDF
     enviado por ele (Fuvest 2020 e Unicamp 2026).
+70. v3.6.0: exportação da lista em Word, PDF, Google Docs e LibreOffice, com gabarito e resolução opcionais e posição à escolha (ao
+    final de cada questão ou do documento), a pedido do Lucas. Uma só posição vale para os dois. "Google Docs" é um .docx com o
+    passo a passo para abrir no Drive: criar o documento direto na conta do usuário exigiria login do Google no site.
 
 ## Pendências
 

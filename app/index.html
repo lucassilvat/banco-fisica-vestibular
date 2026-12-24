@@ -176,16 +176,32 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 
 /* painel da lista */
 .overlay { position: fixed; inset: 0; background: rgba(10, 14, 20, .5); display: flex; justify-content: flex-end; z-index: 20; }
-.panel { background: var(--paper); width: min(100%, 460px); height: 100%; display: grid; grid-template-rows: auto auto 1fr auto; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.panel { background: var(--paper); width: min(100%, 460px); height: 100%; overflow: auto; display: grid; grid-template-rows: auto auto minmax(96px, 1fr) auto; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 .panel header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-bottom: 1px solid var(--line); gap: 10px; }
 .panel h2 { margin: 0; font-size: 1.1rem; }
 .panel .opts { padding: 12px 16px; display: grid; gap: 8px; border-bottom: 1px solid var(--line); }
-.panel ol { margin: 0; padding: 8px 16px 8px 36px; overflow: auto; display: grid; gap: 6px; align-content: start; }
+.panel #listItems { margin: 0; padding: 8px 16px 8px 36px; overflow: auto; display: grid; gap: 6px; align-content: start; }
 .panel li { font-size: 0.9rem; }
 .panel li .row { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
 .panel li button { border: 0; background: transparent; color: var(--danger); font-size: 0.82rem; }
 .panel footer { padding: 14px 16px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
 .note { font-size: 0.82rem; color: var(--muted); margin: 0; }
+/* opções do arquivo: formato, o que incluir e onde */
+.exp { display: grid; gap: 6px; }
+.exp .label { margin-top: 4px; }
+.exp-fmt { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.exp-fmt button, .exp-lug button { border: 1px solid var(--line); background: var(--paper); border-radius: var(--r); padding: 6px 4px; min-height: 44px; display: grid; align-content: center; justify-items: center; line-height: 1.25; font-size: 0.86rem; font-weight: 600; }
+.exp-fmt button span { font-family: var(--f-mono); font-size: 0.72rem; font-weight: 400; color: var(--muted); }
+.exp-lug { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.exp-fmt button:hover, .exp-lug button:hover { border-color: var(--accent); }
+.exp button[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent); }
+.exp-inc { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.exp-inc label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 0.92rem; cursor: pointer; }
+.exp-inc input { width: 18px; height: 18px; accent-color: var(--accent); margin: 0; }
+.exp-google { font-size: 0.86rem; background: var(--soft); border-radius: var(--r); padding: 10px 14px; }
+.exp-google ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.exp-google a { color: var(--accent); }
+@media (max-width: 380px) { .exp-fmt { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: var(--r); font-size: 0.9rem; z-index: 30; max-width: calc(100% - 32px); }
 /* ---------- resolução animada (player) ---------- */
 :root { --anim-acel: #7a45c9; --anim-luz: #f6c344; --anim-fio: #3a4452; }
@@ -359,14 +375,24 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
     </div>
     <ol id="listItems"></ol>
     <footer>
-      <button class="btn primary" type="button" id="exportBtn">Baixar lista (.docx)</button>
-      <p class="note" id="exportNote">Abre no Google Docs (Arquivo › Abrir › Fazer upload) e no Word. As questões vêm primeiro; gabarito e resoluções ficam ao final.</p>
+      <div class="exp" id="expOps"></div>
+      <button class="btn primary" type="button" id="exportBtn">Baixar lista</button>
+      <p class="note" id="exportNote"></p>
+      <div class="exp-google" id="expGoogle" hidden>
+        <b>Para abrir no Google Docs</b>
+        <ol>
+          <li>Abra o <a href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Google Drive</a> e arraste o arquivo baixado para lá (ou Novo › Upload de arquivo).</li>
+          <li>Clique no arquivo com o botão direito: Abrir com › Documentos Google.</li>
+          <li>Se aparecer “.DOCX” ao lado do título, escolha Arquivo › Salvar como Documento Google.</li>
+        </ol>
+      </div>
       <button class="btn ghost" type="button" id="clearList">Esvaziar lista</button>
     </footer>
   </section>
 </div>
 <div class="toast" id="toast" hidden></div>
 
+<script src="exportar.js"></script>
 <script>
 /* Resoluções animadas (v2.14.0): o site público (GitHub Pages) só recebe em animacoes.json as
    aprovadas pelo Lucas; no app do Claude (modo revisão, só o dono) aparecem todas, com a
@@ -996,107 +1022,51 @@ function renderPanel() {
   if (!items.length) ol.append(el("p", { class: "note", text: "Nenhuma questão selecionada. Use “Adicionar à lista” em cada questão." }));
   items.forEach(q => ol.append(el("li", {}, el("div", { class: "row" }, el("span", { text: label(q) }), el("button", { type: "button", text: "Remover", onclick: () => { toggleList(q._id, false); renderPanel(); renderViewer(); } })))));
   $("exportBtn").disabled = !items.length;
-  $("exportBtn").hidden = state.downloads === null && state.ready;
-  if (state.downloads === null && state.ready) $("exportNote").textContent = "O download de arquivos não está disponível nesta visualização.";
+  renderExp();
+}
+/* ---------- opções do arquivo (v3.6.0) ----------
+   A montagem da lista e os formatos ficam em exportar.js. A escolha fica guardada no navegador. */
+state.exp = { formato: "docx", gabarito: true, resolucao: true, lugar: "documento", ...load("bfv-exportar", {}) };
+function mudarExp(m, foco) { Object.assign(state.exp, m); store("bfv-exportar", state.exp); $("expGoogle").hidden = true; renderExp(); const b = $(foco); if (b) b.focus(); }
+function renderExp() {
+  const o = state.exp, semDownload = state.downloads === null && state.ready;
+  if (!EXP_FORMATOS[o.formato]) o.formato = "docx";
+  const f = EXP_FORMATOS[o.formato], grupo = (id, titulo, classe, ...kids) => [el("div", { class: "label", id, text: titulo }), el("div", { class: classe, role: "group", "aria-labelledby": id }, ...kids)];
+  const caixa = (k, nome) => { const i = el("input", { type: "checkbox", id: "exp-" + k, onchange: e => mudarExp({ [k]: e.target.checked }, "exp-" + k) }); i.checked = o[k]; return el("label", { for: "exp-" + k }, i, nome); };
+  const lugar = (k, nome) => el("button", { type: "button", id: "exp-lug-" + k, "aria-pressed": String(o.lugar === k), text: nome, onclick: () => mudarExp({ lugar: k }, "exp-lug-" + k) });
+  const oQue = [o.gabarito ? "gabarito" : "", o.resolucao ? "resolução" : ""].filter(Boolean).join(" e ");
+  $("expOps").replaceChildren(
+    ...grupo("expFmtL", "Formato do arquivo", "exp-fmt", ...Object.entries(EXP_FORMATOS).map(([k, x]) => el("button", { type: "button", id: "exp-fmt-" + k, "aria-pressed": String(o.formato === k), onclick: () => mudarExp({ formato: k }, "exp-fmt-" + k) }, x.nome, el("span", { text: x.sub })))),
+    ...grupo("expIncL", "Incluir na lista", "exp-inc", caixa("gabarito", "Gabarito"), caixa("resolucao", "Resolução comentada")),
+    ...(oQue ? grupo("expLugL", `Onde colocar ${o.gabarito && o.resolucao ? "o gabarito e a resolução" : o.gabarito ? "o gabarito" : "a resolução"}`, "exp-lug", lugar("questao", "Ao final de cada questão"), lugar("documento", "Ao final do documento")) : []));
+  $("expOps").hidden = $("exportBtn").hidden = semDownload;
+  if (!$("exportBtn").dataset.gerando) $("exportBtn").textContent = `Baixar lista (${f.nome})`;
+  $("exportNote").textContent = semDownload ? "O download de arquivos não está disponível nesta visualização."
+    : f.nota + (o.formato === "odt" && !STATIC ? " Aqui no app do Claude ele vem dentro de um .zip, porque o app não baixa .odt; no site dos alunos vem direto." : "");
 }
 
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 3200); }
 function renderAll() { state.fixa = null; renderPills(); renderAreas(); renderViewer(); }
 
-/* ---------- exportação .docx (WordprocessingML) ---------- */
-const xesc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-function runsFromMarkup(text, base = {}) {
-  // converte <i>, <b>, <u>, <sub>, <sup> em runs do Word e \( ... \) em equação do Word (OMML)
-  const out = []; const st = { ...base }; const re = /<(\/?)(i|b|u|sub|sup)>|\\\((.+?)\\\)/g; let last = 0, m;
-  const push = t => { if (!t) return; const pr = [st.b ? "<w:b/>" : "", st.i ? "<w:i/>" : "", st.u ? '<w:u w:val="single"/>' : "", st.sub ? '<w:vertAlign w:val="subscript"/>' : st.sup ? '<w:vertAlign w:val="superscript"/>' : "", st.size ? `<w:sz w:val="${st.size}"/>` : ""].join("");
-    t.split("\n").forEach((seg, k) => { if (k) out.push("<w:r><w:br/></w:r>"); if (seg) out.push(`<w:r>${pr ? `<w:rPr>${pr}</w:rPr>` : ""}<w:t xml:space="preserve">${xesc(seg)}</w:t></w:r>`); }); };
-  while ((m = re.exec(text))) {
-    push(text.slice(last, m.index)); last = re.lastIndex;
-    if (m[3] == null) { st[m[2]] = !m[1]; continue; }
-    try { out.push(`<m:oMath>${texToOMML(parseTex(m[3]))}</m:oMath>`); } catch (e) { push(m[0]); }
-  }
-  push(text.slice(last)); return out.join("");
-}
-// equação sozinha na linha: oMathPara, para o Word desenhar as frações em tamanho cheio
-const eqPara = tex => { try { return `<m:oMathPara><m:oMathParaPr><m:jc m:val="left"/></m:oMathParaPr><m:oMath>${texToOMML(parseTex(tex))}</m:oMath></m:oMathPara>`; } catch (e) { return runsFromMarkup(tex); } };
-const para = (runs, opts = "") => `<w:p>${opts ? `<w:pPr>${opts}</w:pPr>` : ""}${runs}</w:p>`;
-function imgPara(rid, n, wpx, hpx, opts = "", nome = "Figura " + n) {
-  const maxW = 5486400; let cx = Math.round(wpx * 9525 * 0.75), cy = Math.round(hpx * 9525 * 0.75);
-  if (cx > maxW) { cy = Math.round(cy * maxW / cx); cx = maxW; }
-  return `<w:p>${opts ? `<w:pPr>${opts}</w:pPr>` : ""}<w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${n}" name="${xesc(nome)}" descr="${xesc(nome)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="fig${n}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
-}
-async function imgInfo(id) {
-  const r = await fetch(figUrl(id)); if (!r.ok) throw new Error("figura");
-  const buf = await r.arrayBuffer();
-  const dims = await new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok([im.naturalWidth, im.naturalHeight]); im.onerror = bad; im.src = URL.createObjectURL(new Blob([buf])); });
-  return { buf, w: dims[0] / 2.1, h: dims[1] / 2.1 }; // figuras recortadas a ~200 dpi
-}
-async function buildDocx(items, title) {
-  const zip = new JSZip(); const rels = []; let body = ""; let n = 0;
-  body += para(runsFromMarkup(title, { b: true, size: 32 }), '<w:jc w:val="center"/><w:spacing w:after="240"/>');
-  for (let k = 0; k < items.length; k++) {
-    const q = items[k];
-    body += para(runsFromMarkup(`Questão ${k + 1}`, { b: true, size: 26 }) + runsFromMarkup(`  (${q.banca} ${anoKey(q)})`, { size: 20 }), '<w:spacing w:before="320" w:after="120"/><w:keepNext/>');
-    const parts = String(q.enunciado).split(FIG_RE);
-    for (let i = 0; i < parts.length; i++) {
-      if (i % 2 === 0) { parts[i].split(/\n{2,}/).forEach(p => { if (p.trim()) body += para(runsFromMarkup(p), '<w:spacing w:after="120"/>'); }); }
-      else {
-        const id = (q.figuras || [])[parseInt(parts[i], 10) - 1]; if (!id) continue;
-        const info = await imgInfo(id); n++; const rid = "rIdImg" + n;
-        zip.file(`word/media/fig${n}.png`, info.buf); rels.push(`<Relationship Id="${rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig${n}.png"/>`);
-        body += imgPara(rid, n, info.w, info.h);
-      }
-    }
-  }
-  body += `<w:p><w:r><w:br w:type="page"/></w:r></w:p>`;
-  body += para(runsFromMarkup("Gabarito e resoluções", { b: true, size: 30 }), '<w:spacing w:after="240"/>');
-  for (let k = 0; k < items.length; k++) {
-    const q = items[k], disc = tipoQ(q) === "discursiva";
-    body += para(runsFromMarkup(`Questão ${k + 1}`, { b: true, size: 24 }) + runsFromMarkup(`  (${[`${q.banca} ${anoKey(q)}`, q.fase].filter(Boolean).join(", ")}, questão ${q.numero})` + (disc ? "" : `  ·  Gabarito: ${q.gabarito || "—"}`), { size: 20 }), '<w:spacing w:before="240" w:after="80"/><w:keepNext/>');
-    if (disc) (q.respostas || []).forEach((x, j) => { body += para(runsFromMarkup(j ? "" : "Resposta" + (q.respostas.length > 1 ? "s" : "") + ": ", { b: true }) + runsFromMarkup((x.item ? x.item + ") " : "") + x.texto), '<w:spacing w:after="60"/><w:keepNext/>'); });
-    const linhas = linhasRes(q), rica = resEstruturada(q);
-    for (let i = 0; i < linhas.length; i++) {
-      const { t, v } = linhas[i], prox = (linhas[i + 1] || {}).t;
-      if (t === "secao") body += para(runsFromMarkup(v, { b: true, size: 24 }), '<w:keepNext/><w:pBdr><w:bottom w:val="single" w:sz="4" w:space="2" w:color="BFC6D0"/></w:pBdr><w:spacing w:before="200" w:after="80"/>');
-      else if (t === "sub") body += para(runsFromMarkup(v, { b: true }), '<w:keepNext/><w:spacing w:before="140" w:after="60"/>');
-      else if (t === "eq") body += para(eqPara(v), `${prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="${prox === "eq" ? 40 : 100}"/><w:ind w:left="400"/>`);
-      else if (t === "cit") body += para(runsFromMarkup(v, { i: true }), '<w:spacing w:after="60"/><w:ind w:left="400"/>');
-      else if (t === "des") {
-        if (!v) continue;
-        const r = await fetch(desUrl(v.arquivo)); if (!r.ok) throw new Error("desenho"); n++; const rid = "rIdImg" + n;
-        zip.file(`word/media/fig${n}.png`, await r.arrayBuffer()); rels.push(`<Relationship Id="${rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/fig${n}.png"/>`);
-        const f = Math.min(1.2, 640 / v.largura, 400 / v.altura); // no papel: letras de uns 8 pt, até uns 12 cm de largura
-        body += imgPara(rid, n, v.largura * f, v.altura * f, '<w:keepNext/><w:spacing w:before="60" w:after="20"/><w:jc w:val="center"/>', v.legenda);
-        body += para(runsFromMarkup(v.legenda, { size: 18 }), '<w:spacing w:after="100"/><w:jc w:val="center"/>');
-      } else if (rica && ALT_RE.test(v)) body += para(runsFromMarkup(v), '<w:keepNext/><w:spacing w:before="140" w:after="40"/>');
-      else body += para(runsFromMarkup(v), `${rica && prox === "eq" ? "<w:keepNext/>" : ""}<w:spacing w:after="60"/>`);
-    }
-  }
-  body += para(runsFromMarkup("Fontes: " + [...new Set(items.map(q => q.origem).filter(Boolean))].join("; "), { size: 18 }), '<w:spacing w:before="360"/>');
-  const doc = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>`;
-  const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial" w:eastAsia="Arial"/><w:sz w:val="22"/><w:lang w:val="pt-BR"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="80" w:line="276" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>`;
-  zip.file("[Content_Types].xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>`);
-  zip.file("_rels/.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`);
-  zip.file("word/_rels/document.xml.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>${rels.join("")}</Relationships>`);
-  zip.file("word/document.xml", doc); zip.file("word/styles.xml", styles);
-  return zip.generateAsync({ type: "uint8array", compression: "DEFLATE" });
-}
-
+/* ---------- baixar a lista (conteúdo e formatos em exportar.js) ---------- */
 $("exportBtn").addEventListener("click", async () => {
   const byId = new Map(state.qs.map(q => [q._id, q]));
   const items = state.list.map(id => byId.get(id)).filter(Boolean);
   if (!items.length || !state.downloads) return;
-  const b = $("exportBtn"); b.disabled = true; b.textContent = "Gerando arquivo…";
+  const b = $("exportBtn"), op = { ...state.exp }, f = EXP_FORMATOS[op.formato]; b.disabled = true; b.dataset.gerando = "1"; b.textContent = "Gerando arquivo…";
+  $("expGoogle").hidden = true;
   try {
     const title = $("listTitle").value.trim() || "Lista de exercícios — Física";
-    const data = await buildDocx(items, title);
-    const fname = title.replace(/[\\/:*?"<>|]+/g, " ").slice(0, 80) + ".docx";
-    await state.downloads.save({ filename: fname, data });
-    toast("Arquivo salvo. Para abrir no Google Docs: Drive › Novo › Upload.");
+    let data = await gerarArquivo(op.formato, items, title, op);
+    let filename = (title.replace(/[\\/:*?"<>|]+/g, " ").trim().slice(0, 80) || "Lista") + "." + f.ext;
+    if (op.formato === "odt" && !STATIC) { const z = new JSZip(); z.file(filename, data); data = await z.generateAsync({ type: "uint8array" }); filename += ".zip"; } // o app do Claude não aceita baixar .odt
+    await state.downloads.save(STATIC ? { filename, data, mime: f.mime } : { filename, data });
+    if (op.formato === "google") { $("expGoogle").hidden = false; $("expGoogle").scrollIntoView({ block: "nearest" }); }
+    toast("Arquivo salvo.");
   } catch (e) {
-    const c = e && e.code;
+    const c = e && e.code; if (!c) console.error(e);
     toast(c === "declined" ? "Download cancelado." : c === "rate_limited" ? "Já há um download aguardando confirmação." : "Não foi possível gerar o arquivo. Tente de novo.");
-  } finally { b.disabled = false; b.textContent = "Baixar lista (.docx)"; }
+  } finally { b.disabled = false; delete b.dataset.gerando; renderExp(); }
 });
 
 /* ---------- resolução animada ----------
@@ -2442,11 +2412,11 @@ function openAula(q, rot, inline = false) {
   if (inline) { next.focus({ preventScroll: true }); mostrarInteira(dlg); } else next.focus();
 }
 
-/* Modo site estático: questões em questoes.json e download do .docx direto pelo navegador. */
+/* Modo site estático: questões em questoes.json e download da lista direto pelo navegador. */
 async function loadStatic() {
   STATIC = true;
-  state.downloads = { save: async ({ filename, data }) => {
-    const url = URL.createObjectURL(new Blob([data], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
+  state.downloads = { save: async ({ filename, data, mime }) => {
+    const url = URL.createObjectURL(new Blob([data], { type: mime }));
     const a = el("a", { href: url, download: filename }); document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10000);
   } };
