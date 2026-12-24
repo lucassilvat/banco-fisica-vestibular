@@ -13,13 +13,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No gráfico, em <i>T</i> = 300 K, <i>ρ</i> ≈ 1,5 × 10<sup>−3</sup> Ω·cm = 1,5 × 10<sup>−5</sup> Ω·m.\n2. <i>S</i><sup>2</sup> = (3 × 10<sup>−4</sup>)<sup>2</sup> = 9 × 10<sup>−8</sup> V<sup>2</sup>/K<sup>2</sup>.\n3. \\(F = \\dfrac{S^2 T}{\\rho\\kappa} = \\dfrac{9 \\times 10^{-8} \\cdot 300}{1,5 \\times 10^{-5} \\cdot 2,0} = \\dfrac{2,7 \\times 10^{-5}}{3,0 \\times 10^{-5}} = 0,9\\).",
+  "resolucao": "## Leitura do gráfico\n[[desenho 1]]\nNo gráfico, em T = 300 K, a resistividade vale cerca de 1,5 × 10<sup>−3</sup> Ω·cm.\n\\[\\rho = 1,5 \\cdot 10^{-3}\\ \\Omega \\cdot \\text{cm}\\]\nPara o SI, 1 cm = 10<sup>−2</sup> m:\n\\[\\rho = 1,5 \\cdot 10^{-3} \\cdot 10^{-2} = 1,5 \\cdot 10^{-5}\\ \\Omega \\cdot \\text{m}\\]\n## A grandeza F\n\\[S = 300\\ \\mu\\text{V/K} = 300 \\cdot 10^{-6} = 3 \\cdot 10^{-4}\\ \\text{V/K}\\]\n\\[S^{2} = 9 \\cdot 10^{-8}\\]\nNa fórmula dada:\n\\[F = \\dfrac{S^{2}}{\\rho\\, \\kappa}\\, T\\]\n\\[F = \\dfrac{9 \\cdot 10^{-8}}{1,5 \\cdot 10^{-5} \\cdot 2,0} \\cdot 300\\]\n\\[F = \\dfrac{9 \\cdot 10^{-8}}{3,0 \\cdot 10^{-5}} \\cdot 300\\]\n\\[F = 3 \\cdot 10^{-3} \\cdot 300\\]\n\\[F = 0,9\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2018-q47-1.png",
+      "legenda": "Leitura da resistividade em 300 K",
+      "largura": 458,
+      "altura": 288
+    }
+  ],
   "topicos": [
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:49:52.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "m×K"

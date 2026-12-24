@@ -13,12 +13,20 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Escada em equilíbrio: resultante nula. Os ângulos <i>θ</i><sub>P</sub> e <i>θ</i><sub>C</sub> são medidos em relação à horizontal.\n2. Horizontal: as componentes <i>F</i><sub>P</sub> cos<i>θ</i><sub>P</sub> (para um lado) e <i>F</i><sub>C</sub> cos<i>θ</i><sub>C</sub> (para o outro) se anulam.\n3. Vertical: <i>F</i><sub>P</sub> sen<i>θ</i><sub>P</sub> + <i>F</i><sub>C</sub> sen<i>θ</i><sub>C</sub> = <i>mg</i>.",
+  "resolucao": "## As forças\nA escada está em equilíbrio sob três forças: \\(\\vec{F}_{P}\\), da parede, \\(\\vec{F}_{C}\\), do chão, e o peso m\\(\\vec{g}\\). Os ângulos θ<sub>P</sub> e θ<sub>C</sub> são medidos em relação à horizontal.\n## As componentes\n[[desenho 1]]\nDecompomos \\(\\vec{F}_{P}\\) e \\(\\vec{F}_{C}\\). Com o ângulo medido a partir da horizontal, a componente horizontal é o cateto adjacente (cosseno) e a vertical, o oposto (seno):\n\\[F_{x} = F \\cos\\theta\\]\n\\[F_{y} = F \\sen\\theta\\]\n## As duas equações\n<b>Horizontal:</b> as componentes de \\(\\vec{F}_{P}\\) e \\(\\vec{F}_{C}\\) têm sentidos opostos e se anulam.\n\\[F_{P} \\cos\\theta_{P} = F_{C} \\cos\\theta_{C}\\]\n<b>Vertical:</b> as duas componentes para cima equilibram o peso.\n\\[F_{P} \\sen\\theta_{P} + F_{C} \\sen\\theta_{C} = m\\, g\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2020-q74-1.png",
+      "legenda": "As componentes das forças da parede e do chão",
+      "largura": 441,
+      "altura": 316
+    }
+  ],
   "topicos": [
     "mecanica.estatica.equilibrio-de-corpos-extensos",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

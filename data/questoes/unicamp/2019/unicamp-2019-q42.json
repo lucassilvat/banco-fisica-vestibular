@@ -14,14 +14,22 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Na região linear do gráfico (0 a 4 m, reta tracejada), a temperatura cai de 19,30 °C para 19,20 °C em 4 m: \\(\\dfrac{T_A - T_B}{d} = \\dfrac{0,10}{4} = 0,025\\) °C/m.\n2. \\(\\Phi = \\kappa A\\,\\dfrac{T_A - T_B}{d} = 0,6 \\cdot 2 \\cdot 0,025 = 0,03\\) W.",
+  "resolucao": "## A região linear\nPerto da superfície (de 0 a cerca de 4 m), os pontos do gráfico caem sobre uma reta: é a região de queda linear.\nNela, a razão (T<sub>A</sub> − T<sub>B</sub>)/d é a mesma para qualquer ponto.\n## Lendo dois pontos\n[[desenho 1]]\nNa superfície, T<sub>A</sub> = 19,30 ºC. Em d = 2 m, T<sub>B</sub> = 19,25 ºC.\n\\[\\dfrac{T_{A} - T_{B}}{d} = \\dfrac{19,30 - 19,25}{2}\\]\n\\[\\dfrac{T_{A} - T_{B}}{d} = \\dfrac{0,05}{2} = 0,025\\ \\text{ºC/m}\\]\n## O fluxo de calor\nPela fórmula dada:\n\\[\\Phi = \\kappa\\, A\\, \\dfrac{T_{A} - T_{B}}{d}\\]\n\\[\\Phi = 0,6 \\cdot 2 \\cdot 0,025\\]\n\\[\\Phi = 1,2 \\cdot 0,025\\]\n\\[\\Phi = 0,03\\ \\text{W}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unicamp-2019-q42-1.png",
+      "legenda": "Leitura de dois pontos na região linear",
+      "largura": 410,
+      "altura": 307
+    }
+  ],
   "topicos": [
     "termologia.calorimetria.processos-de-transferencia-de-calor.lei-da-conducao-termica",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-10-07T11:30:00.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T02:49:52.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "conclui"

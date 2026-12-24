@@ -13,7 +13,7 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "prova-comentada-oficial",
-  "resolucao": "1. Os resistores estão em série: \\(R_{\\text{eq}} = R_b + R = 1,2 + 6,0 = 7,2\\) Ω.\n2. Corrente no circuito: \\(i = \\dfrac{U_b}{R_{\\text{eq}}} = \\dfrac{3,6}{7,2} = 0,5\\) A.\n3. O voltímetro mede a ddp no resistor externo: \\(U = R\\,i = 6,0 \\cdot 0,5 = 3,0\\) V.",
+  "resolucao": "Há dois caminhos:\n1) Calcular a <b>corrente</b> e aplicar a lei de Ohm em R.\n2) Dividir a tensão da bateria <b>na proporção das resistências</b>.\n# Método 1: Corrente e lei de Ohm\n## O circuito\nA fonte ideal, R<sub>b</sub> e R formam um único caminho: estão em <b>série</b>. O voltímetro, ideal, está ligado nos terminais de R e não desvia corrente.\n\\[R_{\\text{eq}} = R_{b} + R = 1,2 + 6,0 = 7,2\\ \\Omega\\]\n## A corrente\nPrimeira lei de Ohm no circuito todo:\n\\[U_{b} = R_{\\text{eq}}\\, i\\]\n\\[i = \\dfrac{U_{b}}{R_{\\text{eq}}}\\]\n\\[i = \\dfrac{3,6}{7,2} = 0,5\\ \\text{A}\\]\n## A leitura do voltímetro\nO voltímetro mede a tensão em R:\n\\[U = R\\, i\\]\n\\[U = 6,0 \\cdot 0,5 = 3,0\\ \\text{V}\\]\nA diferença, 0,6 V, fica dentro da própria bateria, em R<sub>b</sub>.\n<b>Gabarito: B</b>\n# Método 2: Divisão da tensão\n## A fração de R\nEm série, a corrente é a mesma: a tensão se divide <b>na proporção das resistências</b>. R tem 6,0 dos 7,2 Ω do circuito:\n\\[U = 3,6 \\cdot \\dfrac{6,0}{7,2}\\]\n\\[U = \\dfrac{3,6}{7,2} \\cdot 6,0 = 0,5 \\cdot 6,0 = 3,0\\ \\text{V}\\]\n<b>Gabarito: B</b>",
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
@@ -21,5 +21,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-10-06T17:30:00.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

@@ -729,7 +729,7 @@ function linhasRes(q) {
   });
 }
 const resEstruturada = q => /^(#{1,2} |\\\[|\[\[desenho )/m.test(q.resolucao || "");
-const ALT_RE = /^<b>\((?:[A-E]|[IVX]+|\dª)\)<\/b> /; // alternativa ou afirmação julgada
+const ALT_RE = /^<b>\((?:[A-Ea-e]|[IVX]+|\dª)\)<\/b> /; // alternativa ou afirmação julgada
 function richResolucao(q) {
   const box = el("div", { class: "res rica" }); let eqs = null;
   linhasRes(q).forEach(({ t, v }) => {

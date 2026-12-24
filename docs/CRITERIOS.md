@@ -135,6 +135,7 @@ estáticos só quando necessários. Feita prova a prova, quando ele pede, começ
   a comentada que não bate com ele.
 - Uma equação por linha, como na lousa; cancelamentos riscados; os títulos das telas viram subtítulos.
 - Com dois métodos, o que já foi feito no primeiro não se repete: uma frase diz "Como no método 1, ...".
+  A abertura ("Há dois caminhos: ...") fica, sem título e sem a frase que manda escolher uma aba.
 - Discursiva: o texto do item não se repete (a resolução vem logo abaixo do enunciado). Análise de alternativas: cada
   alternativa (ou afirmação I, II, III…) com o seu texto, uma vez só, o desenho, se houver, e Verdadeira/Falsa.
 - **Desenho** só quando mostra algo que a figura da prova não mostra (forças, raios, leitura de gráfico, áreas, circuito

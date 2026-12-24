@@ -13,12 +13,12 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Com o alarme ativado, a chave fecha e as quatro resistências ficam em paralelo, todas ligadas diretamente à bateria.\n2. Resistores iguais em paralelo: \\(R_{\\text{eq}} = \\dfrac{R}{4} = \\dfrac{1,2\\ \\text{k}\\Omega}{4} = 0,3\\) kΩ = 300 Ω.\n3. Corrente total: \\(i = \\dfrac{U_b}{R_{\\text{eq}}} = \\dfrac{9,0}{300} = 0,030\\) A = 30 mA. Alternativa d.\n4. Conferência: cada ramo conduz \\(\\dfrac{9,0}{1 200} = 7,5\\) mA (alternativa b), e 4 · 7,5 = 30 mA. Com o alarme desligado seriam três ramos, 22,5 mA (alternativa c).",
+  "resolucao": "Há dois caminhos:\n1) Calcular a <b>resistência equivalente</b> e usar a lei de Ohm.\n2) Calcular a corrente de <b>cada ramo</b> e somar.\n# Método 1: Resistência equivalente\n## O alarme ativado\nCom o alarme ativado, a chave fecha: as quatro resistências ficam em <b>paralelo</b>, todas ligadas diretamente à bateria de 9,0 V.\nEm paralelo, os inversos das resistências se somam. Com quatro resistências iguais a R:\n\\[\\dfrac{1}{R_{\\text{eq}}} = \\dfrac{1}{R} + \\dfrac{1}{R} + \\dfrac{1}{R} + \\dfrac{1}{R} = \\dfrac{4}{R}\\]\n\\[R_{\\text{eq}} = \\dfrac{R}{4} = \\dfrac{1\\,200}{4} = 300\\ \\Omega\\]\n## A corrente total\nPrimeira lei de Ohm no circuito todo:\n\\[U = R_{\\text{eq}}\\, i\\]\n\\[i = \\dfrac{9,0}{300} = 0,030\\ \\text{A}\\]\n\\[i = 30\\ \\text{mA}\\]\n<b>Gabarito: D</b>\n# Método 2: Corrente em cada ramo\n## Ramo a ramo\nEm paralelo, cada resistência recebe os 9,0 V da bateria. Com R = 1,2 kΩ = 1 200 Ω:\n\\[i_{\\text{ramo}} = \\dfrac{9,0}{1\\,200} = 0,0075\\ \\text{A} = 7,5\\ \\text{mA}\\]\nA corrente total é a soma das correntes dos quatro ramos:\n\\[i = 4 \\cdot 7,5 = 30\\ \\text{mA}\\]\nAtenção: 7,5 mA (alternativa b) é a corrente de um ramo; 22,5 mA seria com o alarme desligado.\n<b>Gabarito: D</b>",
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T01:52:45.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T02:49:52.000Z"
 }

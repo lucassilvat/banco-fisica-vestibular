@@ -64,6 +64,8 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
         blocos = trocas.get((m, i), t["blocos"]); usados.add((m, i))
         if varios and m and i == 1: partes.append(f"# Método {m}: {rot['metodos'][m - 1]['nome']}")
         titulo = t.get("titulo", "")
+        if m == 0:   # abertura ("Há dois caminhos: ..."): sem título e sem a frase que manda escolher uma aba
+            titulo = ""; blocos = [b for b in blocos if not b.get("html", "").startswith("Escolha um método nas abas")]
         if disc:
             partes += [f"# Item {b['letra']}" for b in blocos if b["t"] == "alternativa"]
             titulo = re.sub(r"^Item [a-z]: ", "", titulo); titulo = titulo[:1].upper() + titulo[1:]
@@ -89,7 +91,7 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
                 ultima_alt = b
             elif b["t"] == "veredito": partes.append(f"<b>{'Verdadeira' if b['ok'] else 'Falsa'}.</b> {b['html']}")
             elif b["t"] == "citacao": partes.append(f"> {b['html']}")
-            elif b["t"] == "gabarito": partes.append(f"<b>Gabarito: {b['letra']}</b>")
+            elif b["t"] == "gabarito": partes.append(f"<b>Gabarito: {b['letra'].upper()}</b>")
             elif b["t"] != "fim": raise SystemExit(f"{rot['id']}: bloco desconhecido {b['t']}")
     sobra = (set(trocas) | set(pedidos)) - usados
     if sobra: raise SystemExit(f"{rot['id']}: tela inexistente em data/comentadas: {sorted(sobra)}")
