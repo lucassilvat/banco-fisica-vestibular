@@ -9,7 +9,7 @@ de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 - **As 16 animadas da v3.5.1 foram revistas e aprovadas pelo Lucas.** Com isso, as comentadas ganham os desenhos que tinham
   ficado de fora: Fuvest 2026 Q72, 2019 Q18 (distâncias), 2022 Q55 e Unesp 2017 Q79 (lançamento e topo).
 - **Fuvest 2022 Q55**: a leitura do gráfico passa de 0,4 V e 0,5 A para 0,2 V e 0,25 A, ponto exato da grade, na animada e na
-  comentada (mesmo resultado, 0,8 Ω). A animada volta à revisão do Lucas.
+  comentada (mesmo resultado, 0,8 Ω). A animada foi revista e aprovada pelo Lucas.
 - **Figuras recortadas de novo do PDF da prova**: Fuvest 2020 Q77, alternativa (A) (faltava o índice de F_B); Unicamp 2026 Q13,
   figuras 3 e 4 (faltavam o fim do "120" e, na 3, o rótulo do eixo do tempo).
 - **Figuras sem restos de texto na borda**: ENEM 2023 Q91, Fuvest 2020 Q08 (figura 5), Unesp 2024 Q82 e Unicamp 2024 Q40.
