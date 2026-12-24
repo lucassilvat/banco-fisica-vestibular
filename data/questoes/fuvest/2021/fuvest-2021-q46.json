@@ -13,7 +13,15 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Na iminência de rotacionar, o palito 1 está prestes a girar em torno do ponto A (borda da mesa); a soma dos momentos em relação a A é nula.\n2. Momento de <b><i>P</i>⃗</b> (vertical, aplicada a uma distância horizontal <i>d</i> de A): <i>M</i><sub><i>P</i></sub> = |<b><i>P</i>⃗</b>| · <i>d</i>.\n3. Momento de <b><i>F</i>⃗</b>: só a componente perpendicular ao palito (vertical) produz momento; ela vale |<b><i>F</i>⃗</b>| cos(<i>θ</i>), aplicada a uma distância <i>L</i> de A ⇒ <i>M</i><sub><i>F</i></sub> = |<b><i>F</i>⃗</b>| cos(<i>θ</i>) · <i>L</i> (a componente horizontal tem a linha de ação ao longo do palito e não gera momento).\n4. Equilíbrio de momentos: \\(\\left|\\vec{\\boldsymbol{F}}\\right| L\\cos(\\theta) = \\left|\\vec{\\boldsymbol{P}}\\right| d \\Rightarrow \\left|\\vec{\\boldsymbol{F}}\\right| = \\dfrac{\\left|\\vec{\\boldsymbol{P}}\\right| d}{L\\cos(\\theta)}\\).\nGabarito: A.",
+  "resolucao": "## A condição\n\\(\\vec{F}\\) é a força que o palito 2 faz no palito 1: tem a direção do palito 2, a um ângulo θ da vertical.\nNa iminência de rotacionar, o palito 1 está prestes a girar em torno do ponto A, na borda da mesa. A soma dos momentos em relação a A é nula.\n\\[M = F \\cdot b\\]\n(momento = força × braço, a distância de A à linha de ação da força)\n## Os dois momentos\n[[desenho 1]]\n\\(\\vec{P}\\) é vertical, a uma distância d de A:\n\\[M_{P} = |\\vec{P}| \\cdot d\\]\nDe \\(\\vec{F}\\), só a componente vertical, F cos θ, gera momento; a horizontal tem a linha de ação ao longo do palito 1:\n\\[M_{F} = |\\vec{F}| \\cos\\theta \\cdot L\\]\n## O equilíbrio\n\\[|\\vec{F}| \\cos\\theta \\cdot L = |\\vec{P}| \\cdot d\\]\n\\[|\\vec{F}| = \\dfrac{|\\vec{P}|\\, d}{L \\cos\\theta}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2021-q46-1.png",
+      "legenda": "A componente vertical de F",
+      "largura": 396,
+      "altura": 315
+    }
+  ],
   "topicos": [
     "mecanica.estatica.torque-momento-de-uma-forca",
     "mecanica.estatica.equilibrio-de-corpos-extensos",
@@ -21,7 +29,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:20.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "sen"

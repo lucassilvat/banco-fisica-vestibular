@@ -13,13 +13,13 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Com o mesmo material (mesma densidade), a massa é proporcional ao volume, que escala com o cubo das dimensões: \\(\\dfrac{\\mathrm{M}_{\\text{torre}}}{\\mathrm{M}_{\\text{modelo}}} = 100^3 = 10^6\\).\n2. A área de apoio escala com o quadrado das dimensões: \\(\\dfrac{A_{\\text{torre}}}{A_{\\text{modelo}}} = 100^2 = 10^4\\).\n3. Pressão = peso/área: \\(\\dfrac{\\mathrm{P}_{\\text{torre}}}{\\mathrm{P}_{\\text{modelo}}} = \\dfrac{10^6}{10^4} = 10^2\\).\nGabarito: C.",
+  "resolucao": "## Massa e área\nMesmo material: mesma densidade. Cada dimensão do modelo é 100 vezes menor.\n\\[d = \\dfrac{M}{V}\\]\n\\[M = d\\, V\\]\nA massa é proporcional ao volume, que depende do cubo das dimensões:\n\\[\\dfrac{M_{\\text{torre}}}{M_{\\text{modelo}}} = 100^{3} = 10^{6}\\]\nA área de apoio depende do quadrado das dimensões:\n\\[\\dfrac{A_{\\text{torre}}}{A_{\\text{modelo}}} = 100^{2} = 10^{4}\\]\n## A razão das pressões\n\\[P = \\dfrac{M\\, g}{A}\\]\n\\[\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{\\dfrac{M_{\\text{torre}}\\, g}{A_{\\text{torre}}}}{\\dfrac{M_{\\text{modelo}}\\, g}{A_{\\text{modelo}}}}\\]\nDividir por uma fração é multiplicar pelo inverso:\n\\[\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{M_{\\text{torre}}\\, \\cancel{g}}{A_{\\text{torre}}} \\cdot \\dfrac{A_{\\text{modelo}}}{M_{\\text{modelo}}\\, \\cancel{g}}\\]\n\\[\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = \\dfrac{M_{\\text{torre}}}{M_{\\text{modelo}}} \\cdot \\dfrac{A_{\\text{modelo}}}{A_{\\text{torre}}}\\]\n\\[\\dfrac{P_{\\text{torre}}}{P_{\\text{modelo}}} = 10^{6} \\cdot \\dfrac{1}{10^{4}} = 10^{2}\\]\n<b>Gabarito: C</b>",
   "topicos": [
     "mecanica.fluidos.hidrostatica.pressao"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:09:55.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi possível conferir com um gabarito publicado do caderno amarelo nesta sessão. Trocar para 'oficial' quando houver o PDF do INEP (2020_GB_impresso_D2_CD5.pdf). A única anulação de Ciências da Natureza no caderno amarelo (Q114) não é de Física. 'Eiffel' aparece no PDF com a ligadura 'ﬀ'.",
     "divergenciasAceitas": [

@@ -15,12 +15,20 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. FEM de cada eletroplaca: \\(\\dfrac{600\\ \\text{V}}{5 000} = 0,12\\) V.\n2. Cada coluna da raia tem 750 eletroplacas em série: 750 · 0,12 = 90 V. Colunas iguais em paralelo têm a mesma FEM: o sistema fornece 90 V.\n3. Potência gerada: <i>P</i> = <i>U</i> · <i>i</i> = 90 · 50 = 4 500 W.\nGabarito: D.",
+  "resolucao": "## A FEM de cada eletroplaca\nNo poraquê, 5 000 eletroplacas em série somam 600 V. Cada uma fornece:\n\\[\\varepsilon = \\dfrac{600}{5\\,000} = 0,12\\ \\text{V}\\]\n## A tensão da raia\nNa raia, cada coluna tem 750 eletroplacas em <b>série</b>: as FEM se somam.\n\\[750 \\cdot 0,12 = 90\\ \\text{V}\\]\nAs colunas iguais estão em <b>paralelo</b>: a tensão do conjunto é a de uma coluna, <b>90 V</b>.\n## A potência\n[[desenho 1]]\nCom corrente total de 50 A:\n\\[P = U\\, i = 90 \\cdot 50\\]\n\\[P = 4\\,500\\ \\text{W}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2020-q82-1.png",
+      "legenda": "As colunas de eletroplacas em paralelo",
+      "largura": 370,
+      "altura": 310
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos",
     "eletricidade.eletrodinamica.potencia-eletrica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:40.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

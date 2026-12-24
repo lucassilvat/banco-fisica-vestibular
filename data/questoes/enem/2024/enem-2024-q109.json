@@ -18,7 +18,7 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Cada LED precisa de 3,0 V com 1,0 mA. Sobram 4,5 − 3,0 = 1,5 V, que devem cair num resistor percorrido pela mesma corrente: \\(R = \\dfrac{1,5\\ \\text{V}}{1,0\\ \\text{mA}} = 1,5\\) kΩ. Portanto, cada LED deve estar em série com um resistor de 1,5 kΩ, e os dois ramos em paralelo com a bateria (alternativas B e C).\n2. Em A e E, um único resistor seria percorrido por 2,0 mA e teria 3,0 V, sobrando só 1,5 V para os LEDs. Em D, os dois LEDs em série exigiriam 6,0 V, mais que os 4,5 V da bateria.\n3. Sentido: a corrente sai do polo positivo (+, em cima), percorre o fio superior e desce pelos ramos até o polo negativo. O LED deve conduzir de cima para baixo, com o triângulo apontando para baixo, como no circuito B. Em C, os LEDs estão invertidos e não acendem.\nGabarito: B.",
+  "resolucao": "## O que cada LED precisa\nCada LED precisa de 3,0 V e 1,0 mA. Da bateria de 4,5 V, sobram 1,5 V, que devem ficar num resistor percorrido pela mesma corrente do LED:\n\\[U = R\\, i\\]\n\\[R = \\dfrac{1,5}{1,0 \\cdot 10^{-3}} = 1,5 \\cdot 10^{3}\\ \\Omega = 1,5\\ \\text{k}\\Omega\\]\nCada LED precisa, então, de um resistor de 1,5 kΩ em série só para ele. A corrente sai do polo positivo (em cima) e o LED só conduz no sentido para o qual o triângulo aponta.\n<b>(A)</b> figura desta alternativa\n<b>Falsa.</b> Os LEDs estão em paralelo, com a mesma tensão. Para acenderem, cada um fica com 3,0 V, e o resistor com o resto:\n\\[U_{R} = 4,5 - 3,0 = 1,5\\ \\text{V}\\]\n\\[i_{R} = \\dfrac{U_{R}}{R} = \\dfrac{1,5}{1,5 \\cdot 10^{3}} = 1,0 \\cdot 10^{-3}\\ \\text{A} = 1,0\\ \\text{mA}\\]\nEssa corrente se divide entre os dois LEDs: 0,5 mA para cada um. Eles acendem, mas não operam com I<sub>máx</sub> = 1,0 mA, como a questão pede.\n<b>(B)</b> figura desta alternativa\n<b>Verdadeira.</b> Cada ramo tem um resistor de 1,5 kΩ em série com um LED no sentido certo (de cima para baixo): 1,5 V + 3,0 V = 4,5 V, com 1,0 mA em cada LED.\n<b>(C)</b> figura desta alternativa\n<b>Falsa.</b> Os ramos estão certos, mas os LEDs estão invertidos: a corrente não passa e eles não acendem.\n<b>(D)</b> figura desta alternativa\n<b>Falsa.</b> Os dois LEDs em série precisariam de 6,0 V, mais que os 4,5 V da bateria.\n<b>(E)</b> figura desta alternativa\n<b>Falsa.</b> Os LEDs estão invertidos: a corrente não passa e eles não acendem.\n## Conclusão\nSó o circuito B acende os dois LEDs com 1,0 mA.\n<b>Gabarito: B</b>",
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -26,7 +26,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T22:33:14.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:37:17.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito do caderno amarelo publicado pela Estratégia Vestibulares, que incorpora as retificações do gabarito oficial do INEP. Trocar para 'oficial' quando houver o PDF do INEP (2024_GB_impresso_D2_CD5.pdf).",
     "divergenciasAceitas": [

@@ -13,14 +13,14 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para o navio começar a se mover, a força sobre ele deve vencer o atrito estático máximo. Na superfície horizontal, a normal é igual ao peso:\n\\(F_{\\text{at}} = \\mu\\,N = 0,8 \\cdot 3\\,000 \\cdot 10 = 24\\,000\\) N.\n2. Cada polia móvel ideal divide a força por 2: com <i>n</i> polias móveis, a força de Arquimedes é \\(F = \\dfrac{24\\,000}{2^n}\\).\n3. Com F = 400 N: \\(2^n = \\dfrac{24\\,000}{400} = 60\\). Como 2<sup>5</sup> = 32 não basta e 2<sup>6</sup> = 64 basta, o número mínimo é 6 polias móveis.\nGabarito: B.",
+  "resolucao": "## A força necessária\n<b>1)</b> Primeiro, a força necessária para o navio começar a se mover: o atrito estático máximo. Na superfície horizontal, a normal é igual ao peso.\n\\[F_{\\text{at}} = \\mu\\, N = \\mu\\, m\\, g\\]\n\\[F_{\\text{at}} = 0,8 \\cdot 3\\,000 \\cdot 10 = 24\\,000\\ \\text{N}\\]\n<b>2)</b> Cada polia móvel ideal divide a força por 2. Com <i>n</i> polias móveis:\n\\[F = \\dfrac{24\\,000}{2^{n}}\\]\n## Quantas polias\n<b>3)</b> Dividindo por 2 a cada polia, até chegar a 400 N ou menos:\n24 000 → 12 000 → 6 000 → 3 000 → 1 500 → 750 → <b>375</b> N\nCom 5 polias, Arquimedes precisaria de 750 N; com 6, bastam 375 N, menos que os 400 N que ele aplicou.\nO número mínimo é 6 polias móveis.\n<b>Gabarito: B</b>",
   "topicos": [
     "mecanica.dinamica.atrito",
     "mecanica.estatica.equilibrio-de-ponto-material"
   ],
   "status": "publicado",
   "criadoEm": "2026-12-18T18:20:07.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito oficial do caderno 2 amarelo (1º dia) reproduzido no SlideShare. Trocar para 'oficial' quando houver o PDF do INEP (2016_GB_impresso_D1_CD2.pdf)."
   }

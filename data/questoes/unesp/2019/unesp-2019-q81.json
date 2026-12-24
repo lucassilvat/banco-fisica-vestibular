@@ -14,13 +14,21 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Pela figura 2, α é o ângulo de incidência na interface A/B: o ângulo entre o raio, ainda na camada A, e a normal a essa interface. Na camada B, o raio forma o ângulo β com a normal.\n2. Lei de Snell na interface A/B: \\(\\mathrm{n}_\\mathrm{A}\\sen\\alpha = \\mathrm{n}_\\mathrm{B}\\sen\\beta\\).\n3. Na interface B/C a refração é rasante: o ângulo de refração em C é 90º, e sen 90º = 1. Lei de Snell: \\(\\mathrm{n}_\\mathrm{B}\\sen\\beta = \\mathrm{n}_\\mathrm{C}\\sen 90° = \\mathrm{n}_\\mathrm{C}\\).\n4. Como as interfaces são paralelas, o produto n · sen(ângulo com a normal) se conserva de camada em camada: \\(\\mathrm{n}_\\mathrm{A}\\sen\\alpha = \\mathrm{n}_\\mathrm{B}\\sen\\beta = \\mathrm{n}_\\mathrm{C}\\).\n5. Logo, \\(\\sen\\alpha = \\dfrac{\\mathrm{n}_\\mathrm{C}}{\\mathrm{n}_\\mathrm{A}}\\). (O índice da camada B não interfere no resultado.)\nGabarito: E.",
+  "resolucao": "## Os ângulos\n[[desenho 1]]\nα é o ângulo de <b>incidência</b> na interface A/B: entre o raio, ainda na camada A, e a normal.\nNa camada B o raio forma o ângulo β com a normal. Na interface B/C a refração é <b>rasante</b>: em C, o raio sai a <b>90º</b> da normal.\n## Snell, de A até C\nLei de Snell em cada interface:\n\\[n_{A} \\sen\\alpha = n_{B} \\sen\\beta\\]\n\\[n_{B} \\sen\\beta = n_{C} \\sen 90^{\\circ} = n_{C}\\]\nO termo n<sub>B</sub> sen β é o mesmo nas duas equações. Logo:\n\\[n_{A} \\sen\\alpha = n_{C}\\]\n\\[\\sen\\alpha = \\dfrac{n_{C}}{n_{A}}\\]\nO índice da camada B não aparece no resultado.\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2019-q81-1.png",
+      "legenda": "Os ângulos em cada interface",
+      "largura": 464,
+      "altura": 278
+    }
+  ],
   "topicos": [
     "otica.refracao.equacao-de-snell-descartes"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:33.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:35:07.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "sen"

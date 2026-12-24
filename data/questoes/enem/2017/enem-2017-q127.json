@@ -11,14 +11,14 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Tensão máxima do gerador: <i>V</i> = <i>NBA</i> · 2π<i>f</i>. Corrente de curto-circuito: \\(i = \\dfrac{V}{R}\\), em que <i>R</i> é a resistência do próprio fio.\n2. Dobrando <i>N</i>: <i>V</i> dobra, e o comprimento do fio (e sua resistência, \\(R = \\dfrac{\\rho L}{A_{\\text{fio}}}\\)) também dobra. Assim \\(i = \\dfrac{V}{R}\\) não muda.\n3. Dobrar <i>f</i> ou <i>B</i> dobra <i>V</i> sem mudar <i>R</i> (a corrente dobraria); dobrar a área das espiras aumenta o fio por um fator \\(\\sqrt{2}\\) só; dobrar o diâmetro do fio não altera <i>V</i>.\nGabarito: A.",
+  "resolucao": "## A tensão\n<b>1)</b> Pela lei de Faraday, a tensão induzida depende do número de espiras e da rapidez com que o fluxo magnético varia em cada uma:\n\\[\\varepsilon = -N\\, \\dfrac{\\Delta \\Phi}{\\Delta t}\\]\n<b>2)</b> Analisando cada grandeza:\n• <b>N</b>: com o dobro de espiras, há o dobro de espiras somando tensão: V dobra.\n• <b>B</b> e <b>A</b>: o fluxo em cada espira é B · A. Dobrando o campo ou a área, a variação do fluxo dobra: V dobra.\n• <b>f</b>: girando duas vezes mais rápido, o fluxo varia o mesmo tanto na metade do tempo: V dobra.\n• <b>D</b>: a espessura do fio não muda o fluxo nem a rapidez da variação: V não muda.\n## A corrente de curto\n<b>3)</b> Em curto-circuito, a corrente é limitada só pela resistência do fio:\n\\[i = \\dfrac{V}{R}\\]\n\\[R = \\rho\\, \\dfrac{L}{A_{\\text{fio}}}\\]\nA resistência aumenta com o comprimento L do fio (número de espiras e tamanho de cada uma) e diminui com a área da seção do fio, que depende do diâmetro D.\nPrecisamos dobrar V sem mudar i: a resistência também tem de dobrar.\n<b>(A)</b> número de espiras.\n<b>Verdadeira.</b> Com o dobro de espiras, V dobra. O fio também fica com o dobro do comprimento, e R dobra: i = V/R não muda.\n<b>(B)</b> frequência de giro.\n<b>Falsa.</b> Com o dobro da frequência, V dobra, mas o fio é o mesmo (R não muda): i dobra.\n<b>(C)</b> intensidade do campo magnético.\n<b>Falsa.</b> Com o dobro do campo, V dobra, mas o fio é o mesmo (R não muda): i dobra.\n<b>(D)</b> área das espiras.\n<b>Falsa.</b> Com o dobro da área, V dobra. O perímetro de cada espira aumenta, mas menos que a área (cerca de 1,4 vez): R não chega a dobrar, e i aumenta.\n<b>(E)</b> diâmetro do fio.\n<b>Falsa.</b> Com o dobro do diâmetro, V não muda. A seção do fio fica 4 vezes maior, R fica 4 vezes menor e i quadruplica.\n## Conclusão\nSó a alternativa A dobra V mantendo i.\n<b>Gabarito: A</b>",
   "topicos": [
     "magnetismo-eletromagnetismo.eletromagnetismo.inducao-eletromagnetica",
     "eletricidade.eletrodinamica.segunda-lei-de-ohm"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:30:12.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi encontrado um gabarito do caderno amarelo acessível nesta sessão. Q97 confere com a questão correspondente do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2017_GB_impresso_D2_CD5.pdf)."
   }

@@ -13,7 +13,21 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Redesenhando o circuito: os nós da esquerda (E) e da direita (D) estão ligados à fonte. O resistor de 30 Ω liga o nó de cima ao nó D: fica em paralelo com o 60 Ω de cima à direita. O fusível (resistência desprezível) liga o 120 Ω ao nó de baixo (I): o conjunto 120 Ω + fusível fica em paralelo com o 60 Ω de baixo à esquerda, entre E e I, e esse paralelo fica em série com o 40 Ω (I–D).\n2. São dois ramos em paralelo ligados aos polos da fonte: o de cima (60 Ω em série com 60 Ω ∥ 30 Ω) e o de baixo. A tensão <i>U</i> é a soma das tensões no ramo de baixo.\n3. Com a corrente máxima no fusível, 500 mA = 0,5 A, a tensão no 120 Ω é \\(U_{120} = 120 \\cdot 0,5 = 60\\) V.\n4. O 60 Ω em paralelo tem a mesma tensão: \\(i_{60} = \\dfrac{60}{60} = 1\\) A. Pelo 40 Ω passam 0,5 + 1 = 1,5 A, e \\(U_{40} = 40 \\cdot 1,5 = 60\\) V.\n5. \\(U = 60 + 60 = 120\\) V.\nGabarito: D.",
+  "resolucao": "## O circuito redesenhado\n[[desenho 1]]\n<b>1)</b> Redesenhando o circuito, há dois ramos ligados aos polos da fonte, em paralelo:\n• <b>ramo de cima:</b> 60 Ω em série com um paralelo de 60 Ω e 30 Ω;\n• <b>ramo de baixo:</b> 60 Ω em paralelo com o conjunto 120 Ω + fusível, tudo em série com 40 Ω.\n## O ramo de baixo\n<b>2)</b> O ramo de baixo vai de um polo ao outro da fonte: a tensão U é a soma das tensões nesse ramo. O ramo de cima não interfere no cálculo.\n<b>3)</b> Primeiro, a tensão no 120 Ω, com a corrente máxima do fusível (500 mA = 0,5 A):\n\\[U_{120} = R\\, i\\]\n\\[U_{120} = 120 \\cdot 0,5 = 60\\ \\text{V}\\]\n## As correntes\n[[desenho 2]]\n<b>4)</b> Agora, a corrente no 60 Ω que está em paralelo: ele tem a mesma tensão, 60 V.\n\\[i_{60} = \\dfrac{U}{R}\\]\n\\[i_{60} = \\dfrac{60}{60} = 1\\ \\text{A}\\]\n<b>5)</b> As duas correntes se juntam em I e passam pelo 40 Ω:\n\\[i_{40} = 0,5 + 1 = 1,5\\ \\text{A}\\]\n\\[U_{40} = 40 \\cdot 1,5 = 60\\ \\text{V}\\]\n## A tensão da fonte\n<b>6)</b> Por fim, somamos as tensões no ramo de baixo:\n\\[U = U_{120} + U_{40}\\]\n\\[U = 60 + 60 = 120\\ \\text{V}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2017-q111-1.png",
+      "legenda": "O circuito redesenhado",
+      "largura": 432,
+      "altura": 351
+    },
+    {
+      "arquivo": "enem-2017-q111-2.png",
+      "legenda": "As correntes no ramo de baixo",
+      "largura": 432,
+      "altura": 344
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -21,7 +35,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:30:12.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi encontrado um gabarito do caderno amarelo acessível nesta sessão. Q97 confere com a questão correspondente do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2017_GB_impresso_D2_CD5.pdf)."
   }

@@ -11,11 +11,11 @@
   "figuras": [],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A razão \\(r = \\dfrac{M_{235}}{M_{238}}\\) evolui como <i>r</i>(<i>t</i>) = <i>r</i>(0) · 10<sup>−(λ<sub>235</sub> − λ<sub>238</sub>)<i>t</i></sup>, com λ<sub>235</sub> − λ<sub>238</sub> = 3,2 × 10<sup>−10</sup> ano<sup>−1</sup>.\n2. Da época do reator (3%) até hoje (0,7%): \\(\\dfrac{0,7}{3} \\approx 0,23\\) = 10<sup>−3,2 × 10<sup>−10</sup> <i>t</i></sup>.\n3. log<sub>10</sub> 0,23 = −0,64 ⇒ 3,2 × 10<sup>−10</sup> <i>t</i> = 0,64 ⇒ <i>t</i> = 2,0 × 10<sup>9</sup> anos.\nGabarito: C.",
+  "resolucao": "## A razão entre os isótopos\nContando o tempo t desde a época do reator:\n\\[M_{235}(t) = M_{235}(0) \\cdot 10^{-\\lambda_{235} t}\\]\n\\[M_{238}(t) = M_{238}(0) \\cdot 10^{-\\lambda_{238} t}\\]\nDividindo uma pela outra:\n\\[\\dfrac{M_{235}(t)}{M_{238}(t)} = \\dfrac{M_{235}(0)}{M_{238}(0)} \\cdot \\dfrac{10^{-\\lambda_{235} t}}{10^{-\\lambda_{238} t}}\\]\n\\[\\dfrac{M_{235}(t)}{M_{238}(t)} = \\dfrac{M_{235}(0)}{M_{238}(0)} \\cdot 10^{-(\\lambda_{235} - \\lambda_{238})\\, t}\\]\n## Os dados\nA razão era 3% e hoje é 0,7%:\n\\[0,7 = 3 \\cdot 10^{-(4,0 - 0,8) \\cdot 10^{-10}\\, t}\\]\n\\[\\dfrac{0,7}{3} = 10^{-3,2 \\cdot 10^{-10}\\, t}\\]\n\\[0,23 \\approx 10^{-3,2 \\cdot 10^{-10}\\, t}\\]\n## O tempo\nPela definição de logaritmo, o log<sub>10</sub> de 0,23 é o expoente de 10:\n\\[\\log_{10} 0,23 = -3,2 \\cdot 10^{-10}\\, t\\]\n\\[-0,64 = -3,2 \\cdot 10^{-10}\\, t\\]\n\\[t = \\dfrac{0,64}{3,2 \\cdot 10^{-10}} = 0,2 \\cdot 10^{10}\\]\n\\[t = 2,0 \\cdot 10^{9}\\ \\text{anos}\\]\n<b>Gabarito: C</b>",
   "topicos": [
     "moderna.radioatividade"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:28.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

@@ -13,12 +13,20 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Em campo elétrico uniforme: <i>U</i> = <i>E</i> · <i>d</i> ⇒ \\(E = \\dfrac{4}{5 \\times 10^{-3}} = 800\\) V/m.\n2. Força sobre cada íon: <i>F</i> = <i>qE</i> = 1,6 × 10<sup>−19</sup> · 800 = 1,28 × 10<sup>−16</sup> N.\nGabarito: C.",
+  "resolucao": "Há <b>dois caminhos</b> para resolver esta questão:\n1) Usar o <b>campo elétrico</b>: num campo uniforme, E = U/d, e a força é F = qE.\n2) Usar o <b>trabalho</b> da força elétrica, que pode ser escrito de duas formas.\n# Método 1: Pelo campo elétrico\n## As duas relações\n[[desenho 1]]\nEntre os eletrodos, o campo elétrico é <b>uniforme</b>. Nesse caso:\n\\[U = E \\cdot d \\quad \\Rightarrow \\quad E = \\dfrac{U}{d}\\]\nA força sobre uma carga q num campo E é:\n\\[F = q E\\]\n## A força\nJuntando as duas:\n\\[F = \\dfrac{q U}{d}\\]\n\\[F = \\dfrac{1,6 \\times 10^{-19} \\cdot 4}{5 \\times 10^{-3}}\\]\n1,6 · 4 = 6,4, e 6,4 ÷ 5 = 1,28:\n\\[F = 1,28 \\times 10^{-16}\\ \\text{N}\\]\n<b>Gabarito: C</b>\n# Método 2: Pelo trabalho\n## Duas formas do mesmo trabalho\nAo atravessar de um eletrodo ao outro, o íon recebe da força elétrica um <b>trabalho</b>.\nPela ddp entre os eletrodos:\n\\[\\tau = q U\\]\nComo a força é <b>constante</b> e tem a direção do deslocamento:\n\\[\\tau = F d\\]\n## A força\nIgualando:\n\\[F d = q U\\]\nA distância <b>passa para o outro lado</b>, dividindo:\n\\[F = \\dfrac{q U}{d}\\]\n\\[F = \\dfrac{1,6 \\times 10^{-19} \\cdot 4}{5 \\times 10^{-3}}\\]\n\\[F = 1,28 \\times 10^{-16}\\ \\text{N}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2026-q81-1.png",
+      "legenda": "A força no campo uniforme",
+      "largura": 290,
+      "altura": 336
+    }
+  ],
   "topicos": [
     "eletricidade.eletrostatica.campo-eletrico.campo-eletrico-uniforme",
     "eletricidade.eletrostatica.forca-eletrica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:38.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

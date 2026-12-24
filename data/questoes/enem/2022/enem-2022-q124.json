@@ -11,14 +11,14 @@
   "figuras": [],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Cada metro quadrado de painel recebe 1 500 W e converte 20% em eletricidade: 0,20 · 1 500 = 300 W/m<sup>2</sup>.\n2. Para a potência instalada de 150 MW: \\(A = \\dfrac{150 \\times 10^6}{300} = 5 \\times 10^5\\) m<sup>2</sup> = 500 000 m<sup>2</sup>.\nGabarito: B.",
+  "resolucao": "## A potência útil\nA potência instalada do parque é a potência elétrica que ele fornece, isto é, a potência útil:\n\\[P_{\\text{útil}} = 150\\ \\text{MW} = 150 \\times 10^{6}\\ \\text{W}\\]\n## A potência total\nA eficiência (rendimento) é a fração da potência que chega aos painéis que vira potência útil:\n\\[\\eta = \\dfrac{P_{\\text{útil}}}{P_{\\text{total}}}\\]\n\\[P_{\\text{total}} = \\dfrac{P_{\\text{útil}}}{\\eta}\\]\n\\[P_{\\text{total}} = \\dfrac{150 \\times 10^{6}}{0,20}\\]\n\\[P_{\\text{total}} = 750 \\times 10^{6}\\ \\text{W}\\]\n## A área\nA irradiância é a potência que chega por metro quadrado de painel:\n\\[I = \\dfrac{P_{\\text{total}}}{A}\\]\n\\[A = \\dfrac{P_{\\text{total}}}{I}\\]\n\\[A = \\dfrac{750 \\times 10^{6}}{1\\,500}\\]\n\\[A = 0,5 \\times 10^{6}\\ \\text{m}^{2} = 500\\,000\\ \\text{m}^{2}\\]\n(A energia anual de 300 GWh não é necessária para o cálculo.)\n<b>Gabarito: B</b>",
   "topicos": [
     "mecanica.energia.rendimento",
     "mecanica.energia.potencia"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T22:54:03.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito do caderno amarelo publicado pela Estratégia Vestibulares. Trocar para 'oficial' quando houver o PDF do INEP (2022_GB_impresso_D2_CD5.pdf). Camada de texto do caderno parcialmente cifrada: fidelidade conferida pela imagem e pelo OCR."
   }

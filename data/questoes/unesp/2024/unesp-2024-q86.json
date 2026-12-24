@@ -13,13 +13,21 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Pela figura, os centros das placas são: quadrada (2 kg) em (2, 3); retangular (3 kg) em (10, 5). A placa circular homogênea tem o centro de massa no seu centro, (2, 1), com 3 kg.\n2. Massa total: 2 + 3 + 3 = 8 kg.\n3. \\(\\mathrm{x}_\\mathrm{C} = \\dfrac{2 \\cdot 2 + 3 \\cdot 10 + 3 \\cdot 2}{8} = \\dfrac{40}{8} = 5\\).\n4. \\(\\mathrm{y}_\\mathrm{C} = \\dfrac{2 \\cdot 3 + 3 \\cdot 5 + 3 \\cdot 1}{8} = \\dfrac{24}{8} = 3\\).\n5. Novo centro de massa: (5; 3).\nGabarito: D.",
+  "resolucao": "Há dois caminhos:\n1) Calcular com as <b>três placas</b>, cada uma no seu centro.\n2) <b>Aproveitar</b> o centro de massa (6,8; 4,2) das duas primeiras, que o enunciado já deu.\n# Método 1: Com as três placas\n## Os centros das placas\nCada placa homogênea tem o centro de massa no seu <b>centro geométrico</b>:\nquadrada, 2 kg, em (2, 3); retangular, 3 kg, em (10, 5); circular, 3 kg, em (2, 1).\nMassa total: 2 + 3 + 3 = <b>8 kg</b>.\n## O novo centro de massa\n[[desenho 1]]\n\\[x_{C} = \\dfrac{2 \\cdot 2 + 3 \\cdot 10 + 3 \\cdot 2}{8} = \\dfrac{40}{8}\\]\n\\[x_{C} = 5\\]\n\\[y_{C} = \\dfrac{2 \\cdot 3 + 3 \\cdot 5 + 3 \\cdot 1}{8} = \\dfrac{24}{8}\\]\n\\[y_{C} = 3\\]\nO novo centro de massa é <b>(5; 3)</b>.\n<b>Gabarito: D</b>\n# Método 2: Aproveitando o centro de massa dado\n## Duas placas viram uma\nO enunciado já deu o centro de massa das duas primeiras placas: (6,8; 4,2), com massa 2 + 3 = <b>5 kg</b>.\nPodemos tratá-las como um único corpo nesse ponto e juntar só a placa circular, 3 kg em (2, 1):\n\\[x_{C} = \\dfrac{5 \\cdot 6,8 + 3 \\cdot 2}{5 + 3} = \\dfrac{34 + 6}{8} = 5\\]\n\\[y_{C} = \\dfrac{5 \\cdot 4,2 + 3 \\cdot 1}{5 + 3} = \\dfrac{21 + 3}{8} = 3\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2024-q86-1.png",
+      "legenda": "Os centros das placas e o novo centro de massa",
+      "largura": 424,
+      "altura": 313
+    }
+  ],
   "topicos": [
     "mecanica.estatica.centro-de-massa"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:30.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:35:07.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "6,8"

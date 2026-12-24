@@ -13,7 +13,27 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A energia interna é função de estado: as três transformações ligam os mesmos estados I e II ⇒ ΔU<sub>A</sub> = ΔU<sub>B</sub> = ΔU<sub>C</sub>.\n2. O trabalho é a área sob a curva no diagrama P × V (expansão de V<sub>I</sub> a V<sub>II</sub>).\n3. C passa pela pressão mais alta (isobárica em cima e depois isocórica): maior área. A faz primeiro a isocórica e depois a isobárica em pressão baixa: menor área. B (reta diagonal) fica entre as duas.\n4. W<sub>C</sub> > W<sub>B</sub> > W<sub>A</sub>.\nGabarito: A.",
+  "resolucao": "## A energia interna\nA energia interna depende só do estado do gás. As três transformações começam em I e terminam em II:\n\\[\\Delta U_{A} = \\Delta U_{B} = \\Delta U_{C}\\]\n## O trabalho em A\n[[desenho 1]]\nNuma expansão, o trabalho realizado pelo gás é a <b>área sob a curva</b> no diagrama P × V.\nEm A, o primeiro trecho é a volume constante (trabalho nulo); depois, a expansão é na pressão <b>mais baixa</b>:\n## O trabalho em B\n[[desenho 2]]\nEm B, a área sob a reta diagonal é um trapézio, maior que a área de A.\n## O trabalho em C\n[[desenho 3]]\nEm C, a expansão é na pressão <b>mais alta</b>; depois, o trecho a volume constante não tem trabalho. É a maior área:\n\\[W_{C} > W_{B} > W_{A}\\]\nCom ΔU igual nos três: alternativa A.\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2019-q22-1.png",
+      "legenda": "Trabalho na transformação A",
+      "largura": 452,
+      "altura": 330
+    },
+    {
+      "arquivo": "fuvest-2019-q22-2.png",
+      "legenda": "Trabalho na transformação B",
+      "largura": 452,
+      "altura": 330
+    },
+    {
+      "arquivo": "fuvest-2019-q22-3.png",
+      "legenda": "Trabalho na transformação C",
+      "largura": 452,
+      "altura": 330
+    }
+  ],
   "topicos": [
     "termologia.termodinamica.energia-interna",
     "termologia.termodinamica.trabalho-numa-transformacao",
@@ -21,5 +41,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

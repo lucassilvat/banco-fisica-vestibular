@@ -13,7 +13,15 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Descida da esfera 1 (conservação da energia): \\(v_1 = \\sqrt{2gh}\\).\n2. Colisão perfeitamente inelástica (as esferas ficam unidas), com conservação da quantidade de movimento: \\(m v_1 = 2m v \\Rightarrow v = \\dfrac{v_1}{2}\\).\n3. Subida do conjunto: \\(h′ = \\dfrac{v^2}{2g} = \\dfrac{\\left(\\tfrac{v_1}{2}\\right)^2}{2g} = \\dfrac{1}{4} \\cdot \\dfrac{v_1^2}{2g} = \\dfrac{h}{4}\\).\nGabarito: B.",
+  "resolucao": "## A descida\nA esfera 1 desce da horizontal, sem perdas:\n\\[\\cancel{m}\\, g\\, h = \\dfrac{\\cancel{m}\\, v_{1}^{2}}{2}\\]\n\\[v_{1}^{2} = 2\\, g\\, h\\]\n## A colisão\nAs esferas ficam unidas (colisão perfeitamente inelástica). A quantidade de movimento se conserva:\n\\[m\\, v_{1} = 2m\\, v\\]\n\\[v = \\dfrac{v_{1}}{2}\\]\n## A subida\n[[desenho 1]]\nO conjunto sobe, sem perdas:\n\\[\\dfrac{2m\\, v^{2}}{2} = 2m\\, g\\, h'\\]\n\\[h' = \\dfrac{v^{2}}{2g} = \\dfrac{(v_{1}/2)^{2}}{2g}\\]\n\\[h' = \\dfrac{1}{4} \\cdot \\dfrac{v_{1}^{2}}{2g} = \\dfrac{1}{4} \\cdot \\dfrac{2gh}{2g}\\]\n\\[h' = \\dfrac{h}{4}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2023-q77-1.png",
+      "legenda": "A subida do conjunto",
+      "largura": 372,
+      "altura": 198
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.sistemas-conservativos",
     "mecanica.dinamica-impulsiva.choques",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:11.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

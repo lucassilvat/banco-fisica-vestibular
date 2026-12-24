@@ -13,11 +13,19 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Pela figura, y é a distância do vértice ao centro de curvatura, isto é, o raio de curvatura: R = y. A distância focal é \\(\\mathrm{f} = \\dfrac{\\mathrm{R}}{2} = \\dfrac{\\mathrm{y}}{2}\\); no referencial de Gauss, para o espelho convexo, \\(\\mathrm{f} = -\\dfrac{\\mathrm{y}}{2}\\).\n2. A imagem A’ é virtual (atrás do espelho), a uma distância x do vértice: p’ = −x.\n3. Equação de Gauss: \\(\\dfrac{1}{\\mathrm{f}} = \\dfrac{1}{\\mathrm{p}} + \\dfrac{1}{\\mathrm{p}′} \\Rightarrow -\\dfrac{2}{\\mathrm{y}} = \\dfrac{1}{\\mathrm{d}} - \\dfrac{1}{\\mathrm{x}} \\Rightarrow \\dfrac{1}{\\mathrm{d}} = \\dfrac{1}{\\mathrm{x}} - \\dfrac{2}{\\mathrm{y}} = \\dfrac{\\mathrm{y} - 2\\mathrm{x}}{\\mathrm{x} \\cdot \\mathrm{y}}\\).\n4. Logo, \\(\\mathrm{d} = \\dfrac{\\mathrm{x} \\cdot \\mathrm{y}}{\\mathrm{y} - 2 \\cdot \\mathrm{x}}\\).\nGabarito: D.",
+  "resolucao": "## O que a figura informa\n[[desenho 1]]\nPela figura, y vai do vértice ao centro de curvatura: o <b>raio de curvatura</b> é y. Espelho <b>convexo</b>: foco negativo.\n\\[f = -\\dfrac{y}{2}\\]\nA imagem A’ é <b>virtual</b>, a x do vértice, e o objeto está a d:\n\\[p' = -x, \\quad p = d\\]\n## Equação de Gauss\n\\[\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}\\]\n\\[-\\dfrac{2}{y} = \\dfrac{1}{d} - \\dfrac{1}{x}\\]\nIsolamos 1/d: o termo de x <b>passa para o outro lado</b>, somando.\n\\[\\dfrac{1}{x} - \\dfrac{2}{y} = \\dfrac{1}{d}\\]\n\\[\\dfrac{1}{d} = \\dfrac{y - 2x}{x y}\\]\n\\[d = \\dfrac{x \\cdot y}{y - 2 \\cdot x}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2022-q80-1.png",
+      "legenda": "As distâncias no espelho convexo",
+      "largura": 496,
+      "altura": 303
+    }
+  ],
   "topicos": [
     "otica.reflexao.espelhos-esfericos.analise-algebrica-gauss"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:22.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

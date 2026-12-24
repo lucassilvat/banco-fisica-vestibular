@@ -13,7 +13,15 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Sobre cada caixa atuam o peso, a normal e o atrito estático. Para a caixa acelerar rampa acima junto com a esteira, o atrito aponta para cima ao longo da rampa.\n2. Normal: <i>N</i> = <i>mg</i> cos θ = <i>m</i> · 10 · 0,8 = 8<i>m</i>.\n3. Atrito estático máximo: <i>f</i><sub>máx</sub> = μ<i>N</i> = 0,8 · 8<i>m</i> = 6,4<i>m</i>.\n4. 2ª lei de Newton ao longo da rampa: <i>f</i> − <i>mg</i> sen θ = <i>ma</i>. Com o atrito máximo: 6,4<i>m</i> − 6<i>m</i> = <i>m a</i><sub>máx</sub> ⇒ <i>a</i><sub>máx</sub> = 0,4 m/s².\nGabarito: A.",
+  "resolucao": "## O que a questão pede\nNo início, a esteira acelera rampa acima, e a caixa acelera <b>junto</b> com ela graças ao <b>atrito estático</b>.\nQuanto maior a aceleração, maior o atrito necessário. O limite é o atrito estático <b>máximo</b>.\n## As forças sobre a caixa\nSobre a caixa atuam o peso \\(\\vec{P}\\), a normal \\(\\vec{N}\\) e o atrito \\(\\vec{F}_{at}\\), que aponta <b>rampa acima</b>.\nPerpendicular à rampa não há aceleração: a normal equilibra a componente do peso.\n\\[N = m g \\cos\\theta\\]\nO atrito estático máximo:\n\\[F_{at} = \\mu N = \\mu\\, m g \\cos\\theta\\]\n## Ao longo da rampa\n[[desenho 1]]\nAo longo da rampa, a <b>segunda lei de Newton</b>:\n\\[F_{at} - m g \\sen\\theta = m a\\]\nCom o atrito máximo, a <b>massa</b> aparece em todos os termos e <b>cancela</b>:\n\\[\\mu\\, \\cancel{m} g \\cos\\theta - \\cancel{m} g \\sen\\theta = \\cancel{m}\\, a\\]\n\\[a = g\\,(\\mu \\cos\\theta - \\sen\\theta)\\]\n\\[a = 10\\,(0,8 \\cdot 0,8 - 0,6)\\]\n\\[a = 10 \\cdot 0,04 = 0,4\\ \\text{m/s}^{2}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q78-1.png",
+      "legenda": "As forças na caixa",
+      "largura": 512,
+      "altura": 240
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.leis-de-newton.principio-fundamental-da-dinamica",
     "mecanica.dinamica.atrito",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

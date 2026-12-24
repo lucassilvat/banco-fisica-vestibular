@@ -11,11 +11,25 @@
   "figuras": [],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A poça é uma lente plano-convexa de água. Raio de curvatura da calota de base com raio 7 cm e altura 1 cm: \\(R = \\dfrac{7^2 + 1^2}{2 \\cdot 1} = \\dfrac{50}{2} = 25\\) cm.\n2. \\(\\dfrac{1}{f} = (1,33 - 1) \\cdot \\dfrac{1}{25} \\Rightarrow f = \\dfrac{25}{0,33} \\approx 76\\) cm.\n3. Os raios do Sol (a pino, paralelos) convergem no foco: a palha deve ficar a cerca de 75 cm do centro do filme.\nGabarito: A.",
+  "resolucao": "## O raio de curvatura\n[[desenho 1]]\nA poça é uma lente <b>plano-convexa</b> de água: plana em cima, com a forma de uma calota esférica embaixo.\nA calota tem base de 14 cm (raio 7 cm) e profundidade 1 cm. No triângulo retângulo, pelo teorema de Pitágoras:\n\\[R^{2} = 7^{2} + (R - 1)^{2}\\]\n\\[\\cancel{R^{2}} = 49 + \\cancel{R^{2}} - 2R + 1\\]\n\\[2R = 50\\]\n\\[R = 25\\ \\text{cm}\\]\n## A distância focal\n\\[\\dfrac{1}{f} = (n - 1)\\, \\dfrac{1}{R}\\]\n\\[\\dfrac{1}{f} = (1,33 - 1) \\cdot \\dfrac{1}{25}\\]\n\\[\\dfrac{1}{f} = \\dfrac{0,33}{25}\\]\n\\[f = \\dfrac{25}{0,33} \\approx 76\\ \\text{cm}\\]\nNa prova, aproximar ajuda: 0,33 ≈ 1/3.\n\\[f \\approx \\dfrac{25}{1/3} = 25 \\cdot 3 = 75\\ \\text{cm}\\]\n## Onde pôr a palha\n[[desenho 2]]\nCom o Sol a pino, os raios chegam paralelos ao eixo da lente e convergem no <b>foco</b>. A palha deve ficar a cerca de 75 cm do centro do filme.\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2019-q23-1.png",
+      "legenda": "O raio de curvatura da poça",
+      "largura": 472,
+      "altura": 337
+    },
+    {
+      "arquivo": "fuvest-2019-q23-2.png",
+      "legenda": "Os raios de luz convergem no foco",
+      "largura": 235,
+      "altura": 328
+    }
+  ],
   "topicos": [
     "otica.refracao.lentes-esfericas"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

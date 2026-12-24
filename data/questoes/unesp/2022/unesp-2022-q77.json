@@ -13,7 +13,15 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. O fio (65 cm), o raio da trajetória (60 cm) e a distância vertical entre a mão e o plano da trajetória formam um triângulo retângulo: \\(h = \\sqrt{65^2 - 60^2} = 25\\) cm.\n2. Sobre a esfera atuam o peso e a tração. Como o movimento é num plano horizontal, a componente vertical da tração equilibra o peso: \\(T \\cdot \\dfrac{25}{65} = mg\\).\n3. Com <i>m</i> = 0,5 kg: \\(T = \\dfrac{0,5 \\cdot 10 \\cdot 65}{25} = 13\\) N.\n4. (A componente horizontal, \\(T \\cdot \\dfrac{60}{65} = 12\\) N, é a resultante centrípeta.)\nGabarito: C.",
+  "resolucao": "## A geometria do fio\nO fio (65 cm), o raio da trajetória (60 cm) e a altura h entre a mão e o plano da trajetória formam um <b>triângulo retângulo</b>:\n\\[h = \\sqrt{65^{2} - 60^{2}} = \\sqrt{625}\\]\n\\[h = 25\\ \\text{cm}\\]\n## O ângulo do fio\nChame de <b>θ</b> o ângulo entre o fio e a vertical. No triângulo retângulo, a hipotenusa é o fio (65 cm); o cateto <b>adjacente</b> a θ é a altura (25 cm) e o <b>oposto</b> é o raio (60 cm):\n\\[\\cos\\theta = \\dfrac{\\text{cateto adjacente}}{\\text{hipotenusa}} = \\dfrac{25}{65}\\]\n\\[\\sen\\theta = \\dfrac{\\text{cateto oposto}}{\\text{hipotenusa}} = \\dfrac{60}{65}\\]\n## A componente vertical\n[[desenho 1]]\nSobre a esfera atuam o peso \\(\\vec{P}\\) e a tração \\(\\vec{T}\\). Na esfera, o fio faz o mesmo ângulo θ com a vertical, e a componente vertical da tração é:\n\\[T_{y} = T \\cos\\theta\\]\nA trajetória está num plano horizontal: na vertical não há aceleração, e T<sub>y</sub> <b>equilibra</b> o peso.\n\\[T \\cos\\theta = m g\\]\n\\[T \\cdot \\dfrac{25}{65} = 0,5 \\cdot 10\\]\n\\[T = \\dfrac{5 \\cdot 65}{25} = \\dfrac{65}{5}\\]\n\\[T = 13\\ \\text{N}\\]\n## A componente horizontal\nDa mesma forma, a componente horizontal:\n\\[T_{x} = T \\sen\\theta = 13 \\cdot \\dfrac{60}{65} = \\dfrac{60}{5}\\]\n\\[T_{x} = 12\\ \\text{N}\\]\nEla aponta para o centro da trajetória: é a <b>resultante centrípeta</b>.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2022-q77-1.png",
+      "legenda": "As forças na esfera e as componentes da tração",
+      "largura": 421,
+      "altura": 156
+    }
+  ],
   "topicos": [
     "mecanica.dinamica.dinamica-do-movimento-circular",
     "mecanica.dinamica.leis-de-newton.principio-da-inercia",
@@ -21,5 +29,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:22.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

@@ -4,6 +4,16 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.5.0 — 2026-12-24
+
+- **Resoluções comentadas do ENEM, da Fuvest e da Unesp reescritas** (415 questões, 2016 a 2027), no mesmo processo: 165 do
+  ENEM, 148 da Fuvest e 102 da Unesp, com 210 desenhos estáticos, em 190 questões. Enunciados, gabaritos e animações não
+  mudaram. Só a Fuvest 2026 Q73 segue no formato antigo, porque não tem resolução animada.
+- Alternativa que é só uma figura: a comentada diz "figura desta alternativa" e traz o veredito com a justificativa.
+- `comentadas gerar`: opções `sem_partes` (omite uma forma da cena) e `quadro` (corta no quadro da cena); rótulo omitido sai
+  com a caixa, e texto branco sai sem o contorno que o borrava.
+- `verificar`: grandeza entre colchetes no início de uma equação, como [R], não é mais confundida com marca de desenho.
+
 ## v3.4.1 — 2026-12-24
 
 - **Resolução animada da Unicamp 2027 Q14 corrigida**, com o aval do Lucas: a seta da corrente total (30 mA) desce pelo fio da

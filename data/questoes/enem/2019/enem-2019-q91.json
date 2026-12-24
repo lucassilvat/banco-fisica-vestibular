@@ -13,7 +13,7 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Lâmpadas e televisão estão em paralelo entre si, e esse conjunto está em série com o cabo de 10 Ω. A tensão na televisão é 120 V menos a queda no cabo: <i>U</i><sub>TV</sub> = 120 − 10<i>i</i>.\n2. Para <i>U</i><sub>TV</sub> ≥ 90 V, a queda no cabo deve ser no máximo 30 V, isto é, <i>i</i> ≤ 3 A. Então a resistência do conjunto em paralelo deve ser \\(R_{\\text{p}} \\geq \\dfrac{90}{3} = 30\\) Ω.\n3. Com <i>n</i> lâmpadas: \\(\\dfrac{1}{R_{\\text{p}}} = \\dfrac{1}{50} + \\dfrac{n}{200} = \\dfrac{4 + n}{200} \\Rightarrow R_{\\text{p}} = \\dfrac{200}{4 + n}\\). Para <i>n</i> = 2: <i>R</i><sub>p</sub> = 33,3 Ω (TV com 92,3 V, funciona). Para <i>n</i> = 3: <i>R</i><sub>p</sub> ≈ 28,6 Ω (TV com ≈ 89,4 V, desliga).\nGabarito: B.",
+  "resolucao": "## A condição para a TV\nLâmpadas e TV ficam em paralelo; esse conjunto está em série com o cabo de 10 Ω. A TV funciona com pelo menos 90 V, então o cabo pode ficar com no máximo 30 V:\n\\[U_{\\text{cabo}} = 120 - U_{\\text{TV}}\\]\n\\[U_{\\text{cabo}} = 120 - 90 = 30\\ \\text{V}\\]\n\\[U = R\\, i\\]\n\\[30 = 10\\, i\\]\n\\[i = 3\\ \\text{A}\\]\nA corrente total pode ser de no máximo 3 A. Com 90 V e 3 A, o conjunto em paralelo precisa ter pelo menos:\n\\[R_{p} = \\dfrac{90}{3} = 30\\ \\Omega\\]\n## Com n lâmpadas\nCom n lâmpadas ligadas, em paralelo com a TV:\n\\[\\dfrac{1}{R_{p}} = \\dfrac{1}{50} + \\dfrac{n}{200}\\]\n\\[\\dfrac{1}{R_{p}} = \\dfrac{4 + n}{200}\\]\n\\[R_{p} = \\dfrac{200}{4 + n}\\]\n## Duas lâmpadas\n\\[R_{p} = \\dfrac{200}{4 + 2} \\approx 33,3\\ \\Omega\\]\nMaior que 30 Ω: a TV funciona. Conferindo:\n\\[i = \\dfrac{120}{10 + 33,3} \\approx 2,77\\ \\text{A}\\]\n\\[U_{\\text{TV}} = 120 - 10 \\cdot 2,77 \\approx 92,3\\ \\text{V}\\]\n## Três lâmpadas\n\\[R_{p} = \\dfrac{200}{4 + 3} \\approx 28,6\\ \\Omega\\]\nMenor que 30 Ω: a corrente passa de 3 A e a TV fica com menos de 90 V.\n\\[i = \\dfrac{120}{10 + 28,6} \\approx 3,11\\ \\text{A}\\]\n\\[U_{\\text{TV}} = 120 - 10 \\cdot 3,11 \\approx 88,9\\ \\text{V}\\]\nO máximo é de 2 lâmpadas.\n<b>Gabarito: B</b>",
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
@@ -21,7 +21,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:17:39.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria. Q91, Q95, Q97, Q100 e Q103 conferem com o gabarito do caderno amarelo publicado pelo Estratégia (blog, 10 nov. 2019); Q120 e Q129 conferem com as questões correspondentes do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2019_GB_impresso_D2_CD5.pdf)."
   }

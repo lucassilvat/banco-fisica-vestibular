@@ -11,7 +11,21 @@
   "figuras": [],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Depois da batida, o bloco desliza freado pelo atrito: <i>a</i> = μ<i>g</i> = 0,5 · 10 = 5 m/s<sup>2</sup>.\n2. Torricelli até parar em 10 m: <i>V</i><sup>2</sup> = 2 · 5 · 10 = 100 ⇒ <i>V</i> = 10 m/s logo após a colisão.\n3. Colisão perfeitamente inelástica (conservação da quantidade de movimento): 2.000 · <i>v</i> = (2.000 + 1.000) · 10 ⇒ <i>v</i> = 15 m/s.\n4. 15 m/s = 15 · 3,6 = 54 km/h (bem acima dos 20 km/h alegados).\nGabarito: E.",
+  "resolucao": "## As forças depois da batida\n[[desenho 1]]\nDepois da batida, sobre o conjunto (3.000 kg) atuam o peso \\(\\vec{P}\\), a normal \\(\\vec{N}\\) e a força de atrito \\(\\vec{F}_{at}\\), contrária ao movimento.\nNa vertical, não há movimento: N e P se equilibram.\n\\[N = P = m\\, g\\]\nNa horizontal, a resultante é a força de atrito:\n\\[F_{R} = F_{at}\\]\n\\[F_{at} = \\mu\\, N = \\mu\\, m\\, g\\]\n## A aceleração\n\\[F_{R} = m\\, a\\]\n\\[\\cancel{m}\\, a = \\mu\\, \\cancel{m}\\, g\\]\n\\[a = \\mu\\, g\\]\n\\[a = 0,5 \\cdot 10 = 5\\ \\text{m/s}^{2}\\]\nÉ uma desaceleração: com o sentido do movimento positivo, a = −5 m/s².\n## Logo depois da batida\nO conjunto parte com V<sub>depois</sub> (logo depois da colisão) e para depois de 10 m. Pela equação de Torricelli:\n\\[V^{2} = V_{0}^{2} + 2\\, a\\, \\Delta s\\]\n\\[0 = V_{depois}^{2} + 2 \\cdot (-5) \\cdot 10\\]\n\\[V_{depois}^{2} = 100\\]\n\\[V_{depois} = 10\\ \\text{m/s}\\]\n## Antes da batida\n[[desenho 2]]\nNa colisão, a quantidade de movimento se conserva:\n\\[Q_{antes} = Q_{depois}\\]\n\\[Q = m\\, V\\]\n\\[2\\,000 \\cdot V_{antes} = 3\\,000 \\cdot V_{depois}\\]\n\\[2\\,000 \\cdot V_{antes} = 3\\,000 \\cdot 10\\]\n\\[V_{antes} = 15\\ \\text{m/s}\\]\n\\[V_{antes} = 15 \\cdot 3,6 = 54\\ \\text{km/h}\\]\nBem acima dos 20 km/h alegados.\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2018-q06-1.png",
+      "legenda": "As forças no conjunto depois da batida",
+      "largura": 496,
+      "altura": 205
+    },
+    {
+      "arquivo": "fuvest-2018-q06-2.png",
+      "legenda": "Antes e depois da colisão",
+      "largura": 496,
+      "altura": 341
+    }
+  ],
   "topicos": [
     "mecanica.dinamica-impulsiva.choques",
     "mecanica.dinamica-impulsiva.conservacao-da-quantidade-de-movimento",
@@ -21,5 +35,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

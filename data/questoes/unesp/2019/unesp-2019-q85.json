@@ -13,13 +13,21 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "Questão de Matemática com conteúdo de Mecânica.\n1. Triângulo inscrito em semicírculo com AC como diâmetro: o ângulo em B é reto. Como AB = 2 m \\(= \\dfrac{\\mathrm{AC}}{2}\\), cos Â \\(= \\dfrac{1}{2}\\) ⇒ Â = 60º.\n2. Altura de B em relação a AC: \\(h = \\mathrm{AB} \\cdot \\sen 60° = 2 \\cdot \\dfrac{\\sqrt{3}}{2} = \\sqrt{3}\\) m.\n3. <i>E</i><sub>p</sub> = <i>mgh</i> ⇒ \\(342 = m \\cdot 5,7\\sqrt{3} \\cdot \\sqrt{3} = m \\cdot 17,1\\) ⇒ <i>m</i> = 20 kg.\nGabarito: C.",
+  "resolucao": "## O ângulo em A\nO triângulo está inscrito num semicírculo de diâmetro AC: o ângulo em B é <b>reto</b>.\n\\[\\cos A = \\dfrac{AB}{AC} = \\dfrac{2}{4} = \\dfrac{1}{2} \\quad \\Rightarrow \\quad A = 60^{\\circ}\\]\n## A altura de B\n[[desenho 1]]\nA altura de B em relação ao solo AC:\n\\[h = AB \\cdot \\sen 60^{\\circ} = \\cancel{2} \\cdot \\dfrac{\\sqrt{3}}{\\cancel{2}}\\]\n\\[h = \\sqrt{3}\\ \\text{m}\\]\n## A massa\nA energia potencial gravitacional em relação ao solo:\n\\[E_{p} = m\\, g\\, h\\]\nCom E<sub>p</sub> = 342 J, g = 5,7√3 m/s² e h = √3 m (√3 · √3 = 3):\n\\[342 = m \\cdot 5,7\\sqrt{3} \\cdot \\sqrt{3}\\]\n\\[342 = m \\cdot 17,1\\]\n\\[m = \\dfrac{342}{17,1} = 20\\ \\text{kg}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2019-q85-1.png",
+      "legenda": "A altura do ponto B",
+      "largura": 277,
+      "altura": 150
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.energia-potencial-gravitacional"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:33.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:35:07.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "AC"

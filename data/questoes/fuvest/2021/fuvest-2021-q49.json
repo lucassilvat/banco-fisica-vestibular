@@ -13,12 +13,20 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. No primeiro harmônico, λ = 2<i>L</i> nos dois casos (mesma corda, mesmo comprimento).\n2. <i>v</i> = λ<i>f</i> ⇒ com λ fixo, dobrar a frequência significa dobrar a velocidade da onda.\n3. \\(v \\propto \\sqrt{T}\\), e a tração é o peso pendurado (<i>T</i> = <i>m g</i>) ⇒ para dobrar <i>v</i>, a tração deve ser 4 vezes maior.\n4. \\(\\dfrac{M}{m_0} = 4\\).\nGabarito: E.",
+  "resolucao": "## A tração na corda\n[[desenho 1]]\nO objeto pendurado está em repouso: a tração no fio equilibra o peso.\n\\[T = P = m\\, g\\]\nEssa tração é a mesma ao longo da corda que vibra.\n## A velocidade da onda\nNo primeiro harmônico, λ = 2L nos dois casos: mesma corda, mesmo comprimento.\n\\[v = \\lambda\\, f\\]\nCom λ fixo, dobrar a frequência significa dobrar a velocidade da onda.\n## A lei de Taylor\nPela lei de Taylor, a velocidade da onda numa corda depende da tração T e da densidade linear μ da corda:\n\\[v = \\sqrt{\\dfrac{T}{\\mu}}\\]\nAntes, com m<sub>0</sub> pendurado (T = m<sub>0</sub>g):\n\\[v_{0} = \\sqrt{\\dfrac{m_{0}\\, g}{\\mu}}\\]\nDepois, com M pendurado, a velocidade é o dobro:\n\\[2\\, v_{0} = \\sqrt{\\dfrac{M\\, g}{\\mu}}\\]\n## A nova massa\nDividindo a segunda equação pela primeira:\n\\[\\dfrac{2\\, \\cancel{v_{0}}}{\\cancel{v_{0}}} = \\dfrac{\\sqrt{\\dfrac{M\\, g}{\\mu}}}{\\sqrt{\\dfrac{m_{0}\\, g}{\\mu}}}\\]\nA divisão de duas raízes é a raiz da divisão:\n\\[2 = \\sqrt{\\dfrac{\\dfrac{M\\, g}{\\mu}}{\\dfrac{m_{0}\\, g}{\\mu}}}\\]\nDivisão de frações: conserva a primeira e multiplica pelo inverso da segunda:\n\\[2 = \\sqrt{\\dfrac{M\\, \\cancel{g}}{\\cancel{\\mu}} \\cdot \\dfrac{\\cancel{\\mu}}{m_{0}\\, \\cancel{g}}}\\]\n\\[2 = \\sqrt{\\dfrac{M}{m_{0}}}\\]\nElevando ao quadrado:\n\\[\\dfrac{M}{m_{0}} = 4\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2021-q49-1.png",
+      "legenda": "O primeiro harmônico e as forças no objeto pendurado",
+      "largura": 440,
+      "altura": 241
+    }
+  ],
   "topicos": [
     "ondulatoria.ondas-estacionarias.corda",
     "ondulatoria.onda-em-corda"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:20.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

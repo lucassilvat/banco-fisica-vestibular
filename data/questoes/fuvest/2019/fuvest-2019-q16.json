@@ -13,12 +13,20 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Sem forças dissipativas, a energia mecânica se conserva nos dois trajetos, e os corpos (de mesma massa) partem do repouso da mesma altura.\n2. I. Errada: os dois terminam no patamar de altura <i>h</i><sub>2</sub>; pela conservação da energia, chegam com a mesma energia cinética.\n3. II. Correta: a energia mecânica é a mesma em todos os pontos e igual nos dois casos.\n4. III e IV. Erradas: em (A), o trecho longo <i>x</i><sub>1</sub> é percorrido embaixo, com velocidade maior, e o curto <i>x</i><sub>2</sub> em cima; em (B) ocorre o contrário. O corpo em (A) chega antes.\n5. V. Correta: o trabalho do peso só depende do desnível entre início e fim (<i>m g</i>(<i>h</i><sub>1</sub> − <i>h</i><sub>2</sub>)), igual nos dois casos.\nGabarito: B.",
+  "resolucao": "## A ideia\nSem forças dissipativas, a <b>energia mecânica se conserva</b> nos dois trajetos. Os corpos têm a mesma massa e partem do repouso da mesma altura h<sub>1</sub>:\n\\[E_{M} = E_{c} + E_{p} = m\\, g\\, h_{1}\\]\nOs dois terminam no patamar de altura h<sub>2</sub>.\n<b>(I)</b> As energias cinéticas finais dos corpos em (A) e em (B) são diferentes.\n<b>Falsa.</b> Pela conservação da energia, do início ao fim:\n\\[m\\, g\\, h_{1} = m\\, g\\, h_{2} + E_{c,final}\\]\n\\[E_{c,final} = m\\, g\\, (h_{1} - h_{2})\\]\nMesma massa e mesmo desnível nos dois trajetos: as energias cinéticas finais são <b>iguais</b>.\n<b>(II)</b> As energias mecânicas dos corpos, logo antes de começarem a subir a rampa, são iguais.\n<b>Verdadeira.</b> A energia mecânica é a mesma em todos os pontos do trajeto, inclusive logo antes da rampa, e vale m g h<sub>1</sub> nos dois casos.\n<b>(III)</b> O tempo para completar o percurso independe da trajetória.\n[[desenho 1]]\n<b>Falsa.</b> Na parte de baixo, o corpo é mais rápido; em cima, mais lento. Em (A), o trecho longo x<sub>1</sub> é percorrido embaixo, mais rápido; em (B), em cima, mais devagar. Os tempos são diferentes.\n<b>(IV)</b> O corpo em (B) chega primeiro ao final da trajetória.\n<b>Falsa.</b> Como o trecho longo é percorrido mais depressa em (A), o corpo em (A) chega primeiro, não o de (B).\n<b>(V)</b> O trabalho realizado pela força peso é o mesmo nos dois casos.\n<b>Verdadeira.</b> O trabalho do peso só depende do desnível entre o início e o fim:\n\\[W_{P} = m\\, g\\, (h_{1} - h_{2})\\]\nMesmo desnível nos dois casos: o mesmo trabalho.\n## Conclusão\nSó as afirmações II e V estão corretas.\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2019-q16-1.png",
+      "legenda": "Os trechos mais rápidos e mais lentos de cada pista",
+      "largura": 490,
+      "altura": 315
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.sistemas-conservativos",
     "mecanica.energia.trabalho"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:25.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

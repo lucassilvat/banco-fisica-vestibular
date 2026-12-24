@@ -13,14 +13,22 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Tempo: 6 min = 0,1 h. A velocidade em relação ao solo deve ser: Leste \\(\\dfrac{20}{0,1} = 200\\) km/h; Norte \\(\\dfrac{20}{0,1} = 200\\) km/h; para cima \\(\\dfrac{1}{0,1} = 10\\) km/h.\n2. Composição de velocidades: <i>v</i>⃗<sub>solo</sub> = <i>v</i>⃗<sub>ar</sub> + <i>v</i>⃗<sub>vento</sub>, logo <i>v</i>⃗<sub>ar</sub> = <i>v</i>⃗<sub>solo</sub> − <i>v</i>⃗<sub>vento</sub>, componente a componente (princípio da independência).\n3. Leste: 200 − 30 = 170 km/h. Norte: 200 − (−20) = 220 km/h (o vento empurra para o Sul, e o piloto compensa). Vertical: 10 − (−1) = 11 km/h para cima.\nGabarito: D.",
+  "resolucao": "## A velocidade em relação ao solo\nEm cada eixo, adota-se um sentido positivo: <b>Leste +</b>, <b>Norte +</b> e <b>para cima +</b> (Oeste, Sul e para baixo são negativos).\nTempo: 6 min = 0,1 h. A velocidade em relação ao solo deve ser, em cada direção:\n\\[v = \\dfrac{\\Delta s}{\\Delta t}\\]\n\\[\\text{Leste:}\\ \\dfrac{20}{0,1} = 200\\ \\text{km/h}\\]\n\\[\\text{Norte:}\\ \\dfrac{20}{0,1} = 200\\ \\text{km/h}\\]\n\\[\\text{para cima:}\\ \\dfrac{1}{0,1} = 10\\ \\text{km/h}\\]\n## Descontando o vento\n[[desenho 1]]\nA velocidade em relação ao solo é a do avião em relação ao ar somada à do vento:\n\\[\\vec{v}_{solo} = \\vec{v}_{ar} + \\vec{v}_{vento}\\]\n\\[\\vec{v}_{ar} = \\vec{v}_{solo} - \\vec{v}_{vento}\\]\nPela independência dos movimentos, componente por componente. O vento tem +30 km/h (Leste), −20 km/h (Sul) e −1 km/h (para baixo):\n\\[\\text{Leste:}\\ 200 - 30 = +170\\ \\text{km/h}\\]\n\\[\\text{Norte:}\\ 200 - (-20) = +220\\ \\text{km/h}\\]\n\\[\\text{vertical:}\\ 10 - (-1) = +11\\ \\text{km/h (para cima)}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2025-q128-1.png",
+      "legenda": "As componentes da velocidade do vento",
+      "largura": 505,
+      "altura": 328
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.cinematica-vetorial",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T21:50:11.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito oficial do INEP (caderno 5, amarelo, aplicação regular), lido na transcrição publicada pelo O Povo em 19/11/2025; o PDF do INEP não pôde ser baixado nesta sessão. Conferido com a resolução."
   }

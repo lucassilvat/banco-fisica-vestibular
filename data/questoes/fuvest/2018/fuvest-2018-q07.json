@@ -13,12 +13,26 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Velocidade no ponto mais baixo (conservação da energia): <i>v</i><sup>2</sup> = 2<i>g h</i> = 2 · 10 · 1,2 = 24 m<sup>2</sup>/s<sup>2</sup>.\n2. No ponto mais baixo, a resultante é centrípeta: \\(T - mg = \\dfrac{m v^2}{L} \\Rightarrow T = 600 + \\dfrac{60 \\cdot 24}{2} = 600 + 720 = 1.320\\) N.\n3. Com fator de segurança 7: 7 · 1.320 = 9.240 N.\n4. Servem as cordas com tensão de ruptura acima de 9.240 N: III (12.400 N), IV e V.\nGabarito: C.",
+  "resolucao": "## A velocidade embaixo\n[[desenho 1]]\nA pessoa parte do repouso 1,2 m acima do ponto mais baixo. Sem perdas, a energia mecânica se conserva:\n\\[\\cancel{m}\\, g\\, h = \\dfrac{\\cancel{m}\\, v^{2}}{2}\\]\n\\[v^{2} = 2\\, g\\, h\\]\n\\[v^{2} = 2 \\cdot 10 \\cdot 1,2 = 24\\ \\text{m}^{2}/\\text{s}^{2}\\]\n## A tração\n[[desenho 2]]\nNo ponto mais baixo, a trajetória é circular: a resultante de \\(\\vec{T}\\) (para cima) e \\(\\vec{P}\\) (para baixo) é centrípeta, apontando para o centro.\n\\[T - P = \\dfrac{m\\, v^{2}}{L}\\]\n\\[T = m\\, g + \\dfrac{m\\, v^{2}}{L}\\]\n\\[T = 60 \\cdot 10 + \\dfrac{60 \\cdot 24}{2}\\]\n\\[T = 600 + 720 = 1\\,320\\ \\text{N}\\]\n## As cordas\nCom o fator de segurança 7:\n\\[7 \\cdot 1\\,320 = 9\\,240\\ \\text{N}\\]\nServem as cordas que rompem acima de 9.240 N: III, IV e V.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2018-q07-1.png",
+      "legenda": "A descida até o ponto mais baixo",
+      "largura": 332,
+      "altura": 182
+    },
+    {
+      "arquivo": "fuvest-2018-q07-2.png",
+      "legenda": "As forças no ponto mais baixo",
+      "largura": 313,
+      "altura": 210
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.sistemas-conservativos",
     "mecanica.dinamica.dinamica-do-movimento-circular"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

@@ -18,14 +18,14 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Parada respiratória exige corrente entre 20 mA e 100 mA. Com a pele molhada (1 kΩ), a tensão deve ficar entre 20 V e 100 V.\n2. Associações possíveis: em série com polos encadeados (+ de uma no − da outra), as tensões se somam: 24 V, corrente de 24 mA (parada respiratória). Em série com polos iguais ligados, as tensões se anulam: 0 V. Em paralelo: 12 V, 12 mA (só contrações).\n3. Em A, A liga ao + da 1ª bateria, o − da 1ª liga ao + da 2ª e o − da 2ª vai a B: série com tensões somadas, 24 V. Em B, C e D as tensões se cancelam; em E as baterias estão em paralelo.\nGabarito: A.",
+  "resolucao": "## A tensão necessária\nPelo quadro, a parada respiratória acontece com corrente de 20 mA a 100 mA. Com a pele molhada, R = 1 kΩ = 1 000 Ω.\n\\[U = R\\, i\\]\n\\[U_{\\text{mín}} = 1\\,000 \\cdot 0,020 = 20\\ \\text{V}\\]\n\\[U_{\\text{máx}} = 1\\,000 \\cdot 0,100 = 100\\ \\text{V}\\]\nCom duas baterias de 12 V, a tensão entre A e B precisa ser de <b>24 V</b>: as duas em série, com as tensões somadas. Para isso, o caminho de A até B atravessa as duas baterias no mesmo sentido: o + de uma ligado ao − da outra.\n<b>(A)</b> figura desta alternativa\n<b>Verdadeira.</b> Indo de B até A, atravessamos as duas baterias do − para o +: as tensões se somam.\n\\[U = 12 + 12 = 24\\ \\text{V}\\]\n\\[i = \\dfrac{24}{1\\,000} = 0,024\\ \\text{A} = 24\\ \\text{mA}\\]\nEstá na faixa da parada respiratória.\n<b>(B)</b> figura desta alternativa\n<b>Falsa.</b> O − de uma bateria está ligado ao − da outra: as tensões se opõem.\n\\[U = 12 - 12 = 0\\]\n<b>(C)</b> figura desta alternativa\n<b>Falsa.</b> Os dois polos − estão ligados entre si (e a A), e os dois + também (e a B): as baterias estão em paralelo.\n\\[U = 12\\ \\text{V}\\]\n\\[i = \\dfrac{12}{1\\,000} = 12\\ \\text{mA}\\]\nSó aumento das contrações musculares.\n<b>(D)</b> figura desta alternativa\n<b>Falsa.</b> O + de uma bateria está ligado ao + da outra: as tensões se opõem.\n\\[U = 12 - 12 = 0\\]\n<b>(E)</b> figura desta alternativa\n<b>Falsa.</b> Cada bateria está ligada sozinha entre A e B, mas em sentidos opostos: o + de uma vai ao − da outra pelos dois fios. As baterias ficam em curto-circuito uma com a outra e, por simetria, a tensão entre A e B é nula; não aparecem 24 V.\n## Conclusão\nSó a associação A fornece 24 V.\n<b>Gabarito: A</b>",
   "topicos": [
     "eletricidade.eletrodinamica.geradores-eletricos",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T22:54:03.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z",
+  "atualizadoEm": "2026-12-24T14:37:17.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito do caderno amarelo publicado pela Estratégia Vestibulares. Trocar para 'oficial' quando houver o PDF do INEP (2022_GB_impresso_D2_CD5.pdf). Camada de texto do caderno parcialmente cifrada: fidelidade conferida pela imagem e pelo OCR."
   }

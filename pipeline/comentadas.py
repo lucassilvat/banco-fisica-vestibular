@@ -8,7 +8,8 @@ roteiro não diz: quais desenhos entram e as raras trocas de texto. Método e te
 
   {"id": "...",
    "desenhos": [{"metodo": 1, "tela": 2, "legenda": "...", "mostrar": ["..."], "sem": ["..."]}],
-                 mostrar (opcional): elementos da cena, se não forem os da tela; sem (opcional): textos da cena a omitir
+                 mostrar (opcional): elementos da cena, se não forem os da tela; sem (opcional): textos da cena a omitir;
+                 sem_partes (opcional): {"elemento": [formas a omitir, a partir de 1]}; quadro (opcional): true corta no quadro da cena
    "trocas":   [{"metodo": 2, "tela": 1, "blocos": [...]}],                        blocos no lugar dos da tela
    "textos":   [{"de": "...", "para": "..."}]}
 
@@ -76,7 +77,8 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
         if titulo and not (nova and any(b["t"] == "veredito" for b in blocos)): partes.append(f"## {titulo}")
         if d := pedidos.get((m, i)):
             desenhos.append({"arquivo": f"{rot['id']}-{len(desenhos) + 1}.png", "legenda": d["legenda"],
-                             "mostrar": d.get("mostrar") or t["cena"]["mostrar"], "sem": d.get("sem", [])})
+                             "mostrar": d.get("mostrar") or t["cena"]["mostrar"], "sem": d.get("sem", []),
+                             "sem_partes": d.get("sem_partes", {}), "quadro": d.get("quadro", False)})
         marca = f"[[desenho {len(desenhos)}]]" if d else None   # logo depois do título ou, se houver, da afirmação julgada
         if marca and not (nova and not disc): partes.append(marca)
         for j, b in enumerate(blocos):
@@ -86,7 +88,8 @@ def montar(rot: dict, conf: dict, q: dict) -> tuple[str, list]:
                 partes.append(f"\\[{_sem_marcas(b['tex'], set(prox.get('cancelar', [])))}\\]")
             elif b["t"] == "alternativa":
                 if not disc and nova:
-                    partes.append(f"<b>({b['letra']})</b> {b['html']}")
+                    afirma = "figura desta alternativa" if "(esquema da figura desta alternativa)" in b["html"] else b["html"]
+                    partes.append(f"<b>({b['letra']})</b> {afirma}")
                     if marca: partes.append(marca); marca = None
                 ultima_alt = b
             elif b["t"] == "veredito": partes.append(f"<b>{'Verdadeira' if b['ok'] else 'Falsa'}.</b> {b['html']}")
@@ -116,15 +119,21 @@ def conferir(q: dict) -> list[str]:
     return e
 
 
-_JS = r"""({rot, mostrar, sem}) => {
+_JS = r"""({rot, mostrar, sem, sem_partes, quadro}) => {
   document.documentElement.dataset.theme = "light"; document.body.replaceChildren(); document.body.style.background = "#fff";
   const w = document.createElement("div"); w.className = "ap"; w.style.cssText = "position:static;display:block;max-width:none;max-height:none;overflow:visible;border:0;box-shadow:none;background:#fff"; document.body.append(w);
   const s = S("svg", {}, w); s.style.cssText = "display:block;background:#fff;font-family:var(--f-display)";
   const c = CENAS[rot.cena.modelo](s, rot.cena.parametros || {});
   const falta = mostrar.filter(k => !c.el[k]); if (falta.length) throw new Error("elemento inexistente: " + falta);
   Object.entries(c.el).forEach(([k, n]) => { if (mostrar.includes(k)) n.removeAttribute("class"); else n.remove(); });
-  sem.forEach(x => { const t = [...s.querySelectorAll("text")].filter(n => n.textContent === x); if (!t.length) throw new Error("texto inexistente: " + x); t.forEach(n => n.remove()); });
-  const b = s.getBBox(), m = 10, L = b.width + 2 * m, A = b.height + 2 * m;
+  Object.entries(sem_partes).forEach(([k, is]) => { let e = c.el[k]; while (e.children.length === 1) e = e.children[0]; const ns = is.map(i => e.children[i - 1]); if (ns.some(n => !n)) throw new Error("parte inexistente: " + k); ns.forEach(n => n.remove()); });
+  sem.forEach(x => { const t = [...s.querySelectorAll("text")].filter(n => n.textContent === x); if (!t.length) throw new Error("texto inexistente: " + x);
+    t.forEach(n => (n.previousElementSibling && n.previousElementSibling.tagName === "rect" && n.parentNode.children.length === 2 ? n.parentNode : n).remove()); });   // rótulo: sai com a caixa
+  s.querySelectorAll("text").forEach(t => { if (["#ffffff", "rgb(255, 255, 255)", "var(--paper)"].includes(t.style.fill)) t.style.stroke = "none"; });   // texto branco: o contorno branco o borraria
+  const v = s.viewBox.baseVal, qd = [v.x, v.y, v.x + v.width, v.y + v.height];
+  let b = s.getBBox(); const m = 10;
+  if (quadro) { const x = Math.max(b.x, qd[0]), y = Math.max(b.y, qd[1]); b = { x, y, width: Math.min(b.x + b.width, qd[2]) - x, height: Math.min(b.y + b.height, qd[3]) - y }; }
+  const L = b.width + 2 * m, A = b.height + 2 * m;
   s.setAttribute("viewBox", [b.x - m, b.y - m, L, A].join(" "));
   const lp = Math.round(L * ESC), ap = Math.round(A * ESC); s.style.width = lp + "px"; s.style.height = ap + "px"; s.id = "desenho";
   return [lp, ap];
@@ -142,7 +151,7 @@ def _desenhar(lista: list) -> None:
         pg.route("**/*", lambda r: r.fulfill(body=app, content_type="text/html; charset=utf-8") if r.request.url == "http://app.local/" else r.abort())
         pg.goto("http://app.local/", wait_until="domcontentloaded"); pg.wait_for_timeout(500)
         for rot, d in lista:
-            d["largura"], d["altura"] = pg.evaluate(_JS.replace("ESC", str(ESCALA_TELA)), {"rot": rot, "mostrar": d["mostrar"], "sem": d["sem"]})
+            d["largura"], d["altura"] = pg.evaluate(_JS.replace("ESC", str(ESCALA_TELA)), {"rot": rot, "mostrar": d["mostrar"], "sem": d["sem"], "sem_partes": d["sem_partes"], "quadro": d["quadro"]})
             pg.locator("#desenho").screenshot(path=str(DESENHOS / d["arquivo"]))
         nav.close()
 

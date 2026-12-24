@@ -13,7 +13,15 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Resistência do sensor a 800 K: \\(R_s = 20\\,[1 + 0,002\\,(800 - 300)] = 20\\,(1 + 1) = 40\\) Ω.\n2. A fonte de 12 V alimenta dois ramos em paralelo: o da esquerda, 40 Ω (em cima) e <i>R<sub>s</sub></i> = 40 Ω (embaixo), com A no meio; o da direita, 40 Ω e 20 Ω, com B no meio. Tomando o terra (embaixo) como 0 V:\n3. Ramo da esquerda: \\(i = \\dfrac{12}{80} = 0,15\\) A, e \\(V_A = 40 \\cdot 0,15 = 6\\) V.\n4. Ramo da direita: \\(i = \\dfrac{12}{60} = 0,2\\) A, e \\(V_B = 20 \\cdot 0,2 = 4\\) V.\n5. \\(U_{AB} = V_A - V_B = 6 - 4 = 2,0\\) V.\nGabarito: D.",
+  "resolucao": "## O sensor a 800 K\n<b>1)</b> Primeiro, a resistência do sensor a 800 K:\n\\[R_{s} = 20\\,[1 + 0,002\\,(800 - 300)]\\]\n\\[R_{s} = 20\\,(1 + 1) = 40\\ \\Omega\\]\n<b>2)</b> A fonte alimenta dois ramos em paralelo, cada um com 12 V. Tomamos o ponto de baixo (terra) como 0 V.\n## O ramo da esquerda\n<b>3)</b> Pela lei de Ohm:\n\\[U = R\\, i\\]\nEm cada ramo, os dois resistores são percorridos pela mesma corrente: estão em <b>série</b>, e a resistência do ramo é a soma das duas.\n<b>4)</b> Ramo da esquerda (40 Ω + 40 Ω):\n\\[i_{1} = \\dfrac{U}{R} = \\dfrac{12}{40 + 40} = 0,15\\ \\text{A}\\]\n\\[V_{A} = 40 \\cdot 0,15 = 6\\ \\text{V}\\]\n## O ramo da direita e a tensão entre A e B\n[[desenho 1]]\n<b>5)</b> Ramo da direita (40 Ω + 20 Ω):\n\\[i_{2} = \\dfrac{U}{R} = \\dfrac{12}{40 + 20} = 0,2\\ \\text{A}\\]\n\\[V_{B} = 20 \\cdot 0,2 = 4\\ \\text{V}\\]\n<b>6)</b> Por fim, a diferença:\n\\[U_{AB} = 6 - 4 = 2,0\\ \\text{V}\\]\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2026-q112-1.png",
+      "legenda": "As correntes nos dois ramos e os potenciais de A e B",
+      "largura": 337,
+      "altura": 291
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -21,7 +29,7 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-12-18T18:20:08.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito oficial do INEP (caderno 7, azul, aplicação regular), lido na reprodução publicada pelo Clique Vestibular (gabarito oficial divulgado em 18/11/2026); o PDF do INEP não pôde ser baixado nesta sessão. Confere com a resolução e com o gabarito extraoficial do Vestibulando Web. Divergências aceitas: palavras com letras separadas na camada de texto do caderno (O itav as, R ev bea, P rincí pios)."
   }

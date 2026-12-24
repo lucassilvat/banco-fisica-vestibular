@@ -1,0 +1,65 @@
+{
+  "id": "fuvest-2020-q69",
+  "desenhos": [],
+  "trocas": [
+    {
+      "metodo": 2,
+      "tela": 1,
+      "blocos": [
+        {
+          "t": "texto",
+          "html": "Como no método 1, o raio da órbita é <i>r</i> = 2 000 km e a atração gravitacional é a resultante centrípeta:"
+        },
+        {
+          "t": "eq",
+          "tex": "\\dfrac{G\\, M\\, \\marca{a}{m}}{r^{2}} = \\marca{b}{m}\\, \\omega^{2}\\, r"
+        },
+        {
+          "t": "eq",
+          "tex": "\\dfrac{G\\, M}{r^{2}} = \\left(\\dfrac{2\\pi}{T}\\right)^{2} r",
+          "cancelar": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "t": "eq",
+          "tex": "T^{2} = \\dfrac{4\\pi^{2}\\, r^{3}}{G\\, M}"
+        }
+      ]
+    },
+    {
+      "metodo": 2,
+      "tela": 2,
+      "blocos": [
+        {
+          "t": "eq",
+          "tex": "r^{3} = (2 \\cdot 10^{3})^{3} = 8 \\cdot 10^{9}\\ \\text{km}^{3}"
+        },
+        {
+          "t": "texto",
+          "html": "Do método 1, <i>GM</i> = 72 · 10<sup>9</sup> km<sup>3</sup>/h<sup>2</sup>:"
+        },
+        {
+          "t": "eq",
+          "tex": "T^{2} = \\dfrac{4 \\cdot 9 \\cdot 8 \\cdot 10^{9}}{72 \\cdot 10^{9}} = 4"
+        },
+        {
+          "t": "eq",
+          "tex": "T = 2\\ \\text{h}"
+        },
+        {
+          "t": "texto",
+          "html": "Como no método 1, esse é praticamente o intervalo entre duas passagens sobre o mesmo ponto."
+        },
+        {
+          "t": "gabarito",
+          "letra": "B"
+        },
+        {
+          "t": "fim"
+        }
+      ]
+    }
+  ]
+}

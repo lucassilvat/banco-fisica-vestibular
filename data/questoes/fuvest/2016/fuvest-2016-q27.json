@@ -13,7 +13,15 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Seguindo os fios: <i>R</i><sub>1</sub> e <i>R</i><sub>2</sub> estão em série, e esse ramo está em paralelo com <i>R</i><sub>3</sub>. O amperímetro mede a corrente total (2 A) e o voltímetro mede a tensão em <i>R</i><sub>1</sub>.\n2. Com resistências iguais (<i>R</i>), o ramo <i>R</i><sub>1</sub> + <i>R</i><sub>2</sub> (2<i>R</i>) recebe metade da corrente de <i>R</i><sub>3</sub> (<i>R</i>): <i>i</i> + 2<i>i</i> = 2 A ⇒ \\(i = \\dfrac{2}{3}\\) A no ramo de <i>R</i><sub>1</sub> e <i>R</i><sub>2</sub>.\n3. Voltímetro: \\(R \\cdot \\dfrac{2}{3} = 6\\) V ⇒ <i>R</i> = 9 Ω.\n4. Potência em <i>R</i><sub>2</sub>: \\(P = R i^2 = 9 \\cdot \\left(\\dfrac{2}{3}\\right)^2 = 4\\) W.\nGabarito: A.",
+  "resolucao": "## O circuito\n[[desenho 1]]\nSeguindo os fios: R<sub>1</sub> e R<sub>2</sub> estão em série, e esse ramo está em paralelo com R<sub>3</sub>. O amperímetro mede a corrente total (2 A) e o voltímetro, a tensão em R<sub>1</sub> (6 V).\nOs dois ramos estão sob a mesma tensão. Com resistências iguais a R:\n\\[2R \\cdot i_{1} = R \\cdot i_{3}\\]\n\\[i_{3} = 2\\, i_{1}\\]\n## As correntes\n\\[i_{1} + i_{3} = 2\\]\n\\[i_{1} + 2\\, i_{1} = 2\\]\n\\[i_{1} = \\dfrac{2}{3}\\ \\text{A}\\]\nNo voltímetro, em R<sub>1</sub>:\n\\[U = R\\, i\\]\n\\[6 = R \\cdot \\dfrac{2}{3}\\]\n\\[R = 9\\ \\Omega\\]\n## A potência em R₂\nR<sub>2</sub> tem a mesma corrente de R<sub>1</sub>:\n\\[P = R\\, i^{2}\\]\n\\[P = 9 \\cdot \\left(\\dfrac{2}{3}\\right)^{2} = 9 \\cdot \\dfrac{4}{9} = 4\\ \\text{W}\\]\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2016-q27-1.png",
+      "legenda": "O circuito redesenhado",
+      "largura": 433,
+      "altura": 298
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -22,5 +30,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:29.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

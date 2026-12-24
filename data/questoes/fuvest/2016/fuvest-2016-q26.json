@@ -11,13 +11,21 @@
   "figuras": [],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. De um lado da vertical o fio oscila com o comprimento inteiro <i>L</i>; do outro, a haste faz o fio pivotar no meio, com comprimento \\(\\dfrac{L}{2}\\).\n2. Cada lado corresponde a meio período do pêndulo respectivo: \\(\\dfrac{1}{2} \\cdot 2\\pi\\sqrt{\\dfrac{L}{g}} = \\pi\\sqrt{\\dfrac{L}{g}}\\) e \\(\\dfrac{1}{2} \\cdot 2\\pi\\sqrt{\\dfrac{L}{2g}} = \\pi\\sqrt{\\dfrac{L}{2g}}\\).\n3. Período total: \\(T = \\pi\\left(\\sqrt{\\dfrac{L}{g}} + \\sqrt{\\dfrac{L}{2g}}\\right)\\).\nGabarito: E.",
+  "resolucao": "## Dois pêndulos em um\nDe um lado da vertical, o fio oscila inteiro (comprimento L), girando em torno do ponto de suspensão. Do outro, o fio encosta na haste e só a metade de baixo oscila (comprimento L/2), girando em torno da haste.\n## Meio período de cada lado\n[[desenho 1]]\nEm cada lado, a esfera vai do ponto mais baixo ao extremo e volta: é <b>meio período</b> do pêndulo correspondente. Do lado da haste, o pêndulo é mais curto e o meio período é menor.\n## O período\n\\[T = 2\\pi\\sqrt{\\dfrac{\\ell}{g}}\\]\nMeio período com ℓ = L e meio período com ℓ = L/2:\n\\[\\dfrac{T_{1}}{2} = \\pi\\sqrt{\\dfrac{L}{g}}\\]\n\\[\\dfrac{T_{2}}{2} = \\pi\\sqrt{\\dfrac{L/2}{g}} = \\pi\\sqrt{\\dfrac{L}{2g}}\\]\n\\[T = \\pi\\left(\\sqrt{\\dfrac{L}{g}} + \\sqrt{\\dfrac{L}{2g}}\\right)\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2016-q26-1.png",
+      "legenda": "Meio período de cada lado da vertical",
+      "largura": 474,
+      "altura": 283
+    }
+  ],
   "topicos": [
     "mecanica.mhs"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:29.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:59.000Z",
   "revisao": {
     "notas": "No PDF de 2016, símbolos e números escritos com o editor de equações não aparecem na camada de texto; esses trechos foram transcritos da imagem do caderno e conferidos visualmente."
   }

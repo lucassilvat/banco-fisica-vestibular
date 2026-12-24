@@ -13,14 +13,28 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Seguindo os fios a partir do polo positivo: ele chega a um ponto ligado às bases das lâmpadas A e B. As roscas de A e B vão ao mesmo fio de cima, que segue para a rosca de C. Assim, A e B estão em paralelo entre esses dois pontos.\n2. A base de C vai à rosca de D, e a base de D passa pelo amperímetro de i<sub>2</sub> e chega ao polo negativo: o conjunto (A ∥ B), C e D estão em série. O amperímetro de i<sub>2</sub> mede a corrente total, e o de i<sub>1</sub> mede só a corrente da lâmpada A.\n3. Com todas ligadas, a corrente total se divide entre A e B: i<sub>1</sub> = i<sub>2</sub>/2. Com A queimada, i<sub>1</sub> = 0. Com C ou D queimada, o circuito abre e as duas correntes são nulas.\n4. Com B queimada, toda a corrente passa por A: i<sub>1</sub> = i<sub>2</sub>, e não nula (A, C e D acesas em série).\nGabarito: C.",
+  "resolucao": "## O circuito redesenhado\n[[desenho 1]]\n<b>1)</b> Seguindo os fios a partir do polo positivo, o circuito pode ser redesenhado assim: as lâmpadas A e B ficam em <b>paralelo</b>, e esse conjunto fica em <b>série</b> com C e D.\n<b>2)</b> O amperímetro de i<sub>2</sub> está no caminho de toda a corrente: mede a corrente total. O de i<sub>1</sub> está só no ramo da lâmpada A.\n<b>(A)</b> lâmpadas A, B, C e D estiverem ligadas.\n<b>Falsa.</b> Com as quatro acesas, a corrente total se divide igualmente entre A e B (lâmpadas iguais): i<sub>1</sub> = i<sub>2</sub>/2.\n<b>(B)</b> lâmpada A estiver queimada.\n<b>Falsa.</b> Sem A, não passa corrente no ramo do amperímetro de i<sub>1</sub>: i<sub>1</sub> = 0, diferente de i<sub>2</sub>.\n<b>(C)</b> lâmpada B estiver queimada.\n[[desenho 2]]\n<b>Verdadeira.</b> Sem B, toda a corrente passa por A: i<sub>1</sub> = i<sub>2</sub>, e não nula (A, C e D acesas em série).\n<b>(D)</b> lâmpada C estiver queimada.\n<b>Falsa.</b> C está em série com tudo: queimada, ela abre o circuito, e as duas correntes são nulas.\n<b>(E)</b> lâmpada D estiver queimada.\n<b>Falsa.</b> D também está em série com tudo: o circuito abre, e as duas correntes são nulas.\n## Conclusão\nSó com a lâmpada B queimada as correntes são iguais e não nulas.\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2026-q95-1.png",
+      "legenda": "O circuito redesenhado",
+      "largura": 436,
+      "altura": 307
+    },
+    {
+      "arquivo": "enem-2026-q95-2.png",
+      "legenda": "O caminho da corrente com a lâmpada B queimada",
+      "largura": 436,
+      "altura": 307
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo"
   ],
   "status": "publicado",
   "criadoEm": "2026-12-18T18:20:08.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito oficial do INEP (caderno 7, azul, aplicação regular), lido na reprodução publicada pelo Clique Vestibular (gabarito oficial divulgado em 18/11/2026); o PDF do INEP não pôde ser baixado nesta sessão. Confere com a resolução e com o gabarito extraoficial do Vestibulando Web. Divergências aceitas: palavras com letras separadas na camada de texto do caderno (O itav as, R ev bea, P rincí pios)."
   }

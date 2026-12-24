@@ -13,12 +13,20 @@
   ],
   "gabarito": "A",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Para não romper: \\(I = \\dfrac{V}{R} \\leq 10\\) mA ⇒ \\(R \\geq \\dfrac{5\\ \\text{V}}{0,010\\ \\text{A}} = 500\\) Ω = 0,5 kΩ.\n2. No gráfico, a resistência diminui com a temperatura e vale 0,5 kΩ em cerca de 40 °C. Acima de 40 °C, <i>R</i> < 0,5 kΩ e a corrente passa de 10 mA.\n3. A faixa deve ficar inteira abaixo de 40 °C: só a alternativa A (10 °C a 35 °C) satisfaz; as outras incluem temperaturas acima de 40 °C.\nGabarito: A.",
+  "resolucao": "## A resistência mínima\nPela relação dada, a corrente no termistor é:\n\\[V = R\\, I\\]\n\\[I = \\dfrac{V}{R}\\]\nPara não romper, I ≤ 10 mA = 0,010 A:\n\\[\\dfrac{5}{R} \\leq 0,010\\]\n\\[R \\geq \\dfrac{5}{0,010} = 500\\ \\Omega = 0,5\\ \\text{k}\\Omega\\]\n## Leitura do gráfico\nNo gráfico, a resistência <b>diminui</b> com a temperatura e vale 0,5 kΩ em cerca de 40 ºC.\nAbaixo de 40 ºC, R > 0,5 kΩ e a corrente fica abaixo de 10 mA. Acima de 40 ºC, R < 0,5 kΩ e a corrente passa de 10 mA: o termistor rompe.\nA faixa precisa ficar <b>inteira</b> abaixo de 40 ºC.\n<b>(A)</b> 10℃ < <i>T</i> < 35℃\n[[desenho 1]]\n<b>Verdadeira.</b> De 10 ºC a 35 ºC, toda a faixa fica abaixo de 40 ºC: R > 0,5 kΩ e I < 10 mA. O termistor sempre funciona.\n<b>(B)</b> 20℃ < <i>T</i> < 45℃\n<b>Falsa.</b> A faixa vai até 45 ºC. Entre 40 ºC e 45 ºC, R < 0,5 kΩ e a corrente passa de 10 mA: o termistor pode romper.\n<b>(C)</b> 30℃ < <i>T</i> < 55℃\n<b>Falsa.</b> A faixa vai até 55 ºC. Acima de 40 ºC, R < 0,5 kΩ e a corrente passa de 10 mA.\n<b>(D)</b> 40℃ < <i>T</i> < 65℃\n<b>Falsa.</b> Toda a faixa fica acima de 40 ºC: R < 0,5 kΩ e a corrente passa sempre de 10 mA.\n<b>(E)</b> 50℃ < <i>T</i> < 75℃\n<b>Falsa.</b> Toda a faixa fica acima de 40 ºC: a corrente passa sempre de 10 mA.\n## Conclusão\nSó a alternativa A é verdadeira.\n<b>Gabarito: A</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2023-q67-1.png",
+      "legenda": "O intervalo da alternativa A e o limite de 40 ºC",
+      "largura": 452,
+      "altura": 293
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.primeira-lei-de-ohm",
     "fundamentos.analise-de-graficos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:11.000Z",
-  "atualizadoEm": "2026-12-24T01:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

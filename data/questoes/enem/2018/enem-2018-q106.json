@@ -13,14 +13,22 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Com o toque em <b>A</b>, o ponto do meio do ramo da direita fica ligado ao ponto do meio do ramo da esquerda. O ponto <b>B</b> continua aberto, então o resistor de baixo do ramo da direita fica sem corrente.\n2. Os dois resistores de cima (4 kΩ cada) ficam em paralelo entre o polo positivo e o ponto do meio: 4 ∥ 4 = 2 kΩ.\n3. Esse conjunto fica em série com o resistor de baixo do ramo da esquerda (4 kΩ): <i>R</i><sub>eq</sub> = 2 + 4 = 6,0 kΩ.\nGabarito: C.",
+  "resolucao": "## O toque em A\n<b>1)</b> O toque em A liga o ponto do meio do ramo da esquerda ao ponto do meio do ramo da direita. O ponto B continua aberto: o resistor de baixo do ramo da direita fica sem corrente.\n## A resistência equivalente\n[[desenho 1]]\n<b>2)</b> Os dois resistores de cima (4 kΩ cada) ficam ligados entre os mesmos dois pontos (o fio de cima e o ponto do meio): estão em paralelo.\n\\[\\dfrac{1}{R_{p}} = \\dfrac{1}{4} + \\dfrac{1}{4} = \\dfrac{2}{4}\\]\n\\[R_{p} = 2\\ \\text{k}\\Omega\\]\n<b>3)</b> Esse conjunto fica em série com o resistor de baixo do ramo da esquerda:\n\\[R_{\\text{eq}} = 2 + 4 = 6,0\\ \\text{k}\\Omega\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2018-q106-1.png",
+      "legenda": "O circuito com o toque em A",
+      "largura": 480,
+      "altura": 274
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:23:18.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito oficial do caderno amarelo reproduzido pelo Guia da Carreira. Trocar para 'oficial' quando houver o PDF do INEP (2018_GB_impresso_D2_CD5.pdf). Camada de texto do caderno por OCR: fidelidade conferida pela imagem."
   }

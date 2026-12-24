@@ -138,6 +138,7 @@ estáticos só quando necessários. Feita prova a prova, quando ele pede, começ
   A abertura ("Há dois caminhos: ...") fica, sem título e sem a frase que manda escolher uma aba.
 - Discursiva: o texto do item não se repete (a resolução vem logo abaixo do enunciado). Análise de alternativas: cada
   alternativa (ou afirmação I, II, III…) com o seu texto, uma vez só, o desenho, se houver, e Verdadeira/Falsa.
+  Alternativa que é só uma figura vira "figura desta alternativa".
 - **Desenho** só quando mostra algo que a figura da prova não mostra (forças, raios, leitura de gráfico, áreas, circuito
   reduzido) ou quando o texto depende dele. Quadros parecidos viram um só, juntando os elementos das telas.
 - Referência a tela ou a movimento ("relação da tela 1", "acompanhe o ponto") é adaptada ao papel, em `textos`.

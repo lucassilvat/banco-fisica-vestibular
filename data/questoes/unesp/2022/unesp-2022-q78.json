@@ -13,12 +13,20 @@
   ],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Sem atrito e sem resistência do ar, a energia mecânica se conserva do ponto 1 (repouso, a 1,8 m do solo) ao ponto 3 (a 1,6 m do solo).\n2. No ponto mais alto da trajetória parabólica, a componente vertical da velocidade é nula: a velocidade é só horizontal, <i>v</i><sub>x</sub>.\n3. \\(mg \\cdot 1,8 = mg \\cdot 1,6 + \\dfrac{m v_x^2}{2} \\Rightarrow v_x^2 = 2 \\cdot 10 \\cdot 0,2 = 4 \\Rightarrow v_x = 2,0\\) m/s.\nGabarito: C.",
+  "resolucao": "## A energia se conserva\nSem atrito e sem resistência do ar, a <b>energia mecânica se conserva</b> do ponto 1 (repouso, a 1,8 m do solo) até o ponto 3 (a 1,6 m).\nNo ponto 3, o mais alto da parábola, a velocidade é só <b>horizontal</b>: v = v<sub>x</sub>.\n## A componente horizontal no ponto 3\n[[desenho 1]]\nA massa aparece em todos os termos e <b>cancela</b>:\n\\[\\cancel{m}\\, g \\cdot 1,8 = \\cancel{m}\\, g \\cdot 1,6 + \\dfrac{\\cancel{m}\\, v_{x}^{2}}{2}\\]\n\\[10 \\cdot 1,8 = 10 \\cdot 1,6 + \\dfrac{v_{x}^{2}}{2}\\]\n\\[10 \\cdot 1,8 - 10 \\cdot 1,6 = \\dfrac{v_{x}^{2}}{2}\\]\n\\[2 = \\dfrac{v_{x}^{2}}{2} \\quad \\Rightarrow \\quad v_{x}^{2} = 4\\]\n\\[v_{x} = 2,0\\ \\text{m/s}\\]\n<b>Gabarito: C</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2022-q78-1.png",
+      "legenda": "A velocidade no ponto 3",
+      "largura": 510,
+      "altura": 281
+    }
+  ],
   "topicos": [
     "mecanica.energia.energia-mecanica.sistemas-conservativos",
     "mecanica.cinematica.lancamento-obliquo"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:22.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:35:07.000Z"
 }

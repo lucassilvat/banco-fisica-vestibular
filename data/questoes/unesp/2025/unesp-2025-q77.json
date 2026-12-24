@@ -13,12 +13,20 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "oficial",
-  "resolucao": "1. Componente vertical: no ponto mais alto (t = 0,8 s) a velocidade vertical se anula: <i>v</i><sub>0y</sub> = <i>g</i> · 0,8 = 8 m/s.\n2. Abscissa de B (vértice da parábola): \\(x = \\dfrac{-1,6}{2 \\cdot (-0,2)} = 4\\) m.\n3. Componente horizontal (MU): \\(v_{0x} = \\dfrac{4}{0,8} = 5\\) m/s. (Confere: em t = 2 s, <i>x</i> = 10 m e <i>y</i> = −20 + 16 + 4 = 0, que é o ponto C no solo; e a inclinação inicial da trajetória, 1,6, é igual a \\(\\dfrac{v_{0y}}{v_{0x}} = \\dfrac{8}{5}\\).)\n4. Módulo: \\(v_0 = \\sqrt{5^2 + 8^2} = \\sqrt{89}\\) m/s.\nGabarito: E.",
+  "resolucao": "## Dois movimentos ao mesmo tempo\nSem resistência do ar, o movimento se decompõe em dois: na horizontal, <b>uniforme</b>; na vertical, <b>uniformemente variado</b>, com aceleração g.\nVamos achar cada componente de v<sub>0</sub> e depois compô-las.\n## Componente vertical\nEm B, o ponto mais alto, a componente vertical da velocidade é <b>nula</b>.\n\\[v_{y} = v_{0y} - g\\, t\\]\n\\[0 = v_{0y} - 10 \\cdot 0,8\\]\n\\[10 \\cdot 0,8 = v_{0y}\\]\n\\[v_{0y} = 8\\ \\text{m/s}\\]\n## Componente horizontal\nA abscissa de B é a do <b>vértice</b> da parábola y = −0,2x² + 1,6x + 4:\n\\[x_{B} = -\\dfrac{b}{2a} = \\dfrac{\\cancel{-}1,6}{2 \\cdot (\\cancel{-}0,2)}\\]\n\\[x_{B} = \\dfrac{1,6}{0,4} = 4\\ \\text{m}\\]\nNa horizontal o movimento é uniforme: a bola anda 4 m em 0,8 s.\n\\[v_{0x} = \\dfrac{4}{0,8} = 5\\ \\text{m/s}\\]\n## O módulo da velocidade inicial\n[[desenho 1]]\nAs componentes são <b>perpendiculares</b>: o módulo vem do teorema de Pitágoras.\n\\[v_{0}^{2} = v_{0x}^{2} + v_{0y}^{2} = 5^{2} + 8^{2}\\]\n\\[v_{0}^{2} = 89\\]\n\\[v_{0} = \\sqrt{89}\\ \\text{m/s}\\]\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "unesp-2025-q77-1.png",
+      "legenda": "As componentes da velocidade de lançamento",
+      "largura": 527,
+      "altura": 295
+    }
+  ],
   "topicos": [
     "mecanica.cinematica.lancamento-obliquo",
     "fundamentos.vetores"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T15:46:34.000Z",
-  "atualizadoEm": "2026-12-23T20:30:00.000Z"
+  "atualizadoEm": "2026-12-24T14:36:32.000Z"
 }

@@ -11,13 +11,13 @@
   "figuras": [],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Com mesma área, mesma espessura total <i>d</i> e mesmo Δ<i>T</i>, a panela mais econômica é a de maior taxa de condução, isto é, a de maior condutividade efetiva.\n2. Alumínio: <i>k</i> = 20 W/m K. Ferro: <i>k</i> = 8 W/m K.\n3. Cobre-aço, com \\(d_1 = d_2 = \\dfrac{d}{2}\\): \\(k_{\\text{ef}} = \\dfrac{d}{\\dfrac{d/2}{40} + \\dfrac{d/2}{5}} = \\dfrac{1}{\\dfrac{1}{80} + \\dfrac{1}{10}} = \\dfrac{80}{9} \\approx 8,9\\) W/m K.\n4. Da maior para a menor taxa (da mais para a menos econômica): alumínio (20), cobre-aço (≈ 8,9) e ferro (8).\nGabarito: B.",
+  "resolucao": "## Panelas de um material\n\\[\\dfrac{\\Delta Q}{\\Delta t} = k\\, A\\, \\dfrac{\\Delta T}{d}\\]\nMesma área, mesma espessura total d e mesmo ΔT: a panela mais econômica é a de maior taxa de condução, isto é, a de maior condutividade.\nAlumínio: k = 20 W/m K. Ferro: k = 8 W/m K.\n## A panela de cobre e aço\n\\[\\dfrac{\\Delta Q}{\\Delta t} = A\\, \\dfrac{\\Delta T}{\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}}}\\]\nCom d₁ = d₂ = d/2 (cobre: 40; aço: 5), o denominador fica:\n\\[\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d/2}{40} + \\dfrac{d/2}{5}\\]\n\\[\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d}{80} + \\dfrac{d}{10}\\]\n\\[\\dfrac{d_{1}}{k_{1}} + \\dfrac{d_{2}}{k_{2}} = \\dfrac{d + 8\\, d}{80} = \\dfrac{9\\, d}{80}\\]\n## A comparação\n\\[\\dfrac{\\Delta Q}{\\Delta t} = A\\, \\dfrac{\\Delta T}{\\dfrac{9\\, d}{80}}\\]\nDividir por uma fração é multiplicar pelo inverso:\n\\[\\dfrac{\\Delta Q}{\\Delta t} = \\dfrac{80}{9}\\, A\\, \\dfrac{\\Delta T}{d}\\]\nÉ como uma panela de condutividade 80/9 ≈ 8,9 W/m K.\nDa maior para a menor taxa (da mais para a menos econômica): alumínio (20), cobre-aço (≈ 8,9) e ferro (8).\n<b>Gabarito: B</b>",
   "topicos": [
     "termologia.calorimetria.processos-de-transferencia-de-calor.lei-da-conducao-termica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:00:51.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito do caderno amarelo publicado pela Estratégia Vestibulares. Trocar para 'oficial' quando houver o PDF do INEP (2021_GB_impresso_D2_CD5.pdf). Camada de texto do caderno cifrada: fidelidade conferida pela imagem e pelo OCR."
   }

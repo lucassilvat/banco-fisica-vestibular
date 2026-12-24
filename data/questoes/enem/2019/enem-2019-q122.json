@@ -11,13 +11,13 @@
   "figuras": [],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. O calor que entra é proporcional a <i>k</i> · <i>A</i> (mesma espessura, mesma diferença de temperatura, mesmo tempo), e a massa de gelo fundida é proporcional ao calor recebido.\n2. Áreas internas: A (cubo de 40 cm): 6 · 40 · 40 = 9 600 cm<sup>2</sup>. B: 2 · (60 · 40 + 60 · 40 + 40 · 40) = 12 800 cm<sup>2</sup>.\n3. Como B fundiu o dobro: k<sub>B</sub> · 12 800 = 2 · k<sub>A</sub> · 9 600 ⇒ \\(\\dfrac{\\mathrm{k}_\\mathrm{A}}{\\mathrm{k}_\\mathrm{B}} = \\dfrac{12 800}{19 200} \\approx 0,67\\).\nGabarito: B.",
+  "resolucao": "## O calor que entra\nPelo texto, o calor que entra em cada recipiente é proporcional a k e à área interna das faces; a espessura, a diferença de temperatura e o tempo são os mesmos. Com uma constante α igual para os dois:\n\\[Q = \\alpha\\, k\\, A\\]\nÁreas internas:\n\\[A_{A} = 6 \\cdot (40 \\cdot 40) = 9\\,600\\ \\text{cm}^{2}\\]\n\\[A_{B} = 2 \\cdot (60 \\cdot 40) + 2 \\cdot (60 \\cdot 40) + 2 \\cdot (40 \\cdot 40)\\]\n\\[A_{B} = 4\\,800 + 4\\,800 + 3\\,200 = 12\\,800\\ \\text{cm}^{2}\\]\n## Igualando\nO calor recebido funde o gelo:\n\\[Q = m\\, L\\]\nEm B fundiu o dobro da massa de gelo de A: Q<sub>B</sub> = 2 Q<sub>A</sub>.\n\\[\\cancel{\\alpha}\\, k_{B}\\, A_{B} = 2\\, \\cancel{\\alpha}\\, k_{A}\\, A_{A}\\]\n\\[k_{B}\\, A_{B} = 2\\, k_{A}\\, A_{A}\\]\n\\[12\\,800\\, k_{B} = 2 \\cdot 9\\,600\\, k_{A}\\]\n\\[12\\,800\\, k_{B} = 19\\,200\\, k_{A}\\]\n\\[\\dfrac{k_{A}}{k_{B}} = \\dfrac{12\\,800}{19\\,200} \\approx 0,67\\]\nA razão é adimensional: as áreas em cm² se cancelam, sem conversão.\n<b>Gabarito: B</b>",
   "topicos": [
     "termologia.calorimetria.processos-de-transferencia-de-calor.lei-da-conducao-termica"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:17:39.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria. Q91, Q95, Q97, Q100 e Q103 conferem com o gabarito do caderno amarelo publicado pelo Estratégia (blog, 10 nov. 2019); Q120 e Q129 conferem com as questões correspondentes do caderno azul (Descomplica). Trocar para 'oficial' quando houver o PDF do INEP (2019_GB_impresso_D2_CD5.pdf)."
   }

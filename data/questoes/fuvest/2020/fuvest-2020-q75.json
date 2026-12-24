@@ -13,7 +13,7 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A corrente máxima suportada, \\(\\dfrac{V}{R + L}\\), é a que passaria pela lâmpada em série com um resistor <i>R</i>. A lâmpada queima se a resistência em série com ela for <b>menor</b> que <i>R</i>.\n2. Circuito 1: dois <i>R</i><sub><i>D</i></sub> em série com a lâmpada: \\(\\dfrac{R}{2} + \\dfrac{R}{2} = R \\Rightarrow i = \\dfrac{V}{R + L}\\), igual ao limite, não superior ⇒ não queima.\n3. Circuito 2: dois <i>R</i><sub><i>D</i></sub> em paralelo (\\(\\dfrac{R}{4}\\)) em série com a lâmpada ⇒ \\(i = \\dfrac{V}{\\tfrac{R}{4} + L} > \\dfrac{V}{R + L}\\) ⇒ queima.\n4. Circuito 3: o ramo com a lâmpada tem só um <i>R</i><sub><i>D</i></sub> em série e está ligado diretamente à fonte (em paralelo com o outro <i>R</i><sub><i>D</i></sub>) ⇒ corrente na lâmpada \\(\\dfrac{V}{\\tfrac{R}{2} + L} > \\dfrac{V}{R + L}\\) ⇒ queima.\nGabarito: D.",
+  "resolucao": "## O critério\nA corrente máxima, V/(R + L), é a da lâmpada em série com um resistor R. A lâmpada queima se a resistência em série com ela for <b>menor</b> que R:\n\\[i = \\dfrac{V}{R_{s} + L}\\]\n## Circuito 1\n<b>Circuito 1.</b> Dois R<sub>D</sub> em série com a lâmpada:\n\\[R_{s} = \\dfrac{R}{2} + \\dfrac{R}{2} = R\\]\nA corrente é V/(R + L), igual ao limite, e não superior: <b>não queima</b>.\n## Circuito 2\n<b>Circuito 2.</b> Dois R<sub>D</sub> em paralelo, em série com a lâmpada:\n\\[R_{s} = \\dfrac{R/2}{2} = \\dfrac{R}{4} < R\\]\nA corrente fica maior que V/(R + L): <b>queima</b>.\n## Circuito 3\n<b>Circuito 3.</b> O ramo da lâmpada tem só um R<sub>D</sub> em série e está ligado direto à fonte:\n\\[R_{s} = \\dfrac{R}{2} < R\\]\nA corrente na lâmpada fica maior que V/(R + L): <b>queima</b>.\n## Conclusão\nA lâmpada queima nos circuitos 2 e 3, apenas.\n<b>Gabarito: D</b>",
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
@@ -21,5 +21,5 @@
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T12:54:17.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }

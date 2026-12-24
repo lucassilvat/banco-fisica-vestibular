@@ -14,14 +14,28 @@
   ],
   "gabarito": "B",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Entre A e B: o arco de 5 kΩ, o traço de 20 kΩ e o caminho pela casquinha (10 kΩ + 10 kΩ = 20 kΩ) ligam os mesmos dois pontos: estão em paralelo.\n\\(\\dfrac{1}{R_{AB}} = \\dfrac{1}{5} + \\dfrac{1}{20} + \\dfrac{1}{20} = \\dfrac{4 + 1 + 1}{20} = \\dfrac{6}{20}\\), então \\(R_{AB} = \\dfrac{10}{3}\\) kΩ.\n2. Entre B e C: de um lado, o resistor de 10 kΩ (B–C); do outro, o caminho B → A → C: o paralelo de 5 kΩ com 20 kΩ (\\(\\dfrac{5 \\cdot 20}{25} = 4\\) kΩ) em série com 10 kΩ, isto é, 14 kΩ. Os dois caminhos estão em paralelo:\n\\(R_{BC} = \\dfrac{10 \\cdot 14}{10 + 14} = \\dfrac{140}{24} = \\dfrac{35}{6}\\) kΩ.\n3. Razão: \\(\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10/3}{35/6} = \\dfrac{10}{3} \\cdot \\dfrac{6}{35} = \\dfrac{4}{7}\\).\nGabarito: B.",
+  "resolucao": "## Os caminhos de A até B\n[[desenho 1]]\n<b>1)</b> Ligando o ohmímetro em A e B, a corrente tem três caminhos de A até B. Vamos separá-los por cores e redesenhar o circuito do jeito tradicional:\n• <b>vermelho</b>: o arco de 5 kΩ;\n• <b>azul</b>: o traço de 20 kΩ;\n• <b>verde</b>: a casquinha, de A até C e de C até B (10 kΩ + 10 kΩ, em série).\nOs três caminhos ligam os mesmos dois pontos, A e B: estão em <b>paralelo</b>.\n## A resistência entre A e B\n<b>2)</b> O caminho verde tem 10 + 10 = 20 kΩ. A resistência equivalente dos três em paralelo:\n\\[\\dfrac{1}{R_{AB}} = \\dfrac{1}{5} + \\dfrac{1}{20} + \\dfrac{1}{20} = \\dfrac{4 + 1 + 1}{20}\\]\n\\[R_{AB} = \\dfrac{20}{6} = \\dfrac{10}{3}\\ \\text{k}\\Omega\\]\n## Os caminhos de B até C\n[[desenho 2]]\n<b>3)</b> Agora, com o ohmímetro em B e C. De B até C, há dois caminhos:\n• <b>vermelho</b>: direto, pelo 10 kΩ da direita;\n• <b>azul + verde</b>: de B até A pelo arco (5 kΩ) <b>ou</b> pelo traço (20 kΩ), em paralelo (azul), e depois de A até C pelo 10 kΩ da esquerda (verde), em série.\n## A resistência entre B e C\n<b>4)</b> No caminho de cima, primeiro o paralelo azul, depois a série com o verde:\n\\[\\dfrac{5 \\cdot 20}{5 + 20} = 4\\ \\text{k}\\Omega\\]\n\\[4 + 10 = 14\\ \\text{k}\\Omega\\]\n<b>5)</b> Os dois caminhos de B até C estão em paralelo:\n\\[R_{BC} = \\dfrac{10 \\cdot 14}{10 + 14} = \\dfrac{140}{24} = \\dfrac{35}{6}\\ \\text{k}\\Omega\\]\n## A razão\n<b>6)</b> Por fim, a razão:\n\\[\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10/3}{35/6}\\]\n\\[\\dfrac{R_{AB}}{R_{BC}} = \\dfrac{10}{3} \\cdot \\dfrac{6}{35} = \\dfrac{60}{105} = \\dfrac{4}{7}\\]\n<b>Gabarito: B</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2016-q61-1.png",
+      "legenda": "Os três caminhos de A até B",
+      "largura": 468,
+      "altura": 279
+    },
+    {
+      "arquivo": "enem-2016-q61-2.png",
+      "legenda": "Os dois caminhos de B até C",
+      "largura": 477,
+      "altura": 279
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.paralelo",
     "eletricidade.eletrodinamica.associacao-de-resistores.serie"
   ],
   "status": "publicado",
   "criadoEm": "2026-12-18T18:20:07.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; confere com o gabarito oficial do caderno 2 amarelo (1º dia) reproduzido no SlideShare. Trocar para 'oficial' quando houver o PDF do INEP (2016_GB_impresso_D1_CD2.pdf)."
   }

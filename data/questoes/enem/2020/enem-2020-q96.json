@@ -13,14 +13,22 @@
   ],
   "gabarito": "D",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. Os quatro resistores iguais estão em série sob 12 V: cada um fica com \\(\\dfrac{12}{4} = 3\\) V. Entre dois pontos separados por três resistores (<i>A</i> e <i>D</i>, ou <i>B</i> e <i>E</i>) a tensão é 9 V.\n2. O equipamento (10 kΩ) é muito maior que os 300 Ω do trecho em que é ligado, então praticamente não altera a divisão de tensão: fica com 9,0 V.\n3. Corrente no equipamento: \\(i = \\dfrac{U}{R} = \\dfrac{9,0}{10 000} = 9 \\times 10^{-4}\\) A = 0,9 mA. A combinação correta é <i>B</i> e <i>E</i> com 0,9 mA (a alternativa com <i>A</i> e <i>D</i> traz corrente errada).\nGabarito: D.",
+  "resolucao": "## A tensão em cada resistor\nOs quatro resistores estão em série, ligados aos 12 V da fonte. Numa associação em série, a ddp total é a soma das ddps dos resistores:\n\\[U = U_{1} + U_{2} + U_{3} + U_{4}\\]\nComo os resistores são iguais (e percorridos pela mesma corrente), todos recebem a mesma ddp U<sub>R</sub>:\n\\[12 = 4\\, U_{R}\\]\n\\[U_{R} = \\dfrac{12}{4} = 3\\ \\text{V}\\]\nCada resistor fica com 3 V.\n## Onde ligar\n[[desenho 1]]\nPara 9 V = 3 · 3 V, o equipamento vai entre dois pontos separados por três resistores: <b>A e D</b> ou <b>B e E</b>.\nO equipamento (10 kΩ = 10 000 Ω) tem resistência muito maior que a do trecho de 300 Ω em que é ligado: praticamente não altera a divisão de tensão e fica com 9,0 V.\n## A corrente no equipamento\n\\[i = \\dfrac{U}{R}\\]\n\\[i = \\dfrac{9,0}{10\\,000} = 9 \\times 10^{-4}\\ \\text{A}\\]\n\\[i = 0,9\\ \\text{mA}\\]\nEntre A e D a corrente também seria 0,9 mA, mas a alternativa com A e D traz 1,2 mA. A combinação certa é B e E, com 0,9 mA.\n<b>Gabarito: D</b>",
+  "desenhos": [
+    {
+      "arquivo": "enem-2020-q96-1.png",
+      "legenda": "Pontos com 9 V entre eles",
+      "largura": 462,
+      "altura": 298
+    }
+  ],
   "topicos": [
     "eletricidade.eletrodinamica.associacao-de-resistores.serie",
     "eletricidade.eletrodinamica.primeira-lei-de-ohm"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-08T23:09:55.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:34:49.000Z",
   "revisao": {
     "notas": "Gabarito da resolução própria; não foi possível conferir com um gabarito publicado do caderno amarelo nesta sessão. Trocar para 'oficial' quando houver o PDF do INEP (2020_GB_impresso_D2_CD5.pdf). A única anulação de Ciências da Natureza no caderno amarelo (Q114) não é de Física."
   }

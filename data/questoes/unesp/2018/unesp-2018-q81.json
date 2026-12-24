@@ -11,14 +11,14 @@
   "figuras": [],
   "gabarito": "C",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. \\(60 = 10\\log\\dfrac{\\mathrm{I}}{10^{-12}} \\Rightarrow \\dfrac{\\mathrm{I}}{10^{-12}} = 10^6 \\Rightarrow \\mathrm{I} = 10^{-6}\\) W/m².\n2. Potência que atinge o tímpano: <i>P</i> = I · <i>A</i> = 10<sup>−6</sup> · 6,0 × 10<sup>−5</sup> = 6,0 × 10<sup>−11</sup> W.\n3. Energia em 5,0 s: <i>E</i> = <i>P</i> Δ<i>t</i> = 6,0 × 10<sup>−11</sup> · 5,0 = 3,0 × 10<sup>−10</sup> J.\nGabarito: C.",
+  "resolucao": "## O nível sonoro\nA definição de nível sonoro, com β = 60 dB:\n\\[\\beta = 10 \\log\\dfrac{I}{I_{0}}\\]\n\\[60 = 10 \\log\\dfrac{I}{10^{-12}}\\]\n\\[\\dfrac{60}{10} = \\log\\dfrac{I}{10^{-12}}\\]\n\\[\\log\\dfrac{I}{10^{-12}} = 6\\]\n## A intensidade\nPela definição de logaritmo (base 10), o 6 é o expoente de 10:\n\\[\\log_{10} \\dfrac{I}{10^{-12}} = 6\\]\n\\[\\dfrac{I}{10^{-12}} = 10^{6}\\]\n\\[I = 10^{6} \\cdot 10^{-12} = 10^{-6}\\ \\text{W/m}^{2}\\]\n## A potência no tímpano\nIntensidade é potência por unidade de área:\n\\[I = \\dfrac{P}{A}\\]\n\\[P = I \\cdot A\\]\n\\[P = 10^{-6} \\cdot 6,0 \\cdot 10^{-5} = 6,0 \\cdot 10^{-11}\\ \\text{W}\\]\n## A energia em 5,0 s\nPotência é energia por unidade de tempo:\n\\[P = \\dfrac{E}{\\Delta t}\\]\n\\[E = P \\cdot \\Delta t\\]\n\\[E = 6,0 \\cdot 10^{-11} \\cdot 5,0 = 30 \\cdot 10^{-11}\\]\n\\[E = 3,0 \\cdot 10^{-10}\\ \\text{J}\\]\n<b>Gabarito: C</b>",
   "topicos": [
     "ondulatoria.ondas-sonoras.qualidades-fisiologicas-do-som",
     "mecanica.energia.potencia"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-02T14:05:28.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z",
+  "atualizadoEm": "2026-12-24T14:35:07.000Z",
   "revisao": {
     "divergenciasAceitas": [
       "log"

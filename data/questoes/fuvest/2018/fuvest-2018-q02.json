@@ -13,12 +13,20 @@
   ],
   "gabarito": "E",
   "gabaritoFonte": "resolucao-propria",
-  "resolucao": "1. A imagem deve se formar sobre o sensor: a distância lente–sensor é a distância da imagem <i>p</i>′.\n2. Equação de Gauss com <i>f</i> = 20 mm e <i>p</i> = 2 m = 2.000 mm: \\(\\dfrac{1}{p′} = \\dfrac{1}{20} - \\dfrac{1}{2.000} = \\dfrac{99}{2.000} \\Rightarrow p′ \\approx 20,2\\) mm.\n3. Como o objeto está muito longe comparado com <i>f</i>, a imagem fica praticamente no foco: ≈ 20 mm.\nGabarito: E.",
+  "resolucao": "## A ideia\n[[desenho 1]]\nA imagem precisa se formar sobre o sensor: a distância entre a lente e o sensor é a distância da imagem, p'.\n\\[\\dfrac{1}{f} = \\dfrac{1}{p} + \\dfrac{1}{p'}\\]\nEm milímetros: f = 20 mm e p = 2 m = 2.000 mm.\n## A distância lente–sensor\n\\[\\dfrac{1}{20} = \\dfrac{1}{2\\,000} + \\dfrac{1}{p'}\\]\n\\[\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{2\\,000}\\]\n\\[\\dfrac{1}{p'} = \\dfrac{100 - 1}{2\\,000} = \\dfrac{99}{2\\,000}\\]\n\\[p' = \\dfrac{2\\,000}{99} \\approx 20,2\\ \\text{mm}\\]\nO objeto está muito longe em comparação com f: a imagem fica praticamente no foco.\n<b>Gabarito: E</b>",
+  "desenhos": [
+    {
+      "arquivo": "fuvest-2018-q02-1.png",
+      "legenda": "As distâncias p e p’",
+      "largura": 464,
+      "altura": 256
+    }
+  ],
   "topicos": [
     "otica.refracao.lentes-esfericas.analise-algebrica-gauss",
     "otica.instrumentos-oticos"
   ],
   "status": "publicado",
   "criadoEm": "2026-11-01T14:43:26.000Z",
-  "atualizadoEm": "2026-12-23T20:00:00.000Z"
+  "atualizadoEm": "2026-12-24T14:34:59.000Z"
 }
