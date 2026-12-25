@@ -303,12 +303,12 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     (plano gratuito), escolhido pelo Lucas. Testado num PostgreSQL local; o site ainda não usa o banco.
 73. v3.8.0: figuras e desenhos no armazenamento do Supabase, por decisão do Lucas, que vai descontinuar o GitHub Pages no futuro.
     Enquanto o Pages existir, o site mantém uma cópia de reserva das imagens.
+74. v3.8.1: projeto do Supabase criado pelo Lucas e primeira carga feita em 25/12/2026 (646 questões, 645 animadas, 961 imagens,
+    todas conferidas a partir do site). O site passa a ler as imagens de lá.
 
 ## Pendências
 
-- **Estrutura para escalar** (itens 71 a 73): o Lucas cria o projeto no Supabase e os segredos `BANCO_URL` e `SUPABASE_CHAVE` no
-  GitHub e roda a action (`docs/MODELO-DE-DADOS.md`, "Preparar o Supabase"); depois, gravar o endereço em `banco/projeto.json` e
-  passar a pesquisa do site para o banco. A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
+- **Estrutura para escalar** (itens 71 a 74): próximo passo, passar a pesquisa do site para o banco. A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,

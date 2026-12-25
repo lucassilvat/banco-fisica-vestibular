@@ -4,6 +4,10 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.8.1 — 2026-12-25
+
+- O site passa a ler figuras e desenhos do Supabase (`banco/projeto.json`), com a cópia de reserva do próprio site se alguma falhar.
+
 ## v3.8.0 — 2026-12-25
 
 - **Figuras e desenhos no Supabase**: `python -m pipeline banco imagens`, incluído na action "Carregar banco (Supabase)", envia as 961
