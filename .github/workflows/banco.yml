@@ -1,0 +1,30 @@
+# Cria/atualiza a estrutura do banco no Supabase e carrega as questões de data/.
+# Só roda à mão: Actions › Carregar banco (Supabase) › Run workflow. Precisa do segredo BANCO_URL (docs/MODELO-DE-DADOS.md).
+name: Carregar banco (Supabase)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: banco
+
+jobs:
+  carregar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pipeline verificar
+      - name: Estrutura e questões
+        env:
+          BANCO_URL: ${{ secrets.BANCO_URL }}
+        run: |
+          python -m pipeline banco migrar
+          python -m pipeline banco carregar

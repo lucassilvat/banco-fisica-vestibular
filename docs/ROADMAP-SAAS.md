@@ -59,16 +59,16 @@ Tabela aprovada pelo Lucas em 25/12/2026.
 | Alterar questões, gabaritos, classificação e árvore | não | não (sugere por comentário) | sim |
 | Convidar e desativar usuários | não | não | sim |
 
-### Banco de dados (proposta)
+### Banco de dados
 
-PostgreSQL gerenciado, com as regras de acesso no próprio banco (segurança por linha), e figuras em armazenamento de
-arquivos, fora do banco.
+Supabase (PostgreSQL gerenciado), escolhido pelo Lucas em 25/12/2026, começando no plano gratuito. As regras de acesso ficam no
+próprio banco (segurança por linha). Detalhes em `docs/MODELO-DE-DADOS.md`, "Banco de dados".
 
 | Grupo | Tabelas |
 |---|---|
-| Conteúdo | `prova`, `questao`, `figura`, `conteudo` (a árvore), `questao_conteudo`, `resolucao` (comentada ou animada) |
+| Conteúdo | `conteudo` (a árvore), `questao`, `questao_interna`, `resolucao` (comentada ou animada) |
 | Revisão | `revisao` (situação, quem e quando), `comentario` |
-| Usuários | `usuario` (nome, e-mail, papel: `professor` ou `administrador`), `convite` |
+| Usuários | `usuario` (nome, papel: `professor` ou `administrador`), `convite` |
 | Uso | `lista`, `lista_questao` |
 
 - Os ids `banca-ano-qNN` continuam os mesmos.
@@ -120,6 +120,6 @@ sem login. O site atual continua no ar até o novo mostrar as mesmas questões e
 
 ## Decisões que podem esperar
 
-Framework e meio de pagamento não precisam ser escolhidos agora; a hospedagem do banco é decidida no início da fase 1. O que
+Framework e meio de pagamento não precisam ser escolhidos agora. O que
 convém manter desde já: dados separados do app, ids estáveis (`banca-ano-qNN`), origem e
 status de cada questão, e verificação automática antes de publicar.

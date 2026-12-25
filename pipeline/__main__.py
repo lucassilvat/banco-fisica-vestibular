@@ -4,7 +4,7 @@ import hashlib
 import json
 from collections import Counter
 
-from . import animacoes, classificacao, comentadas, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
+from . import animacoes, banco, classificacao, comentadas, figuras, ocr, publicar, rascunho, renderizar, segmentar, site, triagem, verificar
 from .comum import DADOS, RAIZ, carregar_questoes, chave_prova
 
 
@@ -83,6 +83,9 @@ def main():
     x = s.add_parser("classificacao", help="árvore de conteúdos: importar <classificacao> [<classificadores>] (do app de revisão) / resumo")
     x.add_argument("acao", choices=["importar", "resumo"]); x.add_argument("args", nargs="*")
     x.set_defaults(f=lambda a: classificacao.executar(a.acao, a.args))
+    x = s.add_parser("banco", help="banco de dados: migrar (estrutura) / carregar (questões de data/); endereço em BANCO_URL")
+    x.add_argument("acao", choices=["migrar", "carregar"])
+    x.set_defaults(f=lambda a: banco.executar(a.acao))
     x = s.add_parser("painel", help="cobertura do banco por prova e por conteúdo"); x.set_defaults(f=painel)
     a = p.parse_args(); a.f(a)
 

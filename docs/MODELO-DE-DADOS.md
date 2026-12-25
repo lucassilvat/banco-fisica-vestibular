@@ -65,3 +65,37 @@ O app usa a classificação nesta ordem: coleção `classificacao`, arquivo `cla
 | `classificadores` | id do nó novo | `nome`, `pai` (id do nó de cima; vazio = grande área), `autor`, `criadoEm` |
 
 Só existem para o que o Lucas mudou. No app só dá para excluir um classificador criado ali, sem filhos e sem questões.
+
+## Banco de dados (Supabase)
+
+PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da verdade. A estrutura está em `banco/migracoes/`
+(uma mudança nova é um arquivo novo; os já aplicados não se alteram) e a carga em `pipeline/banco.py`. O site ainda não o usa.
+
+| Tabela | O que guarda |
+|---|---|
+| `conteudo` | a árvore de conteúdos |
+| `questao` | enunciado, gabarito, figuras (nomes dos arquivos), `topicos` e `conteudos` (os tópicos e todos os níveis acima, calculado pelo banco) |
+| `questao_interna` | origem do gabarito e notas de revisão; só administradores |
+| `resolucao` | comentada e animada, cada uma com a situação da revisão |
+| `usuario`, `convite` | professores e administradores; conta nova só com convite válido para aquele e-mail |
+| `lista`, `lista_questao` | listas de cada professor, com link opcional |
+| `comentario` | comentários por questão; ninguém edita nem apaga |
+| `revisao` | quem mudou a situação de uma resolução, e quando |
+
+- **Permissões** (`002_permissoes.sql`): a tabela de `docs/ROADMAP-SAAS.md`, aplicada pelo próprio banco. Toda tabela nova precisa
+  das suas regras; o teste acusa a que não tiver.
+- **Pesquisa** (`003_pesquisa.sql`): `pesquisar` e `contar_conteudos`, com E, OU e NÃO como no site.
+- **Resolução comentada**: por ora aparece com a questão, como no site de hoje, mesmo sem a revisão do Lucas registrada.
+- **Até a revisão passar para a plataforma (fase 3)**, questões e resoluções se alteram em `data/`: a carga seguinte desfaz o que
+  for mudado direto no banco.
+- **Testes**: `banco/testes/testar.py`, num PostgreSQL local e vazio.
+
+### Preparar o Supabase (uma vez)
+
+1. Criar a conta e um projeto no plano Free, na região South America (São Paulo). Guardar a senha do banco.
+2. No projeto, botão **Connect** › **Session pooler**: copiar o endereço e trocar `[YOUR-PASSWORD]` pela senha.
+3. No GitHub, **Settings › Secrets and variables › Actions › New repository secret**: nome `BANCO_URL`, valor o endereço. O segredo
+   não aparece para ninguém, nem nos registros; a senha nunca vai para o código nem para a conversa.
+4. **Actions › Carregar banco (Supabase) › Run workflow**. Repetir sempre que houver questões novas no `main`.
+5. O primeiro administrador entra na fase 2, com um convite criado no SQL Editor do Supabase:
+   `select private.novo_convite('e-mail', 'administrador');`
