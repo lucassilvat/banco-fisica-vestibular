@@ -4,6 +4,11 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.11.0 — 2026-12-25
+
+- **A página do site passa a ser publicada no Cloudflare Workers** (`wrangler.jsonc`, workflow `publicar.yml`), e não mais no GitHub
+  Pages. O banco, no Supabase, não muda. Precisa dos segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`.
+
 ## v3.10.0 — 2026-12-25
 
 - **Área do professor** no site: entrada só por convite, listas salvas na conta, link de lista para os alunos (sem conta) e comentários

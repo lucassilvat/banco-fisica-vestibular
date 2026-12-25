@@ -1,0 +1,8 @@
+{
+  // Hospedagem da página do site (Cloudflare Workers, só arquivos estáticos). Quem publica é .github/workflows/publicar.yml.
+  "name": "banco-fisica",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" },
+  "workers_dev": true,      // endereço provisório; desligar quando o domínio próprio estiver no ar
+  "preview_urls": false
+}

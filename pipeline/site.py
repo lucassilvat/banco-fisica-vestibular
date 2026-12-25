@@ -4,7 +4,7 @@
 
 Copia o app e grava nele o endereço do projeto e a chave pública do Supabase (banco/projeto.json). Questões, resoluções e
 imagens não vão junto: a página as busca no banco, que precisa estar atualizado ("banco migrar", "carregar" e "imagens").
-A pasta gerada fica fora do git; o GitHub Actions (.github/workflows/pages.yml) atualiza o banco e publica a página
+A pasta gerada fica fora do git; o GitHub Actions (.github/workflows/publicar.yml) atualiza o banco e publica a página
 a cada envio ao ramo main.
 
   python -m pipeline site <pasta> --revisao
@@ -55,5 +55,4 @@ def executar(destino: str = "site", revisao: bool = False):
     shutil.copy(RAIZ / "app" / "exportar.js", out / "exportar.js")   # formatos da lista (.docx, .odt, .pdf)
     if (RAIZ / "app" / "fontes").exists():
         shutil.copytree(RAIZ / "app" / "fontes", out / "fontes")  # fonte matemática das resoluções animadas e fontes do PDF da lista
-    (out / ".nojekyll").write_text("")
     print(f"Página gerada em {out}. Teste local: python -m http.server -d {destino}")

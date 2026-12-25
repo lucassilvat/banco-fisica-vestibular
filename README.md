@@ -54,20 +54,25 @@ listados em `data/fontes/manifesto.json` (o sha256 garante que é o mesmo arquiv
 
 - **Artefato privado no Claude**: lê as questões do banco do artefato (etapa `publicar`).
   Para mudar o app, edite o arquivo e publique de novo no mesmo artefato.
-- **Site estático (GitHub Pages)**: `python -m pipeline site` gera a pasta `site/`, só com a página. Ela
+- **Site**: `python -m pipeline site` gera a pasta `site/`, só com a página. Ela
   busca questões, resoluções e figuras no Supabase (`docs/MODELO-DE-DADOS.md`, "Banco de dados") e baixa a lista
-  direto pelo navegador. O workflow `.github/workflows/pages.yml` atualiza o banco e publica a página a cada envio
+  direto pelo navegador. O workflow `.github/workflows/publicar.yml` atualiza o banco e publica a página a cada envio
   ao ramo `main`. A área do professor (contas, listas salvas, comentários) fica em `app/conta.js`, só no site.
 
 Teste local do site: `python -m pipeline site && python -m http.server -d site`, e abra
 http://localhost:8000.
 
-### Ativar o GitHub Pages (uma vez)
+### Publicação
 
-1. Em **Settings › Pages › Build and deployment › Source**, escolha **GitHub Actions**.
-2. Envie algo ao `main` (ou rode o workflow em **Actions › Publicar site › Run workflow**).
-3. O endereço aparece em Settings › Pages (algo como `https://<usuário>.github.io/banco-fisica-vestibular/`).
+A página fica no Cloudflare Workers (`wrangler.jsonc`), que não depende de o repositório ser público. Preparar, uma vez:
 
-O GitHub Pages só está disponível para repositórios **públicos** no plano gratuito; em
-repositório privado exige plano pago (GitHub Pro ou superior). Em qualquer caso, **o site
-publicado fica aberto na internet** para quem tiver o link.
+1. Criar a conta gratuita em cloudflare.com e abrir **Workers & Pages** uma vez, para escolher o subdomínio `workers.dev`.
+2. Em **My Profile › API Tokens › Create Token**, usar o modelo **Edit Cloudflare Workers**.
+3. No GitHub, **Settings › Secrets and variables › Actions**, criar os segredos `CLOUDFLARE_API_TOKEN` (o token) e
+   `CLOUDFLARE_ACCOUNT_ID` (o "Account ID" mostrado em Workers & Pages). Os do Supabase estão em `docs/MODELO-DE-DADOS.md`.
+4. Enviar algo ao `main` ou rodar **Actions › Publicar site › Run workflow**.
+
+Domínio próprio: registrar no Registro.br, acrescentar o domínio à conta do Cloudflare (plano Free), trocar os servidores DNS no
+Registro.br pelos que o Cloudflare indicar e gravar o domínio em `wrangler.jsonc`.
+
+O site fica aberto na internet; o repositório, não precisa ficar.

@@ -120,8 +120,8 @@ faltam a cópia de segurança semanal de contas, listas e comentários, num luga
 
 **Fase 3: revisão na plataforma.** A revisão passa do app do Claude para a área dos administradores.
 
-**Saída do GitHub Pages** (decisão do Lucas, sem data): questões, resoluções e figuras já ficam no Supabase, mas ele não publica páginas HTML no plano
-gratuito; a página em si vai precisar de outra hospedagem de arquivos, a escolher.
+**Saída do GitHub Pages** (antes da fase 3, decisão do Lucas em 25/12/2026): a página passa para o Cloudflare Workers, com domínio
+próprio, e o repositório fica privado. Passo a passo no `README.md`, "Publicação".
 
 **Futuro, a decidir pelo Lucas:** contas de alunos; planos e cobrança (só depois da revisão jurídica).
 
