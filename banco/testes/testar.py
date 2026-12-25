@@ -137,7 +137,7 @@ confere("toda tabela pública tem as regras de acesso ligadas", not c.execute(
 confere("aluno não tem permissão de escrita em tabela nenhuma", not c.execute(
     "select 1 from information_schema.role_table_grants where grantee = 'anon' and table_schema = 'public' and privilege_type <> 'SELECT'").fetchall())
 funcs = {f for f, in c.execute("select p.proname from pg_proc p where pronamespace = 'public'::regnamespace and has_function_privilege('anon', p.oid, 'execute')")}
-confere("aluno só executa as funções de pesquisa e a lista por link", funcs == {"pesquisar", "contar_conteudos", "abrir_lista"})
+confere("aluno só executa as funções de pesquisa e a lista por link", funcs == {"explorar", "filtros", "abrir_lista"})
 
 confere("o armazenamento de imagens foi criado, só para PNG", c.execute(
     "select public, allowed_mime_types from storage.buckets where id = 'imagens'").fetchall() == [(True, ["image/png"])])
@@ -156,15 +156,24 @@ rnd = random.Random(1); ruins = 0; vazios = 0
 for _ in range(1000):
     pega = lambda l, n: rnd.sample(l, rnd.choice(range(n + 1)))
     e, ou, nao, b, a, t = pega(nos, 1), pega(nos, 3), pega(nos, 2), pega(bancas, 2), pega(anos, 4), pega(["objetiva", "discursiva"], 1)
-    certo = [q for q in qs if (not b or q["banca"] in b) and (not a or q["ano"] in a) and (not t or q.get("tipo", "objetiva") in t)
-             and set(e) <= acima[q["id"]] and (not ou or set(ou) & acima[q["id"]]) and not set(nao) & acima[q["id"]]]
-    r = como(None, "select id, total from public.pesquisar(%s, %s, %s, %s, %s, %s, p_limite => 200)", (e, ou, nao, b, a, t))
-    n = dict(como(None, "select * from public.contar_conteudos(%s, %s, %s, %s, %s, %s)", (e, ou, nao, b, a, t)))
-    ids = {q["id"] for q in certo}; vazios += not ids
-    igual = (len(ids) == (r[0][1] if r else 0) and len(r) == min(200, len(ids)) and {x[0] for x in r} <= ids
-             and n == Counter(x for i in ids for x in acima[i]))
+    base = [q for q in qs if (not b or q["banca"] in b) and (not a or q["ano"] in a) and (not t or q.get("tipo", "objetiva") in t) and set(e) <= acima[q["id"]]]
+    tem_ou = lambda q: not ou or bool(set(ou) & acima[q["id"]])
+    tirou = lambda q: set(nao) & acima[q["id"]]
+    conta = lambda l: dict(Counter(x for q in l for x in acima[q["id"]]))
+    certo = [q for q in base if tem_ou(q) and not tirou(q)]; ids = {q["id"] for q in certo}; vazios += not ids
+    r = como(None, "select public.explorar(%s, %s, %s, %s, %s, %s, p_tam => 200)", (e, ou, nao, b, a, t))[0][0]
+    igual = (r["total"] == len(ids) and len(r["ids"]) == min(200, len(ids)) and set(r["ids"]) <= ids and r["geral"] == conta(certo)
+             and (r["sem_ou"] == conta(q for q in base if not tirou(q)) if ou else r["sem_ou"] is None)
+             and all(r["nao"].get(x, 0) == sum(tem_ou(q) and tirou(q) == {x} for q in base) for x in nao))
+    if ids:   # abrir numa questão do meio e andar pelo resultado dá sempre a mesma ordem
+        alvo = rnd.choice(sorted(ids))
+        m = como(None, "select public.explorar(%s, %s, %s, %s, %s, %s, p_id => %s, p_tam => 7, p_contagens => false)", (e, ou, nao, b, a, t, alvo))[0][0]
+        igual = igual and m["ids"][m["pos"] - m["inicio"]] == alvo and "geral" not in m and (m["pos"] > 200 or r["ids"][m["pos"] - 1] == alvo)
     ruins += not igual
 confere(f"1000 pesquisas sorteadas iguais às do site ({1000 - vazios} com resultado)", not ruins)
+
+f = como(None, "select public.filtros()")[0][0]
+confere("os filtros trazem as bancas, os anos e os tipos que existem", f == {"total": len(qs), "bancas": bancas, "anos": anos, "tipos": ["discursiva", "objetiva"]})
 
 print(f"\n{feitos} conferências, {len(falhas)} falha(s).")
 sys.exit(bool(falhas))

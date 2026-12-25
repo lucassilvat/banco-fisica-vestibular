@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="description" content="Questões de Física de vestibulares, transcritas das provas oficiais, com resolução comentada.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="imagens" content="">
+<meta name="banco" content="">
 <title>Banco de Física Vestibular</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -172,6 +172,7 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .tag.hit { background: var(--mark-soft); border-color: var(--mark); font-weight: 600; }
 .orig { font-size: 0.8rem; color: var(--muted); }
 .empty { background: var(--paper); border: 1px dashed var(--line); border-radius: var(--r); padding: 28px 24px; display: grid; gap: 10px; }
+#viewer.espera { opacity: 0.55; transition: opacity 0.15s 0.15s; }
 .empty h2 { margin: 0; font-size: 1.15rem; }
 .empty p { margin: 0; color: var(--muted); font-family: var(--f-body); }
 
@@ -383,7 +384,7 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 
 <script src="exportar.js"></script>
 <script>
-/* Resoluções animadas (v2.14.0): o site público (GitHub Pages) só recebe em animacoes.json as
+/* Resoluções animadas (v2.14.0): o site público só recebe do banco as
    aprovadas pelo Lucas; no app do Claude (modo revisão, só o dono) aparecem todas, com a
    seleção Não revisada / Comentada / Aprovada (coleção "revisoes") e o histórico de comentários
    (coleção "comentarios", v2.39.0: um documento por comentário, com questao, autor, texto e
@@ -397,7 +398,7 @@ const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const $ = id => document.getElementById(id);
 
 /* ---------- árvore de conteúdos (v3.0.0) ----------
-   classificacao.json (gerado por "python -m pipeline site") traz a árvore de data/taxonomia.json e os
+   No app de revisão, classificacao.json (gerado por "python -m pipeline site <pasta> --revisao") traz a árvore de data/taxonomia.json e os
    conteúdos de cada questão: {arvore: [{id, nome, filhos}], questoes: {idQuestao: [ids]}}. A questão guarda só o
    nível mais baixo de cada ramo; marcar um nó no filtro traz também tudo o que está abaixo dele.
    No app de revisão, o que o Lucas muda fica no banco e vale mais que o arquivo: coleção "classificacao"
@@ -447,6 +448,70 @@ async function carregarClassificacao() {
 }
 
 const state = { qs: [], sel: new Map(), modo: "e", bancas: new Set(), anos: new Set(), tipos: new Set(), search: "", cur: null, list: [], showRes: false, ready: false, downloads: null, anims: new Map(), player: null, aulaInline: null, animInline: load("bfv-anim-inline", true), rev: new Map(), revFiltro: "", coment: new Map(), rascunho: new Map(), nomes: new Map(), eu: null, fixa: null, clAberta: false, clBusca: "", clNovo: null };
+
+/* ---------- banco de dados do site (v3.9.0) ----------
+   O site não carrega as questões todas: pergunta ao banco (Supabase) o resultado da pesquisa e busca só as questões que
+   mostra. O gerador grava em <meta name="banco"> o endereço do projeto e a chave pública, que só lê o que está publicado.
+   No app de revisão do Claude, STATIC é falso e nada disto é usado: as questões ficam todas em state.qs. */
+const BANCO = (([url, chave]) => ({ url: url || "", chave: chave || "" }))((document.querySelector('meta[name="banco"]') || { content: "" }).content.split(" "));
+const QS = new Map();   // questões já buscadas: id -> questão
+const busca = { n: 0, res: null, chave: "", carregando: false, erro: false, filtros: { total: 0, bancas: [], anos: [], tipos: [] } };
+async function api(caminho, corpo) {
+  for (let i = 0; ; i++) {
+    const aborta = new AbortController(), t = setTimeout(() => aborta.abort(), 20000);
+    try {
+      const r = await fetch(BANCO.url + "/rest/v1/" + caminho, { method: corpo ? "POST" : "GET", signal: aborta.signal, headers: { apikey: BANCO.chave, ...(corpo ? { "Content-Type": "application/json" } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined });
+      if (!r.ok) throw new Error("banco: " + r.status);
+      return await r.json();
+    } catch (e) { if (i) throw e; await new Promise(ok => setTimeout(ok, 600)); } finally { clearTimeout(t); }
+  }
+}
+const naLista = ids => "in.(" + ids.map(id => encodeURIComponent('"' + id + '"')).join(",") + ")";
+const lotes = (l, n) => Array.from({ length: Math.ceil(l.length / n) }, (_, i) => l.slice(i * n, i * n + n));
+// Busca as questões que faltam; comRes traz também a resolução comentada. A animada vem à parte, ao ser aberta.
+async function garantir(ids, comRes) {
+  const falta = ids.filter(id => !QS.has(id));
+  await Promise.all(lotes(falta, 50).map(async l => {
+    const qs = await api("questao?select=id,banca,ano,numero,fase,tipo,enunciado,figuras,gabarito,respostas,origem,topicos,resolucao(tipo)&id=" + naLista(l));
+    qs.forEach(({ resolucao, ...q }) => QS.set(q.id, { _id: q.id, ...q, temAnimada: resolucao.some(r => r.tipo === "animada") }));
+  }));
+  if (comRes) await Promise.all(lotes(ids.filter(id => QS.has(id) && QS.get(id).resolucao == null), 50).map(async l => {
+    const rs = await api("resolucao?select=questao_id,conteudo&tipo=eq.comentada&questao_id=" + naLista(l)), por = new Map(rs.map(r => [r.questao_id, r.conteudo]));
+    l.forEach(id => { const c = por.get(id) || {}; Object.assign(QS.get(id), { resolucao: c.texto || "", desenhos: c.desenhos || [] }); });
+  }));
+}
+async function garantirAnimada(id) {
+  if (!state.anims.has(id)) { const r = await api("resolucao?select=conteudo&tipo=eq.animada&questao_id=eq." + encodeURIComponent(id)); if (!r.length) throw new Error("sem animada"); state.anims.set(id, r[0].conteudo); }
+  return state.anims.get(id);
+}
+const filtrosAtuais = () => ({ p_e: comOp("e"), p_ou: comOp("ou"), p_nao: comOp("nao"), p_bancas: [...state.bancas], p_anos: [...state.anos].map(Number), p_tipos: [...state.tipos].map(t => Object.keys(TIPOS).find(k => TIPOS[k] === t)) });
+// Refaz a pesquisa. Se outra começar antes de esta voltar, esta é descartada.
+async function pesquisar() {
+  const f = filtrosAtuais(), chave = JSON.stringify(f);
+  if (busca.res && busca.chave === chave && !busca.erro) { busca.n++; busca.carregando = false; return; }
+  const n = ++busca.n; busca.carregando = true; busca.erro = false;
+  try {
+    const r = await api("rpc/explorar", { ...f, p_id: state.cur });
+    if (n !== busca.n) return;
+    busca.res = r; busca.chave = chave; if (r.total) abrirNa(r.pos);
+  } catch (e) { if (n !== busca.n) return; console.warn(e); busca.erro = true; }
+  busca.carregando = false; renderAreas(); renderViewer();
+}
+const idNa = pos => busca.res.ids[pos - busca.res.inicio];
+function abrirNa(pos) { busca.res.pos = pos; const id = idNa(pos); if (id !== state.cur) state.showRes = false; state.cur = id; store("bfv-atual", id); }
+async function irPara(pos) {
+  if (busca.carregando) return;
+  const n = ++busca.n;
+  if (!idNa(pos)) {
+    busca.carregando = true; $("viewer").classList.add("espera");
+    try { const r = await api("rpc/explorar", { ...JSON.parse(busca.chave), p_pos: pos, p_contagens: false }); if (n !== busca.n) return; Object.assign(busca.res, r); pos = r.pos; }
+    catch (e) { if (n !== busca.n) return; busca.carregando = false; $("viewer").classList.remove("espera"); toast("Não consegui buscar a questão. Tente de novo."); return; }
+    busca.carregando = false;
+  }
+  abrirNa(pos); renderViewer();
+}
+// Deixa prontas a questão seguinte e a anterior.
+function adiantar(pos) { garantir([pos + 1, pos - 1].map(p => p > 0 && idNa(p)).filter(Boolean)).catch(() => {}); }
 
 function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -501,11 +566,11 @@ function revMatch(q) { if (!REVISAO || !state.revFiltro) return true; if (!state
 function label(q) { return [`${q.banca} ${anoKey(q)}`, q.fase, `Questão ${q.numero}`].filter(Boolean).join(" · "); }
 
 function renderPills() {
-  const bancas = [...new Set(state.qs.map(q => q.banca))].sort();
-  const anos = [...new Set(state.qs.map(anoKey))].sort();
+  const bancas = STATIC ? busca.filtros.bancas.slice().sort() : [...new Set(state.qs.map(q => q.banca))].sort();
+  const anos = STATIC ? busca.filtros.anos.map(String).sort() : [...new Set(state.qs.map(anoKey))].sort();
   const mk = (box, vals, set) => { box.replaceChildren(); vals.forEach(v => box.append(el("button", { class: "pill", type: "button", "aria-pressed": set.has(v) ? "true" : "false", text: v, onclick: () => { set.has(v) ? set.delete(v) : set.add(v); savePrefs(); renderAll(); } }))); };
   mk($("bancaPills"), bancas, state.bancas); mk($("anoPills"), anos, state.anos);
-  const tipos = Object.values(TIPOS).filter(v => state.qs.some(q => TIPOS[tipoQ(q)] === v));
+  const tipos = Object.values(TIPOS).filter(v => STATIC ? busca.filtros.tipos.some(t => TIPOS[t] === v) : state.qs.some(q => TIPOS[tipoQ(q)] === v));
   $("tipoLabel").hidden = $("tipoPills").hidden = tipos.length < 2;
   mk($("tipoPills"), tipos, state.tipos);
 }
@@ -541,8 +606,10 @@ function renderAreas() {
   if (!box) { box = el("div", { class: "arv" }); $("areaList").append(box); }
   // O número ao lado de cada conteúdo segue a operação: em E, quantas questões ficam ao marcá-lo; em OU, quantas ele traz
   // para a união; em NÃO, quantas ele tira.
-  const base = state.qs.filter(baseMatch);
-  const contar = ignora => { const m = new Map(); base.filter(q => topicMatch(q, ignora)).forEach(q => (INDICE.get(q._id) || []).forEach(id => m.set(id, (m.get(id) || 0) + 1))); return m; };
+  const base = STATIC ? [] : state.qs.filter(baseMatch);
+  const contarAqui = ignora => { const m = new Map(); base.filter(q => topicMatch(q, ignora)).forEach(q => (INDICE.get(q._id) || []).forEach(id => m.set(id, (m.get(id) || 0) + 1))); return m; };
+  const r = busca.res, doBanco = o => new Map(Object.entries(o || {}));
+  const contar = !STATIC ? contarAqui : ignora => !r || !r.geral ? new Map() : ignora === "ou" ? doBanco(r.sem_ou || r.geral) : doBanco(ignora ? r.nao : r.geral);
   const geral = contar(), semOu = contar("ou");
   const conta = id => { const op = state.sel.get(id) || state.modo; return (op === "ou" ? semOu : state.sel.get(id) === "nao" ? contar(id) : geral).get(id) || 0; };
   $("modoOps").replaceChildren(...Object.entries(OPS).map(([op, [nome, txt]]) => el("button", { type: "button", class: "op-" + op, "data-op": op, "aria-pressed": String(state.modo === op), onclick: () => { state.modo = op; renderAreas(); $("modoOps").querySelector(`[data-op="${op}"]`).focus({ preventScroll: true }); } }, el("b", { text: nome }), el("span", { text: txt }))));
@@ -565,7 +632,8 @@ function renderSelbar(count) {
     bar.append(el("span", { class: "chip op-" + op, title: caminho(id) }, troca, el("span", { text: rotulo(id) }), el("button", { type: "button", "aria-label": "Remover " + rotulo(id), text: "×", onclick: () => { state.sel.delete(id); savePrefs(); renderAll(); } })));
   }));
   const s = el("span", { class: "summary" });
-  s.append(el("b", { text: String(count) }), count === 1 ? " questão" : " questões", fraseBusca() || (state.qs.length ? ` de ${state.qs.length} no banco` : ""));
+  const total = STATIC ? busca.filtros.total : state.qs.length;
+  s.append(el("b", { text: count == null ? "…" : String(count) }), count === 1 ? " questão" : " questões", fraseBusca() || (total ? ` de ${total} no banco` : ""));
   bar.append(s);
   if (state.sel.size || state.bancas.size || state.anos.size || state.tipos.size) bar.append(el("button", { class: "btn ghost", type: "button", text: "Limpar filtros", onclick: () => { state.sel.clear(); state.modo = "e"; state.bancas.clear(); state.anos.clear(); state.tipos.clear(); savePrefs(); renderAll(); } }));
   const ou = comOp("ou"), e = comOp("e");
@@ -573,10 +641,9 @@ function renderSelbar(count) {
 }
 
 // No artefato do Claude as figuras vêm do armazenamento do artefato; no site estático
-// (gerado por "python -m pipeline site"), do armazenamento do Supabase, cujo endereço o gerador grava em
-// <meta name="imagens">.
+// (gerado por "python -m pipeline site"), do armazenamento do Supabase.
 let STATIC = false;
-const IMAGENS = (document.querySelector('meta[name="imagens"]') || { content: "" }).content;
+const IMAGENS = BANCO.url + "/storage/v1/object/public/imagens/";
 const figUrl = id => STATIC ? IMAGENS + "figuras/" + id : "/_blob/" + id;
 const FIG_RE = /\n?\[\[figura (\d+)\]\]\n?/g;
 /* ---------- fórmulas ----------
@@ -773,6 +840,11 @@ function richEnunciado(q) {
 }
 
 function go(delta) {
+  if (STATIC) {
+    const r = busca.res; if (!r || !r.total || busca.carregando || busca.erro) return;
+    const pos = Math.min(r.total, Math.max(1, r.pos + delta)); if (pos === r.pos) return;
+    state.showRes = false; irPara(pos); $("viewer").scrollIntoView({ block: "start", behavior: "smooth" }); return;
+  }
   const qs = filtered(); if (!qs.length) return;
   let i = qs.findIndex(q => q._id === state.cur); if (i < 0) i = 0;
   i = Math.min(qs.length - 1, Math.max(0, i + delta));
@@ -946,8 +1018,31 @@ function clAtualizar() {
   $("clLista").replaceWith(clLista(q)); $("clAcoes").replaceWith(clAcoes(q)); clArvore(q);
 }
 
+const vazio = (titulo, texto, ...mais) => el("div", { class: "empty" }, el("h2", { text: titulo }), el("p", { text: texto }), ...mais);
+const NADA = ["Nenhuma questão atende a essa pesquisa", "Retire um conteúdo ou troque a operação dele (E, OU, NÃO), ou desmarque um ano ou uma banca."];
+// No site: mostra a questão da posição aberta, buscando no banco o que ainda não veio.
+function renderViewerBanco(box) {
+  const r = busca.res;
+  box.classList.toggle("espera", busca.carregando && !!r);
+  renderSelbar(busca.carregando || busca.erro || !r ? null : r.total);
+  if (busca.erro) { box.replaceChildren(vazio("Não consegui falar com o banco de questões", "Verifique a internet e tente de novo.", el("div", {}, el("button", { class: "btn primary", type: "button", text: "Tentar de novo", onclick: iniciarBanco })))); return; }
+  if (!r) { box.replaceChildren(vazio("Carregando questões…", "As questões aparecem aqui, uma por vez.")); return; }
+  if (busca.carregando) return;   // a questão anterior continua na tela até a resposta chegar
+  if (!r.total) { box.replaceChildren(vazio(...NADA)); return; }
+  const id = idNa(r.pos), q = QS.get(id);
+  if (q && (!state.showRes || q.resolucao != null)) { box.replaceChildren(); desenharQuestao(box, q, r.pos - 1, r.total); adiantar(r.pos); return; }
+  if (q) { box.replaceChildren(); desenharQuestao(box, q, r.pos - 1, r.total); } else box.classList.add("espera");
+  garantir([id], state.showRes).then(() => {
+    if (idNa(busca.res.pos) !== id || busca.carregando) return;
+    if (!QS.has(id)) throw new Error("questão ausente: " + id);
+    renderViewer();
+  }).catch(e => { console.warn(e); if (state.cur === id && !busca.carregando) { busca.erro = true; renderViewer(); } });
+}
+
 function renderViewer() {
-  const box = $("viewer"); box.replaceChildren();
+  const box = $("viewer");
+  if (STATIC) return renderViewerBanco(box);
+  box.replaceChildren();
   const qs = filtered();
   renderSelbar(qs.length);
   if (!state.qs.length) {
@@ -955,15 +1050,20 @@ function renderViewer() {
     return;
   }
   if (REVISAO) box.append(revBar());
-  if (!qs.length) { box.append(el("div", { class: "empty" }, el("h2", { text: "Nenhuma questão atende a essa pesquisa" }), el("p", { text: "Retire um conteúdo ou troque a operação dele (E, OU, NÃO), ou desmarque um ano ou uma banca." }))); return; }
+  if (!qs.length) { box.append(vazio(...NADA)); return; }
   let i = qs.findIndex(q => q._id === state.cur); if (i < 0) { i = 0; state.cur = qs[0]._id; }
-  const q = qs[i];
-  const range = el("input", { type: "range", min: "1", max: String(qs.length), value: String(i + 1), "aria-label": "Ir para a questão" });
-  range.addEventListener("input", () => { state.cur = qs[range.value - 1]._id; state.fixa = null; state.showRes = false; store("bfv-atual", state.cur); renderViewer(); });
+  desenharQuestao(box, qs[i], i, qs.length, pos => { state.cur = qs[pos - 1]._id; state.fixa = null; state.showRes = false; store("bfv-atual", state.cur); renderViewer(); });
+}
+function desenharQuestao(box, q, i, total, aoArrastar) {
+  const range = el("input", { type: "range", min: "1", max: String(total), value: String(i + 1), "aria-label": "Ir para a questão" });
+  const onde = el("span", { class: "pos", text: `${i + 1} de ${total}` });
+  // No site, só busca a questão ao soltar.
+  range.addEventListener("input", () => aoArrastar ? aoArrastar(+range.value) : onde.textContent = `${range.value} de ${total}`);
+  if (!aoArrastar) range.addEventListener("change", () => { state.showRes = false; irPara(+range.value); });
   box.append(el("div", { class: "nav" },
     el("button", { class: "btn", type: "button", text: "← Anterior", disabled: i === 0, onclick: () => go(-1) }),
-    el("span", { class: "pos", text: `${i + 1} de ${qs.length}` }), range,
-    el("button", { class: "btn", type: "button", text: "Próxima →", disabled: i === qs.length - 1, onclick: () => go(1) })));
+    onde, range,
+    el("button", { class: "btn", type: "button", text: "Próxima →", disabled: i === total - 1, onclick: () => go(1) })));
 
   const inList = state.list.includes(q._id);
   const cb = el("input", { type: "checkbox", id: "selq" }); cb.checked = inList;
@@ -973,16 +1073,22 @@ function renderViewer() {
     el("label", { class: "sel" + (inList ? " on" : ""), for: "selq" }, cb, inList ? "Na lista" : "Adicionar à lista"));
   const res = el("div", { class: "res-wrap" });
   const tbtn = el("button", { class: "btn", type: "button", text: state.showRes ? "Ocultar resolução" : "Ver resolução", "aria-expanded": state.showRes ? "true" : "false", onclick: () => { state.showRes = !state.showRes; renderViewer(); } });
-  const rot = state.anims.get(q._id);
+  const rot = STATIC ? q.temAnimada && { formato: "aula" } : state.anims.get(q._id);
+  const abrir = async e => {
+    if (!STATIC) return openPlayer(q, rot);
+    const b = e.currentTarget; b.disabled = true;
+    try { const a = await garantirAnimada(q._id); if (state.cur === q._id) openPlayer(q, a); } catch (x) { console.warn(x); toast("Não consegui abrir a resolução animada. Tente de novo."); } finally { b.disabled = false; }
+  };
   const modo = el("input", { type: "checkbox" }); modo.checked = state.animInline;
   modo.addEventListener("change", () => { state.animInline = modo.checked; store("bfv-anim-inline", state.animInline); if (state.aulaInline) state.aulaInline.fechar(); });
   res.append(el("div", { class: "res-actions" }, tbtn, rot ? el("button", { class: "btn anim-btn", type: "button", text: state.aulaInline && state.aulaInline.id === q._id ? "Ocultar resolução animada" : "Resolução animada",
-      "aria-expanded": state.aulaInline && state.aulaInline.id === q._id ? "true" : "false", title: "Passo a passo animado, com os conceitos físicos", onclick: () => openPlayer(q, rot) }) : null,
+      "aria-expanded": state.aulaInline && state.aulaInline.id === q._id ? "true" : "false", title: "Passo a passo animado, com os conceitos físicos", onclick: abrir }) : null,
     rot && rot.formato === "aula" ? el("label", { class: "anim-modo", title: "Mostra a resolução animada logo abaixo da questão, em vez de numa janela" }, modo, "Abrir abaixo da questão") : null,
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
   if (state.aulaInline && state.aulaInline.id === q._id) res.append(state.aulaInline.node);
   if (REVISAO && rot) res.append(revPanel(q));
-  if (state.showRes && resEstruturada(q)) res.append(richResolucao(q));
+  if (state.showRes && STATIC && q.resolucao == null) res.append(el("div", { class: "res", text: "Carregando a resolução…" }));
+  else if (state.showRes && resEstruturada(q)) res.append(richResolucao(q));
   else if (state.showRes) {
     const r = el("div", { class: "res" }); r.innerHTML = safeInline(q.resolucao || "Resolução ainda não cadastrada.");
     if (tipoQ(q) === "discursiva" && (q.respostas || []).length) {
@@ -1008,12 +1114,21 @@ function toggleList(id, on) {
 
 function renderPanel() {
   const ol = $("listItems"); ol.replaceChildren();
-  const byId = new Map(state.qs.map(q => [q._id, q]));
-  const items = state.list.map(id => byId.get(id)).filter(Boolean);
-  if (!items.length) ol.append(el("p", { class: "note", text: "Nenhuma questão selecionada. Use “Adicionar à lista” em cada questão." }));
+  const items = questoesDaLista();
+  const falta = STATIC && state.list.some(id => !QS.has(id));
+  if (falta) ol.append(el("p", { class: "note", text: "Carregando a lista…" }));
+  else if (!items.length) ol.append(el("p", { class: "note", text: "Nenhuma questão selecionada. Use “Adicionar à lista” em cada questão." }));
   items.forEach(q => ol.append(el("li", {}, el("div", { class: "row" }, el("span", { text: label(q) }), el("button", { type: "button", text: "Remover", onclick: () => { toggleList(q._id, false); renderPanel(); renderViewer(); } })))));
-  $("exportBtn").disabled = !items.length;
+  $("exportBtn").disabled = !items.length || falta;
   renderExp();
+}
+const questoesDaLista = () => { const m = STATIC ? QS : new Map(state.qs.map(q => [q._id, q])); return state.list.map(id => m.get(id)).filter(Boolean); };
+// No site, a lista guardada no navegador só tem os ids: busca as questões e tira as que não estão mais no banco.
+async function abrirPainel() {
+  renderPanel();
+  if (!STATIC || state.list.every(id => QS.has(id))) return;
+  try { await garantir(state.list); state.list = state.list.filter(id => QS.has(id)); saveList(); renderPanel(); }
+  catch (e) { console.warn(e); $("listItems").replaceChildren(el("p", { class: "note", text: "Não consegui carregar a lista. Feche e abra de novo." })); }
 }
 /* ---------- opções do arquivo (v3.6.0) ----------
    A montagem da lista e os formatos ficam em exportar.js. A escolha fica guardada no navegador. */
@@ -1037,15 +1152,15 @@ function renderExp() {
 }
 
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 3200); }
-function renderAll() { state.fixa = null; renderPills(); renderAreas(); renderViewer(); }
+function renderAll() { state.fixa = null; if (STATIC && busca.filtros.total) pesquisar(); renderPills(); renderAreas(); renderViewer(); }
 
 /* ---------- baixar a lista (conteúdo e formatos em exportar.js) ---------- */
 $("exportBtn").addEventListener("click", async () => {
-  const byId = new Map(state.qs.map(q => [q._id, q]));
-  const items = state.list.map(id => byId.get(id)).filter(Boolean);
+  const items = questoesDaLista();
   if (!items.length || !state.downloads) return;
   const b = $("exportBtn"), op = { ...state.exp }, f = EXP_FORMATOS[op.formato]; b.disabled = true; b.dataset.gerando = "1"; b.textContent = "Gerando arquivo…";
   try {
+    if (STATIC) await garantir(state.list, true);
     const title = $("listTitle").value.trim() || "Lista de exercícios — Física";
     let data = await gerarArquivo(op.formato, items, title, op);
     let filename = (title.replace(/[\\/:*?"<>|]+/g, " ").trim().slice(0, 80) || "Lista") + "." + f.ext;
@@ -1059,7 +1174,7 @@ $("exportBtn").addEventListener("click", async () => {
 });
 
 /* ---------- resolução animada ----------
-   Roteiros em data/animacoes/<id>.json (coleção "animacoes" no app; animacoes.json no site).
+   Roteiros em data/animacoes/<id>.json (coleção "animacoes" no app de revisão; banco no site).
    Cada roteiro escolhe um modelo de cena (CENAS) e uma lista de passos; a cena de um passo é o
    acúmulo de "mostrar"/"ocultar"/"estado" dos passos anteriores. Os nomes de elementos e de
    estado precisam bater com MODELOS em pipeline/animacoes.py. */
@@ -2401,7 +2516,7 @@ function openAula(q, rot, inline = false) {
   if (inline) { next.focus({ preventScroll: true }); mostrarInteira(dlg); } else next.focus();
 }
 
-/* Modo site estático: questões em questoes.json e download da lista direto pelo navegador. */
+/* Site: questões no banco de dados e download da lista direto pelo navegador. */
 async function loadStatic() {
   STATIC = true;
   state.downloads = { save: async ({ filename, data, mime }) => {
@@ -2409,20 +2524,28 @@ async function loadStatic() {
     const a = el("a", { href: url, download: filename }); document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10000);
   } };
-  try {
-    const r = await fetch("questoes.json", { cache: "no-cache" });
-    if (!r.ok) throw new Error(r.status);
-    state.qs = (await r.json()).map(q => ({ _id: q.id, ...q }));
-  } catch (e) { state.qs = []; }
-  await carregarClassificacao();
-  try { const r = await fetch("animacoes.json", { cache: "no-cache" }); if (r.ok) state.anims = new Map(Object.entries(await r.json())); } catch (e) {}
   state.ready = true;
-  const ids = new Set(state.qs.map(q => q._id));
-  state.list = state.list.filter(id => ids.has(id)); saveList();
+  await iniciarBanco();
+}
+// Árvore, opções dos filtros e primeira pesquisa. Também é o "Tentar de novo".
+async function iniciarBanco() {
+  busca.erro = false; busca.carregando = true; renderViewer();
+  if (!busca.filtros.total) {
+    try {
+      const [nos, filtros] = await Promise.all([api("conteudo?select=id,nome,pai&order=ordem"), api("rpc/filtros", {})]);
+      const por = new Map(nos.map(n => [n.id, { id: n.id, nome: n.nome, filhos: [] }]));
+      BASE = { arvore: nos.filter(n => !n.pai).map(n => por.get(n.id)), questoes: {} };
+      nos.forEach(n => { if (n.pai) por.get(n.pai).filhos.push(por.get(n.id)); });
+      busca.filtros = filtros; atualizarArvore();
+      // Filtros guardados no navegador que não existem mais.
+      [[state.bancas, filtros.bancas], [state.anos, filtros.anos.map(String)], [state.tipos, filtros.tipos.map(t => TIPOS[t])]].forEach(([s, l]) => [...s].forEach(v => l.includes(v) || s.delete(v)));
+    } catch (e) { console.warn(e); busca.carregando = false; busca.erro = true; renderViewer(); return; }
+  }
+  if (!busca.filtros.total) { busca.carregando = false; busca.res = null; $("viewer").replaceChildren(vazio("O banco ainda está vazio", "As questões aparecem aqui, uma por vez.")); return; }
   renderAll();
 }
 
-$("listBtn").addEventListener("click", () => { renderPanel(); $("overlay").hidden = false; $("closePanel").focus(); });
+$("listBtn").addEventListener("click", () => { abrirPainel(); $("overlay").hidden = false; $("closePanel").focus(); });
 $("closePanel").addEventListener("click", () => $("overlay").hidden = true);
 $("overlay").addEventListener("click", e => { if (e.target === $("overlay")) $("overlay").hidden = true; });
 $("clearList").addEventListener("click", () => { state.list = []; saveList(); renderPanel(); renderViewer(); });

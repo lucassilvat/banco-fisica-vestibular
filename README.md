@@ -54,10 +54,10 @@ listados em `data/fontes/manifesto.json` (o sha256 garante que é o mesmo arquiv
 
 - **Artefato privado no Claude**: lê as questões do banco do artefato (etapa `publicar`).
   Para mudar o app, edite o arquivo e publique de novo no mesmo artefato.
-- **Site estático (GitHub Pages)**: `python -m pipeline site` gera a pasta `site/` com o app,
-  `questoes.json` e as animações. Fora do Claude, o app lê esses arquivos, busca figuras e desenhos no
-  Supabase e baixa a lista direto pelo navegador. O workflow `.github/workflows/pages.yml` gera e publica o
-  site a cada envio ao ramo `main`.
+- **Site estático (GitHub Pages)**: `python -m pipeline site` gera a pasta `site/`, só com a página. Ela
+  busca questões, resoluções e figuras no Supabase (`docs/MODELO-DE-DADOS.md`, "Banco de dados") e baixa a lista
+  direto pelo navegador. O workflow `.github/workflows/pages.yml` atualiza o banco e publica a página a cada envio
+  ao ramo `main`.
 
 Teste local do site: `python -m pipeline site && python -m http.server -d site`, e abra
 http://localhost:8000.

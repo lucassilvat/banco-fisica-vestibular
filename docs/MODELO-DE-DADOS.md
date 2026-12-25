@@ -41,8 +41,8 @@ Esquema formal: `schemas/questao.schema.json`.
 
 - `data/taxonomia.json`: árvore de conteúdos, `{"versao": 2, "arvore": [{"id", "nome", "filhos": [...]}]}`. O `id` é o
   do nó de cima, um ponto e o slug do nome (`mecanica.energia.trabalho`); não muda se o nome for corrigido.
-- `classificacao.json` (gerado pelo `site`, fora do git): `{"arvore": [...], "questoes": {id: [ids]}}`, lido pelo app e
-  pelo site dos alunos.
+- `classificacao.json` (gerado pelo `site --revisao`, fora do git): `{"arvore": [...], "questoes": {id: [ids]}}`, lido pelo app de
+  revisão.
 - `data/fontes/manifesto.json`: cada PDF oficial usado, com banca, ano, versão, tipo,
   descrição, URL, nº de páginas e sha256. Os PDFs ficam em `fontes/`, fora do git.
 - `data/figuras-publicadas.json`: arquivo de figura → `assetId` no app + sha256 (para
@@ -69,7 +69,8 @@ Só existem para o que o Lucas mudou. No app só dá para excluir um classificad
 ## Banco de dados (Supabase)
 
 PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da verdade. A estrutura está em `banco/migracoes/`
-(uma mudança nova é um arquivo novo; os já aplicados não se alteram) e a carga em `pipeline/banco.py`. O site ainda não o usa.
+(uma mudança nova é um arquivo novo; os já aplicados não se alteram) e a carga em `pipeline/banco.py`. O site dos alunos lê tudo daqui; o app de revisão no Claude
+continua com o banco próprio dele.
 
 | Tabela | O que guarda |
 |---|---|
@@ -84,10 +85,14 @@ PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da ve
 
 - **Permissões** (`002_permissoes.sql`): a tabela de `docs/ROADMAP-SAAS.md`, aplicada pelo próprio banco. Toda tabela nova precisa
   das suas regras; o teste acusa a que não tiver.
-- **Pesquisa** (`003_pesquisa.sql`): `pesquisar` e `contar_conteudos`, com E, OU e NÃO como no site.
+- **Pesquisa** (`005_explorar.sql`): `explorar` responde, numa consulta, o total, um trecho dos ids em volta da questão aberta e os
+  números da árvore, com E, OU e NÃO; também aceita palavras do enunciado, que a tela ainda não oferece. `filtros` traz as bancas,
+  os anos e os tipos. O site busca só as questões que mostra, e as resoluções só quando são abertas.
+- **`banco/projeto.json`**: endereço do projeto e chave pública (`sb_publishable_`), que vão dentro da página. A chave só lê o que está
+  publicado. A `sb_secret_` nunca entra aqui.
 - **Imagens** (`004_imagens.sql`, `banco imagens`): figuras e desenhos ficam no armazenamento do Supabase (`imagens/figuras/`,
   `imagens/desenhos/`), no projeto de `banco/projeto.json`, e o site só os lê de lá, sem cópia de reserva. Os originais continuam em
-  `data/`, de onde o pipeline os envia; a publicação do site envia antes os novos ou alterados. Uma figura corrigida pode levar até
+  `data/`, de onde o pipeline os envia; a publicação do site atualiza antes o banco e as imagens. Uma figura corrigida pode levar até
   um dia para aparecer a quem já a tinha visto.
 - **Resolução comentada**: por ora aparece com a questão, como no site de hoje, mesmo sem a revisão do Lucas registrada.
 - **Até a revisão passar para a plataforma (fase 3)**, questões e resoluções se alteram em `data/`: a carga seguinte desfaz o que
@@ -103,7 +108,7 @@ PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da ve
 4. No Supabase, **Settings › API Keys › Secret keys**: copiar a chave que começa com `sb_secret_` e criar com ela, do mesmo jeito, o
    segredo `SUPABASE_CHAVE`. Ela dá acesso total ao projeto: os mesmos cuidados da senha.
 5. [Carregar banco (Supabase)](https://github.com/lucassilvat/banco-fisica-vestibular/actions/workflows/banco.yml) › **Run workflow**
-   (ramo `main`). Repetir sempre que houver questões novas no `main`.
+   (ramo `main`). Depois da primeira vez, a publicação do site já faz isso a cada merge.
 6. Gravar em `banco/projeto.json` o endereço do projeto que a action mostra no fim (`https://....supabase.co`, que é público), por
    pull request. A partir daí o site usa as imagens do Supabase.
 7. O primeiro administrador entra na fase 2, com um convite criado no SQL Editor do Supabase:

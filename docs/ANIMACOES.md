@@ -3,7 +3,7 @@
 > **Em revisão (v2.14.0).** No app do Claude (só o Lucas acessa), cada animação tem a seleção
 > Não revisada / Comentada / Aprovada, gravada na coleção `revisoes`, e um histórico de comentários
 > (coleção `comentarios`, ver "Histórico de comentários", abaixo). O site
-> público (GitHub Pages) só recebe as **aprovadas**: `python -m pipeline site` filtra pelo campo
+> público (GitHub Pages) só recebe as **aprovadas**: o banco no Supabase filtra pela situação, que vem do campo
 > `revisao.estado` do roteiro; `python -m pipeline site <pasta> --revisao` gera a versão com todas,
 > que é a publicada no app do Claude. Antes de cada pull request, exportar a coleção `revisoes`
 > e gravar com `python -m pipeline animacoes revisoes <arquivo.json>`. Não produzir animações novas

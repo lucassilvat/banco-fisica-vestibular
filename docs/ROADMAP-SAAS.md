@@ -92,6 +92,9 @@ questões simuladas a partir das reais; tempo só do banco, um usuário por vez)
 | Palavras do enunciado | 64 ms | 1 ms |
 | Contagem de questões por conteúdo | 35 ms | 49 ms (o índice não ajuda: guardar o resultado pronto) |
 
+A consulta que o site usa (`explorar`: total, ordem e números da árvore juntos, com as regras de acesso) levou de 45 a 245 ms com
+50 mil questões, no mesmo teste, em 25/12/2026.
+
 Não é preciso um buscador separado. Falta medir com muitos acessos ao mesmo tempo.
 
 ### Alunos menores de idade
@@ -110,14 +113,14 @@ e melhor interesse do menor (LGPD, art. 14) e o papel da escola.
 ## Fases
 
 **Fase 1: banco e site.** PostgreSQL, script que o popula a partir de `data/` e site dos alunos com pesquisa no banco,
-sem login. O site atual continua no ar até o novo mostrar as mesmas questões e resultados.
+sem login. Concluída na v3.9.0.
 
 **Fase 2: contas de professores e administradores.** Login por convite, listas na conta, link de lista e comentários.
 
 **Fase 3: revisão na plataforma.** A revisão passa do app do Claude para a área dos administradores.
 
-**Saída do GitHub Pages** (decisão do Lucas, sem data): as figuras já ficam no Supabase, mas ele não publica páginas HTML no plano
-gratuito; o site em si vai precisar de outra hospedagem, a escolher.
+**Saída do GitHub Pages** (decisão do Lucas, sem data): questões, resoluções e figuras já ficam no Supabase, mas ele não publica páginas HTML no plano
+gratuito; a página em si vai precisar de outra hospedagem de arquivos, a escolher.
 
 **Futuro, a decidir pelo Lucas:** contas de alunos; planos e cobrança (só depois da revisão jurídica).
 
