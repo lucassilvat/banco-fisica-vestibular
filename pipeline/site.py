@@ -50,6 +50,7 @@ def executar(destino: str = "site", revisao: bool = False):
         if not p["chave"].startswith("sb_publishable_"): raise SystemExit("Em banco/projeto.json só pode entrar a chave pública, que começa com sb_publishable_.")
         if vazio not in app: raise SystemExit("app/index.html está sem a linha " + vazio)
         app = app.replace(vazio, f'<meta name="banco" content="{p["url"].rstrip("/")} {p["chave"]}">')
+        shutil.copy(RAIZ / "app" / "conta.js", out / "conta.js")   # contas de professores: só no site
     (out / "index.html").write_text(app, encoding="utf-8")
     shutil.copy(RAIZ / "app" / "exportar.js", out / "exportar.js")   # formatos da lista (.docx, .odt, .pdf)
     if (RAIZ / "app" / "fontes").exists():

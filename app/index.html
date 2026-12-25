@@ -172,6 +172,8 @@ article.q { background: var(--paper); border: 1px solid var(--line); border-top:
 .tag.hit { background: var(--mark-soft); border-color: var(--mark); font-weight: 600; }
 .orig { font-size: 0.8rem; color: var(--muted); }
 .empty { background: var(--paper); border: 1px dashed var(--line); border-radius: var(--r); padding: 28px 24px; display: grid; gap: 10px; }
+body.lista-fixa .layout { grid-template-columns: minmax(0, 1fr); }
+body.lista-fixa #filters, body.lista-fixa #toggleFilters { display: none !important; }
 #viewer.espera { opacity: 0.55; transition: opacity 0.15s 0.15s; }
 .empty h2 { margin: 0; font-size: 1.15rem; }
 .empty p { margin: 0; color: var(--muted); font-family: var(--f-body); }
@@ -455,15 +457,20 @@ const state = { qs: [], sel: new Map(), modo: "e", bancas: new Set(), anos: new 
    No app de revisão do Claude, STATIC é falso e nada disto é usado: as questões ficam todas em state.qs. */
 const BANCO = (([url, chave]) => ({ url: url || "", chave: chave || "" }))((document.querySelector('meta[name="banco"]') || { content: "" }).content.split(" "));
 const QS = new Map();   // questões já buscadas: id -> questão
-const busca = { n: 0, res: null, chave: "", carregando: false, erro: false, filtros: { total: 0, bancas: [], anos: [], tipos: [] } };
-async function api(caminho, corpo) {
-  for (let i = 0; ; i++) {
+// busca.fixa: lista aberta por link ({titulo, ids}); enquanto existe, a tela anda só por ela.
+const busca = { fixa: null, n: 0, res: null, chave: "", carregando: false, erro: false, filtros: { total: 0, bancas: [], anos: [], tipos: [] } };
+// Erros trazem status, codigo e mensagem do banco. Consultas se repetem uma vez se a rede falhar; gravações (repete: false), não.
+let chaveConta = async () => null;   // app/conta.js troca: devolve o acesso de quem entrou na conta
+async function api(caminho, corpo, { metodo = corpo ? "POST" : "GET", repete = true, raiz = "/rest/v1/", semConta = false } = {}) {
+  for (let i = repete ? 0 : 1; ; i++) {
     const aborta = new AbortController(), t = setTimeout(() => aborta.abort(), 20000);
     try {
-      const r = await fetch(BANCO.url + "/rest/v1/" + caminho, { method: corpo ? "POST" : "GET", signal: aborta.signal, headers: { apikey: BANCO.chave, ...(corpo ? { "Content-Type": "application/json" } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined });
-      if (!r.ok) throw new Error("banco: " + r.status);
-      return await r.json();
-    } catch (e) { if (i) throw e; await new Promise(ok => setTimeout(ok, 600)); } finally { clearTimeout(t); }
+      const conta = semConta ? null : await chaveConta();
+      const r = await fetch(BANCO.url + raiz + caminho, { method: metodo, signal: aborta.signal, headers: { apikey: BANCO.chave, ...(conta ? { Authorization: "Bearer " + conta } : {}), ...(corpo ? { "Content-Type": "application/json" } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined });
+      const txt = await r.text(); let j = null; try { j = txt ? JSON.parse(txt) : null; } catch (e) { if (r.ok) throw e; }
+      if (r.ok) return j;
+      throw Object.assign(new Error("banco: " + r.status), { status: r.status, codigo: j && (j.error_code || j.code), mensagem: j && (j.message || j.msg) || "" });
+    } catch (e) { if (i || e.status && e.status < 500 && e.status !== 429) throw e; await new Promise(ok => setTimeout(ok, 600)); } finally { clearTimeout(t); }
   }
 }
 const naLista = ids => "in.(" + ids.map(id => encodeURIComponent('"' + id + '"')).join(",") + ")";
@@ -487,6 +494,10 @@ async function garantirAnimada(id) {
 const filtrosAtuais = () => ({ p_e: comOp("e"), p_ou: comOp("ou"), p_nao: comOp("nao"), p_bancas: [...state.bancas], p_anos: [...state.anos].map(Number), p_tipos: [...state.tipos].map(t => Object.keys(TIPOS).find(k => TIPOS[k] === t)) });
 // Refaz a pesquisa. Se outra começar antes de esta voltar, esta é descartada.
 async function pesquisar() {
+  if (busca.fixa) {
+    const { ids } = busca.fixa; busca.n++; busca.carregando = false; busca.chave = "";
+    busca.res = { total: ids.length, inicio: 1, ids, pos: Math.max(0, ids.indexOf(state.cur)) + 1 }; if (ids.length) abrirNa(busca.res.pos); return;
+  }
   const f = filtrosAtuais(), chave = JSON.stringify(f);
   if (busca.res && busca.chave === chave && !busca.erro) { busca.n++; busca.carregando = false; return; }
   const n = ++busca.n; busca.carregando = true; busca.erro = false;
@@ -626,6 +637,8 @@ function fraseBusca() {
 }
 function renderSelbar(count) {
   const bar = $("selbar"); bar.replaceChildren();
+  document.body.classList.toggle("lista-fixa", !!busca.fixa);
+  if (busca.fixa) return void bar.append(...barraLista());
   ["ou", "e", "nao"].forEach(op => comOp(op).forEach(id => {
     const troca = el("select", { "aria-label": "Operação de " + rotulo(id) }, Object.entries(OPS).map(([v, [nome]]) => el("option", { value: v, text: nome, selected: v === op })));
     troca.addEventListener("change", () => { state.sel.set(id, troca.value); savePrefs(); renderAll(); });
@@ -1018,6 +1031,7 @@ function clAtualizar() {
   $("clLista").replaceWith(clLista(q)); $("clAcoes").replaceWith(clAcoes(q)); clArvore(q);
 }
 
+let extraQuestao = null, barraLista = () => [], aoAbrirPainel = () => {};   // preenchidos por app/conta.js
 const vazio = (titulo, texto, ...mais) => el("div", { class: "empty" }, el("h2", { text: titulo }), el("p", { text: texto }), ...mais);
 const NADA = ["Nenhuma questão atende a essa pesquisa", "Retire um conteúdo ou troque a operação dele (E, OU, NÃO), ou desmarque um ano ou uma banca."];
 // No site: mostra a questão da posição aberta, buscando no banco o que ainda não veio.
@@ -1033,7 +1047,7 @@ function renderViewerBanco(box) {
   if (q && (!state.showRes || q.resolucao != null)) { box.replaceChildren(); desenharQuestao(box, q, r.pos - 1, r.total); adiantar(r.pos); return; }
   if (q) { box.replaceChildren(); desenharQuestao(box, q, r.pos - 1, r.total); } else box.classList.add("espera");
   garantir([id], state.showRes).then(() => {
-    if (idNa(busca.res.pos) !== id || busca.carregando) return;
+    if (!busca.res || idNa(busca.res.pos) !== id || busca.carregando) return;
     if (!QS.has(id)) throw new Error("questão ausente: " + id);
     renderViewer();
   }).catch(e => { console.warn(e); if (state.cur === id && !busca.carregando) { busca.erro = true; renderViewer(); } });
@@ -1087,6 +1101,7 @@ function desenharQuestao(box, q, i, total, aoArrastar) {
     REVISAO && rot ? el("span", { class: "rev-badge " + revEstado(q._id), text: REV_ESTADOS.find(e => e[0] === revEstado(q._id))[1] }) : null));
   if (state.aulaInline && state.aulaInline.id === q._id) res.append(state.aulaInline.node);
   if (REVISAO && rot) res.append(revPanel(q));
+  if (STATIC && extraQuestao) res.append(extraQuestao(q));
   if (state.showRes && STATIC && q.resolucao == null) res.append(el("div", { class: "res", text: "Carregando a resolução…" }));
   else if (state.showRes && resEstruturada(q)) res.append(richResolucao(q));
   else if (state.showRes) {
@@ -1125,9 +1140,9 @@ function renderPanel() {
 const questoesDaLista = () => { const m = STATIC ? QS : new Map(state.qs.map(q => [q._id, q])); return state.list.map(id => m.get(id)).filter(Boolean); };
 // No site, a lista guardada no navegador só tem os ids: busca as questões e tira as que não estão mais no banco.
 async function abrirPainel() {
-  renderPanel();
+  renderPanel(); aoAbrirPainel();
   if (!STATIC || state.list.every(id => QS.has(id))) return;
-  try { await garantir(state.list); state.list = state.list.filter(id => QS.has(id)); saveList(); renderPanel(); }
+  try { await garantir(state.list); state.list = state.list.filter(id => QS.has(id)); saveList(); renderPanel(); aoAbrirPainel(); }
   catch (e) { console.warn(e); $("listItems").replaceChildren(el("p", { class: "note", text: "Não consegui carregar a lista. Feche e abra de novo." })); }
 }
 /* ---------- opções do arquivo (v3.6.0) ----------
@@ -2525,6 +2540,9 @@ async function loadStatic() {
     setTimeout(() => URL.revokeObjectURL(url), 10000);
   } };
   state.ready = true;
+  // Contas, listas salvas e comentários (app/conta.js) só existem no site. Se o arquivo não vier, a consulta segue sem eles.
+  await new Promise(ok => document.head.append(el("script", { src: "conta.js", onload: ok, onerror: ok })));
+  if (typeof iniciarConta === "function") await iniciarConta();
   await iniciarBanco();
 }
 // Árvore, opções dos filtros e primeira pesquisa. Também é o "Tentar de novo".

@@ -309,11 +309,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     migrar de vez. Vale também para a pesquisa, quando passar para o banco. Os originais em `data/` continuam no repositório.
 76. v3.9.0: o site dos alunos pesquisa e lê tudo no Supabase; nada de questões, resoluções ou imagens é publicado no GitHub Pages.
     Permissões de aluno conferidas no Supabase de verdade em 25/12/2026. Fase 1 concluída.
+77. v3.10.0: fase 2, contas de professores e administradores (`app/conta.js`, `006_contas.sql`). Por enquanto, o único administrador é o
+    Lucas. Testada com o servidor de contas do Supabase rodando localmente.
 
 ## Pendências
 
-- **Estrutura para escalar** (itens 71 a 76): fase 1 concluída. Próximo passo: fase 2, contas de professores e administradores
-  (`docs/ROADMAP-SAAS.md`). A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
+- **Estrutura para escalar** (itens 71 a 77): o Lucas prepara as contas (`docs/MODELO-DE-DADOS.md`, "Contas de professores e
+  administradores"). Faltam na fase 2: cópia de segurança semanal num lugar privado (o repositório é público) e política de
+  privacidade. A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,

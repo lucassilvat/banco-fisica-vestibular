@@ -4,6 +4,14 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.10.0 — 2026-12-25
+
+- **Área do professor** no site: entrada só por convite, listas salvas na conta, link de lista para os alunos (sem conta) e comentários
+  em cada questão, que os alunos não veem.
+- **Administrador**: convida, desativa e reativa usuários e gera link de nova senha, sem depender de e-mail.
+- Aberta por link, a lista mostra só as suas questões e pode ser baixada.
+- Banco: `006_contas.sql`. Testes: 107 conferências. O app de revisão no Claude não muda.
+
 ## v3.9.0 — 2026-12-25
 
 - **O site dos alunos pesquisa no banco de dados** (Supabase): em vez de baixar todas as questões e animações ao abrir, busca só a que
