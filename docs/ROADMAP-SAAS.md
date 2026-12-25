@@ -41,25 +41,23 @@ O Lucas considera o projeto validado e quer uma estrutura para dezenas de milhar
 - **Professores e administradores: acesso por usuário.** Professores têm funcionalidades a mais que os alunos.
 - **Só Física**, por enquanto.
 - **Quem revisa (aprova) são os administradores.**
+- **Professores entram só por convite** de um administrador. Com cadastro aberto, um aluno poderia se cadastrar como professor.
 
 ### Quem pode o quê
 
-"Decidido" vem das decisões acima; "proposta" espera o aval do Lucas.
+Tabela aprovada pelo Lucas em 25/12/2026.
 
-| Ação | Aluno (sem login) | Professor | Administrador | Situação |
-|---|---|---|---|---|
-| Pesquisar e ver questões, gabaritos e resoluções publicadas | sim | sim | sim | decidido (é o site de hoje) |
-| Montar e baixar listas | sim, guardadas só no navegador | sim | sim | decidido (é o site de hoje) |
-| Aprovar resoluções | não | não | sim | decidido |
-| Guardar listas na conta e abrir em outro aparelho | não | sim | sim | proposta |
-| Gerar link de uma lista, que o aluno abre sem login | só abre | sim | sim | proposta |
-| Comentar uma questão ou apontar erro (alunos não veem os comentários) | não | sim | sim | proposta |
-| Ver resoluções ainda não aprovadas | não | não | sim | proposta |
-| Alterar questões, gabaritos, classificação e árvore | não | não (sugere por comentário) | sim | proposta |
-| Convidar e desativar usuários | não | não | sim | proposta |
-
-Proposta para a entrada de professores: só por convite de um administrador. Com cadastro aberto, um aluno poderia se
-cadastrar como professor.
+| Ação | Aluno (sem login) | Professor | Administrador |
+|---|---|---|---|
+| Pesquisar e ver questões, gabaritos e resoluções publicadas | sim | sim | sim |
+| Montar e baixar listas | sim, guardadas só no navegador | sim | sim |
+| Aprovar resoluções | não | não | sim |
+| Guardar listas na conta e abrir em outro aparelho | não | sim | sim |
+| Gerar link de uma lista, que o aluno abre sem login | só abre | sim | sim |
+| Comentar uma questão ou apontar erro (alunos não veem os comentários) | não | sim | sim |
+| Ver resoluções ainda não aprovadas | não | não | sim |
+| Alterar questões, gabaritos, classificação e árvore | não | não (sugere por comentário) | sim |
+| Convidar e desativar usuários | não | não | sim |
 
 ### Banco de dados (proposta)
 
