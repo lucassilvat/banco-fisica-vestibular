@@ -4,6 +4,14 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.8.0 — 2026-12-25
+
+- **Figuras e desenhos no Supabase**: `python -m pipeline banco imagens`, incluído na action "Carregar banco (Supabase)", envia as 961
+  imagens (só as novas ou alteradas, nas próximas vezes). Precisa do segredo `SUPABASE_CHAVE`.
+- O site passa a ler as imagens de lá quando `banco/projeto.json` tiver o endereço do projeto, com cópia de reserva se alguma falhar
+  (também ao baixar listas). Até lá, nada muda para os alunos.
+- Mensagens claras para erros comuns em `BANCO_URL`, sem mostrar a senha.
+
 ## v3.7.0 — 2026-12-25
 
 - **Banco de dados para o Supabase** (fase 1, primeira parte): estrutura, permissões de aluno, professor e administrador, pesquisa com

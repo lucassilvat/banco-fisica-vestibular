@@ -301,11 +301,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     professores entram só por convite; tabela de permissões aprovada. Permissões, banco de dados, pesquisa e fases em `docs/ROADMAP-SAAS.md`.
 72. v3.7.0: fase 1, primeira parte: estrutura do banco, permissões, pesquisa e carga (`banco/`, `pipeline/banco.py`), para o Supabase
     (plano gratuito), escolhido pelo Lucas. Testado num PostgreSQL local; o site ainda não usa o banco.
+73. v3.8.0: figuras e desenhos no armazenamento do Supabase, por decisão do Lucas, que vai descontinuar o GitHub Pages no futuro.
+    Enquanto o Pages existir, o site mantém uma cópia de reserva das imagens.
 
 ## Pendências
 
-- **Estrutura para escalar** (itens 71 e 72): o Lucas cria o projeto no Supabase e o segredo `BANCO_URL` no GitHub
-  (`docs/MODELO-DE-DADOS.md`, "Preparar o Supabase"); depois, o site passa a pesquisar no banco. A decidir: onde ficam as figuras.
+- **Estrutura para escalar** (itens 71 a 73): o Lucas cria o projeto no Supabase e os segredos `BANCO_URL` e `SUPABASE_CHAVE` no
+  GitHub e roda a action (`docs/MODELO-DE-DADOS.md`, "Preparar o Supabase"); depois, gravar o endereço em `banco/projeto.json` e
+  passar a pesquisa do site para o banco. A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,

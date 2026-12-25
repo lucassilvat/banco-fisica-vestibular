@@ -139,6 +139,9 @@ confere("aluno não tem permissão de escrita em tabela nenhuma", not c.execute(
 funcs = {f for f, in c.execute("select p.proname from pg_proc p where pronamespace = 'public'::regnamespace and has_function_privilege('anon', p.oid, 'execute')")}
 confere("aluno só executa as funções de pesquisa e a lista por link", funcs == {"pesquisar", "contar_conteudos", "abrir_lista"})
 
+confere("o armazenamento de imagens foi criado, só para PNG", c.execute(
+    "select public, allowed_mime_types from storage.buckets where id = 'imagens'").fetchall() == [(True, ["image/png"])])
+
 # ---------- a pesquisa dá o mesmo que o site ----------
 c.execute("update public.questao set publicada = true")
 qs = [q for _, q in carregar_questoes()]
