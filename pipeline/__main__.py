@@ -71,7 +71,7 @@ def main():
     x = s.add_parser("publicar", help="9. preparar lotes / registrar figura / marcar publicadas")
     x.add_argument("acao", choices=["preparar", "registrar", "marcar"]); x.add_argument("args", nargs="*")
     x.set_defaults(f=lambda a: publicar.preparar(*(a.args[:1])) if a.acao == "preparar" else publicar.registrar(*a.args) if a.acao == "registrar" else publicar.marcar(*(a.args[:1])))
-    x = s.add_parser("site", help="gera o site estático do app (GitHub Pages)"); x.add_argument("destino", nargs="?", default="site")
+    x = s.add_parser("site", help="gera a página do site"); x.add_argument("destino", nargs="?", default="site")
     x.add_argument("--revisao", action="store_true", help="inclui todas as animações (app de revisão no Claude); sem isso, só as aprovadas")
     x.set_defaults(f=lambda a: site.executar(a.destino, a.revisao))
     x = s.add_parser("animacoes", help="resoluções animadas: verificar / preparar lotes / revisoes <arquivo> / resumo")

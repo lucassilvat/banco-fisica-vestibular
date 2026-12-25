@@ -9,7 +9,7 @@ numa conversa nova. As regras permanentes estão em `CLAUDE.md` e `docs/CRITERIO
 |---|---|
 | App publicado (artefato privado, com banco de dados e figuras próprios) | https://claude.ai/artifact/R1zq9bpSmPV41kyzg12dxA |
 | Código e dados versionados | github.com/lucassilvat/banco-fisica-vestibular (privado, ramo `main`) |
-| Site público (GitHub Pages) | gerado por `python -m pipeline site` e publicado pelo workflow `pages.yml` a cada envio ao `main`; precisa ser ativado em Settings › Pages |
+| Site público | página no Cloudflare Workers, publicada pelo workflow `publicar.yml` a cada envio ao `main` (README, "Publicação"); questões, resoluções e imagens no Supabase |
 | PDFs oficiais | com o Lucas (fora do git); nomes e sha256 em `data/fontes/manifesto.json` |
 
 O app lê as questões do banco do artefato. Para mudar o app, edita-se `app/index.html` e
@@ -311,12 +311,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
     Permissões de aluno conferidas no Supabase de verdade em 25/12/2026. Fase 1 concluída.
 77. v3.10.0: fase 2, contas de professores e administradores (`app/conta.js`, `006_contas.sql`). Por enquanto, o único administrador é o
     Lucas. Testada com o servidor de contas do Supabase rodando localmente.
+78. v3.11.0: a página sai do GitHub Pages para o Cloudflare Workers, para ter domínio próprio e fechar o repositório (pedido do Lucas,
+    antes da fase 3). A cópia de segurança do banco fica para depois, por decisão dele.
 
 ## Pendências
 
-- **Estrutura para escalar** (itens 71 a 77): o Lucas prepara as contas (`docs/MODELO-DE-DADOS.md`, "Contas de professores e
-  administradores"). Faltam na fase 2: cópia de segurança semanal num lugar privado (o repositório é público) e política de
-  privacidade. A decidir: a hospedagem do site quando o GitHub Pages for descontinuado.
+- **Estrutura para escalar** (itens 71 a 78): contas no ar desde 25/12/2026. Em andamento: Cloudflare, domínio e repositório
+  privado, nesta ordem (o GitHub Pages sai do ar quando o repositório fecha). Depois, fase 3. Faltam na fase 2: cópia de segurança semanal num lugar privado (o repositório é público) e política de
+  privacidade.
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
@@ -352,10 +354,6 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
   conferidos com nenhum gabarito do caderno amarelo. 2025 hoje é `oficial` lido em
   transcrição jornalística.
 - **ENEM 2025 Q115 e 2024 Q102 anuladas**: como na Fuvest 2022 Q54, decidir se ficam no app.
-
-- **Ativar o GitHub Pages** (v1.4.0): Settings › Pages › Source: GitHub Actions. O plano
-  gratuito exige repositório público; com repositório privado, só com GitHub Pro. O site
-  fica aberto na internet (ver a nota de direitos autorais em `docs/ROADMAP-SAAS.md`).
 
 - **Gabaritos oficiais Fuvest**: só 2025 foi conferido no PDF oficial (fuvest.br, lido na
   web; o arquivo não pôde ser baixado para `fontes/`). 2020–2024 e 2026 estão como
