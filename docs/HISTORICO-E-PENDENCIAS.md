@@ -296,9 +296,14 @@ Para gravar questões, usam-se os lotes da etapa `publicar` (docs/WORKFLOW.md).
 70. v3.6.0: exportação da lista em Word, PDF e LibreOffice, com gabarito e resolução opcionais e posição à escolha (ao final de
     cada questão ou do documento), a pedido do Lucas. Uma só posição vale para os dois. A opção "Google Docs" chegou a ser feita
     e foi retirada por ele antes do merge: era o mesmo .docx do Word.
+71. Estrutura para escalar (25/12/2026, só documentação): alunos com acesso liberado, sem login (contas de alunos ficam para o
+    futuro); professores e administradores com acesso por usuário; só Física por enquanto; quem revisa são os administradores;
+    professores entram só por convite; tabela de permissões aprovada. Permissões, banco de dados, pesquisa e fases em `docs/ROADMAP-SAAS.md`.
 
 ## Pendências
 
+- **Estrutura para escalar** (item 71): falta o Lucas escolher a hospedagem do banco, antes da fase 1. Ele prefere começar
+  por um plano gratuito.
 - **Resoluções comentadas**: todas feitas (itens 64 a 67), menos a Fuvest 2026 Q73, sem animada. À espera da revisão do Lucas
   (menos as 6 do piloto).
 - **Árvore de conteúdos (v3.0.0)**: o Lucas vai conferir a classificação no app. Conteúdos sem lugar próprio na árvore,
