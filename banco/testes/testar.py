@@ -120,6 +120,38 @@ como(p1, "update public.lista set link = %s where id = %s", (link, l1), gravar=T
 confere("aluno abre lista pelo link", como(None, "select * from public.abrir_lista(%s)", (link,)) == [("Prova 1", ["unesp-2017-q79"])])
 nega("link errado não abre nada", None, "select * from public.abrir_lista(gen_random_uuid())")
 
+uma = lambda u, sql, args=(): como(u, sql, args, gravar=True)[0][0]
+l2 = uma(p1, "select public.salvar_lista(null, 'Prova 2', array['unesp-2017-q79', 'enem-2016-q46', 'unesp-2017-q79', 'nao-existe'])")
+uma(p1, "select public.salvar_lista(%s, 'Prova 2b', array['enem-2016-q46', 'unesp-2017-q79'])", (l2,))
+confere("salvar_lista guarda título, ordem e só questões que existem", como(p1, "select l.titulo, array_agg(q.questao_id order by q.ordem) from public.lista l join public.lista_questao q on q.lista_id = l.id where l.id = %s group by 1", (l2,)) == [("Prova 2b", ["enem-2016-q46", "unesp-2017-q79"])])
+for nome, u in (("outro professor", p2), ("administrador", adm)):
+    try: como(u, "select public.salvar_lista(%s, 'x', '{}')", (l2,)); confere(f"{nome} não salva por cima de lista alheia", False)
+    except psycopg.errors.NoDataFound: confere(f"{nome} não salva por cima de lista alheia", True)
+nega("aluno não salva lista", None, "select public.salvar_lista(null, 'x', '{}')")
+nega("conta desativada não salva lista", inativo, "select public.salvar_lista(null, 'x', '{}')")
+
+# ---------- usuários, convite pelo código e nova senha ----------
+permite("administrador vê os usuários com e-mail", adm, "select email from public.listar_usuarios()")
+nega("professor não vê e-mails", p1, "select email from public.listar_usuarios()")
+nega("aluno não vê usuários pela função", None, "select email from public.listar_usuarios()")
+k = uma(adm, "select public.criar_convite('novo@x.br', 'professor')")
+confere("o código mostra o convite", como(None, "select * from public.conferir_convite(%s)", (k,)) == [("novo@x.br", "professor")])
+nega("código errado não mostra nada", None, "select * from public.conferir_convite('x')")
+nega("convite usado não aparece", None, "select * from public.conferir_convite(%s)", (k1,))
+nega("professor não gera nova senha", p1, "select public.criar_troca_senha(%s)", (adm,))
+nega("aluno não gera nova senha", None, "select public.criar_troca_senha(%s)", (adm,))
+c.execute("insert into auth.sessions values (%s)", (p2,))
+velho = uma(adm, "select public.criar_troca_senha(%s)", (p2,)); s1 = uma(adm, "select public.criar_troca_senha(%s)", (p2,))
+nega("só o último código de senha vale", None, "select 1 where public.trocar_senha(%s, 'senha-nova-1') is not null", (velho,))
+try: como(None, "select public.trocar_senha(%s, 'curta')", (s1,)); confere("senha curta é recusada", False)
+except psycopg.errors.InvalidParameterValue: confere("senha curta é recusada", True)
+confere("nova senha gravada, e sessões antigas encerradas", uma(None, "select public.trocar_senha(%s, 'senha-nova-1')", (s1,)) == "prof2@x.br"
+        and c.execute("select encrypted_password = extensions.crypt('senha-nova-1', encrypted_password) from auth.users where id = %s", (p2,)).fetchone()[0]
+        and not c.execute("select 1 from auth.sessions where user_id = %s", (p2,)).fetchall())
+nega("código de senha não serve de novo", None, "select 1 where public.trocar_senha(%s, 'senha-nova-1') is not null", (s1,))
+s1 = uma(adm, "select public.criar_troca_senha(%s)", (p2,)); c.execute("update private.troca_senha set vence_em = now() - interval '1 minute'")
+nega("código de senha vencido não serve", None, "select 1 where public.trocar_senha(%s, 'senha-nova-1') is not null", (s1,))
+
 # ---------- comentários ----------
 como(p1, "insert into public.comentario (questao_id, texto) values ('unesp-2017-q79', 'Conferir o item.')", gravar=True)
 permite("professor lê comentários", p2, "select 1 from public.comentario")
@@ -137,7 +169,7 @@ confere("toda tabela pública tem as regras de acesso ligadas", not c.execute(
 confere("aluno não tem permissão de escrita em tabela nenhuma", not c.execute(
     "select 1 from information_schema.role_table_grants where grantee = 'anon' and table_schema = 'public' and privilege_type <> 'SELECT'").fetchall())
 funcs = {f for f, in c.execute("select p.proname from pg_proc p where pronamespace = 'public'::regnamespace and has_function_privilege('anon', p.oid, 'execute')")}
-confere("aluno só executa as funções de pesquisa e a lista por link", funcs == {"explorar", "filtros", "abrir_lista"})
+confere("aluno só executa as funções de pesquisa, a lista por link e as que pedem um código", funcs == {"explorar", "filtros", "abrir_lista", "conferir_convite", "trocar_senha"})
 
 confere("o armazenamento de imagens foi criado, só para PNG", c.execute(
     "select public, allowed_mime_types from storage.buckets where id = 'imagens'").fetchall() == [(True, ["image/png"])])

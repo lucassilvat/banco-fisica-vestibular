@@ -111,5 +111,22 @@ continua com o banco próprio dele.
    (ramo `main`). Depois da primeira vez, a publicação do site já faz isso a cada merge.
 6. Gravar em `banco/projeto.json` o endereço do projeto que a action mostra no fim (`https://....supabase.co`, que é público), por
    pull request. A partir daí o site usa as imagens do Supabase.
-7. O primeiro administrador entra na fase 2, com um convite criado no SQL Editor do Supabase:
-   `select private.novo_convite('e-mail', 'administrador');`
+
+### Contas de professores e administradores
+
+Tela em `app/conta.js` (só no site); regras em `002_permissoes.sql` e `006_contas.sql`.
+
+**Preparar (uma vez, pelo Lucas):**
+
+1. No Supabase, **Authentication › Sign In / Providers**: desligar **Confirm email** (o plano gratuito não envia e-mail a quem não é da
+   equipe do projeto) e, no provedor de e-mail, pôr 8 como tamanho mínimo da senha. Deixar ligado **Allow new users to sign up**: sem
+   convite válido, o próprio banco recusa a conta.
+2. No **SQL Editor**, criar o convite do primeiro administrador: `select private.novo_convite('e-mail', 'administrador');`
+3. Abrir o site com `#convite=` e o código no fim do endereço, em até 7 dias, e criar a conta.
+
+**Como funciona:**
+
+- Convite (7 dias) e nova senha (1 dia) são links de uso único que o administrador copia e envia. O banco guarda só o resumo do código.
+- Cada lista salva pode ter um link para os alunos, que mostra sempre a versão salva; desfazer o link o invalida.
+- Desativar uma conta tira o acesso na hora, mesmo com a sessão aberta. As listas dela continuam abrindo pelos links já enviados.
+- `trocar_senha` grava em `auth.users`, que é do Supabase: conferir se ainda funciona quando o Supabase mudar o serviço de contas.

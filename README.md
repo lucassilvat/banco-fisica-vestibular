@@ -57,7 +57,7 @@ listados em `data/fontes/manifesto.json` (o sha256 garante que é o mesmo arquiv
 - **Site estático (GitHub Pages)**: `python -m pipeline site` gera a pasta `site/`, só com a página. Ela
   busca questões, resoluções e figuras no Supabase (`docs/MODELO-DE-DADOS.md`, "Banco de dados") e baixa a lista
   direto pelo navegador. O workflow `.github/workflows/pages.yml` atualiza o banco e publica a página a cada envio
-  ao ramo `main`.
+  ao ramo `main`. A área do professor (contas, listas salvas, comentários) fica em `app/conta.js`, só no site.
 
 Teste local do site: `python -m pipeline site && python -m http.server -d site`, e abra
 http://localhost:8000.

@@ -115,7 +115,8 @@ e melhor interesse do menor (LGPD, art. 14) e o papel da escola.
 **Fase 1: banco e site.** PostgreSQL, script que o popula a partir de `data/` e site dos alunos com pesquisa no banco,
 sem login. Concluída na v3.9.0.
 
-**Fase 2: contas de professores e administradores.** Login por convite, listas na conta, link de lista e comentários.
+**Fase 2: contas de professores e administradores.** Login por convite, listas na conta, link de lista e comentários. Feita na v3.10.0;
+faltam a cópia de segurança semanal de contas, listas e comentários, num lugar privado, e a política de privacidade.
 
 **Fase 3: revisão na plataforma.** A revisão passa do app do Claude para a área dos administradores.
 
