@@ -11,7 +11,7 @@
      quebra começa outra página
    Trechos (trechos()): {v: texto, b, i, u, sub, sup, tam} | {tex} | {br: true}
 
-   Usa do app (index.html): parseTex, emBold, texToOMML, texToMathML, linhasRes, resEstruturada, ALT_RE, FIG_RE, figUrl, desUrl, imgReserva, anoKey, tipoQ. */
+   Usa do app (index.html): parseTex, emBold, texToOMML, texToMathML, linhasRes, resEstruturada, ALT_RE, FIG_RE, figUrl, desUrl, anoKey, tipoQ. */
 
 const EXP_FORMATOS = {
   docx: { nome: "Word", sub: ".docx", ext: "docx", mime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", nota: "Abre no Word e no Google Docs, com texto editável." },
@@ -33,9 +33,7 @@ function trechos(texto, base = {}) { // <i>, <b>, <u>, <sub>, <sup> e \( ... \)
 const EMU = 12700, LARG_FIG = 5486400 / EMU; // figura: até 432 pt de largura
 function medidaFig(wpx, hpx) { let w = wpx * 0.5625, h = hpx * 0.5625; if (w > LARG_FIG) { h = h * LARG_FIG / w; w = LARG_FIG; } return { w, h }; }
 async function baixarFig(url) {
-  let r = await fetch(url).catch(() => null);
-  if (!(r && r.ok) && imgReserva(url)) r = await fetch(imgReserva(url)).catch(() => null);   // cópia de reserva do site
-  if (!(r && r.ok)) throw new Error("figura");
+  const r = await fetch(url); if (!r.ok) throw new Error("figura");
   return r.arrayBuffer();
 }
 async function imgInfo(id) {

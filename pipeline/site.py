@@ -4,8 +4,8 @@
 
 Copia app/index.html, grava questoes.json, classificacao.json (árvore de conteúdos e
 classificação de cada questão), animacoes.json (roteiros das resoluções animadas) (só questões revisadas/publicadas, no mesmo
-formato do banco do app, com as figuras pelo nome do arquivo) e copia as figuras usadas
-para figuras/ e os desenhos das resoluções comentadas para desenhos/. O app detecta que está fora do Claude e lê esses arquivos.
+formato do banco do app, com as figuras pelo nome do arquivo). O app detecta que está fora do Claude e lê esses arquivos.
+Figuras e desenhos não vão junto: o site os lê do Supabase, no projeto de banco/projeto.json ("banco imagens" os envia).
 A pasta gerada fica fora do git; o GitHub Actions (.github/workflows/pages.yml) a
 gera a cada envio ao ramo main e publica no GitHub Pages.
 """
@@ -14,8 +14,7 @@ import shutil
 from pathlib import Path
 
 from . import animacoes, classificacao
-from .comum import FIGURAS, RAIZ, carregar_questoes
-from .comentadas import DESENHOS
+from .comum import RAIZ, carregar_questoes
 
 
 CABECALHO = (
@@ -41,13 +40,8 @@ def documento_site(q: dict) -> dict:
 def executar(destino: str = "site", revisao: bool = False):
     out = RAIZ / destino
     if out.exists(): shutil.rmtree(out)
-    (out / "figuras").mkdir(parents=True)
+    out.mkdir(parents=True)
     qs = [q for _, q in carregar_questoes() if q["status"] in ("revisado", "publicado")]
-    for q in qs:
-        for f in q["figuras"]:
-            shutil.copy(FIGURAS / f, out / "figuras" / f)
-        for d in q.get("desenhos", []):   # desenhos da resolução comentada
-            (out / "desenhos").mkdir(exist_ok=True); shutil.copy(DESENHOS / d["arquivo"], out / "desenhos" / d["arquivo"])
     (out / "questoes.json").write_text(json.dumps([documento_site(q) for q in qs], ensure_ascii=False), encoding="utf-8")
     ids = {q["id"] for q in qs}
     anims = {a["id"]: animacoes.documento_app(a) for a in animacoes.carregar()
@@ -60,18 +54,15 @@ def executar(destino: str = "site", revisao: bool = False):
         # Desde a v2.8.1 app/index.html já é um documento completo; este ramo só vale para versões
         # antigas, que eram só o corpo e precisavam do esqueleto e da codificação UTF-8 declarada.
         app = (CABECALHO + app + "\n</body></html>\n")
-    # Imagens: do Supabase, se banco/projeto.json tiver o endereço do projeto; as pastas copiadas acima ficam de reserva.
     projeto = json.loads((RAIZ / "banco" / "projeto.json").read_text(encoding="utf-8"))["url"].rstrip("/")
-    if projeto:
-        vazio = '<meta name="imagens" content="">'
-        if vazio not in app: raise SystemExit("app/index.html está sem a linha " + vazio)
-        app = app.replace(vazio, f'<meta name="imagens" content="{projeto}/storage/v1/object/public/imagens/">')
-    print("Imagens:", projeto or "do próprio site (banco/projeto.json sem endereço).")
+    vazio = '<meta name="imagens" content="">'
+    if not projeto: raise SystemExit("banco/projeto.json está sem o endereço do projeto no Supabase.")
+    if vazio not in app: raise SystemExit("app/index.html está sem a linha " + vazio)
+    app = app.replace(vazio, f'<meta name="imagens" content="{projeto}/storage/v1/object/public/imagens/">')
     (out / "index.html").write_text(app, encoding="utf-8")
     shutil.copy(RAIZ / "app" / "exportar.js", out / "exportar.js")   # formatos da lista (.docx, .odt, .pdf)
     if (RAIZ / "app" / "fontes").exists():
         shutil.copytree(RAIZ / "app" / "fontes", out / "fontes")  # fonte matemática das resoluções animadas e fontes do PDF da lista
     (out / ".nojekyll").write_text("")
-    n_fig = len(list((out / "figuras").iterdir()))
     print(f"Animações no site: {len(anims)} ({'todas, para revisão' if revisao else 'só as aprovadas'}).")
-    print(f"Site gerado em {out}: {len(qs)} questões, {n_fig} figuras. Teste local: python -m http.server -d {destino}")
+    print(f"Site gerado em {out}: {len(qs)} questões, imagens em {projeto}. Teste local: python -m http.server -d {destino}")

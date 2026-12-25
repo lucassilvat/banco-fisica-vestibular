@@ -26,6 +26,12 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m pipeline verificar
+      # O site lê as imagens do Supabase: as novas precisam estar lá antes de ele ser publicado.
+      - name: Enviar imagens novas ao Supabase
+        env:
+          BANCO_URL: ${{ secrets.BANCO_URL }}
+          SUPABASE_CHAVE: ${{ secrets.SUPABASE_CHAVE }}
+        run: python -m pipeline banco imagens
       - run: python -m pipeline site
       - uses: actions/upload-pages-artifact@v3
         with:
