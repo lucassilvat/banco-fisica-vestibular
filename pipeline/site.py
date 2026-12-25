@@ -60,6 +60,13 @@ def executar(destino: str = "site", revisao: bool = False):
         # Desde a v2.8.1 app/index.html já é um documento completo; este ramo só vale para versões
         # antigas, que eram só o corpo e precisavam do esqueleto e da codificação UTF-8 declarada.
         app = (CABECALHO + app + "\n</body></html>\n")
+    # Imagens: do Supabase, se banco/projeto.json tiver o endereço do projeto; as pastas copiadas acima ficam de reserva.
+    projeto = json.loads((RAIZ / "banco" / "projeto.json").read_text(encoding="utf-8"))["url"].rstrip("/")
+    if projeto:
+        vazio = '<meta name="imagens" content="">'
+        if vazio not in app: raise SystemExit("app/index.html está sem a linha " + vazio)
+        app = app.replace(vazio, f'<meta name="imagens" content="{projeto}/storage/v1/object/public/imagens/">')
+    print("Imagens:", projeto or "do próprio site (banco/projeto.json sem endereço).")
     (out / "index.html").write_text(app, encoding="utf-8")
     shutil.copy(RAIZ / "app" / "exportar.js", out / "exportar.js")   # formatos da lista (.docx, .odt, .pdf)
     if (RAIZ / "app" / "fontes").exists():

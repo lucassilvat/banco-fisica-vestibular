@@ -11,3 +11,6 @@ grant execute on function auth.uid() to anon, authenticated;
 -- O pior caso de projetos antigos do Supabase: tudo liberado por padrão. As migrações têm que fechar.
 alter default privileges in schema public grant all on tables to anon, authenticated;
 alter default privileges in schema public grant execute on functions to anon, authenticated;
+create schema storage;
+create table storage.buckets (id text primary key, name text, public boolean, file_size_limit bigint, allowed_mime_types text[]);
+create table storage.objects (bucket_id text, name text);

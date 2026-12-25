@@ -2,28 +2,55 @@
 
   python -m pipeline banco migrar      aplica os arquivos de banco/migracoes/ que ainda não foram aplicados
   python -m pipeline banco carregar    copia árvore, questões e resoluções de data/ para o banco
+  python -m pipeline banco imagens     envia ao armazenamento do Supabase as figuras e os desenhos novos ou alterados
 
-O endereço do banco vem da variável de ambiente BANCO_URL, que tem a senha: nunca gravar no repositório.
+O endereço do banco vem da variável de ambiente BANCO_URL, que tem a senha, e a chave secreta do projeto (só para "imagens"),
+de SUPABASE_CHAVE: nunca gravar as duas no repositório.
 A fonte da verdade continua sendo data/. "carregar" pode ser repetido: atualiza o que mudou, não toca em usuários,
 listas e comentários, e despublica (sem apagar) a questão que saiu de data/.
 """
+import hashlib
 import json
 import os
+import re
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from . import animacoes
-from .comum import RAIZ, carregar_questoes, nos_taxonomia, tipo_questao
+from .comum import DADOS, RAIZ, carregar_questoes, nos_taxonomia, tipo_questao
 
 MIGRACOES = RAIZ / "banco" / "migracoes"
 
 
+def _endereco() -> dict | None:
+    """Partes de BANCO_URL; None se for um banco local sem senha. Separado à mão porque, com senha que tem @, # ou /,
+    o erro de leitura do endereço mostraria pedaços dela nos registros da action, que são públicos."""
+    url = os.environ.get("BANCO_URL", "").strip().strip('"')
+    if not url: raise SystemExit("Falta BANCO_URL, o endereço do banco (docs/MODELO-DE-DADOS.md, \"Preparar o Supabase\").")
+    if re.match(r"postgres(ql)?:///\w+$", url): return None
+    m = re.match(r"postgres(?:ql)?://([^:/@]+):(.*)@([^@/:]+)(?::(\d+))?/(\w+)(?:\?.*)?$", url)
+    if not m: raise SystemExit("BANCO_URL não parece um endereço de banco. Copie de novo em Connect › Session pooler.")
+    usuario, senha, host, porta, banco = m.groups()
+    if "YOUR-PASSWORD" in senha.upper(): raise SystemExit("Em BANCO_URL, troque [YOUR-PASSWORD] pela senha do banco (sem os colchetes).")
+    if re.match(r"db\.\w+\.supabase\.co$", host):
+        raise SystemExit("BANCO_URL é o endereço direto, que não funciona no GitHub Actions. Copie o de Connect › Session pooler.")
+    return dict(user=usuario, password=urllib.parse.unquote(senha), host=host, port=int(porta or 5432), dbname=banco)
+
+
 def conectar():
-    url = os.environ.get("BANCO_URL")
-    if not url: raise SystemExit("Defina a variável de ambiente BANCO_URL com o endereço do banco.")
+    d = _endereco()
     try:
         import psycopg
     except ImportError:
         raise SystemExit("Falta o psycopg: pip install -r requirements.txt")
-    return psycopg.connect(url, prepare_threshold=None)   # None: compatível com o pooler do Supabase
+    if d is None: return psycopg.connect(os.environ["BANCO_URL"])
+    try:
+        return psycopg.connect(**d, sslmode="require", connect_timeout=20, prepare_threshold=None)   # None: compatível com o pooler
+    except psycopg.OperationalError as e:
+        raise SystemExit("O banco recusou a senha. Confira a senha em BANCO_URL." if "password authentication" in str(e)
+                         else f"Não consegui conectar em {d['host']}. Confira se o projeto não está pausado e o endereço em BANCO_URL.") from None
 
 
 def migrar():
@@ -74,5 +101,52 @@ def carregar():
     print(f"{len(qs)} questões, {len(anim)} animações e {len(nos)} conteúdos no banco" + (f"; {fora} despublicada(s)" if fora else "") + ".")
 
 
+def endereco_projeto() -> str:
+    """https://<projeto>.supabase.co, tirado do usuário do pooler (postgres.<projeto>)."""
+    m = re.match(r"postgres\.(\w+)$", (_endereco() or {}).get("user", ""))
+    if not m: raise SystemExit("Não achei o código do projeto em BANCO_URL. Copie de novo em Connect › Session pooler.")
+    return f"https://{m[1]}.supabase.co"
+
+
+def imagens():
+    chave = os.environ.get("SUPABASE_CHAVE", "").strip()
+    if not chave: raise SystemExit("Falta SUPABASE_CHAVE, a chave secreta do projeto (docs/MODELO-DE-DADOS.md, \"Preparar o Supabase\").")
+    base = endereco_projeto()
+    arqs = {}
+    for _, q in carregar_questoes():
+        if q["status"] not in ("revisado", "publicado"): continue
+        for n in [f"figuras/{f}" for f in q["figuras"]] + [f"desenhos/{d['arquivo']}" for d in q.get("desenhos", [])]:
+            arqs[n] = DADOS / n
+    sha = {n: hashlib.sha256(p.read_bytes()).hexdigest() for n, p in arqs.items()}
+    cab = {"apikey": chave, "Content-Type": "image/png", "x-upsert": "true", "Cache-Control": "max-age=86400"}
+    if chave.startswith("eyJ"): cab["Authorization"] = f"Bearer {chave}"   # chave antiga (service_role); a nova vai só em "apikey"
+
+    def enviar(n):
+        for tentativa in (1, 2, 3):
+            try:
+                req = urllib.request.Request(f"{base}/storage/v1/object/imagens/{urllib.parse.quote(n)}", data=arqs[n].read_bytes(), headers=cab, method="POST")
+                with urllib.request.urlopen(req, timeout=60): return n, None
+            except urllib.error.HTTPError as e:
+                erro = f"{e.code} {e.read(300).decode('utf-8', 'replace')}"
+                if e.code < 500 and e.code != 429: break
+            except OSError as e:
+                erro = str(e)
+        return n, erro
+
+    with conectar() as c:
+        # Já enviada = mesmo conteúdo registrado e o arquivo ainda está lá.
+        tem = dict(c.execute("""select i.nome, i.sha256 from private.imagem i
+                                join storage.objects o on o.bucket_id = 'imagens' and o.name = i.nome""").fetchall())
+        novas = [n for n in sorted(arqs) if tem.get(n) != sha[n]]
+        with ThreadPoolExecutor(8) as ex: feitas = list(ex.map(enviar, novas))
+        ok = [(n, sha[n]) for n, e in feitas if not e]; ruins = [(n, e) for n, e in feitas if e]
+        if ok: c.cursor().executemany("""insert into private.imagem (nome, sha256) values (%s, %s)
+            on conflict (nome) do update set sha256 = excluded.sha256, enviada_em = now()""", ok)
+    print(f"{len(arqs)} imagens: {len(ok)} enviada(s), {len(arqs) - len(novas)} já estava(m) lá, {len(ruins)} com erro.")
+    for n, e in ruins[:5]: print("  ", n, e)
+    if ruins: raise SystemExit("Nem todas as imagens foram enviadas. Rode de novo: só vão as que faltam.")
+    print(f"Endereço do projeto (público): {base}")
+
+
 def executar(acao: str):
-    {"migrar": migrar, "carregar": carregar}[acao]()
+    {"migrar": migrar, "carregar": carregar, "imagens": imagens}[acao]()

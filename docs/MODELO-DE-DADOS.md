@@ -85,6 +85,10 @@ PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da ve
 - **Permissões** (`002_permissoes.sql`): a tabela de `docs/ROADMAP-SAAS.md`, aplicada pelo próprio banco. Toda tabela nova precisa
   das suas regras; o teste acusa a que não tiver.
 - **Pesquisa** (`003_pesquisa.sql`): `pesquisar` e `contar_conteudos`, com E, OU e NÃO como no site.
+- **Imagens** (`004_imagens.sql`, `banco imagens`): figuras e desenhos vão para o armazenamento do Supabase (`imagens/figuras/`,
+  `imagens/desenhos/`), e só os novos ou alterados são enviados. Os originais continuam em `data/`. O site as lê de lá quando
+  `banco/projeto.json` tem o endereço do projeto; se uma não vier, usa a cópia de reserva publicada junto com o site. Uma figura
+  corrigida pode levar até um dia para aparecer a quem já a tinha visto.
 - **Resolução comentada**: por ora aparece com a questão, como no site de hoje, mesmo sem a revisão do Lucas registrada.
 - **Até a revisão passar para a plataforma (fase 3)**, questões e resoluções se alteram em `data/`: a carga seguinte desfaz o que
   for mudado direto no banco.
@@ -96,6 +100,11 @@ PostgreSQL com a mesma informação de `data/`, que continua sendo a fonte da ve
 2. No projeto, botão **Connect** › **Session pooler**: copiar o endereço e trocar `[YOUR-PASSWORD]` pela senha.
 3. No GitHub, **Settings › Secrets and variables › Actions › New repository secret**: nome `BANCO_URL`, valor o endereço. O segredo
    não aparece para ninguém, nem nos registros; a senha nunca vai para o código nem para a conversa.
-4. **Actions › Carregar banco (Supabase) › Run workflow**. Repetir sempre que houver questões novas no `main`.
-5. O primeiro administrador entra na fase 2, com um convite criado no SQL Editor do Supabase:
+4. No Supabase, **Settings › API Keys › Secret keys**: copiar a chave que começa com `sb_secret_` e criar com ela, do mesmo jeito, o
+   segredo `SUPABASE_CHAVE`. Ela dá acesso total ao projeto: os mesmos cuidados da senha.
+5. [Carregar banco (Supabase)](https://github.com/lucassilvat/banco-fisica-vestibular/actions/workflows/banco.yml) › **Run workflow**
+   (ramo `main`). Repetir sempre que houver questões ou figuras novas no `main`.
+6. Gravar em `banco/projeto.json` o endereço do projeto que a action mostra no fim (`https://....supabase.co`, que é público), por
+   pull request. A partir daí o site usa as imagens do Supabase.
+7. O primeiro administrador entra na fase 2, com um convite criado no SQL Editor do Supabase:
    `select private.novo_convite('e-mail', 'administrador');`
