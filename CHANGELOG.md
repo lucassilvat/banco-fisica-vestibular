@@ -4,6 +4,11 @@ Cada versão corresponde a um lote de importação ou a uma mudança no app/pipe
 Formato: `vMAIOR.MENOR.CORREÇÃO` — MENOR sobe a cada prova importada; MAIOR, em mudanças
 de modelo de dados; CORREÇÃO, em correções de questões já publicadas.
 
+## v3.8.2 — 2026-12-25
+
+- O site lê figuras e desenhos **só do Supabase**: a cópia de reserva saiu, e as imagens deixam de ser publicadas no GitHub Pages.
+- A publicação do site envia antes ao Supabase as imagens novas ou alteradas; se o envio falhar, o site anterior continua no ar.
+
 ## v3.8.1 — 2026-12-25
 
 - O site passa a ler figuras e desenhos do Supabase (`banco/projeto.json`), com a cópia de reserva do próprio site se alguma falhar.

@@ -574,12 +574,10 @@ function renderSelbar(count) {
 
 // No artefato do Claude as figuras vêm do armazenamento do artefato; no site estático
 // (gerado por "python -m pipeline site"), do armazenamento do Supabase, cujo endereço o gerador grava em
-// <meta name="imagens">. Se uma imagem não vier de lá, entra a cópia de reserva das pastas figuras/ e desenhos/ do site.
+// <meta name="imagens">.
 let STATIC = false;
 const IMAGENS = (document.querySelector('meta[name="imagens"]') || { content: "" }).content;
 const figUrl = id => STATIC ? IMAGENS + "figuras/" + id : "/_blob/" + id;
-const imgReserva = url => IMAGENS && url.startsWith(IMAGENS) ? url.slice(IMAGENS.length) : null;
-const usarReserva = e => { const r = imgReserva(e.target.getAttribute("src")); if (r) e.target.src = r; };
 const FIG_RE = /\n?\[\[figura (\d+)\]\]\n?/g;
 /* ---------- fórmulas ----------
    Trechos entre \( e \) são LaTeX (subconjunto, ver docs/CRITERIOS.md). Um único analisador gera
@@ -756,7 +754,7 @@ function richResolucao(q) {
     if (t === "secao") box.append(el("h3", { text: v }));
     else if (t === "sub") box.append(el("h4", { text: v }));
     else if (t === "eq") { if (!eqs) box.append(eqs = el("div", { class: "eqs" })); const d = el("div"); d.innerHTML = mathHTML(v); eqs.append(d); }
-    else if (t === "des") { if (v) box.append(el("figure", {}, el("img", { src: desUrl(v.arquivo), width: v.largura, height: v.altura, alt: v.legenda, loading: "lazy", onerror: usarReserva }), el("figcaption", { text: v.legenda }))); }
+    else if (t === "des") { if (v) box.append(el("figure", {}, el("img", { src: desUrl(v.arquivo), width: v.largura, height: v.altura, alt: v.legenda, loading: "lazy" }), el("figcaption", { text: v.legenda }))); }
     else {
       const d = el("p", { class: t === "cit" ? "cit" : ALT_RE.test(v) ? "alt" : /^<b>Gabarito: /.test(v) ? "gabarito" : /^<b>Verdadeira\./.test(v) ? "certa" : /^<b>Falsa\./.test(v) ? "errada" : "" });
       d.innerHTML = safeInline(v.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0")); box.append(d); // milhar não quebra no fim da linha
@@ -769,7 +767,7 @@ function richEnunciado(q) {
   const figs = q.figuras || [];
   String(q.enunciado || "").split(FIG_RE).forEach((part, i) => {
     if (i % 2 === 0) { if (part) { const d = el("div", { class: "txt" }); d.innerHTML = safeInline(part); box.append(d); } }
-    else { const id = figs[parseInt(part, 10) - 1]; if (id) box.append(el("img", { class: "fig", src: figUrl(id), alt: `Figura ${part} da questão`, loading: "lazy", onerror: usarReserva })); }
+    else { const id = figs[parseInt(part, 10) - 1]; if (id) box.append(el("img", { class: "fig", src: figUrl(id), alt: `Figura ${part} da questão`, loading: "lazy" })); }
   });
   return box;
 }
